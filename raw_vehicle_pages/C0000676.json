@@ -1,0 +1,34 @@
+{
+  "haendler_id": "C0000676",
+  "slug": "LussoAutohausGermanyGmbH",
+  "url": "https://home.mobile.de/LussoAutohausGermanyGmbH",
+  "contact": {
+    "telephone": "+4917620422715",
+    "rating_value": null,
+    "review_count": null
+  },
+  "vehicle_count_found": 2,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "Audi Q8 TFSI e quattro 290 kW",
+      "price_raw": "104.900 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "290",
+      "power_hp": null,
+      "fuel_type": "Hybrid",
+      "raw_text": "Unsere Empfehlung\nAudi Q8 TFSI e quattro 290 kW\n104.900 €¹\nFinanzierung ab 1.113 € mtl.\nNeuwagen • 250 kW (340 PS) • Hybrid (Benzin/Elektro)\n19,7 kWh/100km + 4,4 l/100km (gew. komb.), 10,3 l/100km (entladen, komb.) • 100 g CO₂/km (gew. komb.) • CO₂-Klasse C (gew. komb.), G (entladen, komb.)\nKontakt\nParken"
+    },
+    {
+      "title": "Audi Q8 TFSI e quattro 290 kW",
+      "price_raw": "104.900 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "290",
+      "power_hp": null,
+      "fuel_type": "Hybrid",
+      "raw_text": "Audi Q8 TFSI e quattro 290 kW\n104.900 €¹\nFinanzierung ab 1.113 € mtl.\nNeuwagen • 250 kW (340 PS) • Hybrid (Benzin/Elektro)\n19,7 kWh/100km + 4,4 l/100km (gew. komb.), 10,3 l/100km (entladen, komb.) • 100 g CO₂/km (gew. komb.) • CO₂-Klasse C (gew. komb.), G (entladen, komb.)\nKontakt\nParken"
+    }
+  ]
+}

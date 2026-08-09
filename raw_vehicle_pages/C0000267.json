@@ -1,0 +1,194 @@
+{
+  "haendler_id": "C0000267",
+  "slug": "AUTOSERVICEWEBERDUESSELDORF",
+  "url": "https://home.mobile.de/AUTOSERVICEWEBERDUESSELDORF",
+  "contact": {
+    "telephone": "+4921130172205",
+    "rating_value": "4.2",
+    "review_count": "86"
+  },
+  "vehicle_count_found": 18,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz GLC 43 AMG 4Matic/ LED/ 360°Kamera",
+      "price_raw": "41.990 €",
+      "first_registration": "01/2021",
+      "mileage_km": "83590",
+      "power_kw": "287",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 43 AMG 4Matic/ LED/ 360°Kamera\n41.990 €\nFinanzierung ab 402 € mtl.\nUnfallfrei • EZ 01/2021 • 83.590 km • 287 kW (390 PS) • Benzin\nKontakt\nParken"
+    },
+    {
+      "title": "BMW 750Li xDrive V8 4,4l 410PS Voll!!!",
+      "price_raw": "23.990 €",
+      "first_registration": "01/2012",
+      "mileage_km": "79325",
+      "power_kw": "300",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 750Li xDrive V8 4,4l 410PS Voll!!!\n23.990 €\nFinanzierung ab 230 € mtl.\nUnfallfrei • EZ 01/2012 • 79.325 km • 300 kW (408 PS) • Benzin\nKontakt\nParken"
+    },
+    {
+      "title": "Mercedes-Benz CLK 63 AMG CLK Cabrio/Memory /Harman-Kardon",
+      "price_raw": "39.990 €",
+      "first_registration": "04/2008",
+      "mileage_km": "91300",
+      "power_kw": "354",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLK 63 AMG CLK Cabrio/Memory /Harman-Kardon\n43.990 €\n39.990 €\nFinanzierung ab 443 € mtl.\nUnfallfrei • EZ 04/2008 • 91.300 km • 354 kW (481 PS) • Benzin\nKontakt\nParken"
+    },
+    {
+      "title": "Mercedes-Benz G500 Station/Designo Dinamica/Mercedes-Garantie",
+      "price_raw": "74.990 €",
+      "first_registration": "03/2018",
+      "mileage_km": "93260",
+      "power_kw": "310",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz G500 Station/Designo Dinamica/Mercedes-Garantie\n74.990 €\nFinanzierung ab 718 € mtl.\nUnfallfrei • EZ 03/2018 • 93.260 km • 310 kW (421 PS) • Benzin\nKontakt\nParken"
+    },
+    {
+      "title": "Volkswagen T6.1 Transporter Kaste lang/LED/Standh/Navi/ACC",
+      "price_raw": "23.690 €¹",
+      "first_registration": "10/2020",
+      "mileage_km": "123030",
+      "power_kw": "146",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6.1 Transporter Kaste lang/LED/Standh/Navi/ACC\n23.690 €¹\nFinanzierung ab 227 € mtl.\nUnfallfrei • EZ 10/2020 • 123.030 km • 146 kW (199 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Volkswagen T6.1 Transporter Kasten lang/LED/NAVI/Standheiz",
+      "price_raw": "23.900 €¹",
+      "first_registration": "02/2021",
+      "mileage_km": "125000",
+      "power_kw": "146",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6.1 Transporter Kasten lang/LED/NAVI/Standheiz\n23.900 €¹\nFinanzierung ab 229 € mtl.\nEZ 02/2021 • 125.000 km • 146 kW (199 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Volkswagen T6.1 Transport.Kasten Lang Navi/LED/Standheizung",
+      "price_raw": "22.990 €¹",
+      "first_registration": "03/2020",
+      "mileage_km": "138000",
+      "power_kw": "146",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6.1 Transport.Kasten Lang Navi/LED/Standheizung\n22.990 €¹\nFinanzierung ab 220 € mtl.\nUnfallfrei • EZ 03/2020 • 138.000 km • 146 kW (199 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Volkswagen T6.1 Transporter Kaste lang/LED/Standh/Navi/ACC",
+      "price_raw": "23.490 €¹",
+      "first_registration": "03/2020",
+      "mileage_km": "139029",
+      "power_kw": "146",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6.1 Transporter Kaste lang/LED/Standh/Navi/ACC\n23.490 €¹\nFinanzierung ab 225 € mtl.\nUnfallfrei • EZ 03/2020 • 139.029 km • 146 kW (199 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Volkswagen T6.1 Transporter Kaste lang/LED/Standh/Navi/ACC",
+      "price_raw": "22.990 €¹",
+      "first_registration": "03/2020",
+      "mileage_km": "140000",
+      "power_kw": "146",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6.1 Transporter Kaste lang/LED/Standh/Navi/ACC\n22.990 €¹\nFinanzierung ab 220 € mtl.\nUnfallfrei • EZ 03/2020 • 140.000 km • 146 kW (199 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Kia Sportage Vision 4WD GT-Line/ Pano/Voll-Leder",
+      "price_raw": "14.990 €",
+      "first_registration": "08/2018",
+      "mileage_km": "149975",
+      "power_kw": "130",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Sportage Vision 4WD GT-Line/ Pano/Voll-Leder\n14.990 €\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 08/2018 • 149.975 km • 130 kW (177 PS) • Benzin\nKontakt\nParken"
+    },
+    {
+      "title": "BMW 530 5 Gran Turismo 530 d xDrive",
+      "price_raw": "14.790 €",
+      "first_registration": "11/2010",
+      "mileage_km": "158071",
+      "power_kw": "180",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 530 5 Gran Turismo 530 d xDrive\n14.790 €\nFinanzierung ab 142 € mtl.\nEZ 11/2010 • 158.071 km • 180 kW (245 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Maserati Ghibli 3.0 V6 S Automatik*HarmanKardon*Carbon*",
+      "price_raw": "38.990 €",
+      "first_registration": "07/2017",
+      "mileage_km": "11000",
+      "power_kw": "301",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Maserati Ghibli 3.0 V6 S Automatik*HarmanKardon*Carbon*\n38.990 €\nFinanzierung ab 374 € mtl.\nEZ 07/2017 • 11.000 km • 301 kW (409 PS) • Benzin\nKontakt\nParken"
+    },
+    {
+      "title": "Toyota Yaris Hybrid Business Edition / Kamera / Navi",
+      "price_raw": "15.990 €¹",
+      "first_registration": "02/2022",
+      "mileage_km": "79300",
+      "power_kw": "68",
+      "power_hp": null,
+      "fuel_type": "Hybrid",
+      "raw_text": "Toyota Yaris Hybrid Business Edition / Kamera / Navi\n15.990 €¹\nFinanzierung ab 154 € mtl.\nUnfallfrei • EZ 02/2022 • 79.300 km • 68 kW (92 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken"
+    },
+    {
+      "title": "Toyota Yaris Hybrid Business Edition",
+      "price_raw": "14.990 €¹",
+      "first_registration": "02/2022",
+      "mileage_km": "104987",
+      "power_kw": "68",
+      "power_hp": null,
+      "fuel_type": "Hybrid",
+      "raw_text": "Toyota Yaris Hybrid Business Edition\n14.990 €¹\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 02/2022 • 104.987 km • 68 kW (92 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken"
+    },
+    {
+      "title": "Mercedes-Benz CL 500 / Voll / Top Zustand!!!",
+      "price_raw": "31.990 €",
+      "first_registration": "09/1998",
+      "mileage_km": "125324",
+      "power_kw": "235",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CL 500 / Voll / Top Zustand!!!\n31.990 €\nFinanzierung ab 340 € mtl.\nUnfallfrei • EZ 09/1998 • 125.324 km • 235 kW (320 PS) • Benzin\nKontakt\nParken"
+    },
+    {
+      "title": "Skoda Fabia Combi Ambition",
+      "price_raw": "6.990 €",
+      "first_registration": "02/2016",
+      "mileage_km": "174966",
+      "power_kw": "77",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Fabia Combi Ambition\n6.990 €\nFinanzierung ab 67 € mtl.\nUnfallfrei • EZ 02/2016 • 174.966 km • 77 kW (105 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Ford Ranger Wildtrak e-4WD Doppelkabine",
+      "price_raw": "53.990 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "8653",
+      "power_kw": "177",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Ranger Wildtrak e-4WD Doppelkabine\n53.990 €¹\nFinanzierung ab 517 € mtl.\nUnfallfrei • EZ 03/2025 • 8.653 km • 177 kW (241 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "ALPINA - B3 3,0 Cabrio / EDITION 30 / Original!!",
+      "price_raw": "39.990 €",
+      "first_registration": "07/1995",
+      "mileage_km": "195540",
+      "power_kw": "184",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "ALPINA - B3 3,0 Cabrio / EDITION 30 / Original!!\n39.990 €\nFinanzierung ab 424 € mtl.\nUnfallfrei • EZ 07/1995 • 195.540 km • 184 kW (250 PS) • Benzin\nKontakt\nParken"
+    }
+  ]
+}

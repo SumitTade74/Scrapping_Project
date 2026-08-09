@@ -1,0 +1,224 @@
+{
+  "haendler_id": "C0000016",
+  "slug": "1AAutoAnkaufGmbH",
+  "url": "https://home.mobile.de/1AAutoAnkaufGmbH",
+  "contact": {
+    "telephone": "+491634109000",
+    "rating_value": "4.6",
+    "review_count": "72"
+  },
+  "vehicle_count_found": 21,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "Algema X-Trans",
+      "price_raw": "10.076 € (Netto)¹",
+      "first_registration": "08/2015",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Unsere Empfehlung\nAlgema X-Trans\n10.076 € (Netto)¹\n11.990 € (Brutto)\nAutotransporter • Bis 3.000 kg • EZ 08/2015\nKontakt\nParken"
+    },
+    {
+      "title": "BMW 318i M Sport/LED/SHZ/Leder/Shadow Line",
+      "price_raw": "18.900 €",
+      "first_registration": "10/2018",
+      "mileage_km": "126000",
+      "power_kw": "100",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 318i M Sport/LED/SHZ/Leder/Shadow Line\n18.900 €\nFinanzierung ab 201 € mtl.\nUnfallfrei • EZ 10/2018 • 126.000 km • 100 kW (136 PS) • Benzin\nKontakt\nParken"
+    },
+    {
+      "title": "BMW 330d Lim. xDrive MSport/LED/Shadow/Virtual/Leder",
+      "price_raw": "34.990 €¹",
+      "first_registration": "11/2019",
+      "mileage_km": "125600",
+      "power_kw": "195",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 330d Lim. xDrive MSport/LED/Shadow/Virtual/Leder\n34.990 €¹\nFinanzierung ab 371 € mtl.\nUnfallfrei • EZ 11/2019 • 125.600 km • 195 kW (265 PS) • Diesel\nLeder/LED/Shadow/\nKontakt\nParken"
+    },
+    {
+      "title": "Audi A6 Avant 40 TDI/Business-Paket/360°/Navi",
+      "price_raw": "29.990 €",
+      "first_registration": "03/2020",
+      "mileage_km": "60700",
+      "power_kw": "150",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A6 Avant 40 TDI/Business-Paket/360°/Navi\n29.990 €\nFinanzierung ab 318 € mtl.\nUnfallfrei • EZ 03/2020 • 60.700 km • 150 kW (204 PS) • Diesel\n360°Kamera/Navi/\nKontakt\nParken"
+    },
+    {
+      "title": "Volkswagen Passat1.5 eTSI Business/LED/Massaj/Kamera/1Hand/",
+      "price_raw": "25.990 €",
+      "first_registration": "09/2024",
+      "mileage_km": "76000",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Passat1.5 eTSI Business/LED/Massaj/Kamera/1Hand/\n25.990 €\nFinanzierung ab 271 € mtl.\nUnfallfrei • EZ 09/2024 • 76.000 km • 110 kW (150 PS) • Benzin\n1Hand/ LED/\nKontakt\nParken"
+    },
+    {
+      "title": "Volkswagen Passat Comfortline BMT/LED/Kamera",
+      "price_raw": "16.900 €",
+      "first_registration": "12/2015",
+      "mileage_km": "131200",
+      "power_kw": "140",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Passat Comfortline BMT/LED/Kamera\n16.900 €\nFinanzierung ab 180 € mtl.\nUnfallfrei • EZ 12/2015 • 131.200 km • 140 kW (190 PS) • Diesel\nSt.Heizung/Kamera/\nKontakt\nParken"
+    },
+    {
+      "title": "Audi A3 Cabriolet/Kamera/Navi/Xenon/Virtual",
+      "price_raw": "16.600 €",
+      "first_registration": "05/2018",
+      "mileage_km": "147000",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 Cabriolet/Kamera/Navi/Xenon/Virtual\n16.600 €\nFinanzierung ab 176 € mtl.\nUnfallfrei • EZ 05/2018 • 147.000 km • 110 kW (150 PS) • Benzin\nKabrio/Kamera///\nKontakt\nParken"
+    },
+    {
+      "title": "BMW X3 28i/LED/Panorama/Leder",
+      "price_raw": "16.490 €",
+      "first_registration": "03/2015",
+      "mileage_km": "152500",
+      "power_kw": "180",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X3 28i/LED/Panorama/Leder\n16.490 €\nFinanzierung ab 175 € mtl.\nUnfallfrei • EZ 03/2015 • 152.500 km • 180 kW (245 PS) • Benzin\nKontakt\nParken"
+    },
+    {
+      "title": "BMW Gran Turismo 330 i M Sport/Keyless/Leder/LED",
+      "price_raw": "20.900 €",
+      "first_registration": "01/2017",
+      "mileage_km": "159700",
+      "power_kw": "185",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "BMW Gran Turismo 330 i M Sport/Keyless/Leder/LED\n20.900 €\nFinanzierung ab 222 € mtl.\nUnfallfrei • EZ 01/2017 • 159.700 km • 185 kW (252 PS) • Benzin\nM Sport Shadow\nKontakt\nParken"
+    },
+    {
+      "title": "Volkswagen Passat 1.5 eTSI Business/LED/Kamera/1Hand///",
+      "price_raw": "26.500 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "66400",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Passat 1.5 eTSI Business/LED/Kamera/1Hand///\n26.500 €¹\nFinanzierung ab 281 € mtl.\nUnfallfrei • EZ 11/2024 • 66.400 km • 110 kW (150 PS) • Benzin\n1Hand/LED/\nKontakt\nParken"
+    },
+    {
+      "title": "BMW X1 xDrive 25 e M Sport/Pano/Leder/Kamera/1Hand",
+      "price_raw": "26.990 €¹",
+      "first_registration": "11/2020",
+      "mileage_km": "100000",
+      "power_kw": "162",
+      "power_hp": null,
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW X1 xDrive 25 e M Sport/Pano/Leder/Kamera/1Hand\n26.990 €¹\nFinanzierung ab 287 € mtl.\nUnfallfrei • EZ 11/2020 • 100.000 km • 162 kW (220 PS) • Hybrid (Benzin/Elektro)\nMSport/Pano/Leder/1Han\nKontakt\nParken"
+    },
+    {
+      "title": "Ford Focus 1.6 Lim. /Automatik/Klima",
+      "price_raw": "8.900 €",
+      "first_registration": "06/2017",
+      "mileage_km": "112000",
+      "power_kw": "92",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus 1.6 Lim. /Automatik/Klima\n8.900 €\nFinanzierung ab 95 € mtl.\nEZ 06/2017 • 112.000 km • 92 kW (125 PS) • Benzin\n1Hand\nKontakt\nParken"
+    },
+    {
+      "title": "Volkswagen Passat1.5 eTSI Business/Kamera//LED/1Hand",
+      "price_raw": "27.500 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "57000",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Passat1.5 eTSI Business/Kamera//LED/1Hand\n27.500 €¹\nFinanzierung ab 286 € mtl.\nUnfallfrei • EZ 11/2024 • 57.000 km • 110 kW (150 PS) • Benzin\n1Hand/Navi/LED/Alcant\nKontakt\nParken"
+    },
+    {
+      "title": "Ford Ranger Wildtrak Doppelk 4x4/LED/Leder/Kamer/1Han",
+      "price_raw": "29.990 €¹",
+      "first_registration": "11/2020",
+      "mileage_km": "75800",
+      "power_kw": "156",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Ranger Wildtrak Doppelk 4x4/LED/Leder/Kamer/1Han\n29.990 €¹\nFinanzierung ab 312 € mtl.\nUnfallfrei • EZ 11/2020 • 75.800 km • 156 kW (212 PS) • Diesel\nKamera/Leder/1Hand\nKontakt\nParken"
+    },
+    {
+      "title": "BMW X5 sDrive 25 d/Leder/Kamera//Navi/Head-Up//",
+      "price_raw": "25.400 €",
+      "first_registration": "04/2018",
+      "mileage_km": "162900",
+      "power_kw": "170",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X5 sDrive 25 d/Leder/Kamera//Navi/Head-Up//\n25.400 €\nFinanzierung ab 270 € mtl.\nUnfallfrei • EZ 04/2018 • 162.900 km • 170 kW (231 PS) • Diesel\nLeder/Kamera/Head-Up\nKontakt\nParken"
+    },
+    {
+      "title": "BMW X3 20d M Sport/Panorama/H&K/Ambiente",
+      "price_raw": "26.990 €",
+      "first_registration": "11/2019",
+      "mileage_km": "160000",
+      "power_kw": "140",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X3 20d M Sport/Panorama/H&K/Ambiente\n26.990 €\nFinanzierung ab 287 € mtl.\nUnfallfrei • EZ 11/2019 • 160.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "BMW 318 d Advantage/Leder/Navi/Kamera/LED/1Hand",
+      "price_raw": "27.700 €¹",
+      "first_registration": "02/2021",
+      "mileage_km": "29400",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 318 d Advantage/Leder/Navi/Kamera/LED/1Hand\n27.700 €¹\nFinanzierung ab 294 € mtl.\nUnfallfrei • EZ 02/2021 • 29.400 km • 110 kW (150 PS) • Diesel\nLED/1Hand/Kamera\nKontakt\nParken"
+    },
+    {
+      "title": "BMW X1 30 e xDrive M Sport/360°/LED/Leder/1Hand",
+      "price_raw": "34.990 €",
+      "first_registration": "05/2023",
+      "mileage_km": "117000",
+      "power_kw": "240",
+      "power_hp": null,
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW X1 30 e xDrive M Sport/360°/LED/Leder/1Hand\n34.990 €\nFinanzierung ab 371 € mtl.\nUnfallfrei • EZ 05/2023 • 117.000 km • 240 kW (326 PS) • Hybrid (Benzin/Elektro)\nM Sport/Leder/LED/H-Up\nKontakt\nParken"
+    },
+    {
+      "title": "BMW X5 xDrive 40 e/360°/Leder/Head-up/LED/Pano",
+      "price_raw": "27.370 €¹",
+      "first_registration": "06/2015",
+      "mileage_km": "148000",
+      "power_kw": "230",
+      "power_hp": null,
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW X5 xDrive 40 e/360°/Leder/Head-up/LED/Pano\n27.370 €¹\nFinanzierung ab 291 € mtl.\nUnfallfrei • EZ 06/2015 • 148.000 km • 230 kW (313 PS) • Hybrid (Benzin/Elektro)\n1Hand/Head-up/LED/LED/\nKontakt\nParken"
+    },
+    {
+      "title": "BMW 420d Gran Coupe/M Sport/360°/AHK/LCI Widescreen/",
+      "price_raw": "33.990 €¹",
+      "first_registration": "09/2023",
+      "mileage_km": "150000",
+      "power_kw": "140",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 420d Gran Coupe/M Sport/360°/AHK/LCI Widescreen/\n33.990 €¹\nFinanzierung ab 361 € mtl.\nUnfallfrei • EZ 09/2023 • 150.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Ford Ranger Wildtrak e-4WD Doppelk/Leder/360°/LED",
+      "price_raw": "38.990 €",
+      "first_registration": "07/2023",
+      "mileage_km": "72500",
+      "power_kw": "151",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Ranger Wildtrak e-4WD Doppelk/Leder/360°/LED\n38.990 €\nFinanzierung ab 414 € mtl.\nUnfallfrei • EZ 07/2023 • 72.500 km • 151 kW (205 PS) • Diesel\nLeder/360°/LED\nKontakt\nParken"
+    }
+  ]
+}

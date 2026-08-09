@@ -1,0 +1,224 @@
+{
+  "haendler_id": "C0000174",
+  "slug": "AutohausEvingGmbH",
+  "url": "https://home.mobile.de/AutohausEvingGmbH",
+  "contact": {
+    "telephone": "+4923198976660",
+    "rating_value": "4.9",
+    "review_count": "68"
+  },
+  "vehicle_count_found": 21,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "Iveco Daily 2.3TD/UNIKAT Echte 38.268KM/1-Hand/TOP-Zus",
+      "price_raw": "11.900 €¹",
+      "first_registration": "10/2004",
+      "mileage_km": "38268",
+      "power_kw": "71",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nIveco Daily 2.3TD/UNIKAT Echte 38.268KM/1-Hand/TOP-Zus\n11.900 €¹\nFinanzierung ab 127 € mtl.\nUnfallfrei • EZ 10/2004 • 38.268 km • 71 kW (97 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "NEUFord Transit Connect1.8TDCI/TopFahrzeug/ZahnriemenNEU",
+      "price_raw": "4.958 € (Netto)¹",
+      "first_registration": "02/2012",
+      "mileage_km": "119000",
+      "power_kw": "55",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "NEUFord Transit Connect1.8TDCI/TopFahrzeug/ZahnriemenNEU\n4.958 € (Netto)¹\n5.900 € (Brutto)\nFinanzierung ab 63 € mtl.\nKastenwagen • EZ 02/2012 • 119.000 km • 55 kW (75 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "NEUFord Transit 2.2TDCI/Dachträger/2-Hand/HU-AU Neu/AHK",
+      "price_raw": "4.958 € (Netto)¹",
+      "first_registration": "08/2011",
+      "mileage_km": "197000",
+      "power_kw": "63",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "NEUFord Transit 2.2TDCI/Dachträger/2-Hand/HU-AU Neu/AHK\n4.958 € (Netto)¹\n5.900 € (Brutto)\nFinanzierung ab 63 € mtl.\nKastenwagen • EZ 08/2011 • 197.000 km • 63 kW (86 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "NEUFord Transit FT350/2.4TD 140PS/L4H3Model/Klima/Tempom",
+      "price_raw": "4.118 € (Netto)¹",
+      "first_registration": "02/2011",
+      "mileage_km": "326000",
+      "power_kw": "103",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "NEUFord Transit FT350/2.4TD 140PS/L4H3Model/Klima/Tempom\n4.118 € (Netto)¹\n4.900 € (Brutto)\nFinanzierung ab 52 € mtl.\nKastenwagen hoch + lang • EZ 02/2011 • 326.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "NEURenault Master 2.3CDTI/L3H2/Klima/AHK/HU-10-2027/2 Hand/",
+      "price_raw": "4.118 € (Netto)¹",
+      "first_registration": "12/2010",
+      "mileage_km": "429000",
+      "power_kw": "92",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "NEURenault Master 2.3CDTI/L3H2/Klima/AHK/HU-10-2027/2 Hand/\n4.118 € (Netto)¹\n4.900 € (Brutto)\nFinanzierung ab 52 € mtl.\nKastenwagen hoch + lang • EZ 12/2010 • 429.000 km • 92 kW (125 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Citroën Jumper 2.2HDI/L1H1/Dachträger/AHK/1-Hand/Top-Fah",
+      "price_raw": "7.479 € (Netto)¹",
+      "first_registration": "05/2014",
+      "mileage_km": "152000",
+      "power_kw": "81",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën Jumper 2.2HDI/L1H1/Dachträger/AHK/1-Hand/Top-Fah\n7.479 € (Netto)¹\n8.900 € (Brutto)\nFinanzierung ab 95 € mtl.\nKastenwagen • EZ 05/2014 • 152.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Mercedes-Benz Vito Kuhlmann Cars/Bestattungswagen/Sternehimmel",
+      "price_raw": "39.412 € (Netto)¹",
+      "first_registration": "03/2017",
+      "mileage_km": "60306",
+      "power_kw": "84",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito Kuhlmann Cars/Bestattungswagen/Sternehimmel\n39.412 € (Netto)¹\n46.900 € (Brutto)\nFinanzierung ab 498 € mtl.\nAndere Transporter/Lkw bis 7,5 t • EZ 03/2017 • 60.306 km • 84 kW (114 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter 316 CDI/Maxi/AHK:3500KG/Klima/152.Km/",
+      "price_raw": "10.900 €",
+      "first_registration": "08/2009",
+      "mileage_km": "152000",
+      "power_kw": "120",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter 316 CDI/Maxi/AHK:3500KG/Klima/152.Km/\n10.900 €\nFinanzierung ab 116 € mtl.\nKastenwagen hoch + lang • EZ 08/2009 • 152.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Mercedes-Benz Vito 111CDI/KastenLang/Klima/Tempomat/Kamera/AHK",
+      "price_raw": "8.319 € (Netto)¹",
+      "first_registration": "03/2017",
+      "mileage_km": "255000",
+      "power_kw": "84",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito 111CDI/KastenLang/Klima/Tempomat/Kamera/AHK\n8.319 € (Netto)¹\n9.900 € (Brutto)\nFinanzierung ab 103 € mtl.\nKastenwagen • EZ 03/2017 • 255.000 km • 84 kW (114 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Mercedes-Benz Vito 111CDI/KastenLang/Klima/Tempomat/Kamera/AHK",
+      "price_raw": "8.319 € (Netto)¹",
+      "first_registration": "03/2017",
+      "mileage_km": "255000",
+      "power_kw": "84",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito 111CDI/KastenLang/Klima/Tempomat/Kamera/AHK\n8.319 € (Netto)¹\n9.900 € (Brutto)\nFinanzierung ab 103 € mtl.\nKastenwagen lang • EZ 03/2017 • 255.000 km • 84 kW (114 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Iveco Daily 2.3HPI/Hoch+Lang/AHK:3200KG/1Hand/TOP/Mwst",
+      "price_raw": "10.000 € (Netto)¹",
+      "first_registration": "07/2014",
+      "mileage_km": "155000",
+      "power_kw": "78",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco Daily 2.3HPI/Hoch+Lang/AHK:3200KG/1Hand/TOP/Mwst\n10.000 € (Netto)¹\n11.900 € (Brutto)\nFinanzierung ab 124 € mtl.\nKastenwagen hoch + lang • EZ 07/2014 • 155.000 km • 78 kW (106 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Andere Bucher BU2004S/4X4/Absetzkipper/AHK:13000KG/Wint",
+      "price_raw": "19.900 € (Netto)¹",
+      "first_registration": "11/2008",
+      "mileage_km": "86000",
+      "power_kw": "120",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Andere Bucher BU2004S/4X4/Absetzkipper/AHK:13000KG/Wint\n19.900 € (Netto)¹\n23.681 € (Brutto)\nAbsetzkipper • EZ 11/2008 • 86.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Volkswagen MAN 8.150/Dachdeckerkran MKG HMK140A2/Funk/",
+      "price_raw": "29.900 € (Netto)¹",
+      "first_registration": "01/1993",
+      "mileage_km": "44000",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen MAN 8.150/Dachdeckerkran MKG HMK140A2/Funk/\n29.900 € (Netto)¹\n35.581 € (Brutto)\nAutokran • EZ 01/1993 • 44.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Iveco Daily 70C18/KRAN MKG HLK 66A2/MaxiPritsche/Klima",
+      "price_raw": "33.529 € (Netto)¹",
+      "first_registration": "04/2017",
+      "mileage_km": "326000",
+      "power_kw": "132",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco Daily 70C18/KRAN MKG HLK 66A2/MaxiPritsche/Klima\n33.529 € (Netto)¹\n39.900 € (Brutto)\nAutokran • EZ 04/2017 • 326.000 km • 132 kW (179 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Iveco Daily 70C18/KRAN MKG HLK 66A2/MaxiPritsche/Klima",
+      "price_raw": "33.529 € (Netto)¹",
+      "first_registration": "04/2017",
+      "mileage_km": "326000",
+      "power_kw": "132",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco Daily 70C18/KRAN MKG HLK 66A2/MaxiPritsche/Klima\n33.529 € (Netto)¹\n39.900 € (Brutto)\nPritsche • EZ 04/2017 • 326.000 km • 132 kW (179 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Iveco Daily 70C18/UNIKAT/XXL 6.10P/Schlafkabine/Klima/",
+      "price_raw": "29.000 € (Netto)¹",
+      "first_registration": "12/2019",
+      "mileage_km": "178000",
+      "power_kw": "132",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco Daily 70C18/UNIKAT/XXL 6.10P/Schlafkabine/Klima/\n29.000 € (Netto)¹\n34.510 € (Brutto)\nPritsche • EZ 12/2019 • 178.000 km • 132 kW (179 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Iveco Daily 3.0HPI 65C15/EinzelKabine MAXI 5.35M/Klima",
+      "price_raw": "20.084 € (Netto)¹",
+      "first_registration": "10/2014",
+      "mileage_km": "230000",
+      "power_kw": "107",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco Daily 3.0HPI 65C15/EinzelKabine MAXI 5.35M/Klima\n20.084 € (Netto)¹\n23.900 € (Brutto)\nPritsche • EZ 10/2014 • 230.000 km • 107 kW (145 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Citroën Jumper 2.2 HDI/Doppel-Kabine Lang/Getriebe Probl",
+      "price_raw": "2.513 € (Netto)¹",
+      "first_registration": "05/2011",
+      "mileage_km": "306000",
+      "power_kw": "88",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën Jumper 2.2 HDI/Doppel-Kabine Lang/Getriebe Probl\n2.513 € (Netto)¹\n2.990 € (Brutto)\nBeschädigt • Pritsche • EZ 05/2011 • 306.000 km • 88 kW (120 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Citroën Jumper 2.2HDI/L1H1/9-Sitzer/Doppel-Klima/102.Km/",
+      "price_raw": "12.900 €",
+      "first_registration": "03/2015",
+      "mileage_km": "102390",
+      "power_kw": "81",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën Jumper 2.2HDI/L1H1/9-Sitzer/Doppel-Klima/102.Km/\n12.900 €\nKombi, Kleinbus bis 9 Sitze • EZ 03/2015 • 102.390 km • 81 kW (110 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "Ford Transit 2.2TDCI/Einzel-Kabine 2.85M/AHK/1-Hand/",
+      "price_raw": "7.479 € (Netto)¹",
+      "first_registration": "08/2013",
+      "mileage_km": "130000",
+      "power_kw": "74",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit 2.2TDCI/Einzel-Kabine 2.85M/AHK/1-Hand/\n7.479 € (Netto)¹\n8.900 € (Brutto)\nPritsche • EZ 08/2013 • 130.000 km • 74 kW (101 PS) • Diesel\nKontakt\nParken"
+    },
+    {
+      "title": "MAN TGL 8.210/4X2/3-Seiten Meiler Kipper/AHK-11250KG",
+      "price_raw": "18.403 € (Netto)¹",
+      "first_registration": "03/2008",
+      "mileage_km": "312000",
+      "power_kw": "151",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "MAN TGL 8.210/4X2/3-Seiten Meiler Kipper/AHK-11250KG\n18.403 € (Netto)¹\n21.900 € (Brutto)\nDreiseitenkipper • EZ 03/2008 • 312.000 km • 151 kW (205 PS) • Diesel\nKontakt\nParken"
+    }
+  ]
+}

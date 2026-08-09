@@ -1,0 +1,24 @@
+{
+  "haendler_id": "C0000521",
+  "slug": "GermanyAutomobile",
+  "url": "https://home.mobile.de/GermanyAutomobile",
+  "contact": {
+    "telephone": "+491705510716",
+    "rating_value": "5",
+    "review_count": "102"
+  },
+  "vehicle_count_found": 1,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "Kia Telluride SX Limited Headup/Pano/360Kamera/7seat",
+      "price_raw": "45.990 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "22608",
+      "power_kw": "217",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Telluride SX Limited Headup/Pano/360Kamera/7seat\n45.990 €¹\nFinanzierung ab 488 € mtl.\nEZ 07/2023 • 22.608 km • 217 kW (295 PS) • Benzin\nKontakt\nParken"
+    }
+  ]
+}

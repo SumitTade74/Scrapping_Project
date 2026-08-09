@@ -1,0 +1,94 @@
+{
+  "haendler_id": "C0000645",
+  "slug": "KipphardtGmbH",
+  "url": "https://home.mobile.de/KipphardtGmbH",
+  "contact": {
+    "telephone": "+4902033780817",
+    "rating_value": "5",
+    "review_count": "43"
+  },
+  "vehicle_count_found": 8,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "Kramer 5095",
+      "price_raw": "32.000 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kramer 5095\n32.000 € (Netto)¹\n38.080 € (Brutto)\nRadlader • BJ 2019 • 4.200 Betriebsstd.\nKontakt\nParken"
+    },
+    {
+      "title": "Yanmar SV 08-1C",
+      "price_raw": "15.750 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Yanmar SV 08-1C\n15.750 € (Netto)¹\n18.742 € (Brutto)\nMini-/Kompaktbagger • BJ 2025 • 50 Betriebsstd.\nKontakt\nParken"
+    },
+    {
+      "title": "Kramer 5085 L (mit langer Ladeanlage)",
+      "price_raw": "32.500 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kramer 5085 L (mit langer Ladeanlage)\n32.500 € (Netto)¹\n38.675 € (Brutto)\nRadlader • BJ 2019 • 3.600 Betriebsstd.\nKontakt\nParken"
+    },
+    {
+      "title": "Kramer 620",
+      "price_raw": "12.000 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kramer 620\n12.000 € (Netto)¹\n14.280 € (Brutto)\nRadlader • BJ 1998 • 11.730 Betriebsstd.\nKontakt\nParken"
+    },
+    {
+      "title": "Yanmar SV 100 - 2 A",
+      "price_raw": "69.500 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Yanmar SV 100 - 2 A\n69.500 € (Netto)¹\n82.705 € (Brutto)\nMini-/Kompaktbagger • BJ 2019 • 800 Betriebsstd.\nKontakt\nParken"
+    },
+    {
+      "title": "Kramer 5085",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kramer 5085\nPreis auf Anfrage\nRadlader • BJ 2023 • 5.600 Betriebsstd.\nKontakt\nParken"
+    },
+    {
+      "title": "Kramer 5035",
+      "price_raw": "34.500 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kramer 5035\n34.500 € (Netto)¹\n41.055 € (Brutto)\nRadlader • BJ 2023 • 100 Betriebsstd.\nKontakt\nParken"
+    },
+    {
+      "title": "Yanmar C 08 HI TIP PLUS",
+      "price_raw": "13.999 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Yanmar C 08 HI TIP PLUS\n13.999 € (Netto)¹\n16.659 € (Brutto)\nAndere Baumaschinen • BJ 2023 • 75 Betriebsstd.\nKontakt\nParken"
+    }
+  ]
+}

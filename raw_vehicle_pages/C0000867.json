@@ -1,0 +1,54 @@
+{
+  "haendler_id": "C0000867",
+  "slug": "SenatsAutomobileGmbH",
+  "url": "https://home.mobile.de/SenatsAutomobileGmbH",
+  "contact": {
+    "telephone": "+491789359911",
+    "rating_value": "4.5",
+    "review_count": "10"
+  },
+  "vehicle_count_found": 4,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "BMW 730d / HUD / Rear Seat Infotainment / Massage",
+      "price_raw": "31.990 €",
+      "first_registration": "03/2018",
+      "mileage_km": "106900",
+      "power_kw": "195",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 730d / HUD / Rear Seat Infotainment / Massage\n31.990 €\nFinanzierung ab 340 € mtl.\nEZ 03/2018 • 106.900 km • 195 kW (265 PS) • Diesel\nKontaktParken"
+    },
+    {
+      "title": "MINI Cooper S Clubman / H&K / HUD / MINI Yours Style",
+      "price_raw": "11.590 €",
+      "first_registration": "02/2017",
+      "mileage_km": "127650",
+      "power_kw": "141",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "MINI Cooper S Clubman / H&K / HUD / MINI Yours Style\n11.590 €\nFinanzierung ab 123 € mtl.\nUnfallfrei • EZ 02/2017 • 127.650 km • 141 kW (192 PS) • Benzin\nKontaktParken"
+    },
+    {
+      "title": "BMW M4 Coupe Competition / Dt. Fzg. / HUD / Laser",
+      "price_raw": "69.950 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "43250",
+      "power_kw": "375",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M4 Coupe Competition / Dt. Fzg. / HUD / Laser\n69.950 €¹\nFinanzierung ab 742 € mtl.\nUnfallfrei • EZ 05/2021 • 43.250 km • 375 kW (510 PS) • Benzin\nKontaktParken"
+    },
+    {
+      "title": "Jeep Compass Night Eagle Mild-Hybrid FWD",
+      "price_raw": "22.990 €",
+      "first_registration": "05/2022",
+      "mileage_km": "11550",
+      "power_kw": "96",
+      "power_hp": null,
+      "fuel_type": "Hybrid",
+      "raw_text": "Jeep Compass Night Eagle Mild-Hybrid FWD\n22.990 €\nFinanzierung ab 244 € mtl.\nUnfallfrei • EZ 05/2022 • 11.550 km • 96 kW (131 PS) • Benzin\nKontaktParken"
+    }
+  ]
+}
