@@ -1,0 +1,12 @@
+﻿id,name,city,street,zipcode,reason
+5210123,DUE P srl,RIMINI,"Via Tonale, 89",47922,foreign_street_prefix:via
+39331711,"Automotive Performance, UAB",Kaunas,Veiverių g. 144D,46354,foreign_company_suffix:uab
+12505971,Petva Truck Service   UAB,Kaunas,Vakarinis aplinkkelis 6 b,48102,foreign_company_suffix:uab
+813955,Tehase Auto OÜ,Tartu,Piiskopi 2a,50107,foreign_company_suffix:oü
+17410794,UAB AUTOJUTA,Vilnius,Naugarduko g. 110,51344,foreign_company_suffix:uab
+22313806,Jacobs Sportscars GmbH,Eschweiler,Rue de Wattrelos 15,52249,foreign_street_prefix:rue
+464762,Autohaus Zittel KG,Eschweiler,Rue de Wattrelos 8-10,52249,foreign_street_prefix:rue
+47646250,"UAB, Trux one",Kaunas,J. Šimkaus g. 19,52303,foreign_company_suffix:uab
+13485169,UAB Truck Find Zweigniederlassung Deutschland,Niederzier,Bahnhofstraße 117-123,52382,foreign_company_suffix:uab
+23477990,"UAB,,LJ logistika,,",Bielefeld,Vinner str. 161,33729,foreign_company_suffix:uab
+25791587,EWAGEN CLASSIC & SPORTCARS,VALLADOLID,CALLE FORJA 6,47008,foreign_street_prefix:calle
