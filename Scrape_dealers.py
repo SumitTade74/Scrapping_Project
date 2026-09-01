@@ -30,8 +30,7 @@ import asyncio
 import json
 import random
 from pathlib import Path
-# from playwright.async_api import async_playwright
-from patchright.async_api import async_playwright
+from playwright.async_api import async_playwright
 # If mobile.de keeps returning "Access denied" even in a visible browser,
 # try patchright instead — a drop-in Playwright replacement built to
 # defeat CDP-based bot detection (which is likely what's happening here):
@@ -44,17 +43,25 @@ from patchright.async_api import async_playwright
 
 STATE = "nordrhein-westfalen"
 
-# Your scoped city list. IMPORTANT: mobile.de keeps German umlauts in the
-# URL rather than transliterating them (ö/ü/ä, not oe/ue/ae). Confirm each
-# slug by visiting it manually in Chrome before trusting it here — check
-# the "topCities" / "dealerInArea" links in the JSON preview if unsure.
-CITIES = ["köln", "düsseldorf", "dortmund", "essen", "duisburg"]
+# Full state coverage — every dealer mobile.de lists for Nordrhein-Westfalen,
+# not a city-based sample. The state directory page itself confirms the
+# total (resultCount) and page count (maxPageCount) — MAX_STATE_PAGES below
+# is set from that (6,901 dealers / ~35 per page ≈ 199 pages, i.e. 0-198).
+# Note: this directory includes some dealers based just outside NRW who
+# service the region (e.g. a Rimini, Italy dealer showed up in early
+# recon) — postcode-based filtering happens later in consolidate_dealers.py
+# rather than here, so nothing is silently dropped during scraping itself.
+MAX_STATE_PAGES = 199
 
 DEBUG_DIR = Path("debug")
 DEBUG_DIR.mkdir(exist_ok=True)
 
-TEST_MODE = False          # True = only 1 city, 3 pages. Set False for real run.
-MAX_PAGES_PER_CITY = 200  # safety cap; the script stops earlier once pages run out
+TEST_MODE = False          # True = only first 3 pages. Set False for full NRW run.
+HEADLESS = True           # True = no visible browser window. Untested against
+                           # Akamai — test with TEST_MODE=True first before
+                           # trusting it for the full run. If it starts failing
+                           # (Access Denied / no dealer data captured), set
+                           # this back to False.
 MIN_DELAY = 1.5           # seconds between page loads (be polite, avoid triggering bot defenses)
 MAX_DELAY = 3.0
 
@@ -64,20 +71,20 @@ OUTPUT_DIR.mkdir(exist_ok=True)
 # --------------------------------------------------------------
 
 
-async def scrape_city(context, city: str, max_pages: int):
+async def scrape_state_pages(context, max_pages: int):
     page_num = 0
     empty_streak = 0
 
     while page_num < max_pages:
-        url = f"https://home.mobile.de/regional/{STATE}/{city}.{page_num}.html"
-        out_file = OUTPUT_DIR / f"{city}_{page_num}.json"
+        url = f"https://home.mobile.de/regional/{STATE}/{page_num}.html"
+        out_file = OUTPUT_DIR / f"nrw_{page_num}.json"
 
         if out_file.exists():
-            print(f"[skip] {city} page {page_num} already saved")
+            print(f"[übersprungen (skipped)] Seite (page) {page_num} bereits gespeichert (already saved)")
             page_num += 1
             continue
 
-        print(f"[fetch] {city} page {page_num}")
+        print(f"[abrufen (fetching)] Seite (page) {page_num}")
 
         captured = {}
 
@@ -92,29 +99,44 @@ async def scrape_city(context, city: str, max_pages: int):
         page.on("response", handle_response)
 
         try:
-            await page.goto(url, wait_until="networkidle", timeout=30000)
+            await page.goto(url, wait_until="domcontentloaded", timeout=30000)
+            # The consent banner can reappear on individual pages mid-run,
+            # not just at session start (this was the actual cause of
+            # several "no dealer data captured" misses — the banner was
+            # silently blocking the page, not a real navigation problem).
+            # Short timeout so this costs almost nothing on the pages
+            # where no banner appears.
+            for text in ["Einverstanden", "Alle akzeptieren", "Zustimmen", "Accept all"]:
+                try:
+                    await page.click(f"text={text}", timeout=1200)
+                    await asyncio.sleep(0.5)
+                    break
+                except Exception:
+                    continue
+            await asyncio.sleep(1.5)  # give the background dealer-search request time to fire
         except Exception as e:
             print(f"  ! navigation failed: {e}")
             await page.close()
-            break
+            page_num += 1
+            await asyncio.sleep(random.uniform(MIN_DELAY, MAX_DELAY))
+            continue
 
         await page.close()
 
         if "data" not in captured:
-            print(f"  ! no dealer data captured on {city} page {page_num} — stopping this city")
-            # Debug aids: reopen the page briefly to grab a screenshot and title,
-            # so you can see what actually loaded (404? redirect? blocked?).
+            print(f"  ! no dealer data captured on page {page_num}")
             debug_page = await context.new_page()
             try:
                 await debug_page.goto(url, timeout=30000)
                 title = await debug_page.title()
-                print(f"  debug: page title was '{title}', current URL: {debug_page.url}")
-                await debug_page.screenshot(path=str(DEBUG_DIR / f"{city}_{page_num}_fail.png"))
-                print(f"  debug: screenshot saved to {DEBUG_DIR / f'{city}_{page_num}_fail.png'}")
+                print(f"  debug: page title was '{title}'")
+                await debug_page.screenshot(path=str(DEBUG_DIR / f"nrw_{page_num}_fail.png"))
             except Exception as e:
                 print(f"  debug: could not even load page for inspection: {e}")
             await debug_page.close()
-            break
+            page_num += 1
+            await asyncio.sleep(random.uniform(MIN_DELAY, MAX_DELAY))
+            continue
 
         dealer_list = captured["data"].get("dealerList", [])
         result_count = captured["data"].get("resultCount")
@@ -124,19 +146,19 @@ async def scrape_city(context, city: str, max_pages: int):
         if not dealer_list:
             empty_streak += 1
             print(f"  ! empty dealer list on page {page_num}")
-            if empty_streak >= 2:
-                print(f"[done] {city}: two empty pages in a row, stopping")
+            if empty_streak >= 3:
+                print(f"[done] three empty pages in a row, stopping")
                 break
         else:
             empty_streak = 0
             out_file.write_text(
                 json.dumps(captured["data"], ensure_ascii=False, indent=2)
             )
-            print(f"  saved {len(dealer_list)} dealers "
+            print(f"  gespeichert (saved): {len(dealer_list)} Händler (dealers) "
                   f"(resultCount={result_count}, maxPageCount={max_page_count})")
 
         if max_page_count is not None and page_num >= max_page_count:
-            print(f"[done] {city}: reached last page ({max_page_count})")
+            print(f"[done] reached last page ({max_page_count})")
             break
 
         page_num += 1
@@ -162,11 +184,12 @@ async def accept_cookie_banner(context, first_url: str):
 
 
 async def main():
-    cities_to_run = CITIES[:1] if TEST_MODE else CITIES
-    pages_limit = 3 if TEST_MODE else MAX_PAGES_PER_CITY
+    pages_limit = 3 if TEST_MODE else MAX_STATE_PAGES
 
     if TEST_MODE:
-        print("=== TEST MODE: 1 city, 3 pages max ===\n")
+        print("=== TEST MODE: first 3 pages only ===\n")
+    else:
+        print(f"=== FULL RUN: all NRW dealers, up to {MAX_STATE_PAGES} pages ===\n")
 
     async with async_playwright() as p:
         # headless=False: run a real visible Chrome window. Akamai's bot
@@ -174,7 +197,7 @@ async def main():
         # window is far more likely to pass. channel="chrome" uses your
         # actual installed Chrome (not Playwright's bundled Chromium),
         # which has a more "normal" fingerprint.
-        browser = await p.chromium.launch(headless=False, channel="chrome")
+        browser = await p.chromium.launch(headless=HEADLESS, channel="chrome")
         context = await browser.new_context(
             user_agent=(
                 "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -188,16 +211,14 @@ async def main():
             "Object.defineProperty(navigator, 'webdriver', {get: () => undefined});"
         )
 
-        first_url = f"https://home.mobile.de/regional/{STATE}/{cities_to_run[0]}.0.html"
+        first_url = f"https://home.mobile.de/regional/{STATE}/0.html"
         await accept_cookie_banner(context, first_url)
 
-        for city in cities_to_run:
-            print(f"\n--- {city} ---")
-            await scrape_city(context, city, pages_limit)
+        await scrape_state_pages(context, pages_limit)
 
         await browser.close()
 
-    print(f"\nDone. Files saved in: {OUTPUT_DIR.resolve()}")
+    print(f"\nFertig (Done). Dateien gespeichert in (Files saved in): {OUTPUT_DIR.resolve()}")
 
 
 if __name__ == "__main__":

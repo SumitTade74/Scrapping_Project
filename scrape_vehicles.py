@@ -46,7 +46,7 @@ OUTPUT_DIR = Path("raw_vehicle_pages")
 DEBUG_DIR = Path("debug_vehicles")
 FAILED_LOG = Path("vehicle_scrape_failures.csv")
 
-TEST_MODE = False     # True = only process TEST_SAMPLE_SIZE dealers. Set False for real run.
+TEST_MODE = True     # True = only process TEST_SAMPLE_SIZE dealers. Set False for real run.
 TEST_SAMPLE_SIZE = 30  # how many dealers to test with before the full run
 MIN_DELAY = 2.0       # seconds between dealer page loads
 MAX_DELAY = 4.0
@@ -89,6 +89,40 @@ def extract_slug(homepage_url: str) -> str:
     if not homepage_url or "home.mobile.de" not in homepage_url:
         return ""
     return urlparse(homepage_url).path.strip("/")
+
+
+async def discover_categories(page) -> list:
+    # Opens the "+ filter" panel and reads every vehicle-category checkbox's
+    # underlying value (e.g. "Car", "VanUpTo7500") directly from the page.
+    # This adapts per-dealer automatically — no need to hardcode every
+    # possible category code site-wide, and it only returns categories
+    # this specific dealer actually has inventory in.
+    try:
+        await page.click(':text("filter")', timeout=4000)
+        await page.wait_for_selector('input[type="checkbox"]', timeout=5000)
+        categories = await page.evaluate("""
+            () => {
+                const inputs = Array.from(document.querySelectorAll('input[type="checkbox"]'));
+                return inputs
+                    .map(input => {
+                        const label = input.closest('label');
+                        return {
+                            value: input.value,
+                            label: label ? label.innerText.trim() : null,
+                        };
+                    })
+                    .filter(c => c.value && c.label);
+            }
+        """)
+        try:
+            await page.keyboard.press("Escape")
+            await asyncio.sleep(0.3)
+        except Exception:
+            pass
+        return categories
+    except Exception as e:
+        print(f"  ! could not discover categories, defaulting to Car only: {e}")
+        return []
 
 
 async def extract_contact_info(page) -> dict:
@@ -181,11 +215,6 @@ async def scrape_dealer(context, haendler_id: str, slug: str) -> dict | None:
     page = await context.new_page()
 
     try:
-        # domcontentloaded (not networkidle) — some dealer pages run
-        # persistent background connections (chat widgets, trackers) that
-        # never go fully idle, causing networkidle to wait the full
-        # timeout even though the actual page content loaded in seconds.
-        # The explicit wait_for_selector below confirms real readiness.
         await page.goto(url, wait_until="domcontentloaded", timeout=30000)
     except Exception as e:
         print(f"  ! navigation failed: {e}")
@@ -193,17 +222,50 @@ async def scrape_dealer(context, haendler_id: str, slug: str) -> dict | None:
         return None
 
     contact = await extract_contact_info(page)
-    vehicles, stated_count = await extract_vehicle_cards(page)
+    categories = await discover_categories(page)
 
-    if not vehicles:
-        # Save a debug screenshot so we can see why nothing was found
+    if not categories:
+        # Fallback: couldn't open the filter panel for some reason —
+        # scrape whatever's on the default page rather than fail entirely.
+        categories = [{"value": None, "label": "default"}]
+
+    all_vehicles = []
+    category_breakdown = {}
+    total_stated = 0
+    any_stated = False
+
+    for i, cat in enumerate(categories):
+        if cat["value"]:
+            cat_url = f"{url}?vc={cat['value']}"
+            try:
+                await page.goto(cat_url, wait_until="domcontentloaded", timeout=30000)
+            except Exception as e:
+                print(f"  ! failed to load category '{cat['label']}': {e}")
+                continue
+
+        vehicles, stated_count = await extract_vehicle_cards(page)
+        for v in vehicles:
+            v["category_label"] = cat["label"]
+        all_vehicles.extend(vehicles)
+        category_breakdown[cat["label"]] = {
+            "found": len(vehicles),
+            "stated": stated_count,
+        }
+        if stated_count is not None:
+            total_stated += stated_count
+            any_stated = True
+
+        if i < len(categories) - 1:
+            await asyncio.sleep(random.uniform(1.0, 2.0))
+
+    if not all_vehicles:
         await page.screenshot(path=str(DEBUG_DIR / f"{haendler_id}_no_vehicles.png"))
         title = await page.title()
-        print(f"  ! no vehicle cards found (page title: '{title}', "
-              f"dealer states {stated_count} cars)")
-    elif stated_count is not None and len(vehicles) != stated_count:
-        print(f"  ! possible partial scrape: found {len(vehicles)}, "
-              f"dealer states {stated_count} cars")
+        print(f"  ! no vehicle cards found across {len(categories)} "
+              f"categor{'y' if len(categories)==1 else 'ies'} (page title: '{title}')")
+    elif any_stated and len(all_vehicles) != total_stated:
+        print(f"  ! possible partial scrape: found {len(all_vehicles)} across "
+              f"{len(categories)} categories, dealer states {total_stated} total")
 
     await page.close()
 
@@ -212,9 +274,10 @@ async def scrape_dealer(context, haendler_id: str, slug: str) -> dict | None:
         "slug": slug,
         "url": url,
         "contact": contact,
-        "vehicle_count_found": len(vehicles),
-        "vehicle_count_stated": stated_count,
-        "vehicles": vehicles,
+        "category_breakdown": category_breakdown,
+        "vehicle_count_found": len(all_vehicles),
+        "vehicle_count_stated": total_stated if any_stated else None,
+        "vehicles": all_vehicles,
     }
 
 

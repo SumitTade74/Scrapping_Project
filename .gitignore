@@ -1,6 +1,22 @@
 venv/
 __pycache__/
 *.pyc
-.DS_Store
+
+# raw scrape output - large, and contains dealer contact data
+raw_dealer_contacts/
+raw_dealer_pages/
+raw_vehicle_pages/
+raw_about_us/
 debug/
-debug_vehicles/
+debug_*/
+
+# intermediate build artifacts
+stage1.xlsx
+stage2.xlsx
+stage3.xlsx
+prepared.pkl
+~$*.xlsx
+*.save
+run.pid
+alphabots-backup.bundle
+task2_backup.csv

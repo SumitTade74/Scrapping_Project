@@ -1,44 +1,101 @@
 """
-Consolidate all scraped city JSON files into one master dealer table.
+Consolidate the full NRW dealer directory into one master table.
+----------------------------------------------------------------------
+Reads every raw_dealer_pages/nrw_*.json file, merges and deduplicates
+by dealer id, filters out dealers that aren't actually in NRW despite
+appearing in the directory, and assigns Händler IDs (C0000001+).
 
-What it does:
-  1. Reads every raw_dealer_pages/*.json file
-  2. Merges all dealerList entries, de-duplicating by dealer id
-     (a dealer could theoretically appear on more than one page/city)
-  3. Extracts a "slug" from each dealer's homepage URL (the part after
-     home.mobile.de/) — this is what we sort by before assigning IDs
-  4. Assigns Händler IDs C0000001, C0000002, ... in slug-sorted order,
-     so IDs stay stable if you ever re-run this later
-  5. Flags obvious test accounts (mobile.de's own internal ones) so you
-     can decide whether to drop them
-  6. Writes dealers_combined.csv and prints a summary report
+WHY POSTCODE ALONE DOESN'T WORK:
+Early recon found dealers in Rimini (Italy), Kaunas (Lithuania), and
+Stráž nad Nisou (Czech Republic) listed in the NRW directory — and
+their postal codes (47922, 46354, 46303) coincidentally fall inside
+normal-looking NRW postcode ranges, purely by numeric coincidence
+(postcodes are country-specific; a 5-digit Lithuanian code has no
+relationship to German geography). A postcode-range filter would have
+let all three through.
 
-Run this from the same folder as scrape_dealers.py, after the full
-(non-test) scrape has finished:
+WHAT THIS USES INSTEAD — multiple independent signals:
+  1. Known-city whitelist: every page's JSON includes a "dealerInArea"
+     and "topCities" list — mobile.de's own list of ~185 real NRW
+     cities. Used as a positive signal, not a strict filter (NRW has
+     ~400 municipalities total, so many genuine small-town dealers
+     won't appear on this "top cities" list — excluding them outright
+     would incorrectly remove real NRW dealers).
+  2. Street address pattern: German streets almost always end in a
+     suffix (straße/weg/allee/platz/ring/...). Non-German streets
+     often start with a language-specific word instead (Via/Rue/Calle/
+     ulica/...) — a strong signal when present.
+  3. Company legal suffix: foreign entity types (srl, s.r.o., UAB,
+     SIA, OÜ, Sp. z o.o., ...) are unambiguous — no German business
+     uses these.
 
+A dealer is only EXCLUDED if a clear foreign signal is present (#2 or
+#3). A dealer with a city not on the whitelist but no other red flag
+is KEPT and logged as "uncertain_city" — flagged for transparency in
+the report, not silently dropped.
+
+Run after the full scrape_dealers.py run has completed:
     python consolidate_dealers.py
 """
 
 import json
 import csv
+import re
 from pathlib import Path
 from urllib.parse import urlparse
 
 RAW_DIR = Path("raw_dealer_pages")
 OUTPUT_CSV = Path("dealers_combined.csv")
+EXCLUDED_CSV = Path("dealers_excluded.csv")
+FLAGGED_CSV = Path("dealers_flagged_uncertain.csv")
 
-# Known test/dummy accounts to flag (add more here if you spot others)
 TEST_ACCOUNT_MARKERS = ["testaccount", "test account", "- test"]
+
+GERMAN_STREET_SUFFIXES = [
+    "straße", "strasse", "str.", "str ", "weg", "allee", "platz", "ring",
+    "damm", "gasse", "ufer", "chaussee", "steig", "pfad", "hof", "markt",
+    "promenade", "berg", "tal",
+]
+FOREIGN_STREET_PREFIXES = [
+    "via ", "rue ", "calle ", "ulica ", "ulice ", "cesta ", "gatvė",
+    "rua ", "strada ", "avenida ", "avenue ",
+]
+FOREIGN_COMPANY_SUFFIXES = [
+    "srl", "s.r.o.", "sro", "uab", "sia", "oü", "sp. z o.o.",
+    "sp.z o.o.", "sas", "sarl", "kft", "d.o.o.", "doo",
+]
+
+
+def load_known_nrw_cities(sample_file: Path) -> set:
+    data = json.loads(sample_file.read_text())
+    cities = set()
+    for section in ("topCities", "dealerInArea"):
+        for entry in data.get(section, {}).get("list", []) or []:
+            label = entry.get("label", "").strip().lower()
+            if label:
+                cities.add(label)
+    return cities
+
+
+def looks_foreign(street: str, name: str):
+    street_lower = (street or "").lower()
+    name_lower = (name or "").lower()
+
+    for prefix in FOREIGN_STREET_PREFIXES:
+        if street_lower.startswith(prefix):
+            return f"foreign_street_prefix:{prefix.strip()}"
+
+    for suffix in FOREIGN_COMPANY_SUFFIXES:
+        if re.search(rf"\b{re.escape(suffix.strip())}\b", name_lower):
+            return f"foreign_company_suffix:{suffix.strip()}"
+
+    return None
 
 
 def extract_slug(homepage_url: str) -> str:
-    """Pull the dealer slug out of a home.mobile.de URL, e.g.
-    'https://home.mobile.de/CITYCARCOLONIA' -> 'CITYCARCOLONIA'
-    """
     if not homepage_url:
         return ""
-    path = urlparse(homepage_url).path
-    return path.strip("/")
+    return urlparse(homepage_url).path.strip("/")
 
 
 def is_test_account(name: str) -> bool:
@@ -47,88 +104,113 @@ def is_test_account(name: str) -> bool:
 
 
 def main():
-    files = sorted(RAW_DIR.glob("*.json"))
+    files = sorted(RAW_DIR.glob("nrw_*.json"))
     if not files:
-        print(f"No JSON files found in {RAW_DIR.resolve()} — did the scrape run here?")
+        print(f"No nrw_*.json files found in {RAW_DIR.resolve()} — "
+              f"did the full scrape_dealers.py run complete?")
         return
 
-    print(f"Reading {len(files)} files from {RAW_DIR}...\n")
+    print(f"Reading {len(files)} pages from {RAW_DIR}...\n")
 
-    dealers_by_id = {}   # id -> dealer dict (deduped)
-    per_city_counts = {}
-    missing_homepage = 0
-    no_description = 0
-    test_accounts_found = []
+    known_cities = load_known_nrw_cities(files[0])
+    print(f"Loaded {len(known_cities)} known NRW city names from mobile.de's own reference list\n")
+
+    dealers_by_id = {}
+    total_raw = 0
 
     for f in files:
-        # filename looks like "köln_0.json" -> city = "köln"
-        city_from_filename = f.stem.rsplit("_", 1)[0]
-
         data = json.loads(f.read_text())
         dealer_list = data.get("dealerList", [])
-        per_city_counts[city_from_filename] = per_city_counts.get(city_from_filename, 0) + len(dealer_list)
-
+        total_raw += len(dealer_list)
         for d in dealer_list:
             dealer_id = d.get("id")
-            if not dealer_id:
-                continue
+            if dealer_id and dealer_id not in dealers_by_id:
+                dealers_by_id[dealer_id] = d
 
-            if dealer_id not in dealers_by_id:
-                homepage_url = d.get("homepage", {}).get("url", "")
-                if not homepage_url:
-                    missing_homepage += 1
-                if "description" not in d:
-                    no_description += 1
+    print(f"Total raw entries      : {total_raw}")
+    print(f"Unique dealers (deduped): {len(dealers_by_id)}\n")
 
-                name = d.get("name", "")
-                if is_test_account(name):
-                    test_accounts_found.append((dealer_id, name))
+    kept = []
+    excluded = []
+    flagged_uncertain = []
+    test_accounts = []
 
-                dealers_by_id[dealer_id] = {
-                    "id": dealer_id,
-                    "name": name,
-                    "street": d.get("address", {}).get("street", ""),
-                    "zipcode": d.get("address", {}).get("zipcode", ""),
-                    "city": d.get("address", {}).get("city", ""),
-                    "homepage_url": homepage_url,
-                    "slug": extract_slug(homepage_url),
-                    "description": d.get("description", ""),
-                    "source_city_page": city_from_filename,
-                }
+    for dealer_id, d in dealers_by_id.items():
+        name = d.get("name", "")
+        address = d.get("address", {})
+        city = address.get("city", "")
+        street = address.get("street", "")
+        zipcode = address.get("zipcode", "")
+        homepage_url = d.get("homepage", {}).get("url", "")
+        slug = extract_slug(homepage_url)
 
-    # Sort by slug, then assign sequential Händler IDs
-    all_dealers = sorted(dealers_by_id.values(), key=lambda x: x["slug"].lower())
-    for i, dealer in enumerate(all_dealers, start=1):
+        if is_test_account(name):
+            test_accounts.append((dealer_id, name))
+            continue
+
+        foreign_reason = looks_foreign(street, name)
+        if foreign_reason:
+            excluded.append({
+                "id": dealer_id, "name": name, "city": city,
+                "street": street, "zipcode": zipcode, "reason": foreign_reason,
+            })
+            continue
+
+        city_known = city.strip().lower() in known_cities
+        if not city_known:
+            flagged_uncertain.append({
+                "id": dealer_id, "name": name, "city": city,
+                "street": street, "zipcode": zipcode,
+            })
+
+        kept.append({
+            "id": dealer_id,
+            "name": name,
+            "street": street,
+            "zipcode": zipcode,
+            "city": city,
+            "bundesland": "Nordrhein-Westfalen",
+            "land": "Deutschland",
+            "homepage_url": homepage_url,
+            "slug": slug,
+            "mobile_de_link": f"https://home.mobile.de/{slug}" if slug else "",
+            "description": d.get("description", ""),
+            "city_verified": "yes" if city_known else "unverified",
+        })
+
+    kept.sort(key=lambda x: x["slug"].lower())
+    for i, dealer in enumerate(kept, start=1):
         dealer["haendler_id"] = f"C{i:07d}"
 
-    # Write CSV
     fieldnames = [
-        "haendler_id", "name", "street", "zipcode", "city",
-        "homepage_url", "slug", "description", "source_city_page", "id",
+        "haendler_id", "name", "street", "zipcode", "city", "bundesland",
+        "land", "homepage_url", "slug", "mobile_de_link", "description",
+        "city_verified", "id",
     ]
     with open(OUTPUT_CSV, "w", newline="", encoding="utf-8-sig") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
-        for dealer in all_dealers:
-            writer.writerow(dealer)
+        writer.writerows(kept)
 
-    # ---- Report ----
-    print("=== Per-city raw counts (before dedup) ===")
-    for city, count in sorted(per_city_counts.items()):
-        print(f"  {city}: {count}")
+    if excluded:
+        with open(EXCLUDED_CSV, "w", newline="", encoding="utf-8-sig") as f:
+            writer = csv.DictWriter(f, fieldnames=["id", "name", "city", "street", "zipcode", "reason"])
+            writer.writeheader()
+            writer.writerows(excluded)
 
-    print(f"\n=== Summary ===")
-    print(f"Total raw dealer entries : {sum(per_city_counts.values())}")
-    print(f"Unique dealers (deduped) : {len(all_dealers)}")
-    print(f"Missing homepage URL     : {missing_homepage}")
-    print(f"Missing description      : {no_description} (this is normal, not an error)")
+    if flagged_uncertain:
+        with open(FLAGGED_CSV, "w", newline="", encoding="utf-8-sig") as f:
+            writer = csv.DictWriter(f, fieldnames=["id", "name", "city", "street", "zipcode"])
+            writer.writeheader()
+            writer.writerows(flagged_uncertain)
 
-    if test_accounts_found:
-        print(f"\n=== Possible test accounts found ({len(test_accounts_found)}) — review before dropping ===")
-        for tid, tname in test_accounts_found:
-            print(f"  {tid}: {tname}")
-    else:
-        print("\nNo test accounts detected.")
+    print("=== Summary ===")
+    print(f"Kept (final dealer count)      : {len(kept)}")
+    print(f"Excluded (clear foreign signal): {len(excluded)}  -> see {EXCLUDED_CSV}")
+    print(f"Flagged uncertain city, kept   : {len(flagged_uncertain)}  -> see {FLAGGED_CSV}")
+    print(f"Test accounts excluded         : {len(test_accounts)}")
+    for tid, tname in test_accounts:
+        print(f"    {tid}: {tname}")
 
     print(f"\nSaved: {OUTPUT_CSV.resolve()}")
 
