@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0003805",
+  "slug": "GEBR-CONRAD",
+  "url": "https://home.mobile.de/GEBR-CONRAD",
+  "deep_scraped": true,
+  "telephone": "+4922359558570",
+  "rating_value": "4.9",
+  "review_count": "56",
+  "vehicle_count": 66,
+  "category_breakdown": {
+    "Pkw\n(66)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Audi Q3 35 TDI, NP: 55.000 €",
+      "price_raw": "28.499 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "80400",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nAudi Q3 35 TDI, NP: 55.000 €\n28.499 €¹\nFinanzierung ab 303 € mtl.\nUnfallfrei • EZ 06/2023 • 80.400 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Audi S3 Limousine quattro, NP: 65.000 €",
+      "price_raw": "34.899 €¹",
+      "first_registration": "05/2022",
+      "mileage_km": "78300",
+      "power_kw": "228",
+      "power_hp": "310",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi S3 Limousine quattro, NP: 65.000 €\n34.899 €¹\nFinanzierung ab 371 € mtl.\nEZ 05/2022 • 78.300 km • 228 kW (310 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Volkswagen Taigo TSI \"Life\", NP: 30.500 €",
+      "price_raw": "17.499 €",
+      "first_registration": "06/2022",
+      "mileage_km": "82600",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo TSI \"Life\", NP: 30.500 €\n17.499 €\nFinanzierung ab 186 € mtl.\nUnfallfrei • EZ 06/2022 • 82.600 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan TSI \"Lounge\", NP: 33.000 €",
+      "price_raw": "14.899 €",
+      "first_registration": "02/2016",
+      "mileage_km": "51200",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Sportsvan TSI \"Lounge\", NP: 33.000 €\n14.899 €\nFinanzierung ab 158 € mtl.\nEZ 02/2016 • 51.200 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Volkswagen Tiguan TSI \"IQ.DRIVE\", NP: 46.000 €",
+      "price_raw": "26.499 €",
+      "first_registration": "05/2020",
+      "mileage_km": "46300",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan TSI \"IQ.DRIVE\", NP: 46.000 €\n26.499 €\nFinanzierung ab 281 € mtl.\nEZ 05/2020 • 46.300 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Volkswagen Taigo TSI \"Life\", NP: 28.000 €",
+      "price_raw": "16.899 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "89300",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo TSI \"Life\", NP: 28.000 €\n16.899 €¹\nFinanzierung ab 180 € mtl.\nUnfallfrei • EZ 07/2023 • 89.300 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Volkswagen Golf Variant VIII TDI \"Style\", NP: 46.000 €",
+      "price_raw": "22.499 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "91300",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf Variant VIII TDI \"Style\", NP: 46.000 €\n22.499 €¹\nFinanzierung ab 239 € mtl.\nUnfallfrei • EZ 05/2023 • 91.300 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Audi Q3 35 TDI \"S line\", NP: 58.000 €",
+      "price_raw": "29.499 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "84700",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q3 35 TDI \"S line\", NP: 58.000 €\n29.499 €¹\nFinanzierung ab 313 € mtl.\nEZ 04/2022 • 84.700 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Audi A4 Avant 40 TDI \"S line\", NP: 67.000 €",
+      "price_raw": "29.499 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "99100",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A4 Avant 40 TDI \"S line\", NP: 67.000 €\n29.499 €¹\nFinanzierung ab 307 € mtl.\nUnfallfrei • EZ 03/2023 • 99.100 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Audi A4 Avant 50 TDI quattro, NP: 68.000 €",
+      "price_raw": "34.499 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "73700",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A4 Avant 50 TDI quattro, NP: 68.000 €\n34.499 €¹\nFinanzierung ab 359 € mtl.\nEZ 11/2022 • 73.700 km • 210 kW (286 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Volkswagen Golf Variant VIII TDI \"Style\", NP: 46.000 €",
+      "price_raw": "23.899 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "66500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf Variant VIII TDI \"Style\", NP: 46.000 €\n23.899 €¹\nFinanzierung ab 254 € mtl.\nUnfallfrei • EZ 05/2023 • 66.500 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Volkswagen Golf GTI, NP: 55.000 €",
+      "price_raw": "32.499 €",
+      "first_registration": "01/2024",
+      "mileage_km": "45600",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf GTI, NP: 55.000 €\n32.499 €\nFinanzierung ab 345 € mtl.\nEZ 01/2024 • 45.600 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Audi Q5 40 TDI quattro, NP: 65.000 €",
+      "price_raw": "35.499 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "92700",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q5 40 TDI quattro, NP: 65.000 €\n35.499 €¹\nFinanzierung ab 369 € mtl.\nUnfallfrei • EZ 05/2023 • 92.700 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Audi A4 Avant 40 TDI, NP: 62.000 €",
+      "price_raw": "22.499 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "114500",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A4 Avant 40 TDI, NP: 62.000 €\n22.499 €¹\nFinanzierung ab 239 € mtl.\nUnfallfrei • EZ 07/2022 • 114.500 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Volkswagen T-Roc 1.5 TSI \"Life\", NP: 36.500 €",
+      "price_raw": "23.899 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "46800",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc 1.5 TSI \"Life\", NP: 36.500 €\n23.899 €¹\nFinanzierung ab 254 € mtl.\nUnfallfrei • EZ 07/2022 • 46.800 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Audi Q3 35 TDI, NP: 55.000 €",
+      "price_raw": "28.499 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "80400",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q3 35 TDI, NP: 55.000 €\n28.499 €¹\nFinanzierung ab 303 € mtl.\nUnfallfrei • EZ 06/2023 • 80.400 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Volkswagen up! \"Join\", NP: 16.000 €",
+      "price_raw": "9.799 €",
+      "first_registration": "02/2019",
+      "mileage_km": "40800",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen up! \"Join\", NP: 16.000 €\n9.799 €\nFinanzierung ab 104 € mtl.\nEZ 02/2019 • 40.800 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Audi Q5 40 TDI quattro, NP: 64.000 €",
+      "price_raw": "36.899 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "59700",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q5 40 TDI quattro, NP: 64.000 €\n36.899 €¹\nFinanzierung ab 392 € mtl.\nEZ 07/2022 • 59.700 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Volkswagen Tiguan TDI \"R-Line\", NP: 53.000 €",
+      "price_raw": "32.499 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "62800",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan TDI \"R-Line\", NP: 53.000 €\n32.499 €¹\nFinanzierung ab 345 € mtl.\nUnfallfrei • EZ 07/2023 • 62.800 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Volkswagen Tiguan Allspace TSI \"Life\", NP: 48.000 €",
+      "price_raw": "31.499 €",
+      "first_registration": "09/2023",
+      "mileage_km": "43900",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Allspace TSI \"Life\", NP: 48.000 €\n31.499 €\nFinanzierung ab 334 € mtl.\nUnfallfrei • EZ 09/2023 • 43.900 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    },
+    {
+      "title": "Ford Kuga 1.5 EcoBoost, NP: 34.000 €",
+      "price_raw": "11.499 €¹",
+      "first_registration": "02/2019",
+      "mileage_km": "117500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Kuga 1.5 EcoBoost, NP: 34.000 €\n11.499 €¹\nFinanzierung ab 122 € mtl.\nUnfallfrei • EZ 02/2019 • 117.500 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(66)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2235 794124197",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2235 794124197"
+    ],
+    "raw_modal_text": "Gebr. Conrad GmbH VW-Audi Vertragshändler\n4.9 Sterne\n(56)\nGebr. Conrad GmbH VW-Audi Vertragshändler\nSeit 1951 steht das Autohaus Gebr. Conrad im Dienste unserer Kunden. Zuverlässigkeit und Freundlichkeit sind oberstes Gebot.\nWillkommen beim Ihrem Vertragshändler für Volkswagen und Audi. Weiter bieten wir Ihnen:\nAdresse\nBonner Ring 7\nDE-50374 Erftstadt\nKontakt\nTel.: +49 (0)2235 794124197\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n22 Jahren\nInternet\nhttps://www.gebr-conrad.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

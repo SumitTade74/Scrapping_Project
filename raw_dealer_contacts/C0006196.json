@@ -1,0 +1,149 @@
+{
+  "haendler_id": "C0006196",
+  "slug": "SIAutogalerieWuppertal",
+  "url": "https://home.mobile.de/SIAutogalerieWuppertal",
+  "deep_scraped": true,
+  "telephone": "+491714902828",
+  "rating_value": "4.9",
+  "review_count": "5",
+  "vehicle_count": 11,
+  "category_breakdown": {
+    "Pkw\n(11)": 11
+  },
+  "vehicle_count_found": 11,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz GLE 450 4Matic AMG Line *1Hand*MwSt*Pano*",
+      "price_raw": "42.950 €¹",
+      "first_registration": "09/2019",
+      "mileage_km": "119000",
+      "power_kw": "270",
+      "power_hp": "367",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLE 450 4Matic AMG Line *1Hand*MwSt*Pano*\n42.950 €¹\nFinanzierung ab 456 € mtl.\nEZ 09/2019 • 119.000 km • 270 kW (367 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "Mercedes-Benz E 300Cabrio AVANTGARDE *1Hand*MwSt*Kamera*",
+      "price_raw": "25.950 €¹",
+      "first_registration": "10/2017",
+      "mileage_km": "140000",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 300Cabrio AVANTGARDE *1Hand*MwSt*Kamera*\n25.950 €¹\nFinanzierung ab 276 € mtl.\nEZ 10/2017 • 140.000 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 43 AMG Coupe 4Matic *1Hand*MwSt*",
+      "price_raw": "36.950 €¹",
+      "first_registration": "10/2019",
+      "mileage_km": "141000",
+      "power_kw": "287",
+      "power_hp": "390",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 43 AMG Coupe 4Matic *1Hand*MwSt*\n36.950 €¹\nFinanzierung ab 385 € mtl.\nEZ 10/2019 • 141.000 km • 287 kW (390 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "Audi A6 Avant 50 TFSI e quattro sport *1Hand*MwSt*",
+      "price_raw": "25.000 €¹",
+      "first_registration": "06/2021",
+      "mileage_km": "122000",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Hybrid",
+      "raw_text": "Audi A6 Avant 50 TFSI e quattro sport *1Hand*MwSt*\n25.000 €¹\nFinanzierung ab 260 € mtl.\nEZ 06/2021 • 122.000 km • 195 kW (265 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "Renault Captur Dynamique *1Hand*Automatik*",
+      "price_raw": "10.500 €",
+      "first_registration": "02/2015",
+      "mileage_km": "42000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Captur Dynamique *1Hand*Automatik*\n10.500 €\nFinanzierung ab 112 € mtl.\nEZ 02/2015 • 42.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "BMW X5 xDrive 45 e *1Hand*Pano*1Hand*360*Kamera*",
+      "price_raw": "36.950 €¹",
+      "first_registration": "07/2020",
+      "mileage_km": "149000",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW X5 xDrive 45 e *1Hand*Pano*1Hand*360*Kamera*\n36.950 €¹\nFinanzierung ab 392 € mtl.\nEZ 07/2020 • 149.000 km • 210 kW (286 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "BMW 530eTouring *1Hand*MwSt*HUD*",
+      "price_raw": "23.950 €¹",
+      "first_registration": "02/2021",
+      "mileage_km": "146000",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW 530eTouring *1Hand*MwSt*HUD*\n23.950 €¹\nFinanzierung ab 254 € mtl.\nEZ 02/2021 • 146.000 km • 135 kW (184 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "Audi Q7 3.0 TDI quattro 7 Sitze *1Hand*MwSt*",
+      "price_raw": "24.950 €¹",
+      "first_registration": "01/2017",
+      "mileage_km": "177000",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q7 3.0 TDI quattro 7 Sitze *1Hand*MwSt*\n24.950 €¹\nFinanzierung ab 265 € mtl.\nEZ 01/2017 • 177.000 km • 200 kW (272 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "Audi S6 Avant 3.0 TDI quattro*Pano*HUD*B&O*360°Kamera",
+      "price_raw": "31.000 €",
+      "first_registration": "10/2019",
+      "mileage_km": "182000",
+      "power_kw": "257",
+      "power_hp": "349",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi S6 Avant 3.0 TDI quattro*Pano*HUD*B&O*360°Kamera\n31.000 €\nFinanzierung ab 329 € mtl.\nEZ 10/2019 • 182.000 km • 257 kW (349 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "Corvette C3 Stingray V8 7,4 *454 Bigblock*Targa*",
+      "price_raw": "19.950 €",
+      "first_registration": "09/1978",
+      "mileage_km": "90000",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Benzin",
+      "raw_text": "Corvette C3 Stingray V8 7,4 *454 Bigblock*Targa*\n19.950 €\nFinanzierung ab 212 € mtl.\nEZ 09/1978 • 90.000 km • 210 kW (286 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "BMW X5 xDrive30d *Kette Neu*TÜV Neu*7Sitze*",
+      "price_raw": "10.950 €",
+      "first_registration": "11/2010",
+      "mileage_km": "257000",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X5 xDrive30d *Kette Neu*TÜV Neu*7Sitze*\n10.950 €\nFinanzierung ab 117 € mtl.\nEZ 11/2010 • 257.000 km • 180 kW (245 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)202 2562263322",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)202 2562263322"
+    ],
+    "raw_modal_text": "S.I Autogalerie Wuppertal\n4.9 Sterne\n(5)\nS.I Autogalerie Wuppertal\nAdresse\nFriedrich-Engels-Allee 54\nDE-42285 Wuppertal\nKontakt\nTel.: +49 (0)202 2562263322\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n4 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

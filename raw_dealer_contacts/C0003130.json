@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0003130",
+  "slug": "DAFA",
+  "url": "https://home.mobile.de/DAFA",
+  "deep_scraped": true,
+  "telephone": "+491714342686",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Bus\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "MAN A 39, KLIMA, zwei Omnibusse",
+      "price_raw": "9.700 € (Netto)¹",
+      "first_registration": "03/2009",
+      "mileage_km": "940000",
+      "power_kw": "228",
+      "power_hp": "310",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN A 39, KLIMA, zwei Omnibusse\n9.700 € (Netto)¹\n11.543 € (Brutto)\nFinanzierung ab 123 € mtl.\nDoppeldecker • 84 Sitze • EZ 03/2009 • 940.000 km • 228 kW (310 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Bus\n(2)"
+    },
+    {
+      "title": "MAN SD 202 Cabrio Oldtimer",
+      "price_raw": "8.400 € (Netto)¹",
+      "first_registration": "04/1992",
+      "mileage_km": "560788",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN SD 202 Cabrio Oldtimer\n8.400 € (Netto)¹\n9.996 € (Brutto)\nFinanzierung ab 106 € mtl.\nDoppeldecker • 70 Sitze • EZ 04/1992 • 560.788 km • 177 kW (241 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Bus\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2236 480684918",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2236 480684918"
+    ],
+    "raw_modal_text": "dafa Nutzfahrzeuge GmbH\nAn- und Verkauf von NUTZFAHRZEUGEN und OMNIBUSSEN\nAdresse\nRheinstraße 102\nDE-50389 Wesseling\nKontakt\nTel.: +49 (0)2236 480684918\nWir sprechen\nDeutsch\nBei mobile.de seit\n22 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,127 @@
+{
+  "haendler_id": "C0005277",
+  "slug": "MOTORRADHAUS-SCHNEIDER",
+  "url": "https://home.mobile.de/MOTORRADHAUS-SCHNEIDER",
+  "deep_scraped": true,
+  "telephone": "+490285596440",
+  "rating_value": "4.5",
+  "review_count": "62",
+  "vehicle_count": 9,
+  "category_breakdown": {
+    "Motorrad\n(9)": 9
+  },
+  "vehicle_count_found": 9,
+  "vehicles": [
+    {
+      "title": "BMW G 310 GS",
+      "price_raw": "5.190 €¹",
+      "first_registration": "10/2024",
+      "mileage_km": "10",
+      "power_kw": "25",
+      "power_hp": "34",
+      "fuel_type": null,
+      "raw_text": "BMW G 310 GS\n5.190 €¹\nFinanzierung ab 56 € mtl.\nEnduro/Reiseenduro • EZ 10/2024 • 10 km • 25 kW (34 PS) • 313 cm³\nKontakt\nParken",
+      "category_label": "Motorrad\n(9)"
+    },
+    {
+      "title": "BMW R60/7 Cafe Racer",
+      "price_raw": "7.990 €",
+      "first_registration": "04/1979",
+      "mileage_km": "11111",
+      "power_kw": "29",
+      "power_hp": "39",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R60/7 Cafe Racer\n7.990 €\nFinanzierung ab 85 € mtl.\nNaked Bike • EZ 04/1979 • 11.111 km • 29 kW (39 PS) • 595 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(9)"
+    },
+    {
+      "title": "BMW R1300GS Triple Black, Pakete, Ad. Höhenregelung",
+      "price_raw": "24.490 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R1300GS Triple Black, Pakete, Ad. Höhenregelung\n24.490 €¹\nFinanzierung ab 260 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 107 kW (145 PS) • 1.300 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(9)"
+    },
+    {
+      "title": "BMW S 1000 XR M-Paket",
+      "price_raw": "22.999 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW S 1000 XR M-Paket\n22.999 €¹\nFinanzierung ab 244 € mtl.\nNeufahrzeug • Sporttourer • 125 kW (170 PS) • 999 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(9)"
+    },
+    {
+      "title": "BMW S1000R",
+      "price_raw": "17.799 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW S1000R\n17.799 €¹\nFinanzierung ab 186 € mtl.\nNeufahrzeug • Naked Bike • 125 kW (170 PS) • 999 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(9)"
+    },
+    {
+      "title": "BMW F 900 R Pakete + Extras!",
+      "price_raw": "10.989 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW F 900 R Pakete + Extras!\n10.989 €¹\nFinanzierung ab 117 € mtl.\nNeufahrzeug • Naked Bike • 77 kW (105 PS) • 895 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(9)"
+    },
+    {
+      "title": "BMW C 400 X",
+      "price_raw": "8.390 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "25",
+      "power_hp": "34",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW C 400 X\n8.390 €¹\nFinanzierung ab 89 € mtl.\nNeufahrzeug • Roller/Scooter • 25 kW (34 PS) • 350 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(9)"
+    },
+    {
+      "title": "BMW R 12 G/S Enduro Pro, Komfort-Paket",
+      "price_raw": "18.590 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": null,
+      "raw_text": "BMW R 12 G/S Enduro Pro, Komfort-Paket\n18.590 €¹\nFinanzierung ab 198 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 80 kW (109 PS) • 1.170 cm³\nKontakt\nParken",
+      "category_label": "Motorrad\n(9)"
+    },
+    {
+      "title": "BMW F 800 GS Triple Black Sonderpreis",
+      "price_raw": "12.790 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": null,
+      "raw_text": "BMW F 800 GS Triple Black Sonderpreis\n12.790 €¹\nFinanzierung ab 136 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 64 kW (87 PS) • 895 cm³\nKontakt\nParken",
+      "category_label": "Motorrad\n(9)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2855 896909216",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2855 896909216"
+    ],
+    "raw_modal_text": "Motorradhaus Schneider GmbH & Co.KG\n4.5 Sterne\n(62)\nMotorradhaus Schneider\nAdresse\nKleiner Kiwitt 15\nDE-46562 Voerde\nKontakt\nTel.: +49 (0)2855 896909216\nWir sprechen\nDeutsch\nBei mobile.de seit\n22 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

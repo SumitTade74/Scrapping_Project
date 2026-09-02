@@ -1,0 +1,62 @@
+{
+  "haendler_id": "C0006505",
+  "slug": "TRAUTOMOBILEMOERS",
+  "url": "https://home.mobile.de/TRAUTOMOBILEMOERS",
+  "deep_scraped": true,
+  "telephone": "+4915757917849",
+  "rating_value": "5",
+  "review_count": "39",
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(2)": 2,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Skoda Roomster Active Plus Edition",
+      "price_raw": "2.600 €",
+      "first_registration": "12/2013",
+      "mileage_km": "60370",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Roomster Active Plus Edition\n2.600 €\nFinanzierung ab 49 € mtl.\nBeschädigt • Unfallfahrzeug • Nicht fahrtauglich • EZ 12/2013 • 60.370 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Skoda Octavia 2,0 TDI Combi Clever",
+      "price_raw": "14.490 €¹",
+      "first_registration": "10/2021",
+      "mileage_km": "169800",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Octavia 2,0 TDI Combi Clever\n14.490 €¹\nFinanzierung ab 154 € mtl.\nUnfallfrei • EZ 10/2021 • 169.800 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter III Kasten 315 CDI Extra Lang !!!",
+      "price_raw": "16.900 € (Netto)¹",
+      "first_registration": "02/2022",
+      "mileage_km": "172500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter III Kasten 315 CDI Extra Lang !!!\n16.900 € (Netto)¹\n20.111 € (Brutto)\nFinanzierung ab 214 € mtl.\nBeschädigt • Kastenwagen hoch + lang • EZ 02/2022 • 172.500 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2845 395400237",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2845 395400237"
+    ],
+    "raw_modal_text": "TR Automobile\n5 Sterne\n(39)\nTR Automobile Moers\nGEBRAUCHTWAGENPARTNER NO.1 SEIT 2004\n\nWir kaufen alle Fahrzeuge \n\nUnfall oder Motorschaden  \n\nWir kaufen alles \n\n\n\n\n* Bei uns bekommen sie  Höchstpreise des Tages für ihren Gebrauchten \n\n\n\n\n* ÜBERZEUGEN SIE SICH SELBST \n\nAdresse\nKrefelderstraße 308\nDE-47447 Moers\nKontakt\nTel.: +49 (0)2845 395400237\nWir sprechen\nDeutsch, English, Polski\nBei mobile.de seit\n15 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

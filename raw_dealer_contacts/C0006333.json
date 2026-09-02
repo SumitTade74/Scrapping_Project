@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0006333",
+  "slug": "STOPKAESSENGMBHCOKG",
+  "url": "https://home.mobile.de/STOPKAESSENGMBHCOKG",
+  "deep_scraped": true,
+  "telephone": "+492015605070",
+  "rating_value": "4.8",
+  "review_count": "46",
+  "vehicle_count": 64,
+  "category_breakdown": {
+    "Pkw\n(64)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Land Rover Range Rover P550e HSE 22\" Pano Massage Shadow-Pa",
+      "price_raw": "159.770 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "3000",
+      "power_kw": "405",
+      "power_hp": "551",
+      "fuel_type": "Hybrid",
+      "raw_text": "Unsere Empfehlung\nLand Rover Range Rover P550e HSE 22\" Pano Massage Shadow-Pa\n159.770 €¹\nFinanzierung ab 1.480 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 03/2026 • 3.000 km • 405 kW (551 PS) • Hybrid (Benzin/Elektro)\n21,8 kWh/100km + 3,0 l/100km (gew. komb.), 9,8 l/100km (entladen, komb.) • 67 g CO₂/km (gew. komb.) • CO₂-Klasse B (gew. komb.), G (entladen, komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Jaguar F-Type Cabrio P300 R-Dyn. 20\"Leder-Pa.Windschott",
+      "price_raw": "36.499 €",
+      "first_registration": "06/2019",
+      "mileage_km": "75000",
+      "power_kw": "221",
+      "power_hp": "300",
+      "fuel_type": "Benzin",
+      "raw_text": "Jaguar F-Type Cabrio P300 R-Dyn. 20\"Leder-Pa.Windschott\n36.499 €\nFinanzierung ab 339 € mtl.\nUnfallfrei • EZ 06/2019 • 75.000 km • 221 kW (300 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Land Rover Range Rover Evoque D180 R-Dyn. S 20\" Pano BlackP",
+      "price_raw": "26.900 €",
+      "first_registration": "11/2020",
+      "mileage_km": "76200",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover Evoque D180 R-Dyn. S 20\" Pano BlackP\n26.900 €\nFinanzierung ab 250 € mtl.\nUnfallfrei • EZ 11/2020 • 76.200 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Jaguar F-Pace P400 AWD 400 Sport 22\" Pano HUD Standheiz",
+      "price_raw": "45.599 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "76816",
+      "power_kw": "294",
+      "power_hp": "400",
+      "fuel_type": "Benzin",
+      "raw_text": "Jaguar F-Pace P400 AWD 400 Sport 22\" Pano HUD Standheiz\n45.599 €¹\nFinanzierung ab 423 € mtl.\nUnfallfrei • EZ 05/2023 • 76.816 km • 294 kW (400 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Land Rover Discovery Sport D240 R-Dyn.HSE 20\"AHK ACC Winter",
+      "price_raw": "31.799 €",
+      "first_registration": "04/2020",
+      "mileage_km": "60000",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Discovery Sport D240 R-Dyn.HSE 20\"AHK ACC Winter\n31.799 €\nFinanzierung ab 295 € mtl.\nUnfallfrei • EZ 04/2020 • 60.000 km • 177 kW (241 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Land Rover Discovery P360 R-Dyn.HSE 22\"7-Sitze AHK Standhz.",
+      "price_raw": "49.990 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "62600",
+      "power_kw": "265",
+      "power_hp": "360",
+      "fuel_type": "Benzin",
+      "raw_text": "Land Rover Discovery P360 R-Dyn.HSE 22\"7-Sitze AHK Standhz.\n49.990 €¹\nFinanzierung ab 463 € mtl.\nUnfallfrei • EZ 06/2023 • 62.600 km • 265 kW (360 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Land Rover Range Rover Velar D275 R-Dyn. SE 21\" AHK Standhz",
+      "price_raw": "37.199 €",
+      "first_registration": "01/2020",
+      "mileage_km": "138871",
+      "power_kw": "202",
+      "power_hp": "275",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover Velar D275 R-Dyn. SE 21\" AHK Standhz\n37.199 €\nFinanzierung ab 345 € mtl.\nUnfallfrei • EZ 01/2020 • 138.871 km • 202 kW (275 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Land Rover Defender 110 D200 S 18\"-Stahl Pano LED Winter-Pa",
+      "price_raw": "50.499 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "66884",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Defender 110 D200 S 18\"-Stahl Pano LED Winter-Pa\n50.499 €¹\nFinanzierung ab 468 € mtl.\nEZ 03/2022 • 66.884 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Jaguar F-Pace P250 AWD R-Dyn. HSE 20\" AHK Pano WinterP",
+      "price_raw": "39.490 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "44189",
+      "power_kw": "184",
+      "power_hp": "250",
+      "fuel_type": "Benzin",
+      "raw_text": "Jaguar F-Pace P250 AWD R-Dyn. HSE 20\" AHK Pano WinterP\n39.490 €¹\nFinanzierung ab 366 € mtl.\nEZ 06/2023 • 44.189 km • 184 kW (250 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Land Rover Range Rover Evoque D180 R-Dyn. S Pano Winter-Pa.",
+      "price_raw": "25.000 €",
+      "first_registration": "04/2020",
+      "mileage_km": "44500",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover Evoque D180 R-Dyn. S Pano Winter-Pa.\n25.000 €\nFinanzierung ab 232 € mtl.\nUnfallfrei • EZ 04/2020 • 44.500 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Jaguar F-Pace D200 R-Dyn.*BLACK* AHK ACC Pano Winter-P.",
+      "price_raw": "36.990 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "62590",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Jaguar F-Pace D200 R-Dyn.*BLACK* AHK ACC Pano Winter-P.\n36.990 €¹\nFinanzierung ab 343 € mtl.\nUnfallfrei • EZ 07/2023 • 62.590 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Jaguar F-Pace P250 AWD R-Dyn. SE 20\" LED Navi Black-P.",
+      "price_raw": "40.890 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "31764",
+      "power_kw": "184",
+      "power_hp": "250",
+      "fuel_type": "Benzin",
+      "raw_text": "Jaguar F-Pace P250 AWD R-Dyn. SE 20\" LED Navi Black-P.\n40.890 €¹\nFinanzierung ab 379 € mtl.\nUnfallfrei • EZ 06/2023 • 31.764 km • 184 kW (250 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Land Rover Range Rover Evoque P300e S 18\" AHK Pano Sitzhzg.",
+      "price_raw": "31.970 €",
+      "first_registration": "02/2021",
+      "mileage_km": "40190",
+      "power_kw": "227",
+      "power_hp": "309",
+      "fuel_type": "Hybrid",
+      "raw_text": "Land Rover Range Rover Evoque P300e S 18\" AHK Pano Sitzhzg.\n31.970 €\nFinanzierung ab 297 € mtl.\nUnfallfrei • EZ 02/2021 • 40.190 km • 227 kW (309 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "MG3 HEV LUXURY*KURZFRI. VERFÜGBAR*ACC*360°*NAVI*",
+      "price_raw": "17.499 €¹",
+      "first_registration": "10/2024",
+      "mileage_km": "16483",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "MG3 HEV LUXURY*KURZFRI. VERFÜGBAR*ACC*360°*NAVI*\n17.499 €¹\nFinanzierung ab 163 € mtl.\nVorführfahrzeug • EZ 10/2024 • 16.483 km • 75 kW (102 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Volvo XC40 B3 Plus Black Edition Licht-Paket ACC BLIS",
+      "price_raw": "37.880 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "15",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Volvo XC40 B3 Plus Black Edition Licht-Paket ACC BLIS\n37.880 €¹\nFinanzierung ab 351 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 03/2026 • 15 km • 120 kW (163 PS) • Benzin\n6,7 l/100km (komb.) • 153 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Land Rover Range Rover Velar D300 Dyn.SE 22\"ACC Pano Winter",
+      "price_raw": "63.699 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "17000",
+      "power_kw": "221",
+      "power_hp": "300",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover Velar D300 Dyn.SE 22\"ACC Pano Winter\n63.699 €¹\nFinanzierung ab 590 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 05/2025 • 17.000 km • 221 kW (300 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Land Rover Range Rover Evoque D200 Dyn. SE 20\"WinterP. Pano",
+      "price_raw": "52.499 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "50",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover Evoque D200 Dyn. SE 20\"WinterP. Pano\n52.499 €¹\nFinanzierung ab 487 € mtl.\nUnfallfrei • EZ 12/2025 • 50 km • 150 kW (204 PS) • Diesel\n6,5 l/100km (komb.) • 170 g CO₂/km (komb.) • CO₂-Klasse F (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Land Rover Range Rover Velar D300 Dyn.SE 22\"ACC Pano Winter",
+      "price_raw": "63.499 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "9087",
+      "power_kw": "221",
+      "power_hp": "300",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover Velar D300 Dyn.SE 22\"ACC Pano Winter\n63.499 €¹\nFinanzierung ab 589 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 10/2025 • 9.087 km • 221 kW (300 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Land Rover Discovery D250 Dynamic SE 21\"el.AHK Winter-Paket",
+      "price_raw": "64.490 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "100",
+      "power_kw": "183",
+      "power_hp": "249",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Discovery D250 Dynamic SE 21\"el.AHK Winter-Paket\n64.490 €¹\nFinanzierung ab 598 € mtl.\nUnfallfrei • EZ 10/2025 • 100 km • 183 kW (249 PS) • Diesel\n8,2 l/100km (komb.) • 214 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Land Rover Defender 90 D200 S 19\" AT-Reifen AHK Black-Paket",
+      "price_raw": "65.900 €¹",
+      "first_registration": "04/2026",
+      "mileage_km": "3000",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Defender 90 D200 S 19\" AT-Reifen AHK Black-Paket\n65.900 €¹\nFinanzierung ab 611 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 04/2026 • 3.000 km • 147 kW (200 PS) • Diesel\n8,8 l/100km (komb.) • 229 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    },
+    {
+      "title": "Land Rover Range Rover Velar P400e Dyn. SE*Graphite Edition",
+      "price_raw": "67.499 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "12900",
+      "power_kw": "297",
+      "power_hp": "404",
+      "fuel_type": "Hybrid",
+      "raw_text": "Land Rover Range Rover Velar P400e Dyn. SE*Graphite Edition\n67.499 €¹\nFinanzierung ab 626 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 07/2025 • 12.900 km • 297 kW (404 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(64)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)201 8906609520",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)201 8906609520"
+    ],
+    "raw_modal_text": "Auto Nagel Essen GmbH & Co. KG\n4.8 Sterne\n(46)\nAuto Nagel Essen\nWillkommen bei Auto Nagel in Essen!! Jaguar Land Rover & MG & Corvette, Cadillac, Chevrolet, GMC im Herzen des Ruhrgebiets...\n\nMehr Raum, mehr Erlebnis, mehr Begeisterung - mehr Auto Nagel Auf unseren Ausstellungsflächen in Essen erwarten Sie unsere Mitarbeiter, um Ihnen Beratung und Service rund um die faszinierenden Auto-Welten der Marken: Jaguar Land Rover, MG, Corvette, Dodge, RAM, Cadillac, Chevrolet und GMC anzubieten!Vertragshändler und Servicepartner für die gesamte Region. Am Berthold-Beitz-Boulevard 320 45141 EssenWir freuen uns auf Sie!\n\nAuto Nagel in Essen bietet in der auf einer Fläche von rund 10.000 Quadratmetern über 130 Fahrzeuge mit allen gängigen Antriebsmöglichkeiten.\n\nFahrzeugwünsche bleiben kaum offen, denn wir bieten eine große Auswahl an Neuwagen, Elektrofahrzeugen und Approved-Gebrauchtwagen: vom kompakten SUV über Limousinen und Geländewagen bis hin zum leistungsstarken Sportwagen.\n\nDienstleistungen & Services\nUnser Anspruch ist es, in allen Belangen rund um Ihre persönliche Mobilität, Ihr kompetenter Ansprechpartner zu sein. Es ist uns ein großes Anliegen, dass Sie sich bei uns wohlfühlen und wir Ihnen unseren maßgeschneiderten Rundum-Service anbieten dürfen.\nVerkauf\n\nAutorisierter Jaguar Neuwagen-Vertragshändler\n\nAutorisierter Jaguar Approved Gebrauchtwagen-Händler\n\nAutorisierter Land Rover Neuwagen-Vertragshändler\n\nAutorisierter Land Rover Approved Gebrauchtwagen-Händler\n\nAutorisierter MG Vertragshändler\n\nAutorisierter Corvette, Dodge, RAM, Cadillac, Chevrolet und GMC Partner\n\nGebrauchtwagen-Inzahlungnahme\n\nService\n\nAutorisierter Jaguar Servicepartner\n\nAutorisierter Land Rover Servicepartner\n\nAutorisierter MG Servicepartner\n\nUnfallinstandsetzung\n\nHaupt- und Abgsauntersuchungen\n\nAllgemeine Reparatur\n\nWartungsdienste nach Herstellervorgaben\n\nÖffnungszeiten\n\n**Verkauf:\n\n**Mo. - Fr.: 08:00 - 18:00 Uhr\n\nSa.: 09:00 - 14:00 Uhr\n\n**\n\nService:\n\n**Mo. - Fr.: 07:30 - 18:00 Uhr\n\nSa.: 08:30 - 13:00 Uhr\n\n\n\n\nTeile/Zubehör:\n\nMo. - Fr.: 08:00 - 18:00 Uhr\n\nSa.: 09:00 - 13:00 Uhr\n\nAdresse\nBerthold-Beitz-Boulevard 320\nDE-45141 Essen\nKontakt\nTel.: +49 (0)201 8906609520\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n9 Jahren\nInternet\nhttps://www.auto-nagel.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

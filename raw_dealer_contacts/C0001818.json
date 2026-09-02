@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0001818",
+  "slug": "AUTOHAUSZWILLING",
+  "url": "https://home.mobile.de/AUTOHAUSZWILLING",
+  "deep_scraped": true,
+  "telephone": "+4917624953016",
+  "rating_value": "4.9",
+  "review_count": "57",
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Volkswagen Sport&Style 4x4 PANO Navi P.P. KeylGo Bi-X AHK",
+      "price_raw": "14.490 €",
+      "first_registration": "01/2014",
+      "mileage_km": "125000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Sport&Style 4x4 PANO Navi P.P. KeylGo Bi-X AHK\n14.490 €\nFinanzierung ab 132 € mtl.\nUnfallfrei • EZ 01/2014 • 125.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Mercedes-Benz B220d 4x4 G-tronic Score Urban Leder LED AHK F1",
+      "price_raw": "16.950 €",
+      "first_registration": "01/2017",
+      "mileage_km": "147700",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz B220d 4x4 G-tronic Score Urban Leder LED AHK F1\n16.950 €\nFinanzierung ab 154 € mtl.\nUnfallfrei • EZ 01/2017 • 147.700 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)211 5423285212",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)211 5423285212"
+    ],
+    "raw_modal_text": "Autohaus Zwilling\n4.9 Sterne\n(57)\nAutohaus Zwilling\nHerzlich willkommen im Autohaus Zwilling in Düsseldorf\n\nBei Ihrem Autohaus Zwilling steht Ihnen ein kompetentes und freundliches Verkaufsteam zur Seite, das sich gerne um Ihre Belange kümmert.\n\nBei uns stehen der persönliche Service und die Bedürfnisse der Kunden im Mittelpunkt.\n\nHerzlich willkommen im Autohaus Zwilling in Düsseldorf\nAlles rund um Ihr Fahrzeug\nAutohaus Zwilling in Düsseldorf\n\nDas Autohaus Zwilling steht für hochwertige und kompetent ausgesuchte Fahrzeuge aller Art.\n\nNeben dem An- und Verkauf von Gebrauhtfahrzeugen, bieten wir auch passende Serviceleistungen an.\n\nUnser Angebot:\n\nAnkauf von Gebrauchtfahrzeugen\n\nInzahlungnahme Ihres Gebrauchtwagens\n\nZulassungsservice\n\nGünstige Finanzierung\n\nWir freuen uns auf Ihren Besuch:\n\n.\n\nSicherheit und Gesundheit gehen bei uns vor.\n\n\n\n\nWir sind auf die derzeitige Situation eingestellt und bieten unseren Kunden und uns die entsprechende Sicherheit, Termine, Besichtigungen und Probefahrten durchzuführen.Wir freuen uns auf Ihre Terminabsprache, bleiben Sie gesund.\n\n\n\n\nIhr Autohaus Zwilling Team.\n\nFinanzierung - Schnell.Einfach.Startklar:\n\nFür jeden den Kredit, der passt. Wir beraten Sie individuell und kompetent. Nutzen Sie die Vorteile eines Kredites mit gleichbleibend niedrigen Monatsraten. Zu unserem Service gehört, Ihren Kreditwunsch schnell, flexibel und unbürokratisch zu realisieren.\n\nGleichbleibend niedrige Monatsraten\n\nFest vereinbarter Zinssatz\n\nSchnelle Entscheidung für Ihre Finanzeirung\n\nAdresse\nGlockenstrasse 27\nDE-40476 Düsseldorf\nKontakt\nTel.: +49 (0)211 5423285212\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n7 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,95 @@
+{
+  "haendler_id": "C0002654",
+  "slug": "BiermannBerthold",
+  "url": "https://home.mobile.de/BiermannBerthold",
+  "deep_scraped": true,
+  "telephone": "+491716705625",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 4,
+  "category_breakdown": {
+    "Pkw\n(3)": 3,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 3
+  },
+  "vehicle_count_found": 6,
+  "vehicles": [
+    {
+      "title": "Volkswagen Polo TSI Comfortline LED ACC SHZ PDC CarPlay 1Hd",
+      "price_raw": "12.900 €",
+      "first_registration": "10/2019",
+      "mileage_km": "33000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo TSI Comfortline LED ACC SHZ PDC CarPlay 1Hd\n12.900 €\nFinanzierung ab 137 € mtl.\nUnfallfrei • EZ 10/2019 • 33.000 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Volkswagen T5 Kombi 2.0TDI 9Sitzer Klima PDC Scheckheft",
+      "price_raw": "13.990 €",
+      "first_registration": "02/2015",
+      "mileage_km": "144000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T5 Kombi 2.0TDI 9Sitzer Klima PDC Scheckheft\n13.990 €\nFinanzierung ab 149 € mtl.\nUnfallfrei • EZ 02/2015 • 144.000 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Skoda Fabia 1.2 Klima ATM 20000km von Skoda",
+      "price_raw": "3.900 €",
+      "first_registration": "02/2009",
+      "mileage_km": "20000",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia 1.2 Klima ATM 20000km von Skoda\n3.900 €\nFinanzierung ab 42 € mtl.\nUnfallfrei • EZ 02/2009 • 87.000 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Volkswagen Polo TSI Comfortline LED ACC SHZ PDC CarPlay 1Hd",
+      "price_raw": "12.900 €",
+      "first_registration": "10/2019",
+      "mileage_km": "33000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo TSI Comfortline LED ACC SHZ PDC CarPlay 1Hd\n12.900 €\nFinanzierung ab 137 € mtl.\nUnfallfrei • EZ 10/2019 • 33.000 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Volkswagen T5 Kombi 2.0TDI 9Sitzer Klima PDC Scheckheft",
+      "price_raw": "13.990 €",
+      "first_registration": "02/2015",
+      "mileage_km": "144000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T5 Kombi 2.0TDI 9Sitzer Klima PDC Scheckheft\n13.990 €\nFinanzierung ab 149 € mtl.\nUnfallfrei • EZ 02/2015 • 144.000 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Skoda Fabia 1.2 Klima ATM 20000km von Skoda",
+      "price_raw": "3.900 €",
+      "first_registration": "02/2009",
+      "mileage_km": "20000",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia 1.2 Klima ATM 20000km von Skoda\n3.900 €\nFinanzierung ab 42 € mtl.\nUnfallfrei • EZ 02/2009 • 87.000 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5252 915451907",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5252 915451907"
+    ],
+    "raw_modal_text": "B-Mobile\nB-Mobile\nHerzlich Willkommen bei B-Mobile in Bad Lippspringe\nAdresse\nHohe Kamp 11\nDE-33175 Bad Lippspringe\nKontakt\nTel.: +49 (0)5252 915451907\nWir sprechen\nDeutsch\nBei mobile.de seit\n12 Jahren\nInternet\nhttps://b-mobile/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

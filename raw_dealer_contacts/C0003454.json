@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0003454",
+  "slug": "EPCOLLASGMBH",
+  "url": "https://home.mobile.de/EPCOLLASGMBH",
+  "deep_scraped": true,
+  "telephone": "+491727324134",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "MINI COOPER Mini 3-trg. Cooper",
+      "price_raw": "9.800 €",
+      "first_registration": "09/2014",
+      "mileage_km": "56000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI COOPER Mini 3-trg. Cooper\n9.800 €\nFinanzierung ab 104 € mtl.\nUnfallfrei • EZ 09/2014 • 56.000 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Ford F 150 Lariat Crew Cab 4x4",
+      "price_raw": "59.900 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "31000",
+      "power_kw": "298",
+      "power_hp": "405",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford F 150 Lariat Crew Cab 4x4\n59.900 €¹\nFinanzierung ab 636 € mtl.\nUnfallfrei • EZ 06/2025 • 31.000 km • 298 kW (405 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2236 480024308",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2236 480024308"
+    ],
+    "raw_modal_text": "E. + P. Collas GmbH\nE. & P. Collas GmbH\nAdresse\nKelvinstrasse 29\nDE-50996 Köln\nKontakt\nTel.: +49 (0)2236 480024308\nWir sprechen\nDeutsch, Türkçe, Français, English\nBei mobile.de seit\n19 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

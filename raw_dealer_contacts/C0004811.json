@@ -1,0 +1,95 @@
+{
+  "haendler_id": "C0004811",
+  "slug": "LCDGmbH",
+  "url": "https://home.mobile.de/LCDGmbH",
+  "deep_scraped": true,
+  "telephone": "+4916094635714",
+  "rating_value": "4.5",
+  "review_count": "2",
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Car\n(3)": 3,
+    "Motorcycle\n(2)": 3
+  },
+  "vehicle_count_found": 6,
+  "vehicles": [
+    {
+      "title": "Lamborghini Urus 4.0 V8 Autom.",
+      "price_raw": "€189,800",
+      "first_registration": null,
+      "mileage_km": "75137",
+      "power_kw": "478",
+      "power_hp": null,
+      "fuel_type": "Petrol",
+      "raw_text": "Lamborghini Urus 4.0 V8 Autom.\n€194,800\n€189,800\nFinance from €1,977 mtl.\nAccident-free • FR 04/2020 • 75,137 km • 478 kW (650 hp) • Petrol\nCarbon\nGaragenfahrzeug\nTop gepflegt\nContact\nPark",
+      "category_label": "Car\n(3)"
+    },
+    {
+      "title": "Lamborghini Urus I B&O | Carbon | 23 Zoll | Panorama",
+      "price_raw": "€199,800",
+      "first_registration": null,
+      "mileage_km": "92500",
+      "power_kw": "478",
+      "power_hp": null,
+      "fuel_type": "Petrol",
+      "raw_text": "Lamborghini Urus I B&O | Carbon | 23 Zoll | Panorama\n€199,800\nFinance from €1,928 mtl.\nAccident-free • FR 04/2021 • 92,500 km • 478 kW (650 hp) • Petrol\nContact\nPark",
+      "category_label": "Car\n(3)"
+    },
+    {
+      "title": "Bentley Continental GTC Speed W12 full carbon Akrapovič",
+      "price_raw": "€279,800¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "485",
+      "power_hp": null,
+      "fuel_type": "Petrol",
+      "raw_text": "Bentley Continental GTC Speed W12 full carbon Akrapovič\n€279,800¹\nAccident-free • FR 05/2024 • 100 km • 485 kW (659 hp) • Petrol\n14.1 l/100km (comb.) • 311 g CO₂/km (comb.) • CO₂ class G (comb.)\nUltimate full options\nContact\nPark",
+      "category_label": "Car\n(3)"
+    },
+    {
+      "title": "Lamborghini Urus 4.0 V8 Autom.",
+      "price_raw": "€189,800",
+      "first_registration": null,
+      "mileage_km": "75137",
+      "power_kw": "478",
+      "power_hp": null,
+      "fuel_type": "Petrol",
+      "raw_text": "Lamborghini Urus 4.0 V8 Autom.\n€194,800\n€189,800\nFinance from €1,977 mtl.\nAccident-free • FR 04/2020 • 75,137 km • 478 kW (650 hp) • Petrol\nCarbon\nGaragenfahrzeug\nTop gepflegt\nContact\nPark",
+      "category_label": "Motorcycle\n(2)"
+    },
+    {
+      "title": "Lamborghini Urus I B&O | Carbon | 23 Zoll | Panorama",
+      "price_raw": "€199,800",
+      "first_registration": null,
+      "mileage_km": "92500",
+      "power_kw": "478",
+      "power_hp": null,
+      "fuel_type": "Petrol",
+      "raw_text": "Lamborghini Urus I B&O | Carbon | 23 Zoll | Panorama\n€199,800\nFinance from €1,928 mtl.\nAccident-free • FR 04/2021 • 92,500 km • 478 kW (650 hp) • Petrol\nContact\nPark",
+      "category_label": "Motorcycle\n(2)"
+    },
+    {
+      "title": "Bentley Continental GTC Speed W12 full carbon Akrapovič",
+      "price_raw": "€279,800¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "485",
+      "power_hp": null,
+      "fuel_type": "Petrol",
+      "raw_text": "Bentley Continental GTC Speed W12 full carbon Akrapovič\n€279,800¹\nAccident-free • FR 05/2024 • 100 km • 485 kW (659 hp) • Petrol\n14.1 l/100km (comb.) • 311 g CO₂/km (comb.) • CO₂ class G (comb.)\nUltimate full options\nContact\nPark",
+      "category_label": "Motorcycle\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)231 9977003022",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)231 9977003022"
+    ],
+    "raw_modal_text": "LCD GmbH\n4.5 stars\n(2)\nLCD GmbH\n\nLuxury Cars Dortmund\n\nLCD GmbH\nYour first stop for exclusive and unique luxury vehicles from Dortmund, Germany.\nIntroduction\n\nYour first stop for exclusive and unique luxury vehicles from Dortmund, Germany.\n\n\n\n\nWe are aware that our customers are just as individual as our vehicles. Therefore, you are welcome to get an overview of our offers, even if your dream car is not currently in stock: We make your dream car a reality.\n\n\n\n\nSimply contact us for an individual consultation appointment!\n\n\n\n\nWe can guide you with: English\n\nAddress\nMartener Hellweg 25\nDE-44379 Dortmund\nContact\nPhone: +49 (0)231 9977003022\nWe speak\nEnglish\nWith mobile.de since\n3 years\nImprint & Legal\nClose"
+  },
+  "confirmed_zero_listings": false
+}

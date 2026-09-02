@@ -1,0 +1,31 @@
+{
+  "haendler_id": "C0000298",
+  "slug": "B-WULF",
+  "url": "https://home.mobile.de/B-WULF",
+  "contact": {
+    "telephone": "+490221794879",
+    "rating_value": null,
+    "review_count": null
+  },
+  "category_breakdown": {
+    "default": {
+      "found": 1,
+      "stated": null
+    }
+  },
+  "vehicle_count_found": 1,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "Citroën Jumper Grossraumkasten 35 L2H2 Control BlueHDi 1",
+      "price_raw": "5.798 € (Netto)¹",
+      "first_registration": "02/2020",
+      "mileage_km": "240000",
+      "power_kw": "121",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën Jumper Grossraumkasten 35 L2H2 Control BlueHDi 1\n5.798 € (Netto)¹\n6.900 € (Brutto)\nBeschädigt • Kastenwagen hoch • EZ 02/2020 • 240.000 km • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    }
+  ]
+}

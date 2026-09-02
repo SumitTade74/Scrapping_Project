@@ -1,0 +1,27 @@
+{
+  "haendler_id": "C0004171",
+  "slug": "HORSTWAHLGMBHCOKGKOELN",
+  "url": "https://home.mobile.de/HORSTWAHLGMBHCOKGKOELN",
+  "deep_scraped": true,
+  "telephone": "+4922035092080",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 2203 5092080",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 2203 5092080"
+    ],
+    "raw_modal_text": "Horst Wahl GmbH & Co. KG\nHorst Wahl GmbH & Co. KG\nAdresse\nFerdinand-Porsche-Str. 24\nDE-51149 Köln\nKontakt\nTel.: +49 2203 5092080\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n6 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

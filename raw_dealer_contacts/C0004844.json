@@ -1,0 +1,83 @@
+{
+  "haendler_id": "C0004844",
+  "slug": "LFAutoWuppertal",
+  "url": "https://home.mobile.de/LFAutoWuppertal",
+  "deep_scraped": true,
+  "telephone": "+4915563215855",
+  "rating_value": "4.9",
+  "review_count": "3",
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Pkw\n(5)": 5
+  },
+  "vehicle_count_found": 5,
+  "vehicles": [
+    {
+      "title": "NEUCitroën C4 PureTech 130 SHINE NAVI/LED/18\"/HUD/SHZ",
+      "price_raw": "12.950 €",
+      "first_registration": "03/2021",
+      "mileage_km": "26624",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUCitroën C4 PureTech 130 SHINE NAVI/LED/18\"/HUD/SHZ\n12.950 €\nFinanzierung ab 135 € mtl.\nUnfallfrei • EZ 03/2021 • 26.624 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "NEUCitroën C3 PureTech 110 S&S SHINE EAT6,NAVI.*,LED,KAMERA",
+      "price_raw": "12.950 €",
+      "first_registration": "04/2023",
+      "mileage_km": "19999",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUCitroën C3 PureTech 110 S&S SHINE EAT6,NAVI.*,LED,KAMERA\n12.950 €\nFinanzierung ab 138 € mtl.\nEZ 04/2023 • 19.999 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "NEUToyota Yaris 1.5-l-VVT-i HYBRID 116 CVT COMFORT",
+      "price_raw": "16.950 €",
+      "first_registration": "06/2023",
+      "mileage_km": "33145",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "HYBRID",
+      "raw_text": "NEUToyota Yaris 1.5-l-VVT-i HYBRID 116 CVT COMFORT\n16.950 €\nFinanzierung ab 180 € mtl.\nUnfallfrei • EZ 06/2023 • 33.145 km • 85 kW (116 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "NEUPeugeot 2008 HYBRID 136 e-DSC6 AUTOMATIK NAVI/LED/KAMERA",
+      "price_raw": "18.950 €",
+      "first_registration": "11/2024",
+      "mileage_km": "37408",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "HYBRID",
+      "raw_text": "NEUPeugeot 2008 HYBRID 136 e-DSC6 AUTOMATIK NAVI/LED/KAMERA\n18.950 €\nFinanzierung ab 197 € mtl.\nUnfallfrei • EZ 11/2024 • 37.408 km • 100 kW (136 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "NEUBMW GT 335d xDrive AUT./ NAVI/ PANO/ LEDER/ XENON",
+      "price_raw": "11.950 €",
+      "first_registration": "06/2014",
+      "mileage_km": "218048",
+      "power_kw": "230",
+      "power_hp": "313",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUBMW GT 335d xDrive AUT./ NAVI/ PANO/ LEDER/ XENON\n11.950 €\nFinanzierung ab 127 € mtl.\nUnfallfrei • EZ 06/2014 • 218.048 km • 230 kW (313 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)202 2562369617",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)202 2562369617"
+    ],
+    "raw_modal_text": "LF Auto Wuppertal\n4.9 Sterne\n(3)\nLF Auto Wuppertal\nHerzlich Willkommen bei LF Auto in Wuppertal. An- & Verkauf, Import & Export und Vermittlung von Gebraucht- & Jahreswagen. Gebrauchtwagengarantie // Auto Inzahlungnahme // Finanzierung.\nAdresse\nWeinberg 99\nDE-42109 Wuppertal\nKontakt\nTel.: +49 (0)202 2562369617\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Jahr\nInternet\nhttps://home.mobile.de/home/about.html?customerId=38236752#ses\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

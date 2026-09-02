@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0005007",
+  "slug": "MatternGmbHHiddenhausen",
+  "url": "https://home.mobile.de/MatternGmbHHiddenhausen",
+  "deep_scraped": true,
+  "telephone": "+4905221278450",
+  "rating_value": "4",
+  "review_count": "12",
+  "vehicle_count": 29,
+  "category_breakdown": {
+    "Pkw\n(29)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mazda CX-5 194PS Sports Line |360*Kamera|Matrix|CarPla",
+      "price_raw": "25.790 €¹",
+      "first_registration": "01/2022",
+      "mileage_km": "69697",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-5 194PS Sports Line |360*Kamera|Matrix|CarPla\n25.790 €¹\nFinanzierung ab 221 € mtl.\nEZ 01/2022 • 69.697 km • 143 kW (194 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Renault Clio TCe 90 Equilibre|PDC|LED|SHZ|1.Hd",
+      "price_raw": "13.333 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "67874",
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio TCe 90 Equilibre|PDC|LED|SHZ|1.Hd\n13.333 €¹\nFinanzierung ab 114 € mtl.\nUnfallfrei • EZ 03/2023 • 67.874 km • 67 kW (91 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mazda CX-5 2.2 SKYACTIV-D 184 Exclusive-Line AWD",
+      "price_raw": "28.990 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "65005",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "Mazda CX-5 2.2 SKYACTIV-D 184 Exclusive-Line AWD\n28.990 €¹\nFinanzierung ab 248 € mtl.\nUnfallfrei • EZ 06/2023 • 65.005 km • 135 kW (184 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Peugeot 2008 GT BlueHDi 1.5 130 |Kamera|Navi|CarPlay|SHZ",
+      "price_raw": "20.790 €",
+      "first_registration": "02/2023",
+      "mileage_km": "57250",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot 2008 GT BlueHDi 1.5 130 |Kamera|Navi|CarPlay|SHZ\n20.790 €\nFinanzierung ab 178 € mtl.\nUnfallfrei • EZ 02/2023 • 57.250 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mazda CX-60 2.5 PHEV Takumi-Panorama-AHK *VOLL*",
+      "price_raw": "35.990 €¹",
+      "first_registration": "08/2023",
+      "mileage_km": "57400",
+      "power_kw": "241",
+      "power_hp": "328",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mazda CX-60 2.5 PHEV Takumi-Panorama-AHK *VOLL*\n35.990 €¹\nFinanzierung ab 308 € mtl.\nUnfallfrei • EZ 08/2023 • 57.400 km • 241 kW (328 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mazda CX-30 Selection Fahrschulwagen",
+      "price_raw": "28.990 €¹",
+      "first_registration": "10/2023",
+      "mileage_km": "3617",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-30 Selection Fahrschulwagen\n28.990 €¹\nFinanzierung ab 248 € mtl.\nUnfallfrei • EZ 10/2023 • 3.617 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Citroën C4 Klimaaut.|Kamera|PDC|Sitzheizung|Navi|USB",
+      "price_raw": "16.990 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "13000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C4 Klimaaut.|Kamera|PDC|Sitzheizung|Navi|USB\n16.990 €¹\nFinanzierung ab 146 € mtl.\nUnfallfrei • EZ 04/2024 • 13.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mazda3 Exclusive-Line Klimaaut.|NAVI|LED|SHZ",
+      "price_raw": "28.590 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "6000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda3 Exclusive-Line Klimaaut.|NAVI|LED|SHZ\n28.590 €¹\nFinanzierung ab 245 € mtl.\nUnfallfrei • Jahreswagen • EZ 11/2025 • 6.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Citroën C3 AC|PDC|Bluetooth|USB|1.Hd",
+      "price_raw": "14.990 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "8500",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 AC|PDC|Bluetooth|USB|1.Hd\n14.990 €¹\nFinanzierung ab 129 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2025 • 8.500 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Citroën C5 Aircross 1.2 Mild-Hybrid 145 MAX",
+      "price_raw": "39.790 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "700",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Hybrid",
+      "raw_text": "Citroën C5 Aircross 1.2 Mild-Hybrid 145 MAX\n39.790 €¹\nFinanzierung ab 340 € mtl.\nUnfallfrei • Jahreswagen • EZ 11/2025 • 700 km • 107 kW (145 PS) • Benzin\n5,6 l/100km (komb.) • 126 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mazda CX-60 Klimaaut.|Kamera|PDC|Sitzheizung|NAVI",
+      "price_raw": "52.690 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "17300",
+      "power_kw": "187",
+      "power_hp": "254",
+      "fuel_type": "Diesel",
+      "raw_text": "Mazda CX-60 Klimaaut.|Kamera|PDC|Sitzheizung|NAVI\n52.690 €¹\nFinanzierung ab 451 € mtl.\nUnfallfrei • EZ 03/2025 • 17.300 km • 187 kW (254 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mazda MX-5 1.5 SKYACTIV-G 132 Exclusive-Line",
+      "price_raw": "29.990 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "100",
+      "power_kw": "97",
+      "power_hp": "132",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda MX-5 1.5 SKYACTIV-G 132 Exclusive-Line\n29.990 €¹\nFinanzierung ab 257 € mtl.\nUnfallfrei • EZ 02/2026 • 100 km • 97 kW (132 PS) • Benzin\n6,3 l/100km (komb.) • 142 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mazda CX-30 Klimaaut.|Kamera|LED|Sitzheizung|Navi",
+      "price_raw": "30.990 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "15",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-30 Klimaaut.|Kamera|LED|Sitzheizung|Navi\n30.990 €¹\nFinanzierung ab 265 € mtl.\nUnfallfrei • Jahreswagen • EZ 03/2026 • 15 km • 103 kW (140 PS) • Benzin\n6,5 l/100km (komb.) • 147 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Citroën C4 1.2 Mild-Hybrid 145 Max",
+      "price_raw": "26.490 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "1500",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Hybrid",
+      "raw_text": "Citroën C4 1.2 Mild-Hybrid 145 Max\n26.490 €¹\nFinanzierung ab 227 € mtl.\nUnfallfrei • Jahreswagen • EZ 05/2026 • 1.500 km • 100 kW (136 PS) • Benzin\n4,8 l/100km (komb.) • 109 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mazda 3 Nagisa Klimaaut.|NAVI|LED|SHZ|CarPlay",
+      "price_raw": "27.190 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "15",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 3 Nagisa Klimaaut.|NAVI|LED|SHZ|CarPlay\n27.190 €¹\nFinanzierung ab 233 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2026 • 15 km • 103 kW (140 PS) • Benzin\n6,3 l/100km (komb.) • 141 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mazda3 2.5L e-SKYACTIV G 140ps 6MT Exclusive-Lin",
+      "price_raw": "26.790 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "50",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda3 2.5L e-SKYACTIV G 140ps 6MT Exclusive-Lin\n26.790 €¹\nFinanzierung ab 229 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2026 • 50 km • 103 kW (140 PS) • Benzin\n6,0 l/100km (komb.) • 135 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mazda 3 Lim. 5-trg. Homura",
+      "price_raw": "26.290 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "15",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 3 Lim. 5-trg. Homura\n26.290 €¹\nFinanzierung ab 225 € mtl.\nUnfallfrei • Jahreswagen • EZ 06/2026 • 15 km • 103 kW (140 PS) • Benzin\n6,3 l/100km (komb.) • 141 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mazda 2 Hybrid Kamera|AC|NAVI|SHZ|LED|Alu|CarPlay",
+      "price_raw": "22.390 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "12000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mazda 2 Hybrid Kamera|AC|NAVI|SHZ|LED|Alu|CarPlay\n22.390 €¹\nFinanzierung ab 192 € mtl.\nUnfallfrei • EZ 03/2024 • 12.000 km • 85 kW (116 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mazda CX-80 3.3 e-SKYACTIV-D 254 M-Hybr. Homura Plus A",
+      "price_raw": "60.390 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "10000",
+      "power_kw": "187",
+      "power_hp": "254",
+      "fuel_type": "Diesel",
+      "raw_text": "Mazda CX-80 3.3 e-SKYACTIV-D 254 M-Hybr. Homura Plus A\n60.390 €¹\nFinanzierung ab 516 € mtl.\nUnfallfrei • EZ 03/2026 • 10.000 km • 187 kW (254 PS) • Diesel\n5,8 l/100km (komb.) • 151 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mazda 6e Mazda6e Takumi Plus",
+      "price_raw": "38.490 €¹",
+      "first_registration": "08/2025",
+      "mileage_km": "3350",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Elektro",
+      "raw_text": "Mazda 6e Mazda6e Takumi Plus\n38.490 €¹\nFinanzierung ab 329 € mtl.\nUnfallfrei • EZ 08/2025 • 3.350 km • 190 kW (258 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5221 120994912",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5221 120994912"
+    ],
+    "raw_modal_text": "Mattern GmbH\n4 Sterne\n(12)\nMattern GmbH\nAdresse\nBünder Str. 1\nDE-32120 Hiddenhausen\nKontakt\nTel.: +49 (0)5221 120994912\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n10 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

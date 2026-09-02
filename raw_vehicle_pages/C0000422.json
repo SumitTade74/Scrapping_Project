@@ -1,0 +1,64 @@
+{
+  "haendler_id": "C0000422",
+  "slug": "DBAutomobileDortmund",
+  "url": "https://home.mobile.de/DBAutomobileDortmund",
+  "contact": {
+    "telephone": "+491726255544",
+    "rating_value": null,
+    "review_count": null
+  },
+  "category_breakdown": {
+    "default": {
+      "found": 4,
+      "stated": null
+    }
+  },
+  "vehicle_count_found": 4,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "Volkswagen New Beetle Lim. 2.0",
+      "price_raw": "2.550 €",
+      "first_registration": "08/2010",
+      "mileage_km": "148000",
+      "power_kw": "85",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen New Beetle Lim. 2.0\n2.550 €\nFinanzierung ab 48 € mtl.\nUnfallfrei • EZ 08/2010 • 148.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Seat Ibiza Style",
+      "price_raw": "5.499 €",
+      "first_registration": "10/2017",
+      "mileage_km": "160000",
+      "power_kw": "66",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Ibiza Style\n5.499 €\nFinanzierung ab 59 € mtl.\nUnfallfrei • EZ 10/2017 • 160.000 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Citroën C1 Airscape Shine",
+      "price_raw": "3.799 €",
+      "first_registration": "08/2016",
+      "mileage_km": "189000",
+      "power_kw": "60",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C1 Airscape Shine\n3.799 €\nFinanzierung ab 41 € mtl.\nUnfallfrei • EZ 08/2016 • 189.000 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Volkswagen Passat Variant Comfortline",
+      "price_raw": "1.399 €",
+      "first_registration": "10/2006",
+      "mileage_km": "313000",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Passat Variant Comfortline\n1.399 €\nFinanzierung ab 27 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 10/2006 • 313.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    }
+  ]
+}

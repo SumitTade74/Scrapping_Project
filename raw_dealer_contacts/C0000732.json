@@ -1,0 +1,127 @@
+{
+  "haendler_id": "C0000732",
+  "slug": "ASRAUTOMOBILE",
+  "url": "https://home.mobile.de/ASRAUTOMOBILE",
+  "deep_scraped": true,
+  "telephone": "+491787800807",
+  "rating_value": "4.9",
+  "review_count": "74",
+  "vehicle_count": 9,
+  "category_breakdown": {
+    "Pkw\n(9)": 9
+  },
+  "vehicle_count_found": 9,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf VI Comfortline/ 2. Hand/ Klima+SSD/ PDC",
+      "price_raw": "4.300 €",
+      "first_registration": "10/2009",
+      "mileage_km": "154237",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VI Comfortline/ 2. Hand/ Klima+SSD/ PDC\n4.300 €\nFinanzierung ab 45 € mtl.\nEZ 10/2009 • 154.237 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Ford Ka/Ka+/Titanium/ Klima/ SZ/ Insp/ Zahn+WA Neu/",
+      "price_raw": "2.550 €",
+      "first_registration": "07/2011",
+      "mileage_km": "131768",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Ka/Ka+/Titanium/ Klima/ SZ/ Insp/ Zahn+WA Neu/\n2.550 €\nFinanzierung ab 48 € mtl.\nEZ 07/2011 • 131.768 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Ford Transit Custom/ Klima/ PDC/ RFK/ AHK/ LS/MFL",
+      "price_raw": "3.990 €",
+      "first_registration": "12/2017",
+      "mileage_km": "186789",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Custom/ Klima/ PDC/ RFK/ AHK/ LS/MFL\n3.990 €\nFinanzierung ab 42 € mtl.\nBeschädigt • Nicht fahrtauglich • EZ 12/2017 • 186.789 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "BMW 520 5 Touring 520d/ Leder/. NAVI/ 6 Gang/ Xenon/",
+      "price_raw": "1.990 €",
+      "first_registration": "02/2010",
+      "mileage_km": "254890",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 520 5 Touring 520d/ Leder/. NAVI/ 6 Gang/ Xenon/\n1.990 €\nFinanzierung ab 38 € mtl.\nBeschädigt • EZ 02/2010 • 254.890 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "NEUFord Galaxy 2,2 TDCi 147kW DPF Titanium Autom./2/2028",
+      "price_raw": "6.450 €",
+      "first_registration": "12/2012",
+      "mileage_km": "267990",
+      "power_kw": "147",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "NEUFord Galaxy 2,2 TDCi 147kW DPF Titanium Autom./2/2028\n6.450 €\nFinanzierung ab 69 € mtl.\nEZ 12/2012 • 267.990 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Hyundai i40 cw 5 Star Edition/ Automatik/ Schaltwippen/",
+      "price_raw": "2.990 €",
+      "first_registration": "07/2013",
+      "mileage_km": "341890",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Hyundai i40 cw 5 Star Edition/ Automatik/ Schaltwippen/\n2.990 €\nFinanzierung ab 57 € mtl.\nEZ 07/2013 • 341.890 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz E 200 E Limousine E 200 CDI/ 1. Hand / Automatik",
+      "price_raw": "2.800 €",
+      "first_registration": "10/2007",
+      "mileage_km": "427890",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 200 E Limousine E 200 CDI/ 1. Hand / Automatik\n2.800 €\nFinanzierung ab 53 € mtl.\nEZ 10/2007 • 427.890 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz ML 270 CDI Xenon/ LS/ Teilleder/ Tempomat/ Klima",
+      "price_raw": "2.500 €",
+      "first_registration": "11/2004",
+      "mileage_km": "312890",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz ML 270 CDI Xenon/ LS/ Teilleder/ Tempomat/ Klima\n2.500 €\nFinanzierung ab 48 € mtl.\nEZ 11/2004 • 312.890 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Ford Mondeo 2,0TDCi 103kW DPF Ghia/ TÜV 12/2026/",
+      "price_raw": "890 €",
+      "first_registration": "06/2007",
+      "mileage_km": "390456",
+      "power_kw": "103",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Mondeo 2,0TDCi 103kW DPF Ghia/ TÜV 12/2026/\n890 €\nFinanzierung ab 17 € mtl.\nEZ 06/2007 • 390.456 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2271 588519805",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2271 588519805"
+    ],
+    "raw_modal_text": "A.S.R. - Automobile\n4.9 Sterne\n(74)\nA.S.R. - Automobile\nFahrzeughandel\nAdresse\nVoltastr. 5 (Gewerbegebiet)\nDE-50129 Bergheim (Rhein-Erftkreis)\nKontakt\nTel.: +49 (0)2271 588519805\nWir sprechen\nDeutsch\nBei mobile.de seit\n17 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

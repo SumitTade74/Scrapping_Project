@@ -1,0 +1,238 @@
+{
+  "haendler_id": "C0003470",
+  "slug": "ESCONGMBH",
+  "url": "https://home.mobile.de/ESCONGMBH",
+  "deep_scraped": true,
+  "telephone": "+4901776230091",
+  "rating_value": "4.9",
+  "review_count": "146",
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Transporter oder Lkw bis 7,5 t\n(10)": 10,
+    "Pkw\n(9)": 9
+  },
+  "vehicle_count_found": 19,
+  "vehicles": [
+    {
+      "title": "Volkswagen T6.1 DSG Comfort-Plus *LED*STANDHz*NAVI*ZR NEU!",
+      "price_raw": "15.882 € (Netto)¹",
+      "first_registration": "05/2021",
+      "mileage_km": "177000",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6.1 DSG Comfort-Plus *LED*STANDHz*NAVI*ZR NEU!\n15.882 € (Netto)¹\n18.900 € (Brutto)\nFinanzierung ab 201 € mtl.\nKastenwagen • EZ 05/2021 • 177.000 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Volkswagen T6.1 Pritsche DoKa Lang 6 Sitz *LEDER *AHK *1.Hd",
+      "price_raw": "17.563 € (Netto)¹",
+      "first_registration": "05/2021",
+      "mileage_km": "89000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6.1 Pritsche DoKa Lang 6 Sitz *LEDER *AHK *1.Hd\n17.563 € (Netto)¹\n20.900 € (Brutto)\nFinanzierung ab 222 € mtl.\nPritsche + Plane • EZ 05/2021 • 89.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Volkswagen T6.1 Pritsche DoKa Lang 6 Sitz *LEDER *AHK *1.Hd",
+      "price_raw": "17.563 € (Netto)¹",
+      "first_registration": "05/2021",
+      "mileage_km": "89000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6.1 Pritsche DoKa Lang 6 Sitz *LEDER *AHK *1.Hd\n17.563 € (Netto)¹\n20.900 € (Brutto)\nFinanzierung ab 222 € mtl.\nPritsche • EZ 05/2021 • 89.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter 316 CDI 4x4 *LOW RANGE*STANDHz.*REGALEN",
+      "price_raw": "28.487 € (Netto)¹",
+      "first_registration": "02/2020",
+      "mileage_km": "235000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter 316 CDI 4x4 *LOW RANGE*STANDHz.*REGALEN\n28.487 € (Netto)¹\n33.900 € (Brutto)\nFinanzierung ab 360 € mtl.\nKastenwagen hoch + lang • EZ 02/2020 • 235.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Volkswagen Crafter 35 TDI DSG L2H1 *STANDHz.*SHz.*ZAHNR.NEU",
+      "price_raw": "15.882 € (Netto)¹",
+      "first_registration": "06/2021",
+      "mileage_km": "209000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter 35 TDI DSG L2H1 *STANDHz.*SHz.*ZAHNR.NEU\n15.882 € (Netto)¹\n18.900 € (Brutto)\nFinanzierung ab 201 € mtl.\nKastenwagen lang • EZ 06/2021 • 209.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Volkswagen Crafter Pritsche 35 L3 DoKa VW.INSP NEU*NAVI*SHz",
+      "price_raw": "18.824 € (Netto)¹",
+      "first_registration": "03/2021",
+      "mileage_km": "128000",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter Pritsche 35 L3 DoKa VW.INSP NEU*NAVI*SHz\n18.824 € (Netto)¹\n22.400 € (Brutto)\nFinanzierung ab 238 € mtl.\nPritsche • EZ 03/2021 • 128.000 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter L2H2 MIXTO *REGALEN*STANDHz*SITZHz*NAVI",
+      "price_raw": "19.244 € (Netto)¹",
+      "first_registration": "07/2021",
+      "mileage_km": "200000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter L2H2 MIXTO *REGALEN*STANDHz*SITZHz*NAVI\n19.244 € (Netto)¹\n22.900 € (Brutto)\nFinanzierung ab 243 € mtl.\nKastenwagen hoch + lang • EZ 07/2021 • 200.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Volkswagen T6.1 TDI DSG COMFORT*REGAL*NAVI*KAMERA*TEMPO*1Hd",
+      "price_raw": "14.202 € (Netto)¹",
+      "first_registration": "04/2021",
+      "mileage_km": "180000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6.1 TDI DSG COMFORT*REGAL*NAVI*KAMERA*TEMPO*1Hd\n14.202 € (Netto)¹\n16.900 € (Brutto)\nFinanzierung ab 180 € mtl.\nKastenwagen • EZ 04/2021 • 180.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter 317 CDI MAXI L3H2 *INSP.+TÜV NEU *1.Hd!",
+      "price_raw": "20.924 € (Netto)¹",
+      "first_registration": "02/2022",
+      "mileage_km": "181000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter 317 CDI MAXI L3H2 *INSP.+TÜV NEU *1.Hd!\n20.924 € (Netto)¹\n24.900 € (Brutto)\nFinanzierung ab 264 € mtl.\nKastenwagen hoch + lang • EZ 02/2022 • 181.000 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Mercedes-Benz Vito 116 CDI PRO Lang Comfort *KLIMA*KAMERA*1.Hd",
+      "price_raw": "13.362 € (Netto)¹",
+      "first_registration": "12/2021",
+      "mileage_km": "174000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito 116 CDI PRO Lang Comfort *KLIMA*KAMERA*1.Hd\n13.362 € (Netto)¹\n15.900 € (Brutto)\nFinanzierung ab 169 € mtl.\nKastenwagen lang • EZ 12/2021 • 174.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Volkswagen T6.1 Pritsche DoKa Lang 6 Sitz *LEDER *AHK *1.Hd",
+      "price_raw": "20.900 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "89000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6.1 Pritsche DoKa Lang 6 Sitz *LEDER *AHK *1.Hd\n20.900 €¹\nFinanzierung ab 222 € mtl.\nEZ 05/2021 • 89.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen Crafter Pritsche 35 L3 DoKa VW.INSP NEU*NAVI*SHz",
+      "price_raw": "22.400 €¹",
+      "first_registration": "03/2021",
+      "mileage_km": "128000",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter Pritsche 35 L3 DoKa VW.INSP NEU*NAVI*SHz\n22.400 €¹\nFinanzierung ab 238 € mtl.\nEZ 03/2021 • 128.000 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz Vito 116 CDI PRO Lang Comfort *KLIMA*KAMERA*1.Hd",
+      "price_raw": "15.900 €¹",
+      "first_registration": "12/2021",
+      "mileage_km": "174000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito 116 CDI PRO Lang Comfort *KLIMA*KAMERA*1.Hd\n15.900 €¹\nFinanzierung ab 169 € mtl.\nEZ 12/2021 • 174.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter 317 CDI MAXI L3H2 *INSP.+TÜV NEU *1.Hd!",
+      "price_raw": "24.900 €¹",
+      "first_registration": "02/2022",
+      "mileage_km": "181000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter 317 CDI MAXI L3H2 *INSP.+TÜV NEU *1.Hd!\n24.900 €¹\nFinanzierung ab 264 € mtl.\nEZ 02/2022 • 181.000 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen T6.1 DSG Comfort-Plus *LED*STANDHz.*NAVI*ZR NEU!",
+      "price_raw": "18.900 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "177000",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6.1 DSG Comfort-Plus *LED*STANDHz.*NAVI*ZR NEU!\n18.900 €¹\nFinanzierung ab 201 € mtl.\nEZ 05/2021 • 177.000 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen T6.1 TDI DSG Comfort*REGAL*NAVI*KAMERA*TEMPO*1Hd",
+      "price_raw": "16.900 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "180000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6.1 TDI DSG Comfort*REGAL*NAVI*KAMERA*TEMPO*1Hd\n16.900 €¹\nFinanzierung ab 180 € mtl.\nEZ 05/2021 • 180.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter L2H2 MIXTO *REGALE*STANDHz*SITZHz*NAVI",
+      "price_raw": "22.900 €¹",
+      "first_registration": "06/2021",
+      "mileage_km": "200000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter L2H2 MIXTO *REGALE*STANDHz*SITZHz*NAVI\n22.900 €¹\nFinanzierung ab 243 € mtl.\nEZ 06/2021 • 200.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen Crafter 35 TDI DSG L2H1*STANDHz.*SHz.*ZAHNR. NEU",
+      "price_raw": "18.900 €¹",
+      "first_registration": "06/2021",
+      "mileage_km": "210000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter 35 TDI DSG L2H1*STANDHz.*SHz.*ZAHNR. NEU\n18.900 €¹\nFinanzierung ab 201 € mtl.\nEZ 06/2021 • 210.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter 316 CDI 4x4 *LOW RANGE*STANDHz.*REGALEN",
+      "price_raw": "33.900 €¹",
+      "first_registration": "02/2020",
+      "mileage_km": "235000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter 316 CDI 4x4 *LOW RANGE*STANDHz.*REGALEN\n33.900 €¹\nFinanzierung ab 360 € mtl.\nEZ 02/2020 • 235.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)208 2077991408",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)208 2077991408"
+    ],
+    "raw_modal_text": "ESCON GmbH - Transporter & Nutzfahrzeuge\n4.9 Sterne\n(146)\nESCON GmbH Transporter&Nutzfahrzeuge\nGebrauchte Nutzfahrzeuge für Dich oder Dein Unternehmen. Schnell. Preiswert. Unkompliziert.\nUnsere Vision\n\nESCON GmbH bietet hochwertige gebrauchte Nutzfahrzeuge für Dich oder Dein Unternehmen.\n\nWir revolutionieren die Art und Weise, wie Nutzfahrzeuge beschafft werden.\n\nUnsere Leistungen\n\nWir bieten Nutzfahrzeuge aller Klassen an - vom Kleintransporter und Transporter bis zum Großtransporter und Spezialtransporter\n\nWarum ESCON\n\nUnser Ansatz basiert auf langjähriger Erfahrung in der Nutzfahrzeugbranche. Wir verstehen die Bedürfnisse unserer Kunden und bieten maßgeschneiderte Lösungen, die auf bewährten Methoden und Best Practices basieren.\n\nAdresse\nAn der Seilfahrt 21\nDE-45472 Mülheim an der Ruhr\nKontakt\nTel.: +49 (0)208 2077991408\nWir sprechen\nDeutsch\nBei mobile.de seit\n17 Jahren\nInternet\nhttps://www.escon-transporter.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

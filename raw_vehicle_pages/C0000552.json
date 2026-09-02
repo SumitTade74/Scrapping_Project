@@ -1,0 +1,240 @@
+{
+  "haendler_id": "C0000552",
+  "slug": "HD-DESIGN",
+  "url": "https://home.mobile.de/HD-DESIGN",
+  "contact": {
+    "telephone": "+4902218609960",
+    "rating_value": "4",
+    "review_count": "86"
+  },
+  "category_breakdown": {
+    "default": {
+      "found": 20,
+      "stated": null
+    }
+  },
+  "vehicle_count_found": 20,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz GLC 220d COUPE 4M*AMG-STYLING+NAVI+LED+LEDER+20*",
+      "price_raw": "36.950 €",
+      "first_registration": "12/2019",
+      "mileage_km": "75000",
+      "power_kw": "143",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 220d COUPE 4M*AMG-STYLING+NAVI+LED+LEDER+20*\n36.950 €\nFinanzierung ab 301 € mtl.\nEZ 12/2019 • 75.000 km • 143 kW (194 PS) • Diesel\nAMG-STYLING\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz GLC 63 S AMG PERFORMANCE*KERAMiK+CARBON+SCHALEN*",
+      "price_raw": "48.850 €",
+      "first_registration": "11/2020",
+      "mileage_km": "124000",
+      "power_kw": "375",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 63 S AMG PERFORMANCE*KERAMiK+CARBON+SCHALEN*\n48.850 €\nFinanzierung ab 398 € mtl.\nEZ 11/2020 • 124.000 km • 375 kW (510 PS) • Benzin\nAMG-SCHALENSiTZE\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "BMW X5 xDrive 30d M SPORT*NAVI+LED+PANO+LUFTFED+22*",
+      "price_raw": "42.850 €",
+      "first_registration": "12/2019",
+      "mileage_km": "81000",
+      "power_kw": "195",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X5 xDrive 30d M SPORT*NAVI+LED+PANO+LUFTFED+22*\n42.850 €\nFinanzierung ab 349 € mtl.\nUnfallfrei • EZ 12/2019 • 81.000 km • 195 kW (265 PS) • Diesel\n22'ALU/LUFTFEDERUNG\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz GLC 350 d 4M AMG *360+BURMESTER+LEDER+PANO+20\"",
+      "price_raw": "28.850 €",
+      "first_registration": "09/2019",
+      "mileage_km": "148000",
+      "power_kw": "190",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 350 d 4M AMG *360+BURMESTER+LEDER+PANO+20\"\n28.850 €\nFinanzierung ab 235 € mtl.\nEZ 09/2019 • 148.000 km • 190 kW (258 PS) • Diesel\nAMG-LiNE-SPORTPAKET\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Renault GRAND SCENiC 1.6 dCi *EDC+BOSE+7.SiTZE+PANORAMA*",
+      "price_raw": "14.850 €",
+      "first_registration": "09/2017",
+      "mileage_km": "100000",
+      "power_kw": "118",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Renault GRAND SCENiC 1.6 dCi *EDC+BOSE+7.SiTZE+PANORAMA*\n14.850 €\nFinanzierung ab 121 € mtl.\nEZ 09/2017 • 100.000 km • 118 kW (160 PS) • Diesel\nPANORAMA-GLASDACH\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Opel ADAM JAM ecoFlex *KLIMA+FAHRRAD-TRÄGER*",
+      "price_raw": "6.850 €",
+      "first_registration": "11/2014",
+      "mileage_km": "116000",
+      "power_kw": "66",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Opel ADAM JAM ecoFlex *KLIMA+FAHRRAD-TRÄGER*\n6.850 €\nFinanzierung ab 56 € mtl.\nEZ 11/2014 • 116.000 km • 66 kW (90 PS) • Benzin\nOPEL-FAHRRADTRÄGER\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz GLE 350d COUPE 4M *OrangeArt Edition+AMG+VOLL*",
+      "price_raw": "30.850 €",
+      "first_registration": "07/2018",
+      "mileage_km": "166000",
+      "power_kw": "190",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLE 350d COUPE 4M *OrangeArt Edition+AMG+VOLL*\n30.850 €\nFinanzierung ab 252 € mtl.\nEZ 07/2018 • 166.000 km • 190 kW (258 PS) • Diesel\nORANGE ART EDITION\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Audi Q8 50 TDI QUATTRO*VOLL+PANO+MATRIX+HUD+22'S LINE",
+      "price_raw": "42.950 €",
+      "first_registration": "03/2019",
+      "mileage_km": "155000",
+      "power_kw": "210",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q8 50 TDI QUATTRO*VOLL+PANO+MATRIX+HUD+22'S LINE\n42.950 €\nFinanzierung ab 350 € mtl.\nUnfallfrei • EZ 03/2019 • 155.000 km • 210 kW (286 PS) • Diesel\nPANO/HUD/MATIX/22'ALU\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Porsche CAYENNE D *NAVI+XEN+LEDER+PANO+SITZKLIMA+BOSE+20",
+      "price_raw": "22.850 €",
+      "first_registration": "04/2012",
+      "mileage_km": "130000",
+      "power_kw": "180",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Porsche CAYENNE D *NAVI+XEN+LEDER+PANO+SITZKLIMA+BOSE+20\n22.850 €\nFinanzierung ab 187 € mtl.\nEZ 04/2012 • 130.000 km • 180 kW (245 PS) • Diesel\nPASM/PANO/SITZKLIMA\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Land Rover RANGE ROVER SPORT HSE *LED+NAVI+PANO+22'A*",
+      "price_raw": "42.850 €",
+      "first_registration": "01/2018",
+      "mileage_km": "51500",
+      "power_kw": "190",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover RANGE ROVER SPORT HSE *LED+NAVI+PANO+22'A*\n42.850 €\nFinanzierung ab 349 € mtl.\nEZ 01/2018 • 51.500 km • 190 kW (258 PS) • Diesel\nPANO/22'ALU/LUFTFAHRW.\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz B 180 CDI *SPORTPAKET+AUTOM+NAVI+BI-XEN+LEDER+17",
+      "price_raw": "8.950 €",
+      "first_registration": "08/2012",
+      "mileage_km": "149900",
+      "power_kw": "80",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz B 180 CDI *SPORTPAKET+AUTOM+NAVI+BI-XEN+LEDER+17\n8.950 €\nFinanzierung ab 73 € mtl.\nEZ 08/2012 • 149.900 km • 80 kW (109 PS) • Diesel\nSPORTPAKET/AUTOMATIK\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Land Rover RANGE ROVER VELAR D 300 R-DYN+VOLL+PANO+22'A*",
+      "price_raw": "35.950 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "119000",
+      "power_kw": "221",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover RANGE ROVER VELAR D 300 R-DYN+VOLL+PANO+22'A*\n35.950 €¹\nFinanzierung ab 293 € mtl.\nEZ 11/2022 • 119.000 km • 221 kW (300 PS) • Diesel\nVOLLAUSSTATTUNG\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz C 250d CABRIO*AMG+NAVI+LEDER+SITZKLIMA+BURMESTER",
+      "price_raw": "24.850 €",
+      "first_registration": "03/2018",
+      "mileage_km": "180000",
+      "power_kw": "150",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C 250d CABRIO*AMG+NAVI+LEDER+SITZKLIMA+BURMESTER\n24.850 €\nFinanzierung ab 203 € mtl.\nEZ 03/2018 • 180.000 km • 150 kW (204 PS) • Diesel\nAMG LINE\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Volkswagen GOLF IV GTI *EXCLUSIVE+SUPER OPTIK+ca.420 PS*",
+      "price_raw": "10.850 €",
+      "first_registration": "10/2002",
+      "mileage_km": "122000",
+      "power_kw": "310",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen GOLF IV GTI *EXCLUSIVE+SUPER OPTIK+ca.420 PS*\n10.850 €\nFinanzierung ab 89 € mtl.\nEZ 10/2002 • 122.000 km • 310 kW (421 PS) • Benzin\nSCHECKHEFTGEPFLEGT\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "BMW 220d COUPE M SPORT *AUTOM+NAVI+EGSD+KLIMAAUT+18*",
+      "price_raw": "13.950 €",
+      "first_registration": "06/2016",
+      "mileage_km": "194000",
+      "power_kw": "140",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 220d COUPE M SPORT *AUTOM+NAVI+EGSD+KLIMAAUT+18*\n13.950 €\nFinanzierung ab 114 € mtl.\nEZ 06/2016 • 194.000 km • 140 kW (190 PS) • Diesel\nM-SPORT / 18 M'ALU\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Maserati LEVANTE 3.0d Q4 *360+NAVi+SPUR+LEDER+SKYHOOK+21\"",
+      "price_raw": "26.850 €",
+      "first_registration": "10/2016",
+      "mileage_km": "188000",
+      "power_kw": "202",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Maserati LEVANTE 3.0d Q4 *360+NAVi+SPUR+LEDER+SKYHOOK+21\"\n26.850 €\nFinanzierung ab 219 € mtl.\nEZ 10/2016 • 188.000 km • 202 kW (275 PS) • Diesel\nQ4-ALLRADANTRiEB\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Aston Martin V8 VANTAGE 4.3l *VOLL+HANDSCHALTER*",
+      "price_raw": "33.950 €",
+      "first_registration": "01/2007",
+      "mileage_km": "164000",
+      "power_kw": "283",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Aston Martin V8 VANTAGE 4.3l *VOLL+HANDSCHALTER*\n33.950 €\nFinanzierung ab 277 € mtl.\nEZ 01/2007 • 164.000 km • 283 kW (385 PS) • Benzin\nNAVI/HANDSCHALTER\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz G 63 AMG *VOLL+ST.HEIZ-FB+AMG'DR.PAKAGE+22'AMG*l",
+      "price_raw": "128.850 €",
+      "first_registration": "08/2019",
+      "mileage_km": "76000",
+      "power_kw": "430",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz G 63 AMG *VOLL+ST.HEIZ-FB+AMG'DR.PAKAGE+22'AMG*l\n128.850 €\nFinanzierung ab 1.050 € mtl.\nEZ 08/2019 • 76.000 km • 430 kW (585 PS) • Benzin\nVOLLAUSSTATTUNG\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz S 500 4M L*MAYBACH+VOLLAUSST+FIRST-CLASS+HUD+TV*",
+      "price_raw": "119.950 €¹",
+      "first_registration": "03/2021",
+      "mileage_km": "57000",
+      "power_kw": "320",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz S 500 4M L*MAYBACH+VOLLAUSST+FIRST-CLASS+HUD+TV*\n119.950 €¹\nFinanzierung ab 977 € mtl.\nBeschädigt • Unfallfrei • EZ 03/2021 • 57.000 km • 320 kW (435 PS) • Benzin\nMAYBACH-UMBAU\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Ford TOURNEO COURIER 1.0 *KLIMA+TEMPO+BLUETOOTH*",
+      "price_raw": "4.800 €",
+      "first_registration": "08/2016",
+      "mileage_km": "203000",
+      "power_kw": "74",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Ford TOURNEO COURIER 1.0 *KLIMA+TEMPO+BLUETOOTH*\n4.800 €\nFinanzierung ab 40 € mtl.\nEZ 08/2016 • 203.000 km • 74 kW (101 PS) • Benzin\nKLIMA/TEMPOMAT\nKontakt\nParken",
+      "category_label": "default"
+    }
+  ]
+}

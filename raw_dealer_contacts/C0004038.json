@@ -1,0 +1,331 @@
+{
+  "haendler_id": "C0004038",
+  "slug": "HAURAMANI",
+  "url": "https://home.mobile.de/HAURAMANI",
+  "deep_scraped": true,
+  "telephone": "+4915772549117",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Lkw über 7,5 t\n(13)": 13,
+    "Transporter oder Lkw bis 7,5 t\n(5)": 5,
+    "Anhänger\n(4)": 4,
+    "Agrarfahrzeug\n(2)": 2,
+    "Pkw\n(1)": 1,
+    "Auflieger\n(1)": 1,
+    "Sattelzugmaschine (SZM)\n(1)": 1
+  },
+  "vehicle_count_found": 27,
+  "vehicles": [
+    {
+      "title": "MAN TGL 12.180 Kühlkoffer Frigoblock BÄR Ladebühne",
+      "price_raw": "8.490 € (Netto)¹",
+      "first_registration": "06/2012",
+      "mileage_km": "716000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN TGL 12.180 Kühlkoffer Frigoblock BÄR Ladebühne\n8.490 € (Netto)¹\n10.103 € (Brutto)\nKühlkoffer • Bis 11.990 kg • EZ 06/2012 • 716.000 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(13)"
+    },
+    {
+      "title": "MAN TGL 12.210 Kühlkoffer Thermoking Ladebühne",
+      "price_raw": "6.490 € (Netto)¹",
+      "first_registration": "11/2006",
+      "mileage_km": "883000",
+      "power_kw": "151",
+      "power_hp": "205",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN TGL 12.210 Kühlkoffer Thermoking Ladebühne\n6.490 € (Netto)¹\n7.723 € (Brutto)\nKühlkoffer • Bis 11.990 kg • EZ 11/2006 • 883.000 km • 151 kW (205 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(13)"
+    },
+    {
+      "title": "Mercedes-Benz Atego 1530 Koffer mit MBB Palfinger LBW",
+      "price_raw": "23.980 € (Netto)¹",
+      "first_registration": "03/2017",
+      "mileage_km": "439700",
+      "power_kw": "220",
+      "power_hp": "299",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Atego 1530 Koffer mit MBB Palfinger LBW\n23.980 € (Netto)¹\n28.536 € (Brutto)\nKoffer • Bis 15.000 kg • EZ 03/2017 • 439.700 km • 220 kW (299 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(13)"
+    },
+    {
+      "title": "Iveco Stralis 510 Hi-Way Wechselfahrgestell",
+      "price_raw": "19.980 € (Netto)¹",
+      "first_registration": "10/2018",
+      "mileage_km": "650000",
+      "power_kw": "375",
+      "power_hp": "510",
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco Stralis 510 Hi-Way Wechselfahrgestell\n19.980 € (Netto)¹\n23.776 € (Brutto)\nWechselfahrgestell • EZ 10/2018 • 650.000 km • 375 kW (510 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(13)"
+    },
+    {
+      "title": "Mercedes-Benz ATEGO 1224 Kühlkoffer Carrier Dautel LBW",
+      "price_raw": "23.980 € (Netto)¹",
+      "first_registration": "08/2015",
+      "mileage_km": "360000",
+      "power_kw": "175",
+      "power_hp": "238",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz ATEGO 1224 Kühlkoffer Carrier Dautel LBW\n23.980 € (Netto)¹\n28.536 € (Brutto)\nKühlkoffer • Bis 11.990 kg • EZ 08/2015 • 360.000 km • 175 kW (238 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(13)"
+    },
+    {
+      "title": "Mercedes-Benz ATEGO 1527 Carrier Dautel LBW",
+      "price_raw": "28.980 € (Netto)¹",
+      "first_registration": "03/2016",
+      "mileage_km": "404000",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz ATEGO 1527 Carrier Dautel LBW\n28.980 € (Netto)¹\n34.486 € (Brutto)\nKühlkoffer • Bis 15.000 kg • EZ 03/2016 • 404.000 km • 200 kW (272 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(13)"
+    },
+    {
+      "title": "Mercedes-Benz ATEGO 1224 Kühlkoffer Carrier Dautel LBW",
+      "price_raw": "27.980 € (Netto)¹",
+      "first_registration": "12/2017",
+      "mileage_km": "239000",
+      "power_kw": "175",
+      "power_hp": "238",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz ATEGO 1224 Kühlkoffer Carrier Dautel LBW\n27.980 € (Netto)¹\n33.296 € (Brutto)\nKühlkoffer • Bis 11.990 kg • EZ 12/2017 • 239.000 km • 175 kW (238 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(13)"
+    },
+    {
+      "title": "Mercedes-Benz ATEGO 1223 Carrier Kühlkoffer Dautel LBW",
+      "price_raw": "23.980 € (Netto)¹",
+      "first_registration": "12/2015",
+      "mileage_km": "243000",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz ATEGO 1223 Carrier Kühlkoffer Dautel LBW\n23.980 € (Netto)¹\n28.536 € (Brutto)\nKühlkoffer • Bis 11.990 kg • EZ 12/2015 • 243.000 km • 170 kW (231 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(13)"
+    },
+    {
+      "title": "Mercedes-Benz Actros 2540 3-Achser Plane 6x2",
+      "price_raw": "12.480 € (Netto)¹",
+      "first_registration": "04/2014",
+      "mileage_km": "875000",
+      "power_kw": "290",
+      "power_hp": "394",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Actros 2540 3-Achser Plane 6x2\n12.480 € (Netto)¹\n14.851 € (Brutto)\nBeschädigt • Pritsche + Plane • Bis 26.000 kg • EZ 04/2014 • 875.000 km • 290 kW (394 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(13)"
+    },
+    {
+      "title": "Volvo FL 240 EEV Pritsche Plane",
+      "price_raw": "9.980 € (Netto)¹",
+      "first_registration": "10/2013",
+      "mileage_km": "359000",
+      "power_kw": "181",
+      "power_hp": "246",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo FL 240 EEV Pritsche Plane\n9.980 € (Netto)¹\n11.876 € (Brutto)\nPritsche + Plane • Bis 11.990 kg • EZ 10/2013 • 359.000 km • 181 kW (246 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(13)"
+    },
+    {
+      "title": "Mercedes-Benz ATEGO 1530 Koffer mit LBW",
+      "price_raw": "31.980 € (Netto)¹",
+      "first_registration": "06/2017",
+      "mileage_km": "411900",
+      "power_kw": "220",
+      "power_hp": "299",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz ATEGO 1530 Koffer mit LBW\n31.980 € (Netto)¹\n38.056 € (Brutto)\nKoffer • Bis 15.000 kg • EZ 06/2017 • 411.900 km • 220 kW (299 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(13)"
+    },
+    {
+      "title": "Renault Midlum 12.220 Thermoking *Tiefkühl* LBW l",
+      "price_raw": "7.890 € (Netto)¹",
+      "first_registration": "10/2011",
+      "mileage_km": "480200",
+      "power_kw": "161",
+      "power_hp": "219",
+      "fuel_type": null,
+      "raw_text": "Renault Midlum 12.220 Thermoking *Tiefkühl* LBW l\n7.890 € (Netto)¹\n9.389 € (Brutto)\nKühlkoffer • Bis 11.990 kg • EZ 10/2011 • 480.200 km • 161 kW (219 PS)\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(13)"
+    },
+    {
+      "title": "Mercedes-Benz MAFI MTL20 BDF Umsetzer",
+      "price_raw": "9.988 € (Netto)¹",
+      "first_registration": "07/2004",
+      "mileage_km": "1",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Mercedes-Benz MAFI MTL20 BDF Umsetzer\n9.988 € (Netto)¹\n11.886 € (Brutto)\nWechselfahrgestell • EZ 07/2004 • 1 km\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(13)"
+    },
+    {
+      "title": "Mercedes-Benz ATEGO 818 Thermoking mit LBW",
+      "price_raw": "13.980 € (Netto)¹",
+      "first_registration": "11/2016",
+      "mileage_km": "412400",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz ATEGO 818 Thermoking mit LBW\n13.980 € (Netto)¹\n16.636 € (Brutto)\nKühlkoffer • EZ 11/2016 • 412.400 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Mercedes-Benz ATEGO 823",
+      "price_raw": "14.980 € (Netto)¹",
+      "first_registration": "08/2015",
+      "mileage_km": "540000",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz ATEGO 823\n14.980 € (Netto)¹\n17.826 € (Brutto)\nKoffer • EZ 08/2015 • 540.000 km • 170 kW (231 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Opel Vivaro Kasten Edition M",
+      "price_raw": "8.500 € (Netto)¹",
+      "first_registration": "09/2023",
+      "mileage_km": "240000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Vivaro Kasten Edition M\n8.500 € (Netto)¹\n10.115 € (Brutto)\nKastenwagen • EZ 09/2023 • 240.000 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Mercedes-Benz Atego 818 Pritsche",
+      "price_raw": "15.998 € (Netto)¹",
+      "first_registration": "12/2016",
+      "mileage_km": "166825",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Atego 818 Pritsche\n15.998 € (Netto)¹\n19.038 € (Brutto)\nFinanzierung ab 202 € mtl.\nPritsche • EZ 12/2016 • 166.825 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Iveco Eurocargo 75E15",
+      "price_raw": "3.890 € (Netto)¹",
+      "first_registration": "03/2006",
+      "mileage_km": "271700",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco Eurocargo 75E15\n3.890 € (Netto)¹\n4.629 € (Brutto)\nFinanzierung ab 50 € mtl.\nPritsche + Plane • EZ 03/2006 • 271.700 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Krone BDF Wechselanhänger",
+      "price_raw": "3.480 € (Netto)¹",
+      "first_registration": "09/2017",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Krone BDF Wechselanhänger\n3.480 € (Netto)¹\n4.141 € (Brutto)\nWechselfahrgestell • Bis 18.000 kg • EZ 09/2017\nKontakt\nParken",
+      "category_label": "Anhänger\n(4)"
+    },
+    {
+      "title": "Anssems PSX2 2000kg 405cm x 178cm",
+      "price_raw": "2.300 € (Netto)¹",
+      "first_registration": "04/2015",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Anssems PSX2 2000kg 405cm x 178cm\n2.300 € (Netto)¹\n2.737 € (Brutto)\nPritsche • Bis 2.000 kg • EZ 04/2015\nKontakt\nParken",
+      "category_label": "Anhänger\n(4)"
+    },
+    {
+      "title": "Müller-Mitteltal Offener Kasten mit Auffahrrampen",
+      "price_raw": "8.999 € (Netto)¹",
+      "first_registration": "05/1999",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Müller-Mitteltal Offener Kasten mit Auffahrrampen\n8.999 € (Netto)¹\n10.709 € (Brutto)\nTieflader • Bis 8.900 kg • EZ 05/1999\nKontakt\nParken",
+      "category_label": "Anhänger\n(4)"
+    },
+    {
+      "title": "Krone BDF Wechsel Anhänger",
+      "price_raw": "2.750 € (Netto)¹",
+      "first_registration": "11/2014",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Krone BDF Wechsel Anhänger\n2.750 € (Netto)¹\n3.272 € (Brutto)\nWechselfahrgestell • Bis 18.000 kg • EZ 11/2014\nKontakt\nParken",
+      "category_label": "Anhänger\n(4)"
+    },
+    {
+      "title": "John Deere 2650 Frontlader Allrad",
+      "price_raw": "13.980 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "57",
+      "power_hp": "77",
+      "fuel_type": null,
+      "raw_text": "John Deere 2650 Frontlader Allrad\n13.980 € (Netto)¹\n16.636 € (Brutto)\nHofschlepper • BJ 1992 • 8.440 Betriebsstd. • 57 kW (77 PS)\nKontakt\nParken",
+      "category_label": "Agrarfahrzeug\n(2)"
+    },
+    {
+      "title": "New Holland TD95D",
+      "price_raw": "17.480 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": null,
+      "raw_text": "New Holland TD95D\n17.480 € (Netto)¹\n20.801 € (Brutto)\nHofschlepper • BJ 2004 • 3.744 Betriebsstd. • 70 kW (95 PS)\nKontakt\nParken",
+      "category_label": "Agrarfahrzeug\n(2)"
+    },
+    {
+      "title": "Fiat SX Kasten 1.3 Multijet",
+      "price_raw": "2.500 €¹",
+      "first_registration": "02/2011",
+      "mileage_km": "232000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Diesel",
+      "raw_text": "Fiat SX Kasten 1.3 Multijet\n2.500 €¹\nFinanzierung ab 48 € mtl.\nEZ 02/2011 • 232.000 km • 55 kW (75 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    },
+    {
+      "title": "Kempf Kippmulde Stahl",
+      "price_raw": "10.980 € (Netto)¹",
+      "first_registration": "06/2015",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kempf Kippmulde Stahl\n10.980 € (Netto)¹\n13.066 € (Brutto)\nKipper • Bis 32.000 kg • EZ 06/2015\nKontakt\nParken",
+      "category_label": "Auflieger\n(1)"
+    },
+    {
+      "title": "MAN TGX 18.500 Retarder 4x2",
+      "price_raw": "15.980 € (Netto)¹",
+      "first_registration": "08/2019",
+      "mileage_km": "508700",
+      "power_kw": "368",
+      "power_hp": "500",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN TGX 18.500 Retarder 4x2\n15.980 € (Netto)¹\n19.016 € (Brutto)\nBeschädigt • Standard-SZM • Bis 18.000 kg • EZ 08/2019 • 508.700 km • 368 kW (500 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5222 798106240",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5222 798106240"
+    ],
+    "raw_modal_text": "Adnan Hauramani Nutzfahrzeuge\nHauramani Gebrauchtwagenhandel\nAdresse\nAm Stadtholz 44\nDE-33609 Bielefeld\nKontakt\nTel.: +49 (0)5222 798106240\nWir sprechen\nDeutsch, العربية, English\nBei mobile.de seit\n14 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

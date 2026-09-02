@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0003162",
+  "slug": "DASKINAUTOMOBILE",
+  "url": "https://home.mobile.de/DASKINAUTOMOBILE",
+  "deep_scraped": true,
+  "telephone": "+4902215625425",
+  "rating_value": "4.9",
+  "review_count": "485",
+  "vehicle_count": 48,
+  "category_breakdown": {
+    "Pkw\n(48)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz CLA 200 d AMG-Line NAVI/AppleCarPlay",
+      "price_raw": "28.700 €",
+      "first_registration": "09/2020",
+      "mileage_km": "69000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz CLA 200 d AMG-Line NAVI/AppleCarPlay\n28.700 €\nFinanzierung ab 305 € mtl.\nEZ 09/2020 • 69.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Mercedes-Benz GLA 200 d AUTOMATIK/SCHECKHEFT MERCEDES/PANO",
+      "price_raw": "14.500 €",
+      "first_registration": "07/2014",
+      "mileage_km": "117000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLA 200 d AUTOMATIK/SCHECKHEFT MERCEDES/PANO\n14.500 €\nFinanzierung ab 154 € mtl.\nEZ 07/2014 • 117.000 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Volkswagen Golf VII Lim. Join Start-Stopp NAVI/TÜV NEU",
+      "price_raw": "10.400 €",
+      "first_registration": "03/2018",
+      "mileage_km": "142000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VII Lim. Join Start-Stopp NAVI/TÜV NEU\n10.400 €\nFinanzierung ab 111 € mtl.\nEZ 03/2018 • 142.000 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Hyundai i20 blue Passion SCHECKHEFT/TÜV NEU/KLIMA",
+      "price_raw": "9.500 €",
+      "first_registration": "08/2016",
+      "mileage_km": "75000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i20 blue Passion SCHECKHEFT/TÜV NEU/KLIMA\n9.500 €\nFinanzierung ab 99 € mtl.\nEZ 08/2016 • 75.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Renault Twingo Life KLIMA/TEMPOMAT/TÜV NEU",
+      "price_raw": "6.600 €",
+      "first_registration": "07/2018",
+      "mileage_km": "93000",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Twingo Life KLIMA/TEMPOMAT/TÜV NEU\n6.600 €\nFinanzierung ab 70 € mtl.\nEZ 07/2018 • 93.000 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Fiat 500C AUTOMATIK/ZAHNRIEMEN NEU/KLIMA/TÜV NEU",
+      "price_raw": "10.700 €",
+      "first_registration": "06/2020",
+      "mileage_km": "100000",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat 500C AUTOMATIK/ZAHNRIEMEN NEU/KLIMA/TÜV NEU\n10.700 €\nFinanzierung ab 114 € mtl.\nEZ 06/2020 • 100.000 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Renault Clio IV Grandtour KLIMA/SCHECKHEFT/TÜV NEU",
+      "price_raw": "7.900 €",
+      "first_registration": "06/2020",
+      "mileage_km": "90000",
+      "power_kw": "56",
+      "power_hp": "76",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio IV Grandtour KLIMA/SCHECKHEFT/TÜV NEU\n7.900 €\nFinanzierung ab 84 € mtl.\nEZ 06/2020 • 90.000 km • 56 kW (76 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Opel Corsa E 120 Jahre SCHECKHEFT/TÜV NEU/KLIMA",
+      "price_raw": "6.800 €",
+      "first_registration": "12/2019",
+      "mileage_km": "108000",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa E 120 Jahre SCHECKHEFT/TÜV NEU/KLIMA\n6.800 €\nFinanzierung ab 73 € mtl.\nEZ 12/2019 • 108.000 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Renault Clio V R.S. Line 1.HAND/SCHECKHEFT/TÜV NEU",
+      "price_raw": "13.700 €",
+      "first_registration": "04/2022",
+      "mileage_km": "100000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio V R.S. Line 1.HAND/SCHECKHEFT/TÜV NEU\n13.700 €\nFinanzierung ab 146 € mtl.\nEZ 04/2022 • 100.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Ford Fiesta Titanium/TÜV+AU NEU/KLIMA",
+      "price_raw": "5.500 €",
+      "first_registration": "05/2012",
+      "mileage_km": "101000",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Titanium/TÜV+AU NEU/KLIMA\n5.500 €\nFinanzierung ab 59 € mtl.\nEZ 05/2012 • 101.000 km • 60 kW (82 PS) • Benzin\nTÜV+AU NEU\nKLIMA\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Mitsubishi Space Star 1.HAND/SCHECKHEFT/TÜV NEU/KLIMA",
+      "price_raw": "7.300 €",
+      "first_registration": "11/2021",
+      "mileage_km": "115000",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Space Star 1.HAND/SCHECKHEFT/TÜV NEU/KLIMA\n7.300 €\nFinanzierung ab 78 € mtl.\nEZ 11/2021 • 115.000 km • 52 kW (71 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "BMW 120 i Sport Line AUTOMATIK/SCHECKHEFT/TÜV NEU",
+      "price_raw": "10.900 €",
+      "first_registration": "06/2015",
+      "mileage_km": "170000",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 120 i Sport Line AUTOMATIK/SCHECKHEFT/TÜV NEU\n10.900 €\nFinanzierung ab 116 € mtl.\nEZ 06/2015 • 170.000 km • 130 kW (177 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Mazda 3 Lim. AUTOMATIK/1.HAND/NAVI/KAMERA/TÜV NEU",
+      "price_raw": "11.950 €",
+      "first_registration": "12/2017",
+      "mileage_km": "149000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 3 Lim. AUTOMATIK/1.HAND/NAVI/KAMERA/TÜV NEU\n11.950 €\nFinanzierung ab 127 € mtl.\nEZ 12/2017 • 149.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Ford Fiesta Trend/TÜV*AU NEU/KLIMA",
+      "price_raw": "4.950 €",
+      "first_registration": "01/2009",
+      "mileage_km": "100000",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Trend/TÜV*AU NEU/KLIMA\n4.950 €\nFinanzierung ab 53 € mtl.\nEZ 01/2009 • 100.000 km • 60 kW (82 PS) • Benzin\nTÜV+AU NEU\nKLIMA\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Volvo V40 Cross Country AUTOMATIK/TÜV NEU/LEDER/NAVI",
+      "price_raw": "8.700 €",
+      "first_registration": "03/2014",
+      "mileage_km": "135000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo V40 Cross Country AUTOMATIK/TÜV NEU/LEDER/NAVI\n8.700 €\nFinanzierung ab 93 € mtl.\nEZ 03/2014 • 135.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Citroën C4 NAVI/KLIMA/TEMPOMAT/TÜV NEU",
+      "price_raw": "3.490 €",
+      "first_registration": "10/2011",
+      "mileage_km": "138000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C4 NAVI/KLIMA/TEMPOMAT/TÜV NEU\n3.490 €\nFinanzierung ab 37 € mtl.\nEZ 10/2011 • 138.000 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Opel Astra K Lim. 5-trg. SCHECKHEFT/TÜV NEU/KLIMA",
+      "price_raw": "6.400 €",
+      "first_registration": "06/2018",
+      "mileage_km": "159000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra K Lim. 5-trg. SCHECKHEFT/TÜV NEU/KLIMA\n6.400 €\nFinanzierung ab 68 € mtl.\nEZ 06/2018 • 159.000 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Toyota Yaris Comfort/KAMERA/CARPLAY/SCHECKHEFT",
+      "price_raw": "12.700 €",
+      "first_registration": "05/2023",
+      "mileage_km": "33000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Toyota Yaris Comfort/KAMERA/CARPLAY/SCHECKHEFT\n12.700 €\nFinanzierung ab 135 € mtl.\nEZ 05/2023 • 33.000 km • 92 kW (125 PS) • Benzin\nKAMERA\nCARPLAY\nSCHECKHEFT\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Audi Q2 30 TDI AUTOMATIK/1.HAND/SCHECKHEFT/TÜV NEU",
+      "price_raw": "17.400 €¹",
+      "first_registration": "01/2023",
+      "mileage_km": "166000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q2 30 TDI AUTOMATIK/1.HAND/SCHECKHEFT/TÜV NEU\n17.400 €¹\nFinanzierung ab 185 € mtl.\nEZ 01/2023 • 166.000 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    },
+    {
+      "title": "Skoda Karoq AUTOMATIK/NAVI/APPLECARPLAY/TÜV NEU",
+      "price_raw": "13.800 €",
+      "first_registration": "10/2018",
+      "mileage_km": "160000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Karoq AUTOMATIK/NAVI/APPLECARPLAY/TÜV NEU\n13.800 €\nFinanzierung ab 147 € mtl.\nEZ 10/2018 • 160.000 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(48)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)221 2920423163",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)221 2920423163"
+    ],
+    "raw_modal_text": "Autohaus Daskin\n4.9 Sterne\n(485)\nAutohaus Daskin\nHerzlich Willkommen auf unserer Mobile.de Seite!\n\nWillkommen auf unserer Mobile.de Seite!\n\nWenn Sie ein Fahrzeug suchen oder eins verkaufen wollen, sind Sie bei uns genau richtig!\n\nKommen Sie gerne mit Ihrem Gebrauchten vorbei und bekommen von uns ein Angebot.\n\nVerkaufen Sie Ihr Fahrzeug schnell & sicher gegen Echtzeitüberweisung oder bares Geld.\n\nWir bieten Finanzierungsmöglichkeiten in Zusammenarbeit mit der Santander -Bank an, auch ohne Anzahlung.\n\nWir freuen uns auf Ihren Besuch oder Anruf!\n\nHerzlich Willkommen bei Daskin- Automobile\nAbholen vom Bahnhof oder Flughafen\n\nNach vorheriger Absprache können wir Sie gerne am Flughafen oder am Bahnhof abholen\n\nAdresse\nVogelsangerstr. 372\nDE-50827 Köln\nKontakt\nTel.: +49 (0)221 2920423163\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n14 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

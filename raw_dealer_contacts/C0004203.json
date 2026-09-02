@@ -1,0 +1,81 @@
+{
+  "haendler_id": "C0004203",
+  "slug": "HusCar",
+  "url": "https://home.mobile.de/HusCar",
+  "deep_scraped": true,
+  "telephone": "+491739504635",
+  "rating_value": "4.9",
+  "review_count": "51",
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Pkw\n(5)": 5
+  },
+  "vehicle_count_found": 5,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz B 200 *Tüv*Insp*PDC*Klima*AHK*SH*Leder*Tel*",
+      "price_raw": "8.700 €",
+      "first_registration": "08/2012",
+      "mileage_km": "141400",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 200 *Tüv*Insp*PDC*Klima*AHK*SH*Leder*Tel*\n8.700 €\nFinanzierung ab 93 € mtl.\nUnfallfrei • EZ 08/2012 • 141.400 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Volkswagen Golf VII Lim. BMT *TÜV*Insp*DSG*PDC*8fach*Xenon*",
+      "price_raw": "8.950 €",
+      "first_registration": "05/2013",
+      "mileage_km": "145800",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VII Lim. BMT *TÜV*Insp*DSG*PDC*8fach*Xenon*\n8.950 €\nFinanzierung ab 95 € mtl.\nUnfallfrei • EZ 05/2013 • 145.800 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan VII BMT/Start-St*PDC*AHK*Klima*SH",
+      "price_raw": "8.400 €",
+      "first_registration": "05/2017",
+      "mileage_km": "165800",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Sportsvan VII BMT/Start-St*PDC*AHK*Klima*SH\n8.400 €\nFinanzierung ab 90 € mtl.\nUnfallfrei • EZ 05/2017 • 165.800 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Mercedes-Benz A 140 CLASSIC *Tüv*Insp*Klima*ZRV*Allwetter",
+      "price_raw": "1.700 €",
+      "first_registration": "07/2003",
+      "mileage_km": "146800",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 140 CLASSIC *Tüv*Insp*Klima*ZRV*Allwetter\n1.700 €\nFinanzierung ab 32 € mtl.\nUnfallfrei • EZ 07/2003 • 146.800 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Mercedes-Benz R 350 R R 350 CDI 4Matic*Tüv*Insp*Klima*AHK*8fa*",
+      "price_raw": "8.200 €",
+      "first_registration": "12/2011",
+      "mileage_km": "279700",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz R 350 R R 350 CDI 4Matic*Tüv*Insp*Klima*AHK*8fa*\n8.200 €\nFinanzierung ab 87 € mtl.\nUnfallfrei • EZ 12/2011 • 279.700 km • 195 kW (265 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [],
+    "raw_modal_text": "Hus-Car\n4.9 Sterne\n(51)\nHus-Car\nAdresse\nBocksledde 34\nDE-42283 Wuppertal\nKontakt\nTel.:\n+49 (0)... ...\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n3 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

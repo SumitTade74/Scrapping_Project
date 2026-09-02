@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0005981",
+  "slug": "RurtalerAutowelt",
+  "url": "https://home.mobile.de/RurtalerAutowelt",
+  "deep_scraped": true,
+  "telephone": "+4915738844214",
+  "rating_value": "4.9",
+  "review_count": "91",
+  "vehicle_count": 97,
+  "category_breakdown": {
+    "Pkw\n(97)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf VI Cabriolet Cup *KLIMA*NAVI*SHZ*RFK*AHK*",
+      "price_raw": "11.999 €",
+      "first_registration": "09/2014",
+      "mileage_km": "99000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VI Cabriolet Cup *KLIMA*NAVI*SHZ*RFK*AHK*\n11.999 €\nFinanzierung ab 85 € mtl.\nEZ 09/2014 • 99.000 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Volkswagen Golf VII Lim. Comfortline BMT *KLIMA*NAVI*SH*PDC",
+      "price_raw": "12.399 €",
+      "first_registration": "10/2014",
+      "mileage_km": "115000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VII Lim. Comfortline BMT *KLIMA*NAVI*SH*PDC\n12.399 €\nFinanzierung ab 88 € mtl.\nUnfallfrei • EZ 10/2014 • 115.000 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "BMW 520 5 Limousine 520 i *KLIMA*NAVI*PDC*SHZ*LEDER*",
+      "price_raw": "13.999 €",
+      "first_registration": "08/2013",
+      "mileage_km": "99000",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 520 5 Limousine 520 i *KLIMA*NAVI*PDC*SHZ*LEDER*\n13.999 €\nFinanzierung ab 99 € mtl.\nUnfallfrei • EZ 08/2013 • 99.000 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Mercedes-Benz E 250 E Limousine E 250 CGI BlueEfficiency *NAVI",
+      "price_raw": "13.999 €",
+      "first_registration": "07/2012",
+      "mileage_km": "115000",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 250 E Limousine E 250 CGI BlueEfficiency *NAVI\n13.999 €\nFinanzierung ab 99 € mtl.\nUnfallfrei • EZ 07/2012 • 115.000 km • 150 kW (204 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Mercedes-Benz E 350 E Limousine E 350 4Matic *NAVI*S-DACH*PDC*",
+      "price_raw": "15.999 €",
+      "first_registration": "06/2011",
+      "mileage_km": "108000",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 350 E Limousine E 350 4Matic *NAVI*S-DACH*PDC*\n15.999 €\nFinanzierung ab 113 € mtl.\nUnfallfrei • EZ 06/2011 • 108.000 km • 200 kW (272 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan VII Trendline BMT/Start-Stopp",
+      "price_raw": "13.999 €",
+      "first_registration": "08/2015",
+      "mileage_km": "54000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Sportsvan VII Trendline BMT/Start-Stopp\n13.999 €\nFinanzierung ab 99 € mtl.\nUnfallfrei • EZ 08/2015 • 54.000 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "BMW 114 1 Limousine 3-trg. 114 i *KLIMA*SHZ*BLUET*",
+      "price_raw": "7.299 €",
+      "first_registration": "01/2013",
+      "mileage_km": "95000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 114 1 Limousine 3-trg. 114 i *KLIMA*SHZ*BLUET*\n7.299 €\nFinanzierung ab 52 € mtl.\nUnfallfrei • EZ 01/2013 • 95.000 km • 75 kW (102 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Volkswagen Polo V GTI *KLIMA*SHZ*PDC*TEMP.*S-DACH*PANO*TÜV",
+      "price_raw": "10.499 €",
+      "first_registration": "01/2013",
+      "mileage_km": "100000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo V GTI *KLIMA*SHZ*PDC*TEMP.*S-DACH*PANO*TÜV\n10.499 €\nFinanzierung ab 74 € mtl.\nUnfallfrei • EZ 01/2013 • 100.000 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "NEUAudi A5 Cabriolet 2.0 TFSI quattro *S-LINE*NAVI*SHZ*",
+      "price_raw": "17.999 €",
+      "first_registration": "11/2011",
+      "mileage_km": "80000",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUAudi A5 Cabriolet 2.0 TFSI quattro *S-LINE*NAVI*SHZ*\n17.999 €\nFinanzierung ab 127 € mtl.\nUnfallfrei • EZ 11/2011 • 80.000 km • 155 kW (211 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Volkswagen Touran Trendline *KLIMAAUT*SHZ*PDC*7.SITZER*TÜV*",
+      "price_raw": "8.499 €",
+      "first_registration": "10/2013",
+      "mileage_km": "115000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran Trendline *KLIMAAUT*SHZ*PDC*7.SITZER*TÜV*\n8.499 €\nFinanzierung ab 60 € mtl.\nUnfallfrei • EZ 10/2013 • 115.000 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Audi A1 Attraction *KLIMA*NAVI*BLUET.*START/STOP*TÜV*",
+      "price_raw": "8.399 €",
+      "first_registration": "04/2013",
+      "mileage_km": "105000",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A1 Attraction *KLIMA*NAVI*BLUET.*START/STOP*TÜV*\n8.399 €\nFinanzierung ab 60 € mtl.\nUnfallfrei • EZ 04/2013 • 105.000 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Volkswagen Beetle Lim. Sport *NAVI*SHZ*TEMP.*BLUET.*LEDER*",
+      "price_raw": "11.499 €",
+      "first_registration": "11/2011",
+      "mileage_km": "110000",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Beetle Lim. Sport *NAVI*SHZ*TEMP.*BLUET.*LEDER*\n11.499 €\nFinanzierung ab 82 € mtl.\nEZ 11/2011 • 110.000 km • 147 kW (200 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Volkswagen Golf Plus VI Comfortline *KLIMA*SHZ*PDC*SCHECKH*",
+      "price_raw": "6.499 €",
+      "first_registration": "08/2009",
+      "mileage_km": "100000",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Plus VI Comfortline *KLIMA*SHZ*PDC*SCHECKH*\n6.499 €\nFinanzierung ab 46 € mtl.\nUnfallfrei • EZ 08/2009 • 100.000 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Ford Grand C-Max Grand C-MAX Titanium *NAVI*RFK*PANO*",
+      "price_raw": "13.499 €",
+      "first_registration": "11/2015",
+      "mileage_km": "87000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Grand C-Max Grand C-MAX Titanium *NAVI*RFK*PANO*\n13.499 €\nFinanzierung ab 96 € mtl.\nUnfallfrei • EZ 11/2015 • 87.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Peugeot 508 SW Allure *KLIMA*PDC*NAVI*SHZ*T.-WINKEL-A.*",
+      "price_raw": "12.999 €",
+      "first_registration": "08/2017",
+      "mileage_km": "99000",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 508 SW Allure *KLIMA*PDC*NAVI*SHZ*T.-WINKEL-A.*\n12.999 €\nFinanzierung ab 92 € mtl.\nUnfallfrei • EZ 08/2017 • 99.000 km • 121 kW (165 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Lim. GTI Clubsport *RFK*NAVI*HU-D*PANO",
+      "price_raw": "33.999 €",
+      "first_registration": "06/2024",
+      "mileage_km": "51000",
+      "power_kw": "221",
+      "power_hp": "300",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Lim. GTI Clubsport *RFK*NAVI*HU-D*PANO\n33.999 €\nFinanzierung ab 240 € mtl.\nUnfallfrei • EZ 06/2024 • 51.000 km • 221 kW (300 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Renault Kadjar Business Edition *KLIMA*NAVI*SHZ*PDC*TEMP",
+      "price_raw": "12.999 €",
+      "first_registration": "12/2017",
+      "mileage_km": "80000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Kadjar Business Edition *KLIMA*NAVI*SHZ*PDC*TEMP\n12.999 €\nFinanzierung ab 92 € mtl.\nUnfallfrei • EZ 12/2017 • 80.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Volkswagen Scirocco 1.4 TSI 118 kWb *KLIMA*SH*PANO*NAVI*PDC",
+      "price_raw": "11.999 €",
+      "first_registration": "05/2009",
+      "mileage_km": "93000",
+      "power_kw": "118",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Scirocco 1.4 TSI 118 kWb *KLIMA*SH*PANO*NAVI*PDC\n11.999 €\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 05/2009 • 93.000 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Ford Grand C-Max Grand C-MAX Titanium *7.SITZER*NAVI*",
+      "price_raw": "11.999 €",
+      "first_registration": "03/2018",
+      "mileage_km": "85000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Grand C-Max Grand C-MAX Titanium *7.SITZER*NAVI*\n11.999 €\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 03/2018 • 85.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    },
+    {
+      "title": "Ford Focus 1,5 EcoBoost 110kW ST-Line *NAVI*PDC*SHZ*",
+      "price_raw": "11.999 €",
+      "first_registration": "07/2018",
+      "mileage_km": "99000",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus 1,5 EcoBoost 110kW ST-Line *NAVI*PDC*SHZ*\n11.999 €\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 07/2018 • 99.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(97)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2461 916077667",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2461 916077667"
+    ],
+    "raw_modal_text": "Rurtaler Autowelt\n4.9 Sterne\n(91)\nRurtaler Autowelt\nAdresse\nWerner-Bloss-Straße 11\nDE-52428 Jülich\nKontakt\nTel.: +49 (0)2461 916077667\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

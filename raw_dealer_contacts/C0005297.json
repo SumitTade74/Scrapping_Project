@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0005297",
+  "slug": "MPD-MOTO-PABST",
+  "url": "https://home.mobile.de/MPD-MOTO-PABST",
+  "deep_scraped": true,
+  "telephone": "+4902117303050",
+  "rating_value": "4.9",
+  "review_count": "102",
+  "vehicle_count": 25,
+  "category_breakdown": {
+    "Motorrad\n(25)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "KTM 890 DUKE 1. Hand topgepflegt mit Garantie",
+      "price_raw": "5.990 €",
+      "first_registration": "03/2023",
+      "mileage_km": "31080",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 890 DUKE 1. Hand topgepflegt mit Garantie\n5.990 €\nFinanzierung ab 71 € mtl.\nNaked Bike • EZ 03/2023 • 31.080 km • 85 kW (116 PS) • 889 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 1290 SUPER DUKE GT 2022 1. Hand mit Koffern",
+      "price_raw": "12.990 €",
+      "first_registration": "03/2023",
+      "mileage_km": "19443",
+      "power_kw": "129",
+      "power_hp": "175",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 1290 SUPER DUKE GT 2022 1. Hand mit Koffern\n12.990 €\nFinanzierung ab 153 € mtl.\nTourer • EZ 03/2023 • 19.443 km • 129 kW (175 PS) • 1.301 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 1290 SUPER DUKE GT 2019 - mit Garantie",
+      "price_raw": "10.490 €",
+      "first_registration": "01/2019",
+      "mileage_km": "37116",
+      "power_kw": "127",
+      "power_hp": "173",
+      "fuel_type": null,
+      "raw_text": "KTM 1290 SUPER DUKE GT 2019 - mit Garantie\n10.490 €\nFinanzierung ab 124 € mtl.\nTourer • EZ 01/2019 • 37.116 km • 127 kW (173 PS) • 1.301 cm³\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 890 SMT 2024 Garantie bis 02.2028",
+      "price_raw": "11.490 €¹",
+      "first_registration": "02/2024",
+      "mileage_km": "3800",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 890 SMT 2024 Garantie bis 02.2028\n11.490 €¹\nFinanzierung ab 135 € mtl.\nSuper Moto • EZ 02/2024 • 3.800 km • 77 kW (105 PS) • 889 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 390 DUKE ABS 2022",
+      "price_raw": "4.490 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "6370",
+      "power_kw": "32",
+      "power_hp": "44",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 390 DUKE ABS 2022\n4.490 €¹\nFinanzierung ab 53 € mtl.\nNaked Bike • EZ 02/2023 • 6.370 km • 32 kW (44 PS) • 373 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 890 ADVENTURE 2024 Garantie bis 02.2028",
+      "price_raw": "12.490 €¹",
+      "first_registration": "02/2024",
+      "mileage_km": "2007",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 890 ADVENTURE 2024 Garantie bis 02.2028\n12.490 €¹\nFinanzierung ab 147 € mtl.\nEnduro/Reiseenduro • EZ 02/2024 • 2.007 km • 77 kW (105 PS) • 889 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 125 DUKE ABS 2023 frische Inspektion",
+      "price_raw": "3.990 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "7455",
+      "power_kw": "11",
+      "power_hp": "15",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 125 DUKE ABS 2023 frische Inspektion\n3.990 €¹\nFinanzierung ab 47 € mtl.\nNaked Bike • EZ 07/2023 • 7.455 km • 11 kW (15 PS) • 125 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 790 ADVENTURE 2024 Garantie bis 04.2028",
+      "price_raw": "9.990 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "1273",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 790 ADVENTURE 2024 Garantie bis 04.2028\n9.990 €¹\nFinanzierung ab 118 € mtl.\nEnduro/Reiseenduro • EZ 04/2024 • 1.273 km • 70 kW (95 PS) • 799 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 1390 SUPER ADVENTURE SEVO 2026 4 Jahre Garantie",
+      "price_raw": "23.494 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "127",
+      "power_hp": "173",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 1390 SUPER ADVENTURE SEVO 2026 4 Jahre Garantie\n23.494 €¹\nFinanzierung ab 276 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 127 kW (173 PS) • 1.350 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 1390 SUPER ADVENTURE SEVO 2026 4 Jahre Garantie",
+      "price_raw": "23.494 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "127",
+      "power_hp": "173",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 1390 SUPER ADVENTURE SEVO 2026 4 Jahre Garantie\n23.494 €¹\nFinanzierung ab 276 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 127 kW (173 PS) • 1.350 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "NEUKTM 1390 SUPER DUKE R 2026 4 Jahre Garantie",
+      "price_raw": "21.485 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUKTM 1390 SUPER DUKE R 2026 4 Jahre Garantie\n21.485 €¹\nFinanzierung ab 253 € mtl.\nNeufahrzeug • Naked Bike • 140 kW (190 PS) • 1.350 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 990 DUKE R 2026",
+      "price_raw": "14.985 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "94",
+      "power_hp": "128",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 990 DUKE R 2026\n14.985 €¹\nFinanzierung ab 177 € mtl.\nNeufahrzeug • Naked Bike • 94 kW (128 PS) • 947 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 890 ADVENTURE 2024",
+      "price_raw": "13.690 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 890 ADVENTURE 2024\n13.690 €¹\nFinanzierung ab 161 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 77 kW (105 PS) • 889 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 890 ADVENTURE R 2022 TechPack mit TechPack",
+      "price_raw": "12.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 890 ADVENTURE R 2022 TechPack mit TechPack\n12.990 €¹\nFinanzierung ab 153 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 77 kW (105 PS) • 889 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 990 DUKE 2026 4 Jahre Garantie fre TechPack",
+      "price_raw": "12.985 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 990 DUKE 2026 4 Jahre Garantie fre TechPack\n12.985 €¹\nFinanzierung ab 153 € mtl.\nNeufahrzeug • Naked Bike • 90 kW (122 PS) • 947 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 990 DUKE 2026",
+      "price_raw": "12.985 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 990 DUKE 2026\n12.985 €¹\nFinanzierung ab 153 € mtl.\nNeufahrzeug • Naked Bike • 90 kW (122 PS) • 947 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 890 ADVENTURE inkl. Techpack und Alu-Koffern",
+      "price_raw": "12.790 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 890 ADVENTURE inkl. Techpack und Alu-Koffern\n12.790 €¹\nFinanzierung ab 151 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 77 kW (105 PS) • 889 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "KTM 690 SMC-R ABS 2026 4J.Garantie",
+      "price_raw": "11.485 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "58",
+      "power_hp": "79",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 690 SMC-R ABS 2026 4J.Garantie\n11.485 €¹\nFinanzierung ab 135 € mtl.\nNeufahrzeug • Super Moto • 58 kW (79 PS) • 693 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "NEUKTM 790 DUKE 2027 4 Jahre Garantie",
+      "price_raw": "9.194 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUKTM 790 DUKE 2027 4 Jahre Garantie\n9.194 €¹\nFinanzierung ab 109 € mtl.\nNeufahrzeug • Naked Bike • 70 kW (95 PS) • 799 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    },
+    {
+      "title": "NEUKTM 390 ADVENTURE R 2026 4 Jahre Garantie",
+      "price_raw": "7.494 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "33",
+      "power_hp": "45",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUKTM 390 ADVENTURE R 2026 4 Jahre Garantie\n7.494 €¹\nFinanzierung ab 89 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 33 kW (45 PS) • 399 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(25)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)211 9098074307",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)211 9098074307"
+    ],
+    "raw_modal_text": "MPD Moto Pabst Düsseldorf GmbH\n4.9 Sterne\n(102)\nKTM + GASGAS Düsseldorf - Moto Pabst Düsseldorf\nKTM + GasGas Düsseldorf - MPD Moto Pabst Düsseldorf Gesellschaft für Motorradfahrer mbH\n\nhttp://www.motopabst.de\n\n\n\n\nDer Vertragshändler in Düsseldorf:\n\nKTM Sportmotorcycles\n\nGASGAS Motorrad\n\nhttp://www.motopabst.de\n\nWir kaufen Ihre Gebrauchte:\n\nnach Absprache in bar\n\nAdresse\nHoffeldstrasse 51\nDE-40235 Düsseldorf\nKontakt\nTel.: +49 (0)211 9098074307\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n22 Jahren\nInternet\nhttps://www.motopabst.eu/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

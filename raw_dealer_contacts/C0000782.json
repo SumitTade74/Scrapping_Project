@@ -1,0 +1,260 @@
+{
+  "haendler_id": "C0000782",
+  "slug": "AUSOLISTRADINGGMBH",
+  "url": "https://home.mobile.de/AUSOLISTRADINGGMBH",
+  "deep_scraped": true,
+  "telephone": "+49020581754940",
+  "rating_value": "4.8",
+  "review_count": "466",
+  "vehicle_count": 43,
+  "category_breakdown": {
+    "Pkw\n(42)": 20,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz A 180 Progressive LED,Leder,Kamera",
+      "price_raw": "18.990 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "86000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 180 Progressive LED,Leder,Kamera\n18.990 €¹\nFinanzierung ab 172 € mtl.\nUnfallfrei • EZ 04/2022 • 86.000 km • 100 kW (136 PS) • Benzin\nLederpolsterung\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Mercedes-Benz GLA 180 Business Kamera,Navi,Sitzheizung",
+      "price_raw": "25.550 €¹",
+      "first_registration": "05/2022",
+      "mileage_km": "71000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLA 180 Business Kamera,Navi,Sitzheizung\n25.550 €¹\nFinanzierung ab 232 € mtl.\nUnfallfrei • EZ 05/2022 • 71.000 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Volkswagen Touareg 3.0 V6 TSI Elegance Leder,AHK,Memory",
+      "price_raw": "39.990 €¹",
+      "first_registration": "08/2022",
+      "mileage_km": "87000",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touareg 3.0 V6 TSI Elegance Leder,AHK,Memory\n39.990 €¹\nFinanzierung ab 363 € mtl.\nEZ 08/2022 • 87.000 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 180 Shooting Brake Navi,Parkassist,MBUX",
+      "price_raw": "20.550 €¹",
+      "first_registration": "09/2023",
+      "mileage_km": "77000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLA 180 Shooting Brake Navi,Parkassist,MBUX\n20.550 €¹\nFinanzierung ab 187 € mtl.\nUnfallfrei • EZ 09/2023 • 77.000 km • 100 kW (136 PS) • Benzin\nSpurhalteassistent\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Mercedes-Benz C 200 T d Business Kamera,Navi,LED",
+      "price_raw": "20.590 €¹",
+      "first_registration": "07/2021",
+      "mileage_km": "81000",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C 200 T d Business Kamera,Navi,LED\n20.590 €¹\nFinanzierung ab 187 € mtl.\nUnfallfrei • EZ 07/2021 • 81.000 km • 118 kW (160 PS) • Diesel\nRückfahrkamera\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "BMW X1 sDrive 16d Advantage Navi,Leder,PDC",
+      "price_raw": "17.490 €¹",
+      "first_registration": "04/2021",
+      "mileage_km": "103000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X1 sDrive 16d Advantage Navi,Leder,PDC\n17.490 €¹\nFinanzierung ab 159 € mtl.\nEZ 04/2021 • 103.000 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 180 Shooting Brake 17 Zoll,Navi,AHK",
+      "price_raw": "19.990 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "109000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz CLA 180 Shooting Brake 17 Zoll,Navi,AHK\n19.990 €¹\nFinanzierung ab 182 € mtl.\nUnfallfrei • EZ 11/2022 • 109.000 km • 85 kW (116 PS) • Diesel\nAnhängerkupplung\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "BMW 320 dA Touring Live Cockpit,LED,AHK",
+      "price_raw": "24.290 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "99000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 320 dA Touring Live Cockpit,LED,AHK\n24.290 €¹\nFinanzierung ab 220 € mtl.\nUnfallfrei • EZ 03/2023 • 99.000 km • 140 kW (190 PS) • Diesel\nHead-Up Display\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 200 Shooting Brake AMG LINE,Panoramadach",
+      "price_raw": "26.890 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "67000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz CLA 200 Shooting Brake AMG LINE,Panoramadach\n26.890 €¹\nFinanzierung ab 244 € mtl.\nEZ 05/2023 • 67.000 km • 110 kW (150 PS) • Diesel\nAmbiente-Keyless GO\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "BMW 218 Active Tourer Advantage Kamera,Head UP,LED",
+      "price_raw": "14.990 €¹",
+      "first_registration": "05/2020",
+      "mileage_km": "123000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 218 Active Tourer Advantage Kamera,Head UP,LED\n14.990 €¹\nFinanzierung ab 136 € mtl.\nUnfallfrei • EZ 05/2020 • 123.000 km • 110 kW (150 PS) • Diesel\nNavigationssystem\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "BMW 120 d Advantage Live Cockpit,Navi,LED,",
+      "price_raw": "21.490 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "67000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 120 d Advantage Live Cockpit,Navi,LED,\n21.490 €¹\nFinanzierung ab 195 € mtl.\nUnfallfrei • EZ 03/2023 • 67.000 km • 140 kW (190 PS) • Diesel\nBmw Live Cockpit\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "BMW 320 d xDrive Touring LED,Live Cockpit,Allrad",
+      "price_raw": "26.390 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "55000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 320 d xDrive Touring LED,Live Cockpit,Allrad\n26.390 €¹\nFinanzierung ab 239 € mtl.\nEZ 04/2023 • 55.000 km • 140 kW (190 PS) • Diesel\nALLRADSYSTEM\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "BMW 116 d Advantage Life Cockpit,LED,Sitzheizung",
+      "price_raw": "15.890 €¹",
+      "first_registration": "09/2023",
+      "mileage_km": "72000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 116 d Advantage Life Cockpit,LED,Sitzheizung\n15.890 €¹\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 09/2023 • 72.000 km • 85 kW (116 PS) • Diesel\nel.Sitze mit Memory\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Mercedes-Benz EQA 250 Progressive Head UP,360 Kamera",
+      "price_raw": "28.490 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "84000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Elektro",
+      "raw_text": "Mercedes-Benz EQA 250 Progressive Head UP,360 Kamera\n28.490 €¹\nFinanzierung ab 259 € mtl.\nUnfallfrei • EZ 02/2023 • 84.000 km • 140 kW (190 PS) • Elektro\nHead-Up Display\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Fiesta Cool&Connect 1.1 PDC,Spurassist,Klima",
+      "price_raw": "6.790 €¹",
+      "first_registration": "05/2018",
+      "mileage_km": "114000",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Cool&Connect 1.1 PDC,Spurassist,Klima\n6.790 €¹\nFinanzierung ab 62 € mtl.\nUnfallfrei • EZ 05/2018 • 114.000 km • 52 kW (71 PS) • Benzin\nAppleCarPlay\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Volkswagen Touareg 3.0 V6 Elegance EHybrid Leder,AHK,Memory",
+      "price_raw": "39.990 €¹",
+      "first_registration": "08/2022",
+      "mileage_km": "87000",
+      "power_kw": "280",
+      "power_hp": "381",
+      "fuel_type": "Hybrid",
+      "raw_text": "Volkswagen Touareg 3.0 V6 Elegance EHybrid Leder,AHK,Memory\n39.990 €¹\nFinanzierung ab 363 € mtl.\nEZ 08/2022 • 87.000 km • 280 kW (381 PS) • Hybrid (Benzin/Elektro)\nelektr.Anhängekupplun\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Opel Astra K Sports Tourer Edition 1.2 LED,PDC,Sitzhe",
+      "price_raw": "9.990 €¹",
+      "first_registration": "09/2021",
+      "mileage_km": "108000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra K Sports Tourer Edition 1.2 LED,PDC,Sitzhe\n9.990 €¹\nFinanzierung ab 91 € mtl.\nEZ 09/2021 • 108.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Skoda Scala TSI Active DSG LED,Sitzheizung,Navi",
+      "price_raw": "15.990 €¹",
+      "first_registration": "09/2021",
+      "mileage_km": "63000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Scala TSI Active DSG LED,Sitzheizung,Navi\n15.990 €¹\nFinanzierung ab 145 € mtl.\nUnfallfrei • EZ 09/2021 • 63.000 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Fiesta Cool&Connect LED,Navi,PDC,",
+      "price_raw": "9.290 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "75000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Cool&Connect LED,Navi,PDC,\n9.290 €¹\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 05/2021 • 75.000 km • 70 kW (95 PS) • Benzin\nAppleCarPlay\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Fiesta ST-Line Winter Paket,17 Zoll",
+      "price_raw": "11.990 €¹",
+      "first_registration": "07/2021",
+      "mileage_km": "68000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta ST-Line Winter Paket,17 Zoll\n11.990 €¹\nFinanzierung ab 109 € mtl.\nEZ 07/2021 • 68.000 km • 92 kW (125 PS) • Benzin\n17 Zoll ST LINE Felgen\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Transit Courier Trend",
+      "price_raw": "7.990 €",
+      "first_registration": "03/2018",
+      "mileage_km": "58000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Courier Trend\n7.990 €\nFinanzierung ab 85 € mtl.\nKastenwagen • EZ 03/2018 • 58.000 km • 55 kW (75 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2058 175941090",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2058 175941090"
+    ],
+    "raw_modal_text": "Ausolis Trading GmbH\n4.8 Sterne\n(466)\nAusolis Trading GmbH ,Ihr Partner für die mobile Lösung\nHerzlich Willkommen ..hier finden Sie ausgesuchte Fahrzeuge zu fairen Konditionen\n\nMit unserer Erfahrung im Automobilhandel sind wir IHR Ansprechpartner in Bezug auf den Handel mit Fahrzeugen. Wir sind permanent auf der Suche, nach Fahrzeugen die wir Ihnen zum besten Preis- Leistungverhältnis anbieten können. Durch eine ständige Analyse des Automobilmarktes, sind wir in der Lage Ihnen ständig ein ausgewähltes Angebot an Fahrzeugen zu einem guten Preisleistungsverhältnisses anzubieten.\n\nWir freuen uns nach einer Terminabsprache auf ihren Besuch .Unsere Fahrzeugbestände wechslen wöchentlich so ist es uns möglich ihnen immer das bestmögliche Angebot zu bieten.\n\nHerzlich Willkommen bei der Ausolis Trading GmbH\nFür Sie am Markt.\n\nWir sind Ihr Partner und helfen Ihnen dabei die optimale mobile Lösung zu finden. Eine große Auswahl an Leasingrückläufern – Geschäftswagen und Jahreswagen, gewartet, garantiefähig und in der Regel nicht älter als drei Jahre sind immer verfügbar. Selbstverständlich bieten wir Ihnen auch eine auf Ihre Bedürfnisse zugeschnittene Finanzdienstleistung unserer Partnerbanken an.\n\nWie bieten an ..\n\n Leasingfahrzeuge-Geschäftswagen-\n\n Dienstwagen-Jahreswagen-Elektrofahrzeuge-\n\n junge Gebauchtwagen aller Hersteller \n\n einen ständigen Wechsel des Fahrzeugbestandes-\n\n Winterkompletträder-diverses Zubehör-\n\nFinanzdienstleistung\n\nWir bieten Ihnen zu aktuellen Marktkonditonen unserer Partnerbank individuelle Finanzierungsmöglichkeiten.\n\nFür ein unverbindliches Angebot kontaktieren Sie uns.\n\nAdresse\nWilhelmstrasse 20\nDE-42489 Wülfrath\nKontakt\nTel.: +49 (0)2058 175941090\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n8 Jahren\nInternet\nhttps://www.ausolis.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

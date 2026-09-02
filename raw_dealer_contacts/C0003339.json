@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0003339",
+  "slug": "EAAUTOMOBILEALIMEYELALDI",
+  "url": "https://home.mobile.de/EAAUTOMOBILEALIMEYELALDI",
+  "deep_scraped": true,
+  "telephone": "+49015221323232",
+  "rating_value": "5",
+  "review_count": "101",
+  "vehicle_count": 23,
+  "category_breakdown": {
+    "Pkw\n(23)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz C 180 CGI*AMG-LINE*NIGHTPAKET*AUTOM*LED*TEMPOMAT",
+      "price_raw": "19.999 €",
+      "first_registration": "12/2014",
+      "mileage_km": "96000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 CGI*AMG-LINE*NIGHTPAKET*AUTOM*LED*TEMPOMAT\n19.999 €\nFinanzierung ab 192 € mtl.\nEZ 12/2014 • 96.000 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Mercedes-Benz E 350d FACELIFT*AMG*MUTLIBEAM LED*LEDER*STANDHEI",
+      "price_raw": "25.990 €",
+      "first_registration": "06/2019",
+      "mileage_km": "127000",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 350d FACELIFT*AMG*MUTLIBEAM LED*LEDER*STANDHEI\n25.990 €\nFinanzierung ab 249 € mtl.\nEZ 06/2019 • 127.000 km • 210 kW (286 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Audi TT 2.0 TFSI*QUATTRO*S-LINE+*S-TRONIC*TTS-SITZE",
+      "price_raw": "4.990 €",
+      "first_registration": "03/2016",
+      "mileage_km": "120000",
+      "power_kw": "169",
+      "power_hp": "230",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi TT 2.0 TFSI*QUATTRO*S-LINE+*S-TRONIC*TTS-SITZE\n4.990 €\nFinanzierung ab 48 € mtl.\nBeschädigt • Unfallfahrzeug • Nicht fahrtauglich • EZ 03/2016 • 120.000 km • 169 kW (230 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Mercedes-Benz S 560e AMG*LANG*CHAFFEUR*PANO*MASSAGE*MULTIBEAM*",
+      "price_raw": "57.990 €",
+      "first_registration": "01/2020",
+      "mileage_km": "87000",
+      "power_kw": "270",
+      "power_hp": "367",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz S 560e AMG*LANG*CHAFFEUR*PANO*MASSAGE*MULTIBEAM*\n57.990 €\nFinanzierung ab 555 € mtl.\nUnfallfrei • EZ 01/2020 • 87.000 km • 270 kW (367 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Peugeot 208 GT-LINE*ALLURE*RÜCKFAHRKAMERA*SITZHEIZ*PDC*",
+      "price_raw": "5.499 €",
+      "first_registration": "06/2015",
+      "mileage_km": "78000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 208 GT-LINE*ALLURE*RÜCKFAHRKAMERA*SITZHEIZ*PDC*\n5.499 €\nFinanzierung ab 53 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 06/2015 • 78.000 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Ford Fiesta ST-LINE*AUTOMATIK*BEHEIZTE SCHEIBE*SPUR*1",
+      "price_raw": "11.290 €",
+      "first_registration": "02/2019",
+      "mileage_km": "122000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta ST-LINE*AUTOMATIK*BEHEIZTE SCHEIBE*SPUR*1\n11.290 €\nFinanzierung ab 109 € mtl.\nUnfallfrei • EZ 02/2019 • 122.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Citroën C3 Attraction 1.HAND*5-TÜRER*ZAHNRIEMEN GEMACHT",
+      "price_raw": "3.490 €",
+      "first_registration": "04/2014",
+      "mileage_km": "83000",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 Attraction 1.HAND*5-TÜRER*ZAHNRIEMEN GEMACHT\n3.490 €\nFinanzierung ab 34 € mtl.\nEZ 04/2014 • 83.000 km • 50 kW (68 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Ford Focus Turnier*ZAHNRIEMEN+KUPPLUNG NEU*LENKRADHEI",
+      "price_raw": "5.790 €",
+      "first_registration": "04/2016",
+      "mileage_km": "134000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier*ZAHNRIEMEN+KUPPLUNG NEU*LENKRADHEI\n5.790 €\nFinanzierung ab 56 € mtl.\nUnfallfrei • EZ 04/2016 • 134.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "MINI Countryman D Cooper*PANORAMA*XENON*NAVI*LEDER*",
+      "price_raw": "4.790 €",
+      "first_registration": "07/2016",
+      "mileage_km": "72000",
+      "power_kw": "82",
+      "power_hp": "111",
+      "fuel_type": "Diesel",
+      "raw_text": "MINI Countryman D Cooper*PANORAMA*XENON*NAVI*LEDER*\n4.790 €\nFinanzierung ab 46 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 07/2016 • 72.000 km • 82 kW (111 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Kia Rio SPIRIT 1.4*LENKRADHEIZUNG*LED*KLIMAAUTOM*PDC",
+      "price_raw": "3.699 €",
+      "first_registration": "11/2013",
+      "mileage_km": "140000",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Rio SPIRIT 1.4*LENKRADHEIZUNG*LED*KLIMAAUTOM*PDC\n3.699 €\nFinanzierung ab 36 € mtl.\nBeschädigt • EZ 11/2013 • 140.000 km • 80 kW (109 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Golf V Plus Goal 1.6 AUTOMATIK*NAVI*SITZHEIZ*PDC",
+      "price_raw": "4.299 €",
+      "first_registration": "03/2006",
+      "mileage_km": "140000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf V Plus Goal 1.6 AUTOMATIK*NAVI*SITZHEIZ*PDC\n4.299 €\nFinanzierung ab 78 € mtl.\nBeschädigt • EZ 03/2006 • 140.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Renault Kangoo 1.2 TCe*LPG*5-SITZER*2xSCHIEBETÜR*EURO 6",
+      "price_raw": "5.299 €",
+      "first_registration": "04/2016",
+      "mileage_km": "125000",
+      "power_kw": "84",
+      "power_hp": "114",
+      "fuel_type": "LPG",
+      "raw_text": "Renault Kangoo 1.2 TCe*LPG*5-SITZER*2xSCHIEBETÜR*EURO 6\n5.299 €\nFinanzierung ab 51 € mtl.\nBeschädigt • EZ 04/2016 • 125.000 km • 84 kW (114 PS) • Autogas (LPG)\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Citroën C3 Picasso Tendance 1.6 KLIMA TEMPOMAT AHK EURO5",
+      "price_raw": "1.599 €",
+      "first_registration": "04/2009",
+      "mileage_km": "150000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 Picasso Tendance 1.6 KLIMA TEMPOMAT AHK EURO5\n1.599 €\nFinanzierung ab 31 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 04/2009 • 150.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Opel Astra Twin Top Cosmo 1.8 LPG CABRIO*MOTORSCHADEN",
+      "price_raw": "1.899 €",
+      "first_registration": "06/2007",
+      "mileage_km": "165000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "LPG",
+      "raw_text": "Opel Astra Twin Top Cosmo 1.8 LPG CABRIO*MOTORSCHADEN\n1.899 €\nFinanzierung ab 26 € mtl.\nBeschädigt • Nicht fahrtauglich • EZ 06/2007 • 165.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Renault Scenic BOSE Edition 110 dCi*LEDER*NAVI*KEYLESS",
+      "price_raw": "1.990 €",
+      "first_registration": "09/2015",
+      "mileage_km": "190000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Scenic BOSE Edition 110 dCi*LEDER*NAVI*KEYLESS\n1.990 €\nFinanzierung ab 32 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 09/2015 • 190.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Mazda 6 2.2 CRDT Sports-Line*LAGERSCHADEN*XENON*LEDER",
+      "price_raw": "1.990 €",
+      "first_registration": "07/2011",
+      "mileage_km": "190000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Mazda 6 2.2 CRDT Sports-Line*LAGERSCHADEN*XENON*LEDER\n1.990 €\nFinanzierung ab 32 € mtl.\nBeschädigt • EZ 07/2011 • 190.000 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "BMW 730d *MOTORSCHADEN* SCHIEBEDACH*LEDER*XENON*F01",
+      "price_raw": "3.999 €",
+      "first_registration": "12/2009",
+      "mileage_km": "218000",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 730d *MOTORSCHADEN* SCHIEBEDACH*LEDER*XENON*F01\n3.999 €\nFinanzierung ab 39 € mtl.\nBeschädigt • Nicht fahrtauglich • EZ 12/2009 • 218.000 km • 180 kW (245 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Renault Fluence Dynamique 1.5 DCI*LEDER*NAVI*SCHIEBEDACH",
+      "price_raw": "1.790 €",
+      "first_registration": "10/2010",
+      "mileage_km": "210000",
+      "power_kw": "78",
+      "power_hp": "106",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Fluence Dynamique 1.5 DCI*LEDER*NAVI*SCHIEBEDACH\n1.790 €\nFinanzierung ab 29 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 10/2010 • 210.000 km • 78 kW (106 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Opel Astra K *AUTOMATIK*LED*SPUR*ACC*NAVI*AHK*1.6CDTI",
+      "price_raw": "2.999 €",
+      "first_registration": "09/2018",
+      "mileage_km": "230000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Astra K *AUTOMATIK*LED*SPUR*ACC*NAVI*AHK*1.6CDTI\n2.999 €\nFinanzierung ab 29 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 09/2018 • 230.000 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Renault Modus Avantage KLIMAANLAGE*TÜV+SERVICE NEU*",
+      "price_raw": "2.490 €",
+      "first_registration": "05/2008",
+      "mileage_km": "220000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Modus Avantage KLIMAANLAGE*TÜV+SERVICE NEU*\n2.490 €\nFinanzierung ab 28 € mtl.\nEZ 05/2008 • 220.000 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2203 290012289",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2203 290012289"
+    ],
+    "raw_modal_text": "EA Automobile Köln\n5 Sterne\n(101)\nEA Automobile Köln\nEA Automobile heißt Sie herzlich willkommen! Wir sind der neue Ansprechpartner in Sachen PKW Ankauf, Verkauf, Vermittlung und Umbau und Tuning\n\nEA Automobile heißt Sie herzlich willkommen!  Wir sind der neue Ansprechpartner in Sachen PKW Ankauf, Verkauf, Vermittlung, Umbau und Tuning.\n\nPKW An- & Verkauf, PKW Vermittlung, Kundenauftrag\nEA Automobile heißt Sie herzlich willkommen! Wir sind Ihr Ansprechpartner in Sachen PKW Ankauf, Verkauf, Vermittlung, Umbau und Tuning\nAdresse\nHeide Strasse 20\nDE-51147 Köln/Wahn\nKontakt\nTel.: +49 (0)2203 290012289\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n10 Jahren\nInternet\nhttps://www.ea-automobile-koeln.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

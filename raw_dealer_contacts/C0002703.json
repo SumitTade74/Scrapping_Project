@@ -1,0 +1,29 @@
+{
+  "haendler_id": "C0002703",
+  "slug": "BMCAR",
+  "url": "https://home.mobile.de/BMCAR",
+  "deep_scraped": true,
+  "telephone": "+4917913343401334340",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 0179 1334340",
+    "mobile_phone": "+49 1791334340",
+    "fax": "+49 02151 199154",
+    "all_numbers_found": [
+      "+49 1791334340",
+      "+49 0179 1334340",
+      "+49 02151 199154"
+    ],
+    "raw_modal_text": "BM- CAR\nBM- CAR\nAdresse\nZum Kuckeshof\nDE-47239 Duisburg - Rumeln-Kaldenhausen\nKontakt\nTel.: +49 1791334340 1334340\nMobil: +49 0179 1334340\nFax: +49 02151 199154\nWir sprechen\nDeutsch\nBei mobile.de seit\n13 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

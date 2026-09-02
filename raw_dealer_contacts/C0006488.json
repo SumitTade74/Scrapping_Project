@@ -1,0 +1,204 @@
+{
+  "haendler_id": "C0006488",
+  "slug": "TOPMOBILE",
+  "url": "https://home.mobile.de/TOPMOBILE",
+  "deep_scraped": true,
+  "telephone": "+4920863533533",
+  "rating_value": "4.3",
+  "review_count": "5",
+  "vehicle_count": 15,
+  "category_breakdown": {
+    "Pkw\n(15)": 16
+  },
+  "vehicle_count_found": 16,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz SLK 200 Kompressor \"\"AUTOMATIK",
+      "price_raw": "7.790 €",
+      "first_registration": "06/2002",
+      "mileage_km": "105000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nMercedes-Benz SLK 200 Kompressor \"\"AUTOMATIK\n7.790 €\nFinanzierung ab 83 € mtl.\nUnfallfrei • EZ 06/2002 • 105.000 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Volkswagen up! high up! BMT Navi-Temp.5 Türig",
+      "price_raw": "6.390 €",
+      "first_registration": "09/2013",
+      "mileage_km": "127000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen up! high up! BMT Navi-Temp.5 Türig\n6.390 €\nFinanzierung ab 68 € mtl.\nUnfallfrei • EZ 09/2013 • 127.000 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Renault Captur XMOD",
+      "price_raw": "7.890 €",
+      "first_registration": "12/2015",
+      "mileage_km": "79500",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Captur XMOD\n7.890 €\nFinanzierung ab 84 € mtl.\nUnfallfrei • EZ 12/2015 • 79.500 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Ford Fiesta Sync Edition 5Türig",
+      "price_raw": "5.490 €",
+      "first_registration": "02/2015",
+      "mileage_km": "94000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Sync Edition 5Türig\n5.490 €\nFinanzierung ab 58 € mtl.\nUnfallfrei • EZ 02/2015 • 94.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Peugeot 308 SW Sport Plus Panoramadach",
+      "price_raw": "4.990 €",
+      "first_registration": "09/2009",
+      "mileage_km": "100000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 308 SW Sport Plus Panoramadach\n4.990 €\nFinanzierung ab 53 € mtl.\nUnfallfrei • EZ 09/2009 • 100.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Mercedes-Benz SLK 200 Kompressor \"\"AUTOMATIK",
+      "price_raw": "7.790 €",
+      "first_registration": "06/2002",
+      "mileage_km": "105000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SLK 200 Kompressor \"\"AUTOMATIK\n7.790 €\nFinanzierung ab 83 € mtl.\nUnfallfrei • EZ 06/2002 • 105.000 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Mercedes-Benz E 200 E T-Modell E 200 Kompressor 14500KM",
+      "price_raw": "5.990 €",
+      "first_registration": "05/2004",
+      "mileage_km": "145000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 200 E T-Modell E 200 Kompressor 14500KM\n5.990 €\nFinanzierung ab 64 € mtl.\nUnfallfrei • EZ 05/2004 • 145.000 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Opel Astra H GTC Edition",
+      "price_raw": "3.490 €",
+      "first_registration": "01/2009",
+      "mileage_km": "143500",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra H GTC Edition\n3.490 €\nFinanzierung ab 37 € mtl.\nUnfallfrei • EZ 01/2009 • 143.500 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Opel Signum Edition",
+      "price_raw": "3.990 €",
+      "first_registration": "05/2006",
+      "mileage_km": "127000",
+      "power_kw": "114",
+      "power_hp": "155",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Signum Edition\n3.990 €\nFinanzierung ab 43 € mtl.\nUnfallfrei • EZ 05/2006 • 127.000 km • 114 kW (155 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Audi A4 Avant S line Sportpaket / plus",
+      "price_raw": "6.990 €",
+      "first_registration": "02/2009",
+      "mileage_km": "180000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A4 Avant S line Sportpaket / plus\n6.990 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 02/2009 • 180.000 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "NEUPeugeot 207 CC Cabrio-Coupe Sport",
+      "price_raw": "3.990 €",
+      "first_registration": "06/2008",
+      "mileage_km": "158000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUPeugeot 207 CC Cabrio-Coupe Sport\n3.990 €\nFinanzierung ab 43 € mtl.\nUnfallfrei • EZ 06/2008 • 158.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Audi A5 Sportback 2.0 TFSI",
+      "price_raw": "6.990 €",
+      "first_registration": "09/2010",
+      "mileage_km": "194500",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A5 Sportback 2.0 TFSI\n6.990 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 09/2010 • 194.500 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Citroën C3 1.6 16V Exclusive SensoDrive",
+      "price_raw": "3.990 €",
+      "first_registration": "05/2003",
+      "mileage_km": "139800",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 1.6 16V Exclusive SensoDrive\n3.990 €\nFinanzierung ab 43 € mtl.\nUnfallfrei • EZ 05/2003 • 139.800 km • 80 kW (109 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Jaguar XF 3.0 V6 Diesel S Premium Luxury",
+      "price_raw": "6.990 €",
+      "first_registration": "06/2010",
+      "mileage_km": "210000",
+      "power_kw": "202",
+      "power_hp": "275",
+      "fuel_type": "Diesel",
+      "raw_text": "Jaguar XF 3.0 V6 Diesel S Premium Luxury\n6.990 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 06/2010 • 210.000 km • 202 kW (275 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Porsche 944 H-Kennzeichen",
+      "price_raw": "9.900 €",
+      "first_registration": "08/1983",
+      "mileage_km": "167000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 944 H-Kennzeichen\n9.900 €\nFinanzierung ab 105 € mtl.\nUnfallfrei • EZ 08/1983 • 167.000 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Jaguar XJ6 H-Kennzeichen Oldtimer",
+      "price_raw": "14.900 €",
+      "first_registration": "12/1982",
+      "mileage_km": "177000",
+      "power_kw": "151",
+      "power_hp": "205",
+      "fuel_type": "Benzin",
+      "raw_text": "Jaguar XJ6 H-Kennzeichen Oldtimer\n14.900 €\nFinanzierung ab 158 € mtl.\nUnfallfrei • EZ 12/1982 • 177.000 km • 151 kW (205 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)208 2077776533",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)208 2077776533"
+    ],
+    "raw_modal_text": "Top Mobile\n4.3 Sterne\n(5)\nTop Mobile\nAdresse\nBiefangstrasse 95\nDE-46149 Oberhausen\nKontakt\nTel.: +49 (0)208 2077776533\nWir sprechen\nDeutsch\nBei mobile.de seit\n10 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

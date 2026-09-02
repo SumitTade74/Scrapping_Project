@@ -1,0 +1,240 @@
+{
+  "haendler_id": "C0002605",
+  "slug": "BENS-AUTOMOBILE",
+  "url": "https://home.mobile.de/BENS-AUTOMOBILE",
+  "deep_scraped": true,
+  "telephone": "+491713244763",
+  "rating_value": "4.9",
+  "review_count": "48",
+  "vehicle_count": 19,
+  "category_breakdown": {
+    "Pkw\n(12)": 12,
+    "Transporter oder Lkw bis 7,5 t\n(5)": 5,
+    "Wohnmobil oder -wagen\n(1)": 1,
+    "Lkw über 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 19,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz C 180 Limousine Automatik W204 MoPf Navi SHZ PDC",
+      "price_raw": "11.900 €",
+      "first_registration": "03/2012",
+      "mileage_km": "118238",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 Limousine Automatik W204 MoPf Navi SHZ PDC\n11.900 €\nFinanzierung ab 127 € mtl.\nUnfallfrei • EZ 03/2012 • 118.238 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "BMW 218 2 Active Tourer 218 d Luxury Line Haman Pano",
+      "price_raw": "13.900 €",
+      "first_registration": "06/2016",
+      "mileage_km": "98500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 218 2 Active Tourer 218 d Luxury Line Haman Pano\n13.900 €\nFinanzierung ab 148 € mtl.\nUnfallfrei • EZ 06/2016 • 98.500 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volvo XC40 Momentum Pro 2WD",
+      "price_raw": "18.650 €¹",
+      "first_registration": "06/2019",
+      "mileage_km": "82430",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Volvo XC40 Momentum Pro 2WD\n18.650 €¹\nFinanzierung ab 198 € mtl.\nUnfallfrei • EZ 06/2019 • 82.430 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "MINI Mini Cooper One Panorama",
+      "price_raw": "4.490 €",
+      "first_registration": "06/2010",
+      "mileage_km": "135700",
+      "power_kw": "72",
+      "power_hp": "98",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI Mini Cooper One Panorama\n4.490 €\nFinanzierung ab 48 € mtl.\nUnfallfrei • EZ 06/2010 • 135.700 km • 72 kW (98 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Ford Ranger Wildtrak Doppelk. 4x4 Leder AHK Kamera",
+      "price_raw": "17.890 €¹",
+      "first_registration": "03/2021",
+      "mileage_km": "206500",
+      "power_kw": "156",
+      "power_hp": "212",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Ranger Wildtrak Doppelk. 4x4 Leder AHK Kamera\n17.890 €¹\nFinanzierung ab 190 € mtl.\nUnfallfrei • EZ 03/2021 • 206.500 km • 156 kW (212 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz CLK230K. 2.Hand Klima Sitzh. Xenon Klima Holzle.",
+      "price_raw": "3.300 €",
+      "first_registration": "12/2000",
+      "mileage_km": "178000",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLK230K. 2.Hand Klima Sitzh. Xenon Klima Holzle.\n3.300 €\nFinanzierung ab 35 € mtl.\nUnfallfrei • EZ 12/2000 • 178.000 km • 145 kW (197 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volkswagen T3 Multivan Wohnmobil Zulassung",
+      "price_raw": "6.890 €",
+      "first_registration": "01/1987",
+      "mileage_km": "142000",
+      "power_kw": "57",
+      "power_hp": "77",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T3 Multivan Wohnmobil Zulassung\n6.890 €\nFinanzierung ab 74 € mtl.\nUnfallfrei • EZ 01/1987 • 142.000 km • 57 kW (77 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Audi TT Coupe 1.8T 1.Hand Scheckheftgepflegt SitzH.",
+      "price_raw": "4.890 €",
+      "first_registration": "03/2001",
+      "mileage_km": "180000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi TT Coupe 1.8T 1.Hand Scheckheftgepflegt SitzH.\n4.890 €\nFinanzierung ab 52 € mtl.\nEZ 03/2001 • 180.000 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Ford Taunus",
+      "price_raw": "6.750 €",
+      "first_registration": "02/1968",
+      "mileage_km": "96900",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Taunus\n6.750 €\nFinanzierung ab 72 € mtl.\nUnfallfrei • EZ 02/1968 • 96.900 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volkswagen Käfer Cabrio 1303 37kW Blaupunkt",
+      "price_raw": "13.990 €",
+      "first_registration": "06/1976",
+      "mileage_km": "31000",
+      "power_kw": "37",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Käfer Cabrio 1303 37kW Blaupunkt\n13.990 €\nFinanzierung ab 149 € mtl.\nUnfallfrei • EZ 06/1976 • 31.000 km • 37 kW (50 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "NEUMercedes-Benz A 160 ELEGANCE Klima el. Fenster TÜV 08/2027",
+      "price_raw": "1.390 €",
+      "first_registration": "06/2002",
+      "mileage_km": "209000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUMercedes-Benz A 160 ELEGANCE Klima el. Fenster TÜV 08/2027\n1.390 €\nFinanzierung ab 27 € mtl.\nUnfallfrei • EZ 06/2002 • 209.000 km • 75 kW (102 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Peugeot 504 20V Pick-Up Pritsche Plane",
+      "price_raw": "12.500 €",
+      "first_registration": "05/1986",
+      "mileage_km": "240000",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot 504 20V Pick-Up Pritsche Plane\n12.500 €\nFinanzierung ab 133 € mtl.\nReparierter Unfallschaden • EZ 05/1986 • 240.000 km • 59 kW (80 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volkswagen T6.1 Transporter Kasten FWD DSG",
+      "price_raw": "13.437 € (Netto)¹",
+      "first_registration": "11/2020",
+      "mileage_km": "175097",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6.1 Transporter Kasten FWD DSG\n13.437 € (Netto)¹\n15.990 € (Brutto)\nFinanzierung ab 170 € mtl.\nKastenwagen • EZ 11/2020 • 175.097 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter II Wohnmobil Potential 519 Automatik V6",
+      "price_raw": "14.990 €",
+      "first_registration": "11/2016",
+      "mileage_km": "247000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter II Wohnmobil Potential 519 Automatik V6\n14.990 €\nFinanzierung ab 159 € mtl.\nRettungswagen • EZ 11/2016 • 247.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter II Pritsche 514 Motorschaden Krankenwag",
+      "price_raw": "4.990 €",
+      "first_registration": "07/2012",
+      "mileage_km": "229000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter II Pritsche 514 Motorschaden Krankenwag\n4.990 €\nFinanzierung ab 53 € mtl.\nBeschädigt • Rettungswagen • EZ 07/2012 • 229.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter II 416 CDI RTW Wohnmobil Potenzial",
+      "price_raw": "8.990 €",
+      "first_registration": "07/2011",
+      "mileage_km": "229000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter II 416 CDI RTW Wohnmobil Potenzial\n8.990 €\nFinanzierung ab 96 € mtl.\nRettungswagen • EZ 07/2011 • 229.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter II 519 CDI RTW Wohnmobil Potenzial",
+      "price_raw": "12.990 €",
+      "first_registration": "04/2015",
+      "mileage_km": "316000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter II 519 CDI RTW Wohnmobil Potenzial\n12.990 €\nFinanzierung ab 138 € mtl.\nRettungswagen • EZ 04/2015 • 316.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Volkswagen SO. KFZ. Wohnmobil",
+      "price_raw": "2.700 €",
+      "first_registration": "07/1982",
+      "mileage_km": "77400",
+      "power_kw": "37",
+      "power_hp": "50",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen SO. KFZ. Wohnmobil\n2.700 €\nFinanzierung ab 51 € mtl.\nWohnmobil andere • 4.570 mm • Bis 2.400 kg • EZ 07/1982 • 77.400 km • 37 kW (50 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    },
+    {
+      "title": "Mercedes-Benz Vario FG / 818 D OM 904 LA",
+      "price_raw": "23.445 € (Netto)¹",
+      "first_registration": "09/2011",
+      "mileage_km": "225955",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vario FG / 818 D OM 904 LA\n23.445 € (Netto)¹\n27.900 € (Brutto)\nAbschleppwagen • Bis 7.490 kg • EZ 09/2011 • 225.955 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2371 547116020",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2371 547116020"
+    ],
+    "raw_modal_text": "Ben's Automobil GmbH\n4.9 Sterne\n(48)\nBen´s Automobil GmbH\nHerzlich Willkommen! Seit über 30 Jahren Handel mit u.a. Mercedes-Benz Fahrzeugen.\n\nFinanzierung, Leasing oder Garantie möglich.\n\nWir sind während des Corona-Lockdowns weiterhin für Sie da!Unseren Verkauf erreichen Sie telefonisch, per Mail oder Online.\n\nWir sind während des Corona-Lockdowns weiterhin für Sie da!\nSie erreichen uns per Mail, telefonisch oder Online.\nAdresse\nGerlingser Weg 40\nDE-58638 Iserlohn\nKontakt\nTel.: +49 (0)2371 547116020\nWir sprechen\nDeutsch, Français, English, Italiano\nBei mobile.de seit\n23 Jahren\nInternet\nhttps://www.bens-automobile.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

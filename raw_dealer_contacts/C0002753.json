@@ -1,0 +1,27 @@
+{
+  "haendler_id": "C0002753",
+  "slug": "BONUSNordWestGmbH",
+  "url": "https://home.mobile.de/BONUSNordWestGmbH",
+  "deep_scraped": true,
+  "telephone": "+4928619202492",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 2861 9202492",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 2861 9202492"
+    ],
+    "raw_modal_text": "BONUS NordWest GmbH\nBONUS NordWest GmbH\nAdresse\nAhauser Str. 25\nDE-46325 Borken\nKontakt\nTel.: +49 2861 9202492\nWir sprechen\nDeutsch\nBei mobile.de seit\n11 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

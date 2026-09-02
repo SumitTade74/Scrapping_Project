@@ -1,0 +1,393 @@
+{
+  "haendler_id": "C0005964",
+  "slug": "RSREISEMOBILE",
+  "url": "https://home.mobile.de/RSREISEMOBILE",
+  "deep_scraped": true,
+  "telephone": "+492083066941",
+  "rating_value": "4.9",
+  "review_count": "446",
+  "vehicle_count": 152,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(139)": 20,
+    "Pkw\n(12)": 12,
+    "Lkw über 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 33,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz Marco Polo V 250 CDI *Navi*Küche*190 PS*",
+      "price_raw": "38.800 €¹",
+      "first_registration": "03/2021",
+      "mileage_km": "117314",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Marco Polo V 250 CDI *Navi*Küche*190 PS*\n38.800 €¹\nFinanzierung ab 240 € mtl.\nBeschädigt • Kastenwagen • 5.140 mm • Bis 3.100 kg • EZ 03/2021 • 117.314 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS",
+      "price_raw": "45.750 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "73633",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS\n45.750 €¹\nFinanzierung ab 283 € mtl.\nKastenwagen • 5.140 mm • Bis 3.100 kg • EZ 06/2022 • 73.633 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS",
+      "price_raw": "45.900 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "70337",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS\n45.900 €¹\nFinanzierung ab 284 € mtl.\nKastenwagen • 5.140 mm • Bis 3.100 kg • EZ 06/2022 • 70.337 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS",
+      "price_raw": "47.900 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "60826",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS\n47.900 €¹\nFinanzierung ab 296 € mtl.\nKastenwagen • 5.140 mm • Bis 3.100 kg • EZ 04/2022 • 60.826 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "Volkswagen California T6.1 Ocean",
+      "price_raw": "48.900 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "87240",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen California T6.1 Ocean\n48.900 €¹\nFinanzierung ab 302 € mtl.\nKastenwagen • Bis 3.000 kg • EZ 07/2022 • 87.240 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS",
+      "price_raw": "49.900 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "48696",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS\n49.900 €¹\nFinanzierung ab 309 € mtl.\nKastenwagen • 5.140 mm • Bis 3.100 kg • EZ 04/2022 • 48.696 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "Weinsberg CaraSuite 650 MF *Hubbett*Franz. Bett*5Personen*",
+      "price_raw": "33.900 €¹",
+      "first_registration": "06/2020",
+      "mileage_km": "111262",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Weinsberg CaraSuite 650 MF *Hubbett*Franz. Bett*5Personen*\n33.900 €¹\nFinanzierung ab 210 € mtl.\nTeilintegrierter • 6.990 mm • Bis 3.500 kg • EZ 06/2020 • 111.262 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "NEUCarthago Tourer I 142 QB *SAT*2xTV*Solar*AHK*5Personen*",
+      "price_raw": "49.500 €",
+      "first_registration": "06/2012",
+      "mileage_km": "88890",
+      "power_kw": "109",
+      "power_hp": "148",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUCarthago Tourer I 142 QB *SAT*2xTV*Solar*AHK*5Personen*\n49.500 €\nFinanzierung ab 306 € mtl.\nIntegrierter • 6.820 mm • Bis 4.250 kg • EZ 06/2012 • 88.890 km • 109 kW (148 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "Weinsberg CaraSuite 650MF *Markise*5Personen*",
+      "price_raw": "36.900 €¹",
+      "first_registration": "06/2020",
+      "mileage_km": "123021",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Weinsberg CaraSuite 650MF *Markise*5Personen*\n36.900 €¹\nFinanzierung ab 228 € mtl.\nTeilintegrierter • 6.990 mm • Bis 3.500 kg • EZ 06/2020 • 123.021 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "NEUKnaus Sky I 700 *Markise*SAT+TV*RFK*Doppelboden*",
+      "price_raw": "52.900 €",
+      "first_registration": "05/2014",
+      "mileage_km": "68635",
+      "power_kw": "109",
+      "power_hp": "148",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUKnaus Sky I 700 *Markise*SAT+TV*RFK*Doppelboden*\n52.900 €\nFinanzierung ab 327 € mtl.\nIntegrierter • 7.435 mm • Bis 4.000 kg • EZ 05/2014 • 68.635 km • 109 kW (148 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "Weinsberg CaraSuite 650 MF *Lederausst*fr.Längsb.*Hubbett*",
+      "price_raw": "34.900 €¹",
+      "first_registration": "06/2020",
+      "mileage_km": "128687",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Weinsberg CaraSuite 650 MF *Lederausst*fr.Längsb.*Hubbett*\n34.900 €¹\nFinanzierung ab 216 € mtl.\nTeilintegrierter • 6.990 mm • Bis 3.500 kg • EZ 06/2020 • 128.687 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "HYMER / ERIBA / HYMERCAR T 614 SL *SAT*TV*2xKlima*Luftfed.*RFK*Solar*",
+      "price_raw": "44.900 €",
+      "first_registration": "08/2010",
+      "mileage_km": "99174",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "HYMER / ERIBA / HYMERCAR T 614 SL *SAT*TV*2xKlima*Luftfed.*RFK*Solar*\n44.900 €\nFinanzierung ab 278 € mtl.\nTeilintegrierter • 7.195 mm • Bis 4.500 kg • EZ 08/2010 • 99.174 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "Pilote P 600 P Essentiel SAT*TV*Lithium*2xSolar*Kamera*",
+      "price_raw": "44.900 €",
+      "first_registration": "01/2018",
+      "mileage_km": "49790",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Pilote P 600 P Essentiel SAT*TV*Lithium*2xSolar*Kamera*\n44.900 €\nFinanzierung ab 278 € mtl.\nTeilintegrierter • 5.960 mm • Bis 3.500 kg • EZ 01/2018 • 49.790 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "Challenger Mageo 270 *2xKlima*SAT*TV*Automatik*Kamera*Solar",
+      "price_raw": "53.900 €",
+      "first_registration": "08/2018",
+      "mileage_km": "59090",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Challenger Mageo 270 *2xKlima*SAT*TV*Automatik*Kamera*Solar\n53.900 €\nFinanzierung ab 333 € mtl.\nTeilintegrierter • 6.999 mm • Bis 3.500 kg • EZ 08/2018 • 59.090 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "NEUBürstner Ixeo I 728 Automatik*SAT*TV*Alu18\"*Lithium*DuoC",
+      "price_raw": "57.900 €",
+      "first_registration": "06/2018",
+      "mileage_km": "60890",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUBürstner Ixeo I 728 Automatik*SAT*TV*Alu18\"*Lithium*DuoC\n57.900 €\nFinanzierung ab 358 € mtl.\nIntegrierter • 7.490 mm • Bis 4.090 kg • EZ 06/2018 • 60.890 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "Laika Ecovip 409 *Wechselrichter*2xKlima*SAT*TV*Navi*",
+      "price_raw": "64.900 €",
+      "first_registration": "05/2018",
+      "mileage_km": "105714",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Laika Ecovip 409 *Wechselrichter*2xKlima*SAT*TV*Navi*\n64.900 €\nFinanzierung ab 401 € mtl.\nTeilintegrierter • 7.490 mm • Bis 4.250 kg • EZ 05/2018 • 105.714 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "NEURapido 1001 DFD SAT*2xTV*2xKlima*2xBatterie*ALDE*Kamera",
+      "price_raw": "57.900 €",
+      "first_registration": "12/2011",
+      "mileage_km": "83890",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "NEURapido 1001 DFD SAT*2xTV*2xKlima*2xBatterie*ALDE*Kamera\n57.900 €\nFinanzierung ab 358 € mtl.\nIntegrierter • 8.488 mm • Bis 5.000 kg • EZ 12/2011 • 83.890 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "NEUChausson Excaltis 7018 *SAT*TV*2xBatterie*AHK*Alarmanlage",
+      "price_raw": "46.900 €",
+      "first_registration": "04/2014",
+      "mileage_km": "36090",
+      "power_kw": "109",
+      "power_hp": "148",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUChausson Excaltis 7018 *SAT*TV*2xBatterie*AHK*Alarmanlage\n46.900 €\nFinanzierung ab 290 € mtl.\nIntegrierter • 7.385 mm • Bis 4.250 kg • EZ 04/2014 • 36.090 km • 109 kW (148 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "HYMER / ERIBA / HYMERCAR B 525 SL *Automatik*SAT*Markise*Radio*1. Hand*",
+      "price_raw": "42.900 €",
+      "first_registration": "08/2007",
+      "mileage_km": "96090",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "HYMER / ERIBA / HYMERCAR B 525 SL *Automatik*SAT*Markise*Radio*1. Hand*\n42.900 €\nFinanzierung ab 334 € mtl.\nIntegrierter • 6.690 mm • Bis 3.500 kg • EZ 08/2007 • 96.090 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "Ahorn Canada AE *Lithium*Rahmenfenster*Kamera*Markise*",
+      "price_raw": "47.900 €",
+      "first_registration": "03/2021",
+      "mileage_km": "40690",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Diesel",
+      "raw_text": "Ahorn Canada AE *Lithium*Rahmenfenster*Kamera*Markise*\n47.900 €\nFinanzierung ab 296 € mtl.\nAlkoven • 7.474 mm • Bis 3.500 kg • EZ 03/2021 • 40.690 km • 107 kW (145 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(139)"
+    },
+    {
+      "title": "BMW Z4 Roadster *M-Sportpaket II* Navi*Leder*Xenon*",
+      "price_raw": "22.900 €",
+      "first_registration": "05/2015",
+      "mileage_km": "54065",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW Z4 Roadster *M-Sportpaket II* Navi*Leder*Xenon*\n22.900 €\nFinanzierung ab 160 € mtl.\nUnfallfrei • EZ 05/2015 • 54.065 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS",
+      "price_raw": "38.800 €¹",
+      "first_registration": "03/2021",
+      "mileage_km": "117314",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS\n38.800 €¹\nFinanzierung ab 271 € mtl.\nBeschädigt • EZ 03/2021 • 117.314 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS*",
+      "price_raw": "45.750 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "73633",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS*\n45.750 €¹\nFinanzierung ab 320 € mtl.\nEZ 06/2022 • 73.633 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS*",
+      "price_raw": "45.900 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "70337",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS*\n45.900 €¹\nFinanzierung ab 321 € mtl.\nEZ 06/2022 • 70.337 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS*",
+      "price_raw": "47.900 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "60826",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS*\n47.900 €¹\nFinanzierung ab 335 € mtl.\nEZ 04/2022 • 60.826 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volkswagen T6.1 California Ocean",
+      "price_raw": "48.900 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "87240",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6.1 California Ocean\n48.900 €¹\nFinanzierung ab 342 € mtl.\nEZ 07/2022 • 87.240 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS*",
+      "price_raw": "49.900 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "48696",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Marco Polo V250CDI *Navi*Küche*190PS*\n49.900 €¹\nFinanzierung ab 349 € mtl.\nEZ 04/2022 • 48.696 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Land Rover Range Rover Evoque SE Dynamic *Navi*Vollleder*",
+      "price_raw": "14.900 €",
+      "first_registration": "06/2016",
+      "mileage_km": "128133",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover Evoque SE Dynamic *Navi*Vollleder*\n14.900 €\nFinanzierung ab 105 € mtl.\nUnfallfrei • EZ 06/2016 • 128.133 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Audi A6 3.0 TDI Quattro Competition S-Line *VOLL*",
+      "price_raw": "24.900 €",
+      "first_registration": "02/2017",
+      "mileage_km": "169500",
+      "power_kw": "240",
+      "power_hp": "326",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A6 3.0 TDI Quattro Competition S-Line *VOLL*\n24.900 €\nFinanzierung ab 174 € mtl.\nUnfallfrei • EZ 02/2017 • 169.500 km • 240 kW (326 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Abarth 595 Urban *Alu17\"*PDC*KlimaAuto*SportAGA*165PS*",
+      "price_raw": "18.450 €",
+      "first_registration": "03/2023",
+      "mileage_km": "49900",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Benzin",
+      "raw_text": "Abarth 595 Urban *Alu17\"*PDC*KlimaAuto*SportAGA*165PS*\n18.450 €\nFinanzierung ab 129 € mtl.\nUnfallfrei • EZ 03/2023 • 49.900 km • 121 kW (165 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Audi e-tron GT RS Carbon*AssistenzPlus*HeadUP*NP175T€",
+      "price_raw": "72.900 €¹",
+      "first_registration": "08/2023",
+      "mileage_km": "29900",
+      "power_kw": "440",
+      "power_hp": "598",
+      "fuel_type": "Elektro",
+      "raw_text": "Audi e-tron GT RS Carbon*AssistenzPlus*HeadUP*NP175T€\n72.900 €¹\nFinanzierung ab 509 € mtl.\nUnfallfrei • EZ 08/2023 • 29.900 km • 440 kW (598 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz W115 200 /8 *Originallack*",
+      "price_raw": "22.900 €",
+      "first_registration": "04/1971",
+      "mileage_km": "141500",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz W115 200 /8 *Originallack*\n22.900 €\nFinanzierung ab 243 € mtl.\nUnfallfrei • EZ 04/1971 • 141.500 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "MAN TGL 8.180 / KST 01",
+      "price_raw": "11.681 € (Netto)¹",
+      "first_registration": "03/2011",
+      "mileage_km": "353477",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN TGL 8.180 / KST 01\n11.681 € (Netto)¹\n13.900 € (Brutto)\nKoffer • Bis 7.490 kg • EZ 03/2011 • 353.477 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)208 3067567603",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)208 3067567603"
+    ],
+    "raw_modal_text": "RS-Reisemobile GmbH\n4.9 Sterne\n(446)\nRS-Reisemobile GmbH\nRS-Reisemobile in Mülheim an der Ruhr ist Ihr kompetenter Wohnmobilhändler. Mit einer großen Auswahl an Marken und Modellen bieten wir Ihnen fachkundige Beratung und zuverlässigen Service.\nAdresse\nKölner Straße 155\nDE-45481 Mülheim an der Ruhr\nKontakt\nTel.: +49 (0)208 3067567603\nWir sprechen\nDeutsch, Türkçe, English, Nederlands\nBei mobile.de seit\n20 Jahren\nInternet\nhttps://rs-reisemobile.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

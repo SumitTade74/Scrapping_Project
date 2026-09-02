@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0003940",
+  "slug": "GTAUTOMOBILEGRONAU",
+  "url": "https://home.mobile.de/GTAUTOMOBILEGRONAU",
+  "deep_scraped": true,
+  "telephone": "+4901737377131",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Skoda Superb Combi Hybrid /Standheizung/Navi",
+      "price_raw": "14.800 €¹",
+      "first_registration": "11/2023",
+      "mileage_km": "46000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Hybrid",
+      "raw_text": "Skoda Superb Combi Hybrid /Standheizung/Navi\n14.800 €¹\nFinanzierung ab 157 € mtl.\nBeschädigt • Unfallfahrzeug • Nicht fahrtauglich • EZ 11/2023 • 46.000 km • 115 kW (156 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)173 7377131",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)173 7377131"
+    ],
+    "raw_modal_text": "GT Automobile\nGT Automobile\n\nALLE ANGEBOTE OHNE GEWÄHR INSERAT FEHLER VORBEHALTEN.KEIN VERKAUF VON FAHRZEUGE OHNE ANZAHLUNG ZWISCHENVERKAUF VORBEHALTEN.NO SALES FROM CARS WITHOUT ADVANCE PAYMENT.\n\nAdresse\nPetersburg 4\nDE-48599 Gronau\nKontakt\nTel.: +49 (0)173 7377131\nWir sprechen\nDeutsch, English, Nederlands\nBei mobile.de seit\n16 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

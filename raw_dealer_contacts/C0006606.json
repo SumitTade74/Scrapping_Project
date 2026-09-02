@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0006606",
+  "slug": "VFCarsAutohandel",
+  "url": "https://home.mobile.de/VFCarsAutohandel",
+  "deep_scraped": true,
+  "telephone": "+4917655745092",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "BMW 118 1 Cabrio 118 i",
+      "price_raw": "4.150 €",
+      "first_registration": "03/2009",
+      "mileage_km": "225000",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118 1 Cabrio 118 i\n4.150 €\nFinanzierung ab 44 € mtl.\nEZ 03/2009 • 225.000 km • 105 kW (143 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Mercedes-Benz Vito Kombi 111 CDI lang (8-Sitzer)",
+      "price_raw": "7.900 €¹",
+      "first_registration": "04/2010",
+      "mileage_km": "228673",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito Kombi 111 CDI lang (8-Sitzer)\n7.900 €¹\nFinanzierung ab 84 € mtl.\nEZ 04/2010 • 228.673 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Renault Megane II Coupe / Cabrio Authentique",
+      "price_raw": "2.450 €",
+      "first_registration": "01/2005",
+      "mileage_km": "201000",
+      "power_kw": "82",
+      "power_hp": "111",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Megane II Coupe / Cabrio Authentique\n2.450 €\nFinanzierung ab 47 € mtl.\nEZ 01/2005 • 201.000 km • 82 kW (111 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2303 959320419",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2303 959320419"
+    ],
+    "raw_modal_text": "VF Cars Autohandel\nVF Cars Autohandel\nAdresse\nEinsteinstraße 2\nDE-59423 Unna\nKontakt\nTel.: +49 (0)2303 959320419\nWir sprechen\nDeutsch\nBei mobile.de seit\n21 Tagen\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,74 @@
+{
+  "haendler_id": "C0001130",
+  "slug": "AUTOHANDEL-HARALD-VLUTTERT",
+  "url": "https://home.mobile.de/AUTOHANDEL-HARALD-VLUTTERT",
+  "deep_scraped": true,
+  "telephone": "+491717436731",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 4,
+  "category_breakdown": {
+    "Pkw\n(2)": 2,
+    "Motorrad\n(1)": 1,
+    "Anhänger\n(1)": 1
+  },
+  "vehicle_count_found": 4,
+  "vehicles": [
+    {
+      "title": "NEUPeugeot 208 Active Pack",
+      "price_raw": "5.250 €",
+      "first_registration": "01/2021",
+      "mileage_km": "62000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUPeugeot 208 Active Pack\n5.250 €\nFinanzierung ab 56 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 01/2021 • 62.000 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Dacia Sandero II Essential*KLIMA* 28000KM*",
+      "price_raw": "3.500 €",
+      "first_registration": "01/2019",
+      "mileage_km": "28000",
+      "power_kw": "54",
+      "power_hp": "73",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Sandero II Essential*KLIMA* 28000KM*\n3.500 €\nFinanzierung ab 38 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 01/2019 • 28.000 km • 54 kW (73 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Royal Enfield Interceptor 650 *UNFALL*BAKER EXPRESS",
+      "price_raw": "2.750 €",
+      "first_registration": "10/2021",
+      "mileage_km": "22000",
+      "power_kw": "35",
+      "power_hp": "48",
+      "fuel_type": "Benzin",
+      "raw_text": "Royal Enfield Interceptor 650 *UNFALL*BAKER EXPRESS\n2.750 €\nFinanzierung ab 52 € mtl.\nBeschädigt • Naked Bike • EZ 10/2021 • 22.000 km • 35 kW (48 PS) • 648 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Humbaur HT203116**UNFALL*KRAN**",
+      "price_raw": "3.750 €",
+      "first_registration": "06/2023",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Humbaur HT203116**UNFALL*KRAN**\n3.750 €\nPritsche + Plane • Bis 2.000 kg • EZ 06/2023\nKontakt\nParken",
+      "category_label": "Anhänger\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5924 448018907",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5924 448018907"
+    ],
+    "raw_modal_text": "Autohandel Harald Vluttert\nAutohandel Harald Vluttert ➕4️⃣9️⃣1️⃣7️⃣1️⃣7️⃣4️⃣3️⃣6️⃣7️⃣3️⃣1️⃣\n➕4️⃣9️⃣1️⃣7️⃣1️⃣7️⃣4️⃣3️⃣6️⃣7️⃣3️⃣1️⃣\n\nAn&Verkauf von Unfallfahrzeuge\n\nAnzahlungen werden nicht zurückerstattet\n\nWij spreken ook Nederlands\nAdresse\nEuregiostrasse 8a\nDE-48455 Bad Bentheim / Gildehaus\nKontakt\nTel.: +49 (0)5924 448018907\nWir sprechen\nDeutsch, English, Nederlands\nBei mobile.de seit\n23 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

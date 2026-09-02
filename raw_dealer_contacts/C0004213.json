@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0004213",
+  "slug": "IBAutomobile",
+  "url": "https://home.mobile.de/IBAutomobile",
+  "deep_scraped": true,
+  "telephone": "+4915157611676",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "NEUVolkswagen Golf7 Sound LED-MATRIX/ACC/TEMPOMAT/KURVENLICHT",
+      "price_raw": "9.499 €",
+      "first_registration": "08/2017",
+      "mileage_km": "129000",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUVolkswagen Golf7 Sound LED-MATRIX/ACC/TEMPOMAT/KURVENLICHT\n9.499 €\nFinanzierung ab 101 € mtl.\nUnfallfrei • EZ 08/2017 • 129.000 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "NEUVolkswagen Polo R-Line Interiuer & Exterieur 116 PK",
+      "price_raw": "11.899 €",
+      "first_registration": "11/2019",
+      "mileage_km": "130000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUVolkswagen Polo R-Line Interiuer & Exterieur 116 PK\n11.899 €\nFinanzierung ab 127 € mtl.\nUnfallfrei • EZ 11/2019 • 130.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)202 9479321403",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)202 9479321403"
+    ],
+    "raw_modal_text": "I&B Automobile\nI&B Automobile\nAdresse\nStackenbergstr 34\nDE-42329 Wuppertal\nKontakt\nTel.: +49 (0)202 9479321403\nWir sprechen\nDeutsch\nBei mobile.de seit\n3 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

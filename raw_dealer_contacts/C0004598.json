@@ -1,0 +1,246 @@
+{
+  "haendler_id": "C0004598",
+  "slug": "KfzServiceMGGmbH",
+  "url": "https://home.mobile.de/KfzServiceMGGmbH",
+  "deep_scraped": true,
+  "telephone": "+4922261575781",
+  "rating_value": "4.8",
+  "review_count": "5",
+  "vehicle_count": 35,
+  "category_breakdown": {
+    "Pkw\n(35)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz A160 AUTOMATIK/HU NEU/SITZHEIZUNG/8 FACH BEREIFT",
+      "price_raw": "8.500 €",
+      "first_registration": "08/2010",
+      "mileage_km": "68500",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A160 AUTOMATIK/HU NEU/SITZHEIZUNG/8 FACH BEREIFT\n8.500 €\nFinanzierung ab 91 € mtl.\nUnfallfrei • EZ 08/2010 • 68.500 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Volkswagen BASIS TOUAREG VW ATLAS CROSS SPORT US-IMPORT/V6",
+      "price_raw": "41.500 €¹",
+      "first_registration": "10/2021",
+      "mileage_km": "49000",
+      "power_kw": "206",
+      "power_hp": "280",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen BASIS TOUAREG VW ATLAS CROSS SPORT US-IMPORT/V6\n41.500 €¹\nFinanzierung ab 440 € mtl.\nUnfallfrei • EZ 10/2021 • 49.000 km • 206 kW (280 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz A 180 7G-DCT AMG Line AMBIENTE/1-HAND/HU NEU",
+      "price_raw": "28.300 €¹",
+      "first_registration": "01/2023",
+      "mileage_km": "34500",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 180 7G-DCT AMG Line AMBIENTE/1-HAND/HU NEU\n28.300 €¹\nFinanzierung ab 301 € mtl.\nUnfallfrei • EZ 01/2023 • 34.500 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Fiat 500 CABRIO SERVICE NEU/GANZAJHRESREIFEN/PDC",
+      "price_raw": "8.750 €",
+      "first_registration": "07/2014",
+      "mileage_km": "95000",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat 500 CABRIO SERVICE NEU/GANZAJHRESREIFEN/PDC\n8.750 €\nFinanzierung ab 93 € mtl.\nUnfallfrei • EZ 07/2014 • 95.000 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Opel Adam SPORT HU NEU/VOLL SCHECKHEFT/KLIMA+REIFEN",
+      "price_raw": "8.500 €",
+      "first_registration": "10/2014",
+      "mileage_km": "82000",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Adam SPORT HU NEU/VOLL SCHECKHEFT/KLIMA+REIFEN\n8.500 €\nFinanzierung ab 91 € mtl.\nUnfallfrei • EZ 10/2014 • 82.000 km • 64 kW (87 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Volkswagen Golf VI Cabriolet HU NEU/SCHECKHEFT/XENON+LED",
+      "price_raw": "9.800 €",
+      "first_registration": "02/2012",
+      "mileage_km": "148500",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VI Cabriolet HU NEU/SCHECKHEFT/XENON+LED\n9.800 €\nFinanzierung ab 104 € mtl.\nUnfallfrei • EZ 02/2012 • 148.500 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Fiat 500 CABRIO HU NEU/BREMSEN+AUSPUFF+STOSSDÄMPFER",
+      "price_raw": "8.250 €",
+      "first_registration": "11/2013",
+      "mileage_km": "117000",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat 500 CABRIO HU NEU/BREMSEN+AUSPUFF+STOSSDÄMPFER\n8.250 €\nFinanzierung ab 88 € mtl.\nUnfallfrei • EZ 11/2013 • 117.000 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Renault Megane IV Lim. 5-trg. BREMSEN NEU/REIFEN NEU",
+      "price_raw": "8.300 €",
+      "first_registration": "07/2016",
+      "mileage_km": "126000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Megane IV Lim. 5-trg. BREMSEN NEU/REIFEN NEU\n8.300 €\nFinanzierung ab 88 € mtl.\nUnfallfrei • EZ 07/2016 • 126.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Volkswagen Polo 1.2 TSI HU NEU/BREMSEN V+H NEU/REIFEN NEU",
+      "price_raw": "7.700 €",
+      "first_registration": "02/2015",
+      "mileage_km": "157000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo 1.2 TSI HU NEU/BREMSEN V+H NEU/REIFEN NEU\n7.700 €\nFinanzierung ab 82 € mtl.\nUnfallfrei • EZ 02/2015 • 157.000 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Ford Fiesta Ambiente SERVICE NEU/BREMSEN NEU/KLIMA",
+      "price_raw": "5.700 €",
+      "first_registration": "02/2014",
+      "mileage_km": "65000",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Ambiente SERVICE NEU/BREMSEN NEU/KLIMA\n5.700 €\nFinanzierung ab 61 € mtl.\nUnfallfrei • EZ 02/2014 • 65.000 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Skoda Citigo Cool Edition HU NEU /SERVICE NEU/EURO6",
+      "price_raw": "5.500 €",
+      "first_registration": "11/2015",
+      "mileage_km": "129200",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Citigo Cool Edition HU NEU /SERVICE NEU/EURO6\n5.500 €\nFinanzierung ab 59 € mtl.\nUnfallfrei • EZ 11/2015 • 129.200 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz SL 350 CABRIO/GARANTIE /VOLL SERVICE/KEIN ABC",
+      "price_raw": "18.900 €",
+      "first_registration": "02/2003",
+      "mileage_km": "125000",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SL 350 CABRIO/GARANTIE /VOLL SERVICE/KEIN ABC\n18.900 €\nFinanzierung ab 197 € mtl.\nUnfallfrei • EZ 02/2003 • 125.000 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Opel Astra K Sports Tourer Dynamic AUTOMATIK/HUKAMERA",
+      "price_raw": "11.900 €",
+      "first_registration": "06/2019",
+      "mileage_km": "95000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra K Sports Tourer Dynamic AUTOMATIK/HUKAMERA\n11.900 €\nFinanzierung ab 127 € mtl.\nUnfallfrei • EZ 06/2019 • 95.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mazda 6 Kombi Sports-Line HU NEU/AUTOMATIK/ACC/KAMERA",
+      "price_raw": "12.490 €",
+      "first_registration": "07/2016",
+      "mileage_km": "148000",
+      "power_kw": "129",
+      "power_hp": "175",
+      "fuel_type": "Diesel",
+      "raw_text": "Mazda 6 Kombi Sports-Line HU NEU/AUTOMATIK/ACC/KAMERA\n12.490 €\nFinanzierung ab 130 € mtl.\nUnfallfrei • EZ 07/2016 • 148.000 km • 129 kW (175 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Volkswagen New Beetle Cabriolet 1.4 HU NEU/ZAHNRIEMEN NEU",
+      "price_raw": "6.990 €",
+      "first_registration": "12/2005",
+      "mileage_km": "143000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen New Beetle Cabriolet 1.4 HU NEU/ZAHNRIEMEN NEU\n6.990 €\nFinanzierung ab 73 € mtl.\nUnfallfrei • EZ 12/2005 • 143.000 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Volkswagen Golf VI Cabrio TÜV NEU/BREMSEN NEU/VIELES NEU",
+      "price_raw": "6.700 €",
+      "first_registration": "11/2011",
+      "mileage_km": "188400",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VI Cabrio TÜV NEU/BREMSEN NEU/VIELES NEU\n6.700 €\nFinanzierung ab 72 € mtl.\nUnfallfrei • EZ 11/2011 • 188.400 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Volkswagen Caddy Kombi 5 SITZER/TÜV NEU/BREMSEN NEU/KLIMA",
+      "price_raw": "7.300 €",
+      "first_registration": "09/2012",
+      "mileage_km": "188000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Caddy Kombi 5 SITZER/TÜV NEU/BREMSEN NEU/KLIMA\n7.300 €\nFinanzierung ab 78 € mtl.\nUnfallfrei • EZ 09/2012 • 188.000 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Audi A1 Sportback SPORT HU NEU/ BREMSEN NEU/NAVI/PDC",
+      "price_raw": "9.500 €",
+      "first_registration": "07/2018",
+      "mileage_km": "180000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A1 Sportback SPORT HU NEU/ BREMSEN NEU/NAVI/PDC\n9.500 €\nFinanzierung ab 101 € mtl.\nUnfallfrei • EZ 07/2018 • 180.000 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Seat Ibiza Reference HU NEU/SERVICE NEU/1 HAND/KLIMA",
+      "price_raw": "6.600 €",
+      "first_registration": "08/2017",
+      "mileage_km": "194500",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Ibiza Reference HU NEU/SERVICE NEU/1 HAND/KLIMA\n6.600 €\nFinanzierung ab 70 € mtl.\nUnfallfrei • EZ 08/2017 • 194.500 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Smart ForTwo fortwo cabrio Basis 52 kW",
+      "price_raw": "3.500 €",
+      "first_registration": "09/2008",
+      "mileage_km": "164530",
+      "power_kw": "52",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Smart ForTwo fortwo cabrio Basis 52 kW\n3.500 €\nFinanzierung ab 38 € mtl.\nUnfallfrei • EZ 09/2008 • 164.530 km • 52 kW (71 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [],
+    "raw_modal_text": "Kfz-Service M.G. GmbH\n4.8 Sterne\n(5)\nKfz-Service M.G. GmbH\nAdresse\nKleine Heeg 39\nDE-53359 Rheinbach\nKontakt\nTel.:\n+49 (0)... ...\nWir sprechen\nDeutsch, Türkçe, العربية, English, Nederlands\nBei mobile.de seit\n2 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

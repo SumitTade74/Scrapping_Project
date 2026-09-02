@@ -1,0 +1,85 @@
+{
+  "haendler_id": "C0005094",
+  "slug": "MEYERS-GMBH",
+  "url": "https://home.mobile.de/MEYERS-GMBH",
+  "deep_scraped": true,
+  "telephone": "+49028341023",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Pkw\n(2)": 2,
+    "Wohnmobil oder -wagen\n(2)": 2,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 5,
+  "vehicles": [
+    {
+      "title": "Volkswagen Touareg 3.0 V6 TDI 170kW 4MOT Tiptr. R-Line",
+      "price_raw": "41.500 €",
+      "first_registration": "08/2021",
+      "mileage_km": "70000",
+      "power_kw": "170",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Touareg 3.0 V6 TDI 170kW 4MOT Tiptr. R-Line\n41.500 €\nFinanzierung ab 432 € mtl.\nUnfallfrei • EZ 08/2021 • 70.000 km • 170 kW (231 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Fiat New Panda 1.2 8V MYSTYLE",
+      "price_raw": "6.700 €",
+      "first_registration": "08/2015",
+      "mileage_km": "81346",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat New Panda 1.2 8V MYSTYLE\n6.700 €\nFinanzierung ab 70 € mtl.\nUnfallfrei • EZ 08/2015 • 81.346 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Bürstner Nexxo Time T569",
+      "price_raw": "38.000 €",
+      "first_registration": "10/2015",
+      "mileage_km": "52637",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Bürstner Nexxo Time T569\n38.000 €\nFinanzierung ab 403 € mtl.\nTeilintegrierter • 5.890 mm • Bis 3.500 kg • EZ 10/2015 • 52.637 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(2)"
+    },
+    {
+      "title": "Carado T 338",
+      "price_raw": "57.900 €¹",
+      "first_registration": "08/2022",
+      "mileage_km": "36005",
+      "power_kw": "102",
+      "power_hp": "139",
+      "fuel_type": "Diesel",
+      "raw_text": "Carado T 338\n57.900 €¹\nFinanzierung ab 614 € mtl.\nTeilintegrierter • 6.960 mm • Bis 3.500 kg • EZ 08/2022 • 36.005 km • 102 kW (139 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(2)"
+    },
+    {
+      "title": "Iveco Euro Cargo",
+      "price_raw": "7.521 € (Netto)¹",
+      "first_registration": "01/2011",
+      "mileage_km": "222483",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco Euro Cargo\n7.521 € (Netto)¹\n8.950 € (Brutto)\nFinanzierung ab 95 € mtl.\nKoffer • EZ 01/2011 • 222.483 km • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2834 3009044",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2834 3009044"
+    ],
+    "raw_modal_text": "Meyers GmbH\nMeyers GmbH\n\nFahrzeug Verkauf von Neu- und Gebrauchtfahrzeugen.\n\nNeuanhängervertrieb von Saris, Anssems, Hulco und Hapert.\n\nGebrauchte Anhänger vorrätig.\n\nAdresse\nRathausstr. 47\nDE-47638 Straelen\nKontakt\nTel.: +49 (0)2834 3009044\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n23 Jahren\nInternet\nhttps://www.meyers-straelen.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

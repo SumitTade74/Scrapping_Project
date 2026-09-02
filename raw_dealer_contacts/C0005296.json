@@ -1,0 +1,204 @@
+{
+  "haendler_id": "C0005296",
+  "slug": "MPAutomobileimOpelhausCScherer",
+  "url": "https://home.mobile.de/MPAutomobileimOpelhausCScherer",
+  "deep_scraped": true,
+  "telephone": "+491789256908",
+  "rating_value": "4.8",
+  "review_count": "2",
+  "vehicle_count": 16,
+  "category_breakdown": {
+    "Pkw\n(16)": 16
+  },
+  "vehicle_count_found": 16,
+  "vehicles": [
+    {
+      "title": "BMW 220 2 Gran Tourer 220 d xDrive Sport Line/NAVI",
+      "price_raw": "16.490 €",
+      "first_registration": "11/2016",
+      "mileage_km": "100000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 220 2 Gran Tourer 220 d xDrive Sport Line/NAVI\n16.490 €\nFinanzierung ab 175 € mtl.\nUnfallfrei • EZ 11/2016 • 100.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    },
+    {
+      "title": "Volkswagen Touran Active Start-Stopp/NAVI/KAMERA/SHZ/ALU/TW",
+      "price_raw": "22.590 €",
+      "first_registration": "10/2022",
+      "mileage_km": "63000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Touran Active Start-Stopp/NAVI/KAMERA/SHZ/ALU/TW\n22.590 €\nFinanzierung ab 240 € mtl.\nUnfallfrei • EZ 10/2022 • 63.000 km • 90 kW (122 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    },
+    {
+      "title": "Volkswagen Polo VI Comfortline/NAVI/SHU/ALU/PDC/TEMP/BC/TOP",
+      "price_raw": "12.200 €",
+      "first_registration": "05/2020",
+      "mileage_km": "79000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo VI Comfortline/NAVI/SHU/ALU/PDC/TEMP/BC/TOP\n12.200 €\nFinanzierung ab 130 € mtl.\nUnfallfrei • EZ 05/2020 • 79.000 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    },
+    {
+      "title": "NEUMercedes-Benz GLA 45 AMG GLA GLA 45 AMG 4Matic/NAVI/PANO/360`/",
+      "price_raw": "31.290 €",
+      "first_registration": "12/2019",
+      "mileage_km": "30000",
+      "power_kw": "280",
+      "power_hp": "381",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUMercedes-Benz GLA 45 AMG GLA GLA 45 AMG 4Matic/NAVI/PANO/360`/\n31.290 €\nFinanzierung ab 332 € mtl.\nUnfallfrei • EZ 12/2019 • 30.000 km • 280 kW (381 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    },
+    {
+      "title": "NEUOpel Corsa E ON/NAVI/PDC/ALU/SHZ/MFL/TEMP/BC/EFH/TOP",
+      "price_raw": "8.890 €",
+      "first_registration": "02/2018",
+      "mileage_km": "83000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUOpel Corsa E ON/NAVI/PDC/ALU/SHZ/MFL/TEMP/BC/EFH/TOP\n8.890 €\nFinanzierung ab 95 € mtl.\nUnfallfrei • EZ 02/2018 • 83.000 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    },
+    {
+      "title": "Dacia Dokker Comfort/NAVI/KLIMA/KAMERA/SHZ/AHK/TEMP/BC",
+      "price_raw": "11.290 €",
+      "first_registration": "07/2018",
+      "mileage_km": "50000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Dokker Comfort/NAVI/KLIMA/KAMERA/SHZ/AHK/TEMP/BC\n11.290 €\nFinanzierung ab 120 € mtl.\nUnfallfrei • EZ 07/2018 • 50.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    },
+    {
+      "title": "Renault Clio III YAHOO!/KLIMA/SERVO/ZENTRAL/WGFS/EFH/TOP",
+      "price_raw": "4.490 €",
+      "first_registration": "10/2012",
+      "mileage_km": "75000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio III YAHOO!/KLIMA/SERVO/ZENTRAL/WGFS/EFH/TOP\n4.490 €\nFinanzierung ab 48 € mtl.\nUnfallfrei • EZ 10/2012 • 75.000 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    },
+    {
+      "title": "Dacia Lodgy Comfort/NAVI/PDC/MFL/TEMP/WGFS/EFH/BC/TOP",
+      "price_raw": "11.390 €",
+      "first_registration": "06/2019",
+      "mileage_km": "46000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Lodgy Comfort/NAVI/PDC/MFL/TEMP/WGFS/EFH/BC/TOP\n11.390 €\nFinanzierung ab 119 € mtl.\nUnfallfrei • EZ 06/2019 • 46.000 km • 75 kW (102 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    },
+    {
+      "title": "Honda Jazz Comfort/NAVI/PDC/SHZ/ALU/MFL/TEMP/KLIMA/TOP",
+      "price_raw": "9.300 €",
+      "first_registration": "08/2017",
+      "mileage_km": "144000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda Jazz Comfort/NAVI/PDC/SHZ/ALU/MFL/TEMP/KLIMA/TOP\n9.300 €\nFinanzierung ab 99 € mtl.\nUnfallfrei • EZ 08/2017 • 144.000 km • 75 kW (102 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    },
+    {
+      "title": "Dacia Lodgy Stepway/NAVI/PDC/SHZ/MFL/TEMP/BC/EFH/KLIMA",
+      "price_raw": "14.990 €",
+      "first_registration": "01/2022",
+      "mileage_km": "49000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Lodgy Stepway/NAVI/PDC/SHZ/MFL/TEMP/BC/EFH/KLIMA\n14.990 €\nFinanzierung ab 159 € mtl.\nUnfallfrei • EZ 01/2022 • 49.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    },
+    {
+      "title": "Citroën C3 Picasso Tendance/KLIMATRONIC/PDC/SHZ/TEMP/MFL",
+      "price_raw": "6.790 €",
+      "first_registration": "03/2012",
+      "mileage_km": "45000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 Picasso Tendance/KLIMATRONIC/PDC/SHZ/TEMP/MFL\n6.790 €\nFinanzierung ab 72 € mtl.\nUnfallfrei • EZ 03/2012 • 45.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    },
+    {
+      "title": "Mitsubishi Space Star Select+/NAVI/AUT./KAMERA/TEMP/SHZ/MFL",
+      "price_raw": "16.490 €",
+      "first_registration": "06/2025",
+      "mileage_km": "4000",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Space Star Select+/NAVI/AUT./KAMERA/TEMP/SHZ/MFL\n16.490 €\nFinanzierung ab 175 € mtl.\nUnfallfrei • EZ 06/2025 • 4.000 km • 52 kW (71 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    },
+    {
+      "title": "Skoda Scala Ambition/NAVI/LED/ALU/SHZ/TEMP/MFL/PDC/TOP",
+      "price_raw": "10.900 €",
+      "first_registration": "01/2023",
+      "mileage_km": "156000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Scala Ambition/NAVI/LED/ALU/SHZ/TEMP/MFL/PDC/TOP\n10.900 €\nFinanzierung ab 116 € mtl.\nUnfallfrei • EZ 01/2023 • 156.000 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    },
+    {
+      "title": "Volkswagen T6 Transporter Bus Multivan Trendline/KLIMA/PDC/",
+      "price_raw": "17.990 €",
+      "first_registration": "11/2016",
+      "mileage_km": "240000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6 Transporter Bus Multivan Trendline/KLIMA/PDC/\n17.990 €\nFinanzierung ab 191 € mtl.\nUnfallfrei • EZ 11/2016 • 240.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    },
+    {
+      "title": "Dacia Sandero III Comfort/NAVI/KAMERA/LPG/SHZ/TEMP/MFL",
+      "price_raw": "10.990 €",
+      "first_registration": "07/2022",
+      "mileage_km": "57000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "LPG",
+      "raw_text": "Dacia Sandero III Comfort/NAVI/KAMERA/LPG/SHZ/TEMP/MFL\n10.990 €\nFinanzierung ab 117 € mtl.\nUnfallfrei • EZ 07/2022 • 57.000 km • 74 kW (101 PS) • Autogas (LPG)\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    },
+    {
+      "title": "Dacia Sandero III Journey/NAVI/KAMERA/LED/ALU/SHZ/TEMP",
+      "price_raw": "16.290 €",
+      "first_registration": "07/2025",
+      "mileage_km": "8800",
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Sandero III Journey/NAVI/KAMERA/LED/ALU/SHZ/TEMP\n16.290 €\nFinanzierung ab 173 € mtl.\nUnfallfrei • EZ 07/2025 • 8.800 km • 67 kW (91 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(16)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 (0)208 7801560429",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)208 7801560429"
+    ],
+    "raw_modal_text": "MP Automobile\n4.8 Sterne\n(2)\nMP Automobile\nHerzlich Wilkommen bei MP AUTOMOBILE OBERHAUSEN\nUnser Anspruch ist es Sie kompetent und serviceorientiert bei Ihrem Autokauf zu unterstützen. Die Leidenschaft zu unseren Autos,eine professionelle Abwicklung und unsere Qualität zeichnen uns hierbei aus. Wir nehmen uns Zeit für Sie und bieten Ihnen Einen umfangreichen rundum Service\nAdresse\nTeutoburgerstr 34\nDE-46145 Oberhausen\nKontakt\nTel.: +49 (0)208 7801560429\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

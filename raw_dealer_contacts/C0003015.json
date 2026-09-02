@@ -1,0 +1,171 @@
+{
+  "haendler_id": "C0003015",
+  "slug": "ChamanCarCommerce",
+  "url": "https://home.mobile.de/ChamanCarCommerce",
+  "deep_scraped": true,
+  "telephone": "+49023479630833",
+  "rating_value": "4.9",
+  "review_count": "79",
+  "vehicle_count": 13,
+  "category_breakdown": {
+    "Pkw\n(13)": 13
+  },
+  "vehicle_count_found": 13,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf Sportsvan VII Allstar BMT/Start-Stopp",
+      "price_raw": "10.900 €",
+      "first_registration": "05/2016",
+      "mileage_km": "86153",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Sportsvan VII Allstar BMT/Start-Stopp\n10.900 €\nFinanzierung ab 116 € mtl.\nEZ 05/2016 • 86.153 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Kia cee'd Sportswagon",
+      "price_raw": "15.500 €",
+      "first_registration": "03/2020",
+      "mileage_km": "93021",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia cee'd Sportswagon\n15.500 €\nFinanzierung ab 165 € mtl.\nUnfallfrei • EZ 03/2020 • 93.021 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Skoda Karoq Ambition",
+      "price_raw": "14.300 €",
+      "first_registration": "01/2019",
+      "mileage_km": "67999",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Karoq Ambition\n14.300 €\nFinanzierung ab 152 € mtl.\nEZ 01/2019 • 67.999 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Skoda Fabia Combi Clever",
+      "price_raw": "9.950 €",
+      "first_registration": "12/2018",
+      "mileage_km": "79867",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia Combi Clever\n9.950 €\nFinanzierung ab 106 € mtl.\nEZ 12/2018 • 79.867 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen Golf VII Variant Comfortline BMT/Start-Stopp",
+      "price_raw": "12.600 €",
+      "first_registration": "02/2020",
+      "mileage_km": "144231",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VII Variant Comfortline BMT/Start-Stopp\n12.600 €\nFinanzierung ab 134 € mtl.\nUnfallfrei • EZ 02/2020 • 144.231 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Skoda Fabia Cool Edition",
+      "price_raw": "4.700 €",
+      "first_registration": "04/2012",
+      "mileage_km": "97124",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia Cool Edition\n4.700 €\nFinanzierung ab 49 € mtl.\nUnfallfrei • EZ 04/2012 • 97.124 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Skoda Octavia Combi Drive",
+      "price_raw": "10.400 €",
+      "first_registration": "05/2018",
+      "mileage_km": "137254",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Octavia Combi Drive\n10.400 €\nFinanzierung ab 111 € mtl.\nUnfallfrei • EZ 05/2018 • 137.254 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Skoda Octavia Combi Ambition",
+      "price_raw": "19.200 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "96485",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Octavia Combi Ambition\n19.200 €¹\nFinanzierung ab 200 € mtl.\nUnfallfrei • EZ 03/2023 • 96.485 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Renault Clio V Zen",
+      "price_raw": "11.900 €",
+      "first_registration": "12/2021",
+      "mileage_km": "51188",
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio V Zen\n11.900 €\nFinanzierung ab 127 € mtl.\nUnfallfrei • EZ 12/2021 • 51.188 km • 67 kW (91 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 400 GLE -Klasse GLE 400 d 4Matic",
+      "price_raw": "49.590 €¹",
+      "first_registration": "09/2020",
+      "mileage_km": "189894",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLE 400 GLE -Klasse GLE 400 d 4Matic\n49.590 €¹\nFinanzierung ab 526 € mtl.\nUnfallfrei • EZ 09/2020 • 189.894 km • 243 kW (330 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Ford Kuga Titanium",
+      "price_raw": "8.500 €",
+      "first_registration": "03/2016",
+      "mileage_km": "169857",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Kuga Titanium\n8.500 €\nFinanzierung ab 91 € mtl.\nUnfallfrei • EZ 03/2016 • 169.857 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Kia Sorento Platinum Edition 4WD",
+      "price_raw": "11.600 €",
+      "first_registration": "04/2015",
+      "mileage_km": "204184",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Kia Sorento Platinum Edition 4WD\n11.600 €\nFinanzierung ab 123 € mtl.\nUnfallfrei • EZ 04/2015 • 204.184 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen Golf VI Variant Comfortline BlueMotion",
+      "price_raw": "4.600 €",
+      "first_registration": "06/2010",
+      "mileage_km": "211019",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VI Variant Comfortline BlueMotion\n4.600 €\nFinanzierung ab 49 € mtl.\nEZ 06/2010 • 211.019 km • 77 kW (105 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)234 5457002805",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)234 5457002805"
+    ],
+    "raw_modal_text": "Chaman Car Commerce\n4.9 Sterne\n(79)\nChaman Car Commerce\nAdresse\nZur Burkuhle 1\nDE-44791 Bochum\nKontakt\nTel.: +49 (0)234 5457002805\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n5 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

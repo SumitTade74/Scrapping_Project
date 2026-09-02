@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0002244",
+  "slug": "AutoS",
+  "url": "https://home.mobile.de/AutoS",
+  "deep_scraped": true,
+  "telephone": "+4917693113250",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "BMW 218 Gran Tourer 218d xDrive Sport Line",
+      "price_raw": "12.950 €",
+      "first_registration": "03/2021",
+      "mileage_km": "187660",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 218 Gran Tourer 218d xDrive Sport Line\n12.950 €\nFinanzierung ab 138 € mtl.\nUnfallfrei • EZ 03/2021 • 187.660 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "BMW 320i",
+      "price_raw": "3.350 €",
+      "first_registration": "05/2007",
+      "mileage_km": "189220",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 320i\n3.350 €\nFinanzierung ab 36 € mtl.\nUnfallfrei • EZ 05/2007 • 189.220 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Ford Sierra 2.0 GL",
+      "price_raw": "5.750 €",
+      "first_registration": "10/1991",
+      "mileage_km": "88315",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Sierra 2.0 GL\n5.750 €\nFinanzierung ab 61 € mtl.\nUnfallfrei • EZ 10/1991 • 88.315 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)211 5425770917",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)211 5425770917"
+    ],
+    "raw_modal_text": "Auto S\nAuto S\nWillkommen bei Auto S Ihr Partner für gebrauchte Fahrzeuge ! ob sie ein zuverlässiges gebrauchtes Auto kaufen oder ihr Fahrzeug zu einem fairen Preis verkaufen möchten - bei uns sind Sie genau richtig.\nAdresse\nAm Wimmersberg 10\nDE-40699 Erkrath\nKontakt\nTel.: +49 (0)211 5425770917\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

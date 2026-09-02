@@ -1,0 +1,127 @@
+{
+  "haendler_id": "C0006790",
+  "slug": "WOMOB1",
+  "url": "https://home.mobile.de/WOMOB1",
+  "deep_scraped": true,
+  "telephone": "+492088484323",
+  "rating_value": "4.7",
+  "review_count": "27",
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(9)": 9
+  },
+  "vehicle_count_found": 9,
+  "vehicles": [
+    {
+      "title": "Challenger C387 *Einzelbetten * 1. Hand * Lithium * Solar*",
+      "price_raw": "54.990 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "4200",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Challenger C387 *Einzelbetten * 1. Hand * Lithium * Solar*\n54.990 €¹\nFinanzierung ab 444 € mtl.\nAlkoven • 7.360 mm • Bis 3.650 kg • EZ 06/2024 • 4.200 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(9)"
+    },
+    {
+      "title": "Challenger V114 Sport M26 *Sparen Sie über € 9.500,-*",
+      "price_raw": "59.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Challenger V114 Sport M26 *Sparen Sie über € 9.500,-*\n59.990 €¹\nFinanzierung ab 484 € mtl.\nNeufahrzeug • Kastenwagen • 5.990 mm • Bis 3.500 kg • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(9)"
+    },
+    {
+      "title": "Challenger S215 Sport Edition *Französisches Bett*",
+      "price_raw": "64.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Challenger S215 Sport Edition *Französisches Bett*\n64.990 €¹\nFinanzierung ab 524 € mtl.\nNeufahrzeug • Teilintegrierter • 6.590 mm • Bis 3.500 kg • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(9)"
+    },
+    {
+      "title": "Challenger V114 Sport M26 *Sparen Sie über € 10.000,-*",
+      "price_raw": "66.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Challenger V114 Sport M26 *Sparen Sie über € 10.000,-*\n66.990 €¹\nFinanzierung ab 540 € mtl.\nNeufahrzeug • Kastenwagen • 5.990 mm • Bis 3.500 kg • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(9)"
+    },
+    {
+      "title": "Challenger V217 Sport M26 *Sparen Sie über € 10.800,-*",
+      "price_raw": "69.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Challenger V217 Sport M26 *Sparen Sie über € 10.800,-*\n69.990 €¹\nFinanzierung ab 565 € mtl.\nNeufahrzeug • Kastenwagen • 6.360 mm • Bis 3.500 kg • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(9)"
+    },
+    {
+      "title": "Challenger S294 Sport Edition *AHK * Arctic * Drive * Navi*",
+      "price_raw": "73.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Challenger S294 Sport Edition *AHK * Arctic * Drive * Navi*\n73.990 €¹\nFinanzierung ab 597 € mtl.\nNeufahrzeug • Teilintegrierter • 6.590 mm • Bis 3.500 kg • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(9)"
+    },
+    {
+      "title": "Challenger 260 Graphite M26 *Drive *Arctic *Allwetterreifen",
+      "price_raw": "75.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Challenger 260 Graphite M26 *Drive *Arctic *Allwetterreifen\n75.990 €¹\nFinanzierung ab 613 € mtl.\nNeufahrzeug • Teilintegrierter • 6.990 mm • Bis 3.500 kg • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(9)"
+    },
+    {
+      "title": "Challenger 250 Graphite M26 *Drive * AHK * ACC*",
+      "price_raw": "76.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Challenger 250 Graphite M26 *Drive * AHK * ACC*\n76.990 €¹\nFinanzierung ab 621 € mtl.\nNeufahrzeug • Teilintegrierter • 6.390 mm • Bis 3.500 kg • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(9)"
+    },
+    {
+      "title": "Challenger 380 Graphite M26 *",
+      "price_raw": "77.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Challenger 380 Graphite M26 *\n77.990 €¹\nFinanzierung ab 629 € mtl.\nNeufahrzeug • Teilintegrierter • 7.190 mm • Bis 4.100 kg • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(9)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)208 3067520760",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)208 3067520760"
+    ],
+    "raw_modal_text": "WoMo B1\n4.7 Sterne\n(27)\nIhr Challenger Partnerin NRW.\nIhr Challenger Partnerin NRW.\n\nNeben dem Verkauf und Service von unseren Challenger Reisemobilen bieten wir Ihnen auch gerne gebrauchte Reisemobile an.\n\nGerne kaufen wir auch Ihren Gebrauchten zu fairen Preisen ein.\n\nFür ein individuelles Angebot können Sie uns gerne telefonisch kontaktieren.\n\nIhr kompetenter Partner wenn es um Challenger Reisemobile in NRW geht.\n\nAlles rund um das Thema Challenger Reisemobile.\nHerzlich willkommen bei dem Challenger Partner in NRW.\nAdresse\nKölner Str. 73\nDE-45481 Mülheim an der Ruhr\nKontakt\nTel.: +49 (0)208 3067520760\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n8 Jahren\nInternet\nhttps://www.womob1.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

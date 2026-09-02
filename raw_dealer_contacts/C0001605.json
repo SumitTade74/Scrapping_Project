@@ -1,0 +1,171 @@
+{
+  "haendler_id": "C0001605",
+  "slug": "AutohausLassekGmbH",
+  "url": "https://home.mobile.de/AutohausLassekGmbH",
+  "deep_scraped": true,
+  "telephone": "+49215194850",
+  "rating_value": "5",
+  "review_count": "14",
+  "vehicle_count": 13,
+  "category_breakdown": {
+    "Pkw\n(13)": 13
+  },
+  "vehicle_count_found": 13,
+  "vehicles": [
+    {
+      "title": "Honda CR-V 1.5 T 2WD Elegance|AHK|Fahr-Ass.|Navi|",
+      "price_raw": "17.999 €",
+      "first_registration": "11/2018",
+      "mileage_km": "88515",
+      "power_kw": "127",
+      "power_hp": "173",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CR-V 1.5 T 2WD Elegance|AHK|Fahr-Ass.|Navi|\n17.999 €\nFinanzierung ab 127 € mtl.\nUnfallfrei • EZ 11/2018 • 88.515 km • 127 kW (173 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Ford Puma Titanium|GJR|Winterpkt.|Fahrasspkt.|",
+      "price_raw": "20.999 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "26490",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Puma Titanium|GJR|Winterpkt.|Fahrasspkt.|\n20.999 €¹\nFinanzierung ab 148 € mtl.\nUnfallfrei • EZ 02/2025 • 26.490 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Ford Kuga ST-Line|Winterpaket|PDC v.&h.|",
+      "price_raw": "31.899 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "15",
+      "power_kw": "137",
+      "power_hp": "186",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Kuga ST-Line|Winterpaket|PDC v.&h.|\n31.899 €¹\nFinanzierung ab 225 € mtl.\nUnfallfrei • EZ 10/2025 • 15 km • 137 kW (186 PS) • Benzin\n6,4 l/100km (komb.) • 146 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Ford Kuga ST-Line|Winterpkt|DAB|Fahrass.|Nav,Sync4",
+      "price_raw": "32.199 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "11",
+      "power_kw": "137",
+      "power_hp": "186",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Kuga ST-Line|Winterpkt|DAB|Fahrass.|Nav,Sync4\n32.199 €¹\nFinanzierung ab 227 € mtl.\nUnfallfrei • EZ 01/2026 • 11 km • 137 kW (186 PS) • Benzin\n7,8 l/100km (komb.) • 178 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Ford Tourneo Courier Active|Autom|Winterpkt.|Ass.Pkt3",
+      "price_raw": "28.799 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "15",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Tourneo Courier Active|Autom|Winterpkt.|Ass.Pkt3\n28.799 €¹\nFinanzierung ab 203 € mtl.\nUnfallfrei • EZ 03/2026 • 15 km • 92 kW (125 PS) • Benzin\n7,3 l/100km (komb.) • 166 g CO₂/km (komb.) • CO₂-Klasse F (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Ford Focus Turnier ST-Line|Autom.|Winterp.|FAP2|",
+      "price_raw": "24.999 €¹",
+      "first_registration": "01/2025",
+      "mileage_km": "12100",
+      "power_kw": "114",
+      "power_hp": "155",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Focus Turnier ST-Line|Autom.|Winterp.|FAP2|\n24.999 €¹\nFinanzierung ab 177 € mtl.\nUnfallfrei • EZ 01/2025 • 12.100 km • 114 kW (155 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Ford Puma ST-Line X|Matrix-LED|Winterp.|Panorama.|",
+      "price_raw": "25.899 €¹",
+      "first_registration": "10/2024",
+      "mileage_km": "6200",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Puma ST-Line X|Matrix-LED|Winterp.|Panorama.|\n25.899 €¹\nFinanzierung ab 183 € mtl.\nUnfallfrei • EZ 10/2024 • 6.200 km • 92 kW (125 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Ford Puma ST-Line|Fahr.ass,|Komf.Pkt.|Panor.|Winterpk",
+      "price_raw": "25.599 €¹",
+      "first_registration": "10/2024",
+      "mileage_km": "4300",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Puma ST-Line|Fahr.ass,|Komf.Pkt.|Panor.|Winterpk\n25.599 €¹\nFinanzierung ab 181 € mtl.\nUnfallfrei • EZ 10/2024 • 4.300 km • 92 kW (125 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Ford Puma 1,0 EcoBoost Hybrid 114kW ST-Line X Auto",
+      "price_raw": "26.799 €¹",
+      "first_registration": "01/2025",
+      "mileage_km": "3700",
+      "power_kw": "114",
+      "power_hp": null,
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Puma 1,0 EcoBoost Hybrid 114kW ST-Line X Auto\n26.799 €¹\nFinanzierung ab 189 € mtl.\nUnfallfrei • EZ 01/2025 • 3.700 km • 114 kW (155 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Ford Puma ST-Line X|Panorama|AHK|Winterp.|FAP|",
+      "price_raw": "25.199 €¹",
+      "first_registration": "01/2025",
+      "mileage_km": "4000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Puma ST-Line X|Panorama|AHK|Winterp.|FAP|\n25.199 €¹\nFinanzierung ab 178 € mtl.\nUnfallfrei • EZ 01/2025 • 4.000 km • 92 kW (125 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Ford Puma ST-Line X|Matrix LED|Winterp.|Panorama|",
+      "price_raw": "24.799 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": "4300",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Puma ST-Line X|Matrix LED|Winterp.|Panorama|\n24.799 €¹\nFinanzierung ab 175 € mtl.\nUnfallfrei • EZ 04/2025 • 4.300 km • 92 kW (125 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Ford Puma ST-Line X|AHK|LED-Matrix|Winterp.|FAP.",
+      "price_raw": "25.499 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "2200",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Puma ST-Line X|AHK|LED-Matrix|Winterp.|FAP.\n25.499 €¹\nFinanzierung ab 180 € mtl.\nUnfallfrei • EZ 03/2025 • 2.200 km • 92 kW (125 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Ford Puma Titanium|GJR|Winterp.|Fahrass.pkt.|Komf.pkt",
+      "price_raw": "22.999 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "2600",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Puma Titanium|GJR|Winterp.|Fahrass.pkt.|Komf.pkt\n22.999 €¹\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 07/2025 • 2.600 km • 92 kW (125 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2151 893430010",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2151 893430010"
+    ],
+    "raw_modal_text": "Autohaus Lassek GmbH\n5 Sterne\n(14)\nAutohaus Lassek GmbH\nAdresse\nCarl-Sonnenschein-Strasse 128\nDE-47809 Krefeld\nKontakt\nTel.: +49 (0)2151 893430010\nWir sprechen\nDeutsch, English, български език, Polski\nBei mobile.de seit\n13 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0004962",
+  "slug": "MarcSchmid",
+  "url": "https://home.mobile.de/MarcSchmid",
+  "deep_scraped": true,
+  "telephone": "+49021377961610",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Motorrad\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Honda MSX125A Grom ABS",
+      "price_raw": "3.490 €",
+      "first_registration": "05/2023",
+      "mileage_km": "2872",
+      "power_kw": "7",
+      "power_hp": "10",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda MSX125A Grom ABS\n3.490 €\nFinanzierung ab 37 € mtl.\nKlein/Leichtkraftrad • EZ 05/2023 • 2.872 km • 7 kW (10 PS) • 124 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2137 1474695",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2137 1474695"
+    ],
+    "raw_modal_text": "Motorradmakler.de\nMarc Schmid\nAdresse\nGrillparzerweg 22\nDE-41469 Neuss\nKontakt\nTel.: +49 (0)2137 1474695\nWir sprechen\nDeutsch\nBei mobile.de seit\n6 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

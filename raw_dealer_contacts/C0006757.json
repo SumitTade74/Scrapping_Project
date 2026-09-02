@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0006757",
+  "slug": "WingWorldSchuettorfbyMotorradDobben",
+  "url": "https://home.mobile.de/WingWorldSchuettorfbyMotorradDobben",
+  "deep_scraped": true,
+  "telephone": "+4959231518",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Motorrad\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Harley-Davidson Road King FLHRC",
+      "price_raw": "11.999 €",
+      "first_registration": "10/2006",
+      "mileage_km": "56000",
+      "power_kw": "57",
+      "power_hp": "77",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Road King FLHRC\n11.999 €\nFinanzierung ab 128 € mtl.\nTourer • EZ 10/2006 • 56.000 km • 57 kW (77 PS) • 1.584 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5923 800001911",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5923 800001911"
+    ],
+    "raw_modal_text": "Wing World Schüttorf by Motorrad Dobben\nWing World Schüttorf by Motorrad Dobben\nAdresse\nIn den Bergen 11\nDE-48465 Samern\nKontakt\nTel.: +49 (0)5923 800001911\nWir sprechen\nDeutsch\nBei mobile.de seit\n5 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0003674",
+  "slug": "FIRMAMICHAELNOIRON",
+  "url": "https://home.mobile.de/FIRMAMICHAELNOIRON",
+  "deep_scraped": true,
+  "telephone": "+4915157271194",
+  "rating_value": "4.3",
+  "review_count": "45",
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Kia Rio Dream Team",
+      "price_raw": "2.400 €",
+      "first_registration": "08/2017",
+      "mileage_km": "150005",
+      "power_kw": "73",
+      "power_hp": "99",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Rio Dream Team\n2.800 €\n2.400 €\nFinanzierung ab 46 € mtl.\nBeschädigt • Unfallfahrzeug • Nicht fahrtauglich • EZ 08/2017 • 150.005 km • 73 kW (99 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Audi 80",
+      "price_raw": "3.870 €",
+      "first_registration": "12/1993",
+      "mileage_km": "183831",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi 80\n4.500 €\n3.870 €\nFinanzierung ab 42 € mtl.\nUnfallfrei • EZ 12/1993 • 183.831 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2291 928966503",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2291 928966503"
+    ],
+    "raw_modal_text": "Michael Kappenstein e.K\n4.3 Sterne\n(45)\nHerzlich willkommen\nInh. Michael Kappenstein e.K\nAdresse\nKarl Benz Strasse 10\nDE-51545 Waldbröl\nKontakt\nTel.: +49 (0)2291 928966503\nWir sprechen\nDeutsch\nBei mobile.de seit\n14 Jahren\nInternet\nhttps://www.noiron.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

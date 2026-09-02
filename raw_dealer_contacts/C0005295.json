@@ -1,0 +1,116 @@
+{
+  "haendler_id": "C0005295",
+  "slug": "MP-SPORTWAGEN",
+  "url": "https://home.mobile.de/MP-SPORTWAGEN",
+  "deep_scraped": true,
+  "telephone": "+49026415228",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 8,
+  "category_breakdown": {
+    "Pkw\n(8)": 8
+  },
+  "vehicle_count_found": 8,
+  "vehicles": [
+    {
+      "title": "Land Rover Range Rover Evoque SE Panorama Navi 2.Hd",
+      "price_raw": "16.900 €¹",
+      "first_registration": "10/2018",
+      "mileage_km": "125178",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover Evoque SE Panorama Navi 2.Hd\n16.900 €¹\nFinanzierung ab 176 € mtl.\nUnfallfrei • EZ 10/2018 • 125.178 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Porsche 997 Cabrio Deutsch Scheckheft",
+      "price_raw": "58.900 €",
+      "first_registration": "02/2007",
+      "mileage_km": "77743",
+      "power_kw": "239",
+      "power_hp": "325",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 997 Cabrio Deutsch Scheckheft\n58.900 €\nFinanzierung ab 613 € mtl.\nUnfallfrei • EZ 02/2007 • 77.743 km • 239 kW (325 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "NEUPorsche Cayenne S 2. Hd Deutsch Scheckheftgepflegt",
+      "price_raw": "14.900 €",
+      "first_registration": "04/2005",
+      "mileage_km": "93856",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUPorsche Cayenne S 2. Hd Deutsch Scheckheftgepflegt\n14.900 €\nFinanzierung ab 158 € mtl.\nUnfallfrei • EZ 04/2005 • 93.856 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Porsche 944 Tubo mit DMSB-Wagenpass+Straßenzulassung",
+      "price_raw": "39.900 €",
+      "first_registration": "04/1986",
+      "mileage_km": "75000",
+      "power_kw": "162",
+      "power_hp": "220",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 944 Tubo mit DMSB-Wagenpass+Straßenzulassung\n39.900 €\nFinanzierung ab 424 € mtl.\nUnfallfrei • EZ 04/1986 • 75.000 km • 162 kW (220 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "BMW Z3 M M 3.2 S50 2.Hd",
+      "price_raw": "59.480 €",
+      "first_registration": "12/1998",
+      "mileage_km": "25382",
+      "power_kw": "236",
+      "power_hp": "321",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW Z3 M M 3.2 S50 2.Hd\n59.480 €\nFinanzierung ab 631 € mtl.\nUnfallfrei • EZ 12/1998 • 25.382 km • 236 kW (321 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Porsche 944 S2 Targa komplett Scheckheft gepflegt BRD",
+      "price_raw": "29.900 €",
+      "first_registration": "10/1990",
+      "mileage_km": "156388",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 944 S2 Targa komplett Scheckheft gepflegt BRD\n29.900 €\nFinanzierung ab 317 € mtl.\nUnfallfrei • Oldtimer • EZ 10/1990 • 156.388 km • 155 kW (211 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Porsche 911 SC Targa Deutsch 2.Hand Scheckheftgepflegt",
+      "price_raw": "67.990 €",
+      "first_registration": "08/1979",
+      "mileage_km": "152814",
+      "power_kw": "138",
+      "power_hp": "188",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 911 SC Targa Deutsch 2.Hand Scheckheftgepflegt\n67.990 €\nFinanzierung ab 721 € mtl.\nUnfallfrei • Oldtimer • EZ 08/1979 • 152.814 km • 138 kW (188 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Porsche 911 Cabrio Deutsch Scheckheft Motor überholt",
+      "price_raw": "79.900 €",
+      "first_registration": "09/1988",
+      "mileage_km": "229242",
+      "power_kw": "152",
+      "power_hp": "207",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 911 Cabrio Deutsch Scheckheft Motor überholt\n79.900 €\nFinanzierung ab 848 € mtl.\nUnfallfrei • EZ 09/1988 • 229.242 km • 152 kW (207 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2641 370679924",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2641 370679924"
+    ],
+    "raw_modal_text": "MP-Sportwagen\nMP-Sportwagen\nAdresse\nMax-Planck-Strasse 24\nDE-53474 Ahrweiler\nKontakt\nTel.: +49 (0)2641 370679924\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n24 Jahren\nInternet\nhttps://www.mp-sportwagen.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

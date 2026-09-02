@@ -1,0 +1,205 @@
+{
+  "haendler_id": "C0005736",
+  "slug": "PsSchmiedeBochumInhMarcoRajski",
+  "url": "https://home.mobile.de/PsSchmiedeBochumInhMarcoRajski",
+  "deep_scraped": true,
+  "telephone": "+49023495035001",
+  "rating_value": "4",
+  "review_count": "69",
+  "vehicle_count": 12,
+  "category_breakdown": {
+    "Pkw\n(8)": 8,
+    "Motorrad\n(4)": 8
+  },
+  "vehicle_count_found": 16,
+  "vehicles": [
+    {
+      "title": "Jeep Wrangler 2.0 T-GDi Unlimited Sahara Automatik",
+      "price_raw": "37.000 €¹",
+      "first_registration": "01/2020",
+      "mileage_km": "58000",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Benzin",
+      "raw_text": "Jeep Wrangler 2.0 T-GDi Unlimited Sahara Automatik\n37.000 €¹\nFinanzierung ab 393 € mtl.\nEZ 01/2020 • 58.000 km • 200 kW (272 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Audi A3 Sportback 35 TDI",
+      "price_raw": "27.398 €¹",
+      "first_registration": "07/2024",
+      "mileage_km": "71690",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A3 Sportback 35 TDI\n27.398 €¹\nFinanzierung ab 291 € mtl.\nUnfallfrei • EZ 07/2024 • 71.690 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Corvette C6 6.2 V8 Cabrio Klappenauspuff",
+      "price_raw": "32.500 €",
+      "first_registration": "07/2010",
+      "mileage_km": "66950",
+      "power_kw": "321",
+      "power_hp": "436",
+      "fuel_type": "Benzin",
+      "raw_text": "Corvette C6 6.2 V8 Cabrio Klappenauspuff\n32.500 €\nFinanzierung ab 345 € mtl.\nUnfallfrei • EZ 07/2010 • 66.950 km • 321 kW (436 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Porsche 997",
+      "price_raw": "52.900 €",
+      "first_registration": "09/2006",
+      "mileage_km": "77800",
+      "power_kw": "239",
+      "power_hp": "325",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 997\n52.900 €\nFinanzierung ab 561 € mtl.\nUnfallfrei • EZ 09/2006 • 77.800 km • 239 kW (325 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Ford Mustang Shelby Gt 350",
+      "price_raw": "46.500 €",
+      "first_registration": "07/2017",
+      "mileage_km": "8500",
+      "power_kw": "392",
+      "power_hp": "533",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Mustang Shelby Gt 350\n46.500 €\nFinanzierung ab 493 € mtl.\nReparierter Unfallschaden • EZ 07/2017 • 8.500 km • 392 kW (533 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Corvette C8 Cabrio Z51",
+      "price_raw": "78.499 €",
+      "first_registration": "10/2020",
+      "mileage_km": "43800",
+      "power_kw": "365",
+      "power_hp": "496",
+      "fuel_type": "Benzin",
+      "raw_text": "Corvette C8 Cabrio Z51\n78.499 €\nFinanzierung ab 833 € mtl.\nEZ 10/2020 • 43.800 km • 365 kW (496 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Corvette C8 Cabrio 2LT",
+      "price_raw": "81.000 €",
+      "first_registration": "08/2023",
+      "mileage_km": "7500",
+      "power_kw": "370",
+      "power_hp": "503",
+      "fuel_type": "Benzin",
+      "raw_text": "Corvette C8 Cabrio 2LT\n81.000 €\nFinanzierung ab 859 € mtl.\nUnfallfrei • EZ 08/2023 • 7.500 km • 370 kW (503 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz 190 E Gepflegtes Fahrzeug",
+      "price_raw": "5.950 €",
+      "first_registration": "04/1990",
+      "mileage_km": "225700",
+      "power_kw": "87",
+      "power_hp": "118",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz 190 E Gepflegtes Fahrzeug\n5.950 €\nFinanzierung ab 64 € mtl.\nUnfallfrei • EZ 04/1990 • 225.700 km • 87 kW (118 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Jeep Wrangler 2.0 T-GDi Unlimited Sahara Automatik",
+      "price_raw": "37.000 €¹",
+      "first_registration": "01/2020",
+      "mileage_km": "58000",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Benzin",
+      "raw_text": "Jeep Wrangler 2.0 T-GDi Unlimited Sahara Automatik\n37.000 €¹\nFinanzierung ab 393 € mtl.\nEZ 01/2020 • 58.000 km • 200 kW (272 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(4)"
+    },
+    {
+      "title": "Audi A3 Sportback 35 TDI",
+      "price_raw": "27.398 €¹",
+      "first_registration": "07/2024",
+      "mileage_km": "71690",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A3 Sportback 35 TDI\n27.398 €¹\nFinanzierung ab 291 € mtl.\nUnfallfrei • EZ 07/2024 • 71.690 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Motorrad\n(4)"
+    },
+    {
+      "title": "Corvette C6 6.2 V8 Cabrio Klappenauspuff",
+      "price_raw": "32.500 €",
+      "first_registration": "07/2010",
+      "mileage_km": "66950",
+      "power_kw": "321",
+      "power_hp": "436",
+      "fuel_type": "Benzin",
+      "raw_text": "Corvette C6 6.2 V8 Cabrio Klappenauspuff\n32.500 €\nFinanzierung ab 345 € mtl.\nUnfallfrei • EZ 07/2010 • 66.950 km • 321 kW (436 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(4)"
+    },
+    {
+      "title": "Porsche 997",
+      "price_raw": "52.900 €",
+      "first_registration": "09/2006",
+      "mileage_km": "77800",
+      "power_kw": "239",
+      "power_hp": "325",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 997\n52.900 €\nFinanzierung ab 561 € mtl.\nUnfallfrei • EZ 09/2006 • 77.800 km • 239 kW (325 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(4)"
+    },
+    {
+      "title": "Ford Mustang Shelby Gt 350",
+      "price_raw": "46.500 €",
+      "first_registration": "07/2017",
+      "mileage_km": "8500",
+      "power_kw": "392",
+      "power_hp": "533",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Mustang Shelby Gt 350\n46.500 €\nFinanzierung ab 493 € mtl.\nReparierter Unfallschaden • EZ 07/2017 • 8.500 km • 392 kW (533 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(4)"
+    },
+    {
+      "title": "Corvette C8 Cabrio Z51",
+      "price_raw": "78.499 €",
+      "first_registration": "10/2020",
+      "mileage_km": "43800",
+      "power_kw": "365",
+      "power_hp": "496",
+      "fuel_type": "Benzin",
+      "raw_text": "Corvette C8 Cabrio Z51\n78.499 €\nFinanzierung ab 833 € mtl.\nEZ 10/2020 • 43.800 km • 365 kW (496 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(4)"
+    },
+    {
+      "title": "Corvette C8 Cabrio 2LT",
+      "price_raw": "81.000 €",
+      "first_registration": "08/2023",
+      "mileage_km": "7500",
+      "power_kw": "370",
+      "power_hp": "503",
+      "fuel_type": "Benzin",
+      "raw_text": "Corvette C8 Cabrio 2LT\n81.000 €\nFinanzierung ab 859 € mtl.\nUnfallfrei • EZ 08/2023 • 7.500 km • 370 kW (503 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(4)"
+    },
+    {
+      "title": "Mercedes-Benz 190 E Gepflegtes Fahrzeug",
+      "price_raw": "5.950 €",
+      "first_registration": "04/1990",
+      "mileage_km": "225700",
+      "power_kw": "87",
+      "power_hp": "118",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz 190 E Gepflegtes Fahrzeug\n5.950 €\nFinanzierung ab 64 € mtl.\nUnfallfrei • EZ 04/1990 • 225.700 km • 87 kW (118 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(4)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)234 6014579214",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)234 6014579214"
+    ],
+    "raw_modal_text": "PS-Schmiede-Bochum\n4 Sterne\n(69)\nPS-Schmiede-Bochum\nHerzlich Willkommen bei PS-Schmiede-Bochum, Ihr Spezialist für Us Cars und Bikes\n\nUnsere Öffnungszeiten:\n\nMo-Fr: 9-17.30 Uhr\n\nSa: 10-14 Uhr ( Nur mit Termin)\n\nFür ihr individuelles Fahrzeug bieten wir ihnen einen umfangreichen Service\nUnsere Dienstleistungen\n\nTüv / Au\n\nTüv vollabnahme nach §21\n\nKfz Service\n\nHarley Umbauten / Inspektion Service\n\nPulverbeschichtung\n\nSattler Arbeiten jeglicher Art\n\nAdresse\nAlleestr 25\nDE-44793 bochum\nKontakt\nTel.: +49 (0)234 6014579214\nWir sprechen\nDeutsch, English, Polski\nBei mobile.de seit\n8 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,194 @@
+{
+  "haendler_id": "C0004222",
+  "slug": "IDEALAUTO",
+  "url": "https://home.mobile.de/IDEALAUTO",
+  "deep_scraped": true,
+  "telephone": "+492217158104",
+  "rating_value": "4.7",
+  "review_count": "13",
+  "vehicle_count": 15,
+  "category_breakdown": {
+    "Pkw\n(12)": 12,
+    "Transporter oder Lkw bis 7,5 t\n(3)": 3
+  },
+  "vehicle_count_found": 15,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz Sprinter II Pritsche/DoKa 310/311/313/314/316 CD",
+      "price_raw": "12.800 €",
+      "first_registration": "12/2011",
+      "mileage_km": "130000",
+      "power_kw": "95",
+      "power_hp": "129",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter II Pritsche/DoKa 310/311/313/314/316 CD\n12.800 €\nFinanzierung ab 116 € mtl.\nUnfallfrei • EZ 12/2011 • 130.000 km • 95 kW (129 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Ford EcoSport Titanium",
+      "price_raw": "9.900 €",
+      "first_registration": "06/2018",
+      "mileage_km": "60000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford EcoSport Titanium\n9.900 €\nFinanzierung ab 90 € mtl.\nUnfallfrei • EZ 06/2018 • 60.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Fiat Strada 1.3 Multijet",
+      "price_raw": "6.900 €",
+      "first_registration": "01/2010",
+      "mileage_km": "71000",
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Diesel",
+      "raw_text": "Fiat Strada 1.3 Multijet\n6.900 €\nFinanzierung ab 63 € mtl.\nUnfallfrei • EZ 01/2010 • 71.000 km • 62 kW (84 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Ford Ranger XL Doppelkabine 4x4",
+      "price_raw": "11.500 €",
+      "first_registration": "02/2015",
+      "mileage_km": "167000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Ranger XL Doppelkabine 4x4\n11.500 €\nFinanzierung ab 105 € mtl.\nUnfallfrei • EZ 02/2015 • 167.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz Vito Kasten 109/110/111/114 CDI FWD lang",
+      "price_raw": "8.990 €",
+      "first_registration": "10/2018",
+      "mileage_km": "215300",
+      "power_kw": "84",
+      "power_hp": "114",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito Kasten 109/110/111/114 CDI FWD lang\n8.990 €\nFinanzierung ab 82 € mtl.\nUnfallfrei • EZ 10/2018 • 215.300 km • 84 kW (114 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Citroën C-Elysee C-Elysée Selection Ersatztaxi",
+      "price_raw": "5.500 €",
+      "first_registration": "03/2017",
+      "mileage_km": "183000",
+      "power_kw": "73",
+      "power_hp": "99",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën C-Elysee C-Elysée Selection Ersatztaxi\n5.500 €\nFinanzierung ab 50 € mtl.\nEZ 03/2017 • 183.000 km • 73 kW (99 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz Vito Tourer 114/116 CDI, 119 CDI/BT Pro kompakt",
+      "price_raw": "11.499 €",
+      "first_registration": "07/2015",
+      "mileage_km": "322000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito Tourer 114/116 CDI, 119 CDI/BT Pro kompakt\n11.499 €\nFinanzierung ab 105 € mtl.\nUnfallfrei • EZ 07/2015 • 322.000 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volkswagen T5 Transporter Kasten-Kombi Kombi lang",
+      "price_raw": "8.990 €",
+      "first_registration": "08/2014",
+      "mileage_km": "426000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T5 Transporter Kasten-Kombi Kombi lang\n8.990 €\nFinanzierung ab 82 € mtl.\nEZ 08/2014 • 426.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz C 220 C T-Modell C 220 T CDI Blueefficiency",
+      "price_raw": "3.800 €",
+      "first_registration": "11/2011",
+      "mileage_km": "377000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C 220 C T-Modell C 220 T CDI Blueefficiency\n3.800 €\nFinanzierung ab 35 € mtl.\nUnfallfrei • EZ 11/2011 • 377.000 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Subaru Forester Active 2.0",
+      "price_raw": "7.000 €",
+      "first_registration": "06/2018",
+      "mileage_km": "290000",
+      "power_kw": "108",
+      "power_hp": "147",
+      "fuel_type": "Diesel",
+      "raw_text": "Subaru Forester Active 2.0\n7.000 €\nFinanzierung ab 64 € mtl.\nEZ 06/2018 • 290.000 km • 108 kW (147 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Skoda Octavia Combi Ambiente 4X4",
+      "price_raw": "1.900 €",
+      "first_registration": "07/2008",
+      "mileage_km": "227000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Octavia Combi Ambiente 4X4\n1.900 €\nFinanzierung ab 34 € mtl.\nBeschädigt • EZ 07/2008 • 227.000 km • 77 kW (105 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz ML 270 ML -Klasse ML 270 CDI",
+      "price_raw": "3.550 €",
+      "first_registration": "01/2004",
+      "mileage_km": "386000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz ML 270 ML -Klasse ML 270 CDI\n3.550 €\nFinanzierung ab 38 € mtl.\nEZ 01/2004 • 386.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter II Pritsche 310/311/313/314/316 CDI",
+      "price_raw": "6.990 €",
+      "first_registration": "08/2009",
+      "mileage_km": "269000",
+      "power_kw": "95",
+      "power_hp": "129",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter II Pritsche 310/311/313/314/316 CDI\n6.990 €\nFinanzierung ab 75 € mtl.\nPritsche + Plane • EZ 08/2009 • 269.000 km • 95 kW (129 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Volkswagen T 4 PRITSCHE 2.4 Erste Hand",
+      "price_raw": "4.500 €",
+      "first_registration": "01/1998",
+      "mileage_km": "132000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T 4 PRITSCHE 2.4 Erste Hand\n4.500 €\nFinanzierung ab 48 € mtl.\nPritsche • EZ 01/1998 • 132.000 km • 55 kW (75 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Mercedes-Benz 313 Kasten +tv Kanalfahrzeug",
+      "price_raw": "9.900 €",
+      "first_registration": "07/2003",
+      "mileage_km": "210000",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 313 Kasten +tv Kanalfahrzeug\n9.900 €\nFinanzierung ab 105 € mtl.\nKastenwagen hoch • EZ 07/2003 • 210.000 km • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)221 2925492507",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)221 2925492507"
+    ],
+    "raw_modal_text": "Idealauto\n4.7 Sterne\n(13)\nBahar\nAdresse\nNeusser Landstrasse 2\nDE-50735 Köln\nKontakt\nTel.: +49 (0)221 2925492507\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n22 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

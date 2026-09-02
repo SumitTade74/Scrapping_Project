@@ -1,0 +1,105 @@
+{
+  "haendler_id": "C0001540",
+  "slug": "AutohausHochlamark",
+  "url": "https://home.mobile.de/AutohausHochlamark",
+  "deep_scraped": true,
+  "telephone": "+4915110064500",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 7,
+  "category_breakdown": {
+    "Pkw\n(7)": 7
+  },
+  "vehicle_count_found": 7,
+  "vehicles": [
+    {
+      "title": "Volvo V70 Kombi Kinetic Tempomat 1 Hand",
+      "price_raw": "12.900 €",
+      "first_registration": "12/2013",
+      "mileage_km": "140830",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Volvo V70 Kombi Kinetic Tempomat 1 Hand\n12.900 €\nFinanzierung ab 135 € mtl.\nUnfallfrei • EZ 12/2013 • 140.830 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Volkswagen Golf VI Trendline",
+      "price_raw": "1.900 €",
+      "first_registration": "02/2009",
+      "mileage_km": "199200",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VI Trendline\n1.900 €\nFinanzierung ab 36 € mtl.\nUnfallfrei • EZ 02/2009 • 199.200 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Mercedes-Benz S 600 S Limousine S 600 L AMG Voll Voll",
+      "price_raw": "41.900 €",
+      "first_registration": "06/2014",
+      "mileage_km": "276200",
+      "power_kw": "390",
+      "power_hp": "530",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz S 600 S Limousine S 600 L AMG Voll Voll\n41.900 €\nFinanzierung ab 445 € mtl.\nUnfallfrei • EZ 06/2014 • 276.200 km • 390 kW (530 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "MINI COOPER_SD Cabrio Cooper SD Automatik Leder Voll",
+      "price_raw": "11.600 €",
+      "first_registration": "02/2017",
+      "mileage_km": "243100",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "MINI COOPER_SD Cabrio Cooper SD Automatik Leder Voll\n11.600 €\nFinanzierung ab 123 € mtl.\nUnfallfrei • EZ 02/2017 • 243.100 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Peugeot 206 Quiksilver Klima Tüv 10/27",
+      "price_raw": "1.350 €",
+      "first_registration": "09/2004",
+      "mileage_km": "200010",
+      "power_kw": "65",
+      "power_hp": "88",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 206 Quiksilver Klima Tüv 10/27\n1.350 €\nFinanzierung ab 26 € mtl.\nUnfallfrei • EZ 09/2004 • 200.010 km • 65 kW (88 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Hyundai Tucson 2.0 GLS Klima AHK Tüv 10/2027",
+      "price_raw": "2.800 €",
+      "first_registration": "03/2008",
+      "mileage_km": "265630",
+      "power_kw": "104",
+      "power_hp": "141",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai Tucson 2.0 GLS Klima AHK Tüv 10/2027\n2.800 €\nFinanzierung ab 53 € mtl.\nUnfallfrei • EZ 03/2008 • 265.630 km • 104 kW (141 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Honda Jazz 1.4 LS 1 Hand Klima",
+      "price_raw": "1.200 €",
+      "first_registration": "09/2004",
+      "mileage_km": "240910",
+      "power_kw": "61",
+      "power_hp": "83",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda Jazz 1.4 LS 1 Hand Klima\n1.200 €\nFinanzierung ab 23 € mtl.\nUnfallfrei • EZ 09/2004 • 240.910 km • 61 kW (83 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)234 3671401450",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)234 3671401450"
+    ],
+    "raw_modal_text": "Autohaus Hochlamark\nAutohaus Hochlamark\nAdresse\nFlottmannstraße 33\nDE-44807 Bochum\nKontakt\nTel.: +49 (0)234 3671401450\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n11 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

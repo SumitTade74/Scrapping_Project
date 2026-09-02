@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0003179",
+  "slug": "DDFahrzeugtechnikGmbH",
+  "url": "https://home.mobile.de/DDFahrzeugtechnikGmbH",
+  "deep_scraped": true,
+  "telephone": "+491625815255",
+  "rating_value": "5",
+  "review_count": "29",
+  "vehicle_count": 25,
+  "category_breakdown": {
+    "Pkw\n(25)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz E 53 AMG 4Matic+|AMGDrivePack|Airma|Widscre|360",
+      "price_raw": "45.900 €",
+      "first_registration": "02/2019",
+      "mileage_km": "79488",
+      "power_kw": "336",
+      "power_hp": "457",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 53 AMG 4Matic+|AMGDrivePack|Airma|Widscre|360\n45.900 €\nFinanzierung ab 399 € mtl.\nUnfallfrei • EZ 02/2019 • 79.488 km • 336 kW (457 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Mercedes-Benz B 200 Temp*Style*LED*Ambie*Navi*Carpl*Spur*1Hand",
+      "price_raw": "16.900 €",
+      "first_registration": "06/2021",
+      "mileage_km": "118817",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 200 Temp*Style*LED*Ambie*Navi*Carpl*Spur*1Hand\n16.900 €\nFinanzierung ab 147 € mtl.\nUnfallfrei • EZ 06/2021 • 118.817 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "BMW 5 520 d|ACC|Gestik|Spur|Laser|",
+      "price_raw": "27.300 €¹",
+      "first_registration": "04/2021",
+      "mileage_km": "102914",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 5 520 d|ACC|Gestik|Spur|Laser|\n27.300 €¹\nFinanzierung ab 238 € mtl.\nUnfallfrei • EZ 04/2021 • 102.914 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Volkswagen T6 Transporter T6.1 |Klima|1Hand|MwSt|Dachträger",
+      "price_raw": "16.999 €¹",
+      "first_registration": "02/2021",
+      "mileage_km": "99996",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6 Transporter T6.1 |Klima|1Hand|MwSt|Dachträger\n16.999 €¹\nFinanzierung ab 148 € mtl.\nEZ 02/2021 • 99.996 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Audi A4 30 TDI BUSIN|LED|TEMPO|AHK|LEDER|NAVI|CARPLAY",
+      "price_raw": "20.499 €¹",
+      "first_registration": "02/2022",
+      "mileage_km": "114542",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A4 30 TDI BUSIN|LED|TEMPO|AHK|LEDER|NAVI|CARPLAY\n20.499 €¹\nFinanzierung ab 179 € mtl.\nUnfallfrei • EZ 02/2022 • 114.542 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Audi A4 40 TFSI advanced|ACC|HUD|SPUR|LED|KAMERA|360|",
+      "price_raw": "27.499 €¹",
+      "first_registration": "12/2023",
+      "mileage_km": "54521",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A4 40 TFSI advanced|ACC|HUD|SPUR|LED|KAMERA|360|\n27.499 €¹\nFinanzierung ab 239 € mtl.\nUnfallfrei • EZ 12/2023 • 54.521 km • 150 kW (204 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Ford Ranger Wildtrak Doppelkabine|Sperre|Kamera|4x4",
+      "price_raw": "23.799 €",
+      "first_registration": "06/2016",
+      "mileage_km": "82393",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Ranger Wildtrak Doppelkabine|Sperre|Kamera|4x4\n23.799 €\nFinanzierung ab 207 € mtl.\nUnfallfrei • EZ 06/2016 • 82.393 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Volkswagen T6 California T6.1 California Beach*1 Hand*Küche",
+      "price_raw": "52.900 €¹",
+      "first_registration": "10/2022",
+      "mileage_km": "79040",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6 California T6.1 California Beach*1 Hand*Küche\n52.900 €¹\nFinanzierung ab 460 € mtl.\nUnfallfrei • EZ 10/2022 • 79.040 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Peugeot 308 SW GT *69tkm*1 Hand*LED*Autom*",
+      "price_raw": "12.999 €",
+      "first_registration": "09/2019",
+      "mileage_km": "69801",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 308 SW GT *69tkm*1 Hand*LED*Autom*\n12.999 €\nFinanzierung ab 113 € mtl.\nEZ 09/2019 • 69.801 km • 165 kW (224 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Mercedes-Benz Vito 116 CDI|Automatik|AHK|Leder|KLIMA|MwSt|",
+      "price_raw": "27.900 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "43565",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito 116 CDI|Automatik|AHK|Leder|KLIMA|MwSt|\n27.900 €¹\nFinanzierung ab 243 € mtl.\nUnfallfrei • EZ 11/2022 • 43.565 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "BMW X1 xDrive 25 e xLine|Leder|Kamera|LED|HUD|",
+      "price_raw": "23.900 €¹",
+      "first_registration": "04/2021",
+      "mileage_km": "72584",
+      "power_kw": "162",
+      "power_hp": "220",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW X1 xDrive 25 e xLine|Leder|Kamera|LED|HUD|\n23.900 €¹\nFinanzierung ab 208 € mtl.\nUnfallfrei • EZ 04/2021 • 72.584 km • 162 kW (220 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Mercedes-Benz E 400 4Matic All-Terrain|HUD|ACC|Multi LED|360|",
+      "price_raw": "26.999 €¹",
+      "first_registration": "03/2019",
+      "mileage_km": "158977",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 400 4Matic All-Terrain|HUD|ACC|Multi LED|360|\n26.999 €¹\nFinanzierung ab 235 € mtl.\nUnfallfrei • EZ 03/2019 • 158.977 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Volkswagen Caddy Maxi|7Sitz|Navi|Klima|PDC",
+      "price_raw": "25.899 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "61123",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Caddy Maxi|7Sitz|Navi|Klima|PDC\n25.899 €¹\nFinanzierung ab 226 € mtl.\nUnfallfrei • EZ 03/2024 • 61.123 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Skoda Scala LED|TEMP|KAMERA|NAVI|KLIMA|SPUR|FRONTASSIS",
+      "price_raw": "14.499 €¹",
+      "first_registration": "05/2022",
+      "mileage_km": "68824",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Scala LED|TEMP|KAMERA|NAVI|KLIMA|SPUR|FRONTASSIS\n14.499 €¹\nFinanzierung ab 126 € mtl.\nUnfallfrei • EZ 05/2022 • 68.824 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Kia Picanto Dream Team Lhz Klima Shzg",
+      "price_raw": "7.599 €¹",
+      "first_registration": "10/2021",
+      "mileage_km": "82356",
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Picanto Dream Team Lhz Klima Shzg\n7.599 €¹\nFinanzierung ab 67 € mtl.\nReparierter Unfallschaden • EZ 10/2021 • 82.356 km • 62 kW (84 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Volkswagen T-Roc KLIMA|FRONT ASSISTENT|SPUR|PDC|LICHT&SICHT",
+      "price_raw": "11.999 €¹",
+      "first_registration": "10/2019",
+      "mileage_km": "164236",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc KLIMA|FRONT ASSISTENT|SPUR|PDC|LICHT&SICHT\n11.999 €¹\nFinanzierung ab 105 € mtl.\nUnfallfrei • EZ 10/2019 • 164.236 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Seat Leon Xcellence|e-Hybrid|VirtCockp|Spur|Parklenk|",
+      "price_raw": "16.900 €¹",
+      "first_registration": "04/2021",
+      "mileage_km": "99786",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Hybrid",
+      "raw_text": "Seat Leon Xcellence|e-Hybrid|VirtCockp|Spur|Parklenk|\n16.900 €¹\nFinanzierung ab 147 € mtl.\nUnfallfrei • EZ 04/2021 • 99.786 km • 150 kW (204 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Volkswagen ID.3 Pro 62 KWh|SPUR|Keyless|ACC|Kamera|Ambiente",
+      "price_raw": "27.499 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "46224",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen ID.3 Pro 62 KWh|SPUR|Keyless|ACC|Kamera|Ambiente\n27.499 €¹\nFinanzierung ab 239 € mtl.\nUnfallfrei • EZ 05/2024 • 46.224 km • 150 kW (204 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Volkswagen ID.4 Pure Performance|ACC|Keyless|Spur|Ambiente|",
+      "price_raw": "26.900 €¹",
+      "first_registration": "09/2022",
+      "mileage_km": "31762",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen ID.4 Pure Performance|ACC|Keyless|Spur|Ambiente|\n26.900 €¹\nFinanzierung ab 234 € mtl.\nUnfallfrei • EZ 09/2022 • 31.762 km • 125 kW (170 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    },
+    {
+      "title": "Volkswagen ID.4 Pro|82KWh|WP|ACC|Ambi|Keyl|Matrix|SoH 92%",
+      "price_raw": "31.499 €¹",
+      "first_registration": "08/2022",
+      "mileage_km": "26716",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen ID.4 Pro|82KWh|WP|ACC|Ambi|Keyl|Matrix|SoH 92%\n31.499 €¹\nFinanzierung ab 274 € mtl.\nUnfallfrei • EZ 08/2022 • 26.716 km • 150 kW (204 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(25)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2243 848900843",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2243 848900843"
+    ],
+    "raw_modal_text": "D&D Fahrzeugtechnik GmbH\n5 Sterne\n(29)\nD&D Fahrzeugtechnik GmbH\nD&D Fahrzeugtechnik GmbH Werkstatt – Verkaufe\n\nD&D Fahrzeugtechnik GmbH -Verkauf – Werkstatt\n\nD&D Fahrzeugtechnik GmbH\nAdresse\nIm Auel 46\nDE-53783 Eitorf\nKontakt\nTel.: +49 (0)2243 848900843\nWir sprechen\nDeutsch, English, Dansk\nBei mobile.de seit\n6 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

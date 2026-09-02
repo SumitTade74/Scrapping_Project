@@ -1,0 +1,160 @@
+{
+  "haendler_id": "C0002064",
+  "slug": "AUTOMOBILEMAATOUK",
+  "url": "https://home.mobile.de/AUTOMOBILEMAATOUK",
+  "deep_scraped": true,
+  "telephone": "+4901732579130",
+  "rating_value": "5",
+  "review_count": "52",
+  "vehicle_count": 12,
+  "category_breakdown": {
+    "Pkw\n(12)": 12
+  },
+  "vehicle_count_found": 12,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz B 180 *NUR 58000 KM*ALLWETTERREIFEN*",
+      "price_raw": "8.999 €",
+      "first_registration": "11/2012",
+      "mileage_km": "58000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 180 *NUR 58000 KM*ALLWETTERREIFEN*\n8.999 €\nFinanzierung ab 96 € mtl.\nEZ 11/2012 • 58.000 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mazda 6 Lim. Sports-Line*1 HAND*360 KAMERA*HEAD UP*",
+      "price_raw": "16.450 €",
+      "first_registration": "08/2019",
+      "mileage_km": "148000",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 6 Lim. Sports-Line*1 HAND*360 KAMERA*HEAD UP*\n16.450 €\nFinanzierung ab 175 € mtl.\nEZ 08/2019 • 148.000 km • 143 kW (194 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Nissan Juke Tekna",
+      "price_raw": "5.950 €",
+      "first_registration": "02/2014",
+      "mileage_km": "138000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Nissan Juke Tekna\n5.950 €\nFinanzierung ab 62 € mtl.\nEZ 02/2014 • 138.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mahindra Andere PICK UP*ALLRAD* !!! Kupplung defekt !!!",
+      "price_raw": "2.999 €",
+      "first_registration": "09/2008",
+      "mileage_km": "93000",
+      "power_kw": "79",
+      "power_hp": "107",
+      "fuel_type": "Diesel",
+      "raw_text": "Mahindra Andere PICK UP*ALLRAD* !!! Kupplung defekt !!!\n2.999 €\nFinanzierung ab 57 € mtl.\nBeschädigt • EZ 09/2008 • 93.000 km • 79 kW (107 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "BMW 118 1 Cabrio 118 i",
+      "price_raw": "3.990 €",
+      "first_registration": "12/2008",
+      "mileage_km": "192000",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118 1 Cabrio 118 i\n3.990 €\nFinanzierung ab 42 € mtl.\nEZ 12/2008 • 192.000 km • 105 kW (143 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Opel Insignia A Sports Tourer Edition",
+      "price_raw": "1.990 €",
+      "first_registration": "03/2009",
+      "mileage_km": "182000",
+      "power_kw": "162",
+      "power_hp": "220",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Insignia A Sports Tourer Edition\n1.990 €\nFinanzierung ab 38 € mtl.\nBeschädigt • EZ 03/2009 • 182.000 km • 162 kW (220 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Dacia Logan MCV II Kombi Essentiel*EURO 6*",
+      "price_raw": "1.950 €",
+      "first_registration": "11/2015",
+      "mileage_km": "217000",
+      "power_kw": "54",
+      "power_hp": "73",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Logan MCV II Kombi Essentiel*EURO 6*\n1.950 €\nFinanzierung ab 37 € mtl.\nEZ 11/2015 • 217.000 km • 54 kW (73 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Audi A6 Lim. 2.7 TDI*AUTOMATIK*BOSE SOUND*",
+      "price_raw": "2.999 €",
+      "first_registration": "04/2010",
+      "mileage_km": "242000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A6 Lim. 2.7 TDI*AUTOMATIK*BOSE SOUND*\n2.999 €\nFinanzierung ab 57 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 04/2010 • 242.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "BMW 123 1 Coupe 123 d*M-PAKET*AUTOMATIK*XENON*",
+      "price_raw": "5.850 €",
+      "first_registration": "08/2013",
+      "mileage_km": "322000",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 123 1 Coupe 123 d*M-PAKET*AUTOMATIK*XENON*\n5.850 €\nFinanzierung ab 63 € mtl.\nEZ 08/2013 • 322.000 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz CLC 180 CLC CLC 180 Kompressor",
+      "price_raw": "2.490 €",
+      "first_registration": "06/2008",
+      "mileage_km": "330000",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLC 180 CLC CLC 180 Kompressor\n2.490 €\nFinanzierung ab 47 € mtl.\nEZ 06/2008 • 330.000 km • 105 kW (143 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Seat Ibiza SC Sport",
+      "price_raw": "1.850 €",
+      "first_registration": "06/2009",
+      "mileage_km": "259000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Ibiza SC Sport\n1.850 €\nFinanzierung ab 35 € mtl.\nEZ 06/2009 • 259.000 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Infiniti EX30 EX EX30d",
+      "price_raw": "4.999 €",
+      "first_registration": "03/2011",
+      "mileage_km": "282000",
+      "power_kw": "175",
+      "power_hp": "238",
+      "fuel_type": "Diesel",
+      "raw_text": "Infiniti EX30 EX EX30d\n4.999 €\nFinanzierung ab 54 € mtl.\nEZ 03/2011 • 282.000 km • 175 kW (238 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)201 8907685406",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)201 8907685406"
+    ],
+    "raw_modal_text": "Automobile Maatouk\n5 Sterne\n(52)\nAutomobile Maatouk\nAdresse\nBoyerstr. 18\nDE-45329 Essen\nKontakt\nTel.: +49 (0)201 8907685406\nWir sprechen\nDeutsch\nBei mobile.de seit\n8 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,27 @@
+{
+  "haendler_id": "C0003405",
+  "slug": "EKOLAUTOMOBIL",
+  "url": "https://home.mobile.de/EKOLAUTOMOBIL",
+  "deep_scraped": true,
+  "telephone": "+491794633086",
+  "rating_value": "5",
+  "review_count": "15",
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 179 4633086",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 179 4633086"
+    ],
+    "raw_modal_text": "Ekol Automobil\n5 Sterne\n(15)\nEkol Automobil\n\nGuten Tag, und herzlich willkommen bei Ekol Automobile! Sie suchen wahrscheinlich einen neuen Gebrauchtwagen, sei es für Ihre Frau oder Ihre Kinder. Bei uns hört die Suche auf, denn wir haben etwas für allermans Geschmack! Und falls Ihnen das nötige Bargeld fehlt, nehmen wir gerne Ihr aktuelles Fahrzeug Inzahlung und passen den Preis entsprechend an. Kommen Sie einfach vorbei oder rufen Sie bei Interesse an, ich freue mich auf Sie.\n\nMit freundlichen Grüßen, Ihr Ekol-Team\n\nAdresse\nEverhard-Stolz-Straße 1a\nDE-50997 Köln\nKontakt\nTel.: +49 179 4633086\nMobil: +49 179 4633086\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n7 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

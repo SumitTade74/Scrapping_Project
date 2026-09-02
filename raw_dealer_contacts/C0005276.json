@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0005276",
+  "slug": "MOTORRADHAUS-KUTSCHER",
+  "url": "https://home.mobile.de/MOTORRADHAUS-KUTSCHER",
+  "deep_scraped": true,
+  "telephone": "+4902192931810",
+  "rating_value": "4.5",
+  "review_count": "70",
+  "vehicle_count": 30,
+  "category_breakdown": {
+    "Motorrad\n(30)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Triumph Tiger Explorer XC *Tip Top*",
+      "price_raw": "7.999 €¹",
+      "first_registration": "05/2014",
+      "mileage_km": "50597",
+      "power_kw": "101",
+      "power_hp": "137",
+      "fuel_type": "Benzin",
+      "raw_text": "Triumph Tiger Explorer XC *Tip Top*\n7.999 €¹\nFinanzierung ab 85 € mtl.\nEnduro/Reiseenduro • EZ 05/2014 • 50.597 km • 101 kW (137 PS) • 1.215 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Honda CRF1100L Africa Twin Adventure Sports",
+      "price_raw": "12.999 €¹",
+      "first_registration": "03/2021",
+      "mileage_km": "33659",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CRF1100L Africa Twin Adventure Sports\n12.999 €¹\nFinanzierung ab 138 € mtl.\nEnduro/Reiseenduro • EZ 03/2021 • 33.659 km • 75 kW (102 PS) • 1.084 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Honda CBF 1000 *Topcase*Koffer*Sturzpads*",
+      "price_raw": "2.690 €¹",
+      "first_registration": "05/2006",
+      "mileage_km": "87156",
+      "power_kw": "72",
+      "power_hp": "98",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CBF 1000 *Topcase*Koffer*Sturzpads*\n2.690 €¹\nFinanzierung ab 51 € mtl.\nSporttourer • EZ 05/2006 • 87.156 km • 72 kW (98 PS) • 998 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Yamaha MT-07 *TIP TOP*Nur 14173 km*",
+      "price_raw": "5.790 €¹",
+      "first_registration": "05/2014",
+      "mileage_km": "14173",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha MT-07 *TIP TOP*Nur 14173 km*\n5.790 €¹\nFinanzierung ab 62 € mtl.\nNaked Bike • EZ 05/2014 • 14.173 km • 55 kW (75 PS) • 689 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Honda NC750S DCT *TIP TOP*Zubehör*12030km*1Hd.*",
+      "price_raw": "5.690 €¹",
+      "first_registration": "06/2020",
+      "mileage_km": "12030",
+      "power_kw": "40",
+      "power_hp": "54",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda NC750S DCT *TIP TOP*Zubehör*12030km*1Hd.*\n5.690 €¹\nFinanzierung ab 61 € mtl.\nNaked Bike • EZ 06/2020 • 17.030 km • 40 kW (54 PS) • 745 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Harley-Davidson Sportster XL 1200C Custom *Tip Top*Nur 6497",
+      "price_raw": "11.790 €¹",
+      "first_registration": "08/2020",
+      "mileage_km": "6497",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Sportster XL 1200C Custom *Tip Top*Nur 6497\n11.790 €¹\nFinanzierung ab 125 € mtl.\nChopper/Cruiser • EZ 08/2020 • 6.497 km • 50 kW (68 PS) • 1.202 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Honda Forza 300 *TIP TOP*Nur 8005 km*",
+      "price_raw": "4.690 €¹",
+      "first_registration": "02/2020",
+      "mileage_km": "8005",
+      "power_kw": "18",
+      "power_hp": "24",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda Forza 300 *TIP TOP*Nur 8005 km*\n4.690 €¹\nFinanzierung ab 50 € mtl.\nRoller/Scooter • EZ 02/2020 • 8.005 km • 18 kW (24 PS) • 279 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Honda ADV350 *TIP Top*Nur 17745 km*Zubehör*",
+      "price_raw": "4.890 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "17745",
+      "power_kw": "21",
+      "power_hp": "29",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda ADV350 *TIP Top*Nur 17745 km*Zubehör*\n4.890 €¹\nFinanzierung ab 52 € mtl.\nRoller/Scooter • EZ 02/2023 • 17.745 km • 21 kW (29 PS) • 330 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Honda VTR 1000 F Fire Storm *Viel Zubehör*",
+      "price_raw": "1.750 €¹",
+      "first_registration": "04/2003",
+      "mileage_km": "85832",
+      "power_kw": "72",
+      "power_hp": "98",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda VTR 1000 F Fire Storm *Viel Zubehör*\n1.750 €¹\nFinanzierung ab 33 € mtl.\nSportler/Supersportler • EZ 04/2003 • 85.832 km • 72 kW (98 PS) • 996 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Harley-Davidson Sportster S RH1250S *Nur 1600 km*TIP",
+      "price_raw": "13.690 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "1600",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Sportster S RH1250S *Nur 1600 km*TIP\n13.690 €¹\nFinanzierung ab 146 € mtl.\nChopper/Cruiser • EZ 11/2022 • 1.646 km • 90 kW (122 PS) • 1.252 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Honda ADV350 *7744 km*Hohe Scheibe*1.Hd*",
+      "price_raw": "4.999 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "7744",
+      "power_kw": "21",
+      "power_hp": "29",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda ADV350 *7744 km*Hohe Scheibe*1.Hd*\n4.999 €¹\nFinanzierung ab 54 € mtl.\nRoller/Scooter • EZ 06/2022 • 7.744 km • 21 kW (29 PS) • 330 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Honda VTX 1800",
+      "price_raw": "6.999 €",
+      "first_registration": "02/2002",
+      "mileage_km": "72856",
+      "power_kw": "71",
+      "power_hp": "97",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda VTX 1800\n6.999 €\nFinanzierung ab 75 € mtl.\nChopper/Cruiser • EZ 02/2002 • 72.856 km • 71 kW (97 PS) • 1.795 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Honda CB125R *Nur 5809 km* Tip Top*",
+      "price_raw": "3.890 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "5809",
+      "power_kw": "11",
+      "power_hp": "15",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CB125R *Nur 5809 km* Tip Top*\n3.890 €¹\nFinanzierung ab 41 € mtl.\nNaked Bike • EZ 03/2022 • 5.809 km • 11 kW (15 PS) • 125 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Honda CMX500 Rebel *Nur 1896 km*Tip Top*",
+      "price_raw": "4.999 €¹",
+      "first_registration": "10/2021",
+      "mileage_km": "1896",
+      "power_kw": "34",
+      "power_hp": "46",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CMX500 Rebel *Nur 1896 km*Tip Top*\n4.999 €¹\nFinanzierung ab 54 € mtl.\nChopper/Cruiser • EZ 10/2021 • 1.896 km • 34 kW (46 PS) • 471 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "BMW R 1200 C *TIP TOP*Nur 54690km*A2 35KW*",
+      "price_raw": "4.999 €¹",
+      "first_registration": "05/1998",
+      "mileage_km": "54690",
+      "power_kw": "35",
+      "power_hp": "48",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1200 C *TIP TOP*Nur 54690km*A2 35KW*\n4.999 €¹\nFinanzierung ab 54 € mtl.\nChopper/Cruiser • EZ 05/1998 • 54.690 km • 35 kW (48 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Ducati 1098 S *TIP TOP*Nur 13500 km*Sportauspuff*",
+      "price_raw": "11.390 €¹",
+      "first_registration": "06/2007",
+      "mileage_km": "13500",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Ducati 1098 S *TIP TOP*Nur 13500 km*Sportauspuff*\n11.390 €¹\nFinanzierung ab 121 € mtl.\nSportler/Supersportler • EZ 06/2007 • 13.500 km • 118 kW (160 PS) • 1.099 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Honda CB 500 *Viel Zubehör*TIP TOP*",
+      "price_raw": "6.190 €¹",
+      "first_registration": "10/2024",
+      "mileage_km": "12000",
+      "power_kw": "35",
+      "power_hp": "48",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CB 500 *Viel Zubehör*TIP TOP*\n6.190 €¹\nFinanzierung ab 66 € mtl.\nNaked Bike • EZ 10/2024 • 12.000 km • 35 kW (48 PS) • 500 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Honda CBR1000RR Fireblade SP *Vorführer*Nur 105 km*",
+      "price_raw": "25.290 €",
+      "first_registration": "12/2025",
+      "mileage_km": "105",
+      "power_kw": "160",
+      "power_hp": "218",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CBR1000RR Fireblade SP *Vorführer*Nur 105 km*\n25.290 €\nFinanzierung ab 269 € mtl.\nSportler/Supersportler • EZ 12/2025 • 105 km • 160 kW (218 PS) • 1.000 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Honda CB125R *Nur 494 km*TIP TOP*",
+      "price_raw": "4.999 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "494",
+      "power_kw": "11",
+      "power_hp": "15",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CB125R *Nur 494 km*TIP TOP*\n4.999 €¹\nFinanzierung ab 54 € mtl.\nNaked Bike • EZ 10/2025 • 494 km • 11 kW (15 PS) • 125 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    },
+    {
+      "title": "Yamaha XJ 900 S Diversion *TIP TOP*Nur 52260km*",
+      "price_raw": "1.999 €¹",
+      "first_registration": "09/2000",
+      "mileage_km": "52260",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha XJ 900 S Diversion *TIP TOP*Nur 52260km*\n1.999 €¹\nFinanzierung ab 38 € mtl.\nSporttourer • EZ 09/2000 • 52.260 km • 66 kW (90 PS) • 892 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(30)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2192 791981217",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2192 791981217"
+    ],
+    "raw_modal_text": "Motorradhaus Udo Kutscher\n4.5 Sterne\n(70)\nMotorradhaus Udo Kutscher\n\nHerzlich Willkommen auf unserer neuen Homepage! Auch \"was nicht lange währt, wird trotzdem gut\"... So oder so ähnlich könnten wir die Leistungen unserer Werbeagentur betiteln. Wir freuen uns und sind stolz Ihnen unseren neuen Webauftritt präsentieren zu dürfen. Hier suchen und finden Sie alles zu den Themen HONDA Motorräder, KYMCO Quads und Atv´s, OAKLEY, Motorrad-bekleidung, Accessoires, Zubehör und unsere neue Marke \"KUTSCHTER CUSTOMS\".\n\n**Aber lange Rede kurzer Sinn - oder besser gesagt kurze Rede langer Sinn, lassen Sie sich von uns in die Welt von Freiheit, Spaß und Qualität entführen. Besuchen Sie uns auch auf unserer offiziellen Homepage www.honda-kutscher.de Wir freuen uns auf Sie! Herzlichst Ihr Udo Kutscher und Team**\n\nAdresse\nStahlschmidtsbrücke Str. 12a\nDE-42499 Hückeswagen\nKontakt\nTel.: +49 (0)2192 791981217\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n21 Jahren\nInternet\nhttps://www.honda-kutscher.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

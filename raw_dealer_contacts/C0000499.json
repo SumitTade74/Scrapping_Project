@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0000499",
+  "slug": "AHWAUTOHANDELWUPPERTAL",
+  "url": "https://home.mobile.de/AHWAUTOHANDELWUPPERTAL",
+  "deep_scraped": true,
+  "telephone": "+492028701667",
+  "rating_value": "5",
+  "review_count": "284",
+  "vehicle_count": 32,
+  "category_breakdown": {
+    "Pkw\n(32)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "BMW X1 sDrive 18 i Advantage",
+      "price_raw": "19.970 €",
+      "first_registration": "04/2019",
+      "mileage_km": "85000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X1 sDrive 18 i Advantage\n19.970 €\nFinanzierung ab 181 € mtl.\nEZ 04/2019 • 85.000 km • 103 kW (140 PS) • Benzin\nsDrive 18 i Advantage\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Mercedes-Benz GLA 200 7G-DCT Style",
+      "price_raw": "26.970 €¹",
+      "first_registration": "04/2021",
+      "mileage_km": "64000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLA 200 7G-DCT Style\n26.970 €¹\nFinanzierung ab 245 € mtl.\nEZ 04/2021 • 64.000 km • 120 kW (163 PS) • Benzin\nRückfahrkamera\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 220 d Shooting Brake AMG Line",
+      "price_raw": "32.970 €¹",
+      "first_registration": "10/2020",
+      "mileage_km": "82000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz CLA 220 d Shooting Brake AMG Line\n32.970 €¹\nFinanzierung ab 299 € mtl.\nEZ 10/2020 • 82.000 km • 140 kW (190 PS) • Diesel\nAMG-Line\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Volkswagen Touran 2.0 TDI Comfortline",
+      "price_raw": "18.970 €",
+      "first_registration": "07/2018",
+      "mileage_km": "110000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Touran 2.0 TDI Comfortline\n18.970 €\nFinanzierung ab 172 € mtl.\nEZ 07/2018 • 110.000 km • 110 kW (150 PS) • Diesel\nChrom-Paket\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Volkswagen Tiguan 2,0 TDI4Motion Elegance",
+      "price_raw": "25.970 €¹",
+      "first_registration": "01/2021",
+      "mileage_km": "97000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan 2,0 TDI4Motion Elegance\n25.970 €¹\nFinanzierung ab 236 € mtl.\nEZ 01/2021 • 97.000 km • 110 kW (150 PS) • Diesel\nRückfahrkamera\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Audi A5 Sportback 40 TDI quattro S-Line",
+      "price_raw": "35.570 €¹",
+      "first_registration": "03/2021",
+      "mileage_km": "87000",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A5 Sportback 40 TDI quattro S-Line\n35.570 €¹\nFinanzierung ab 323 € mtl.\nEZ 03/2021 • 87.000 km • 150 kW (204 PS) • Diesel\nSTANDHEIZUNG\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Volkswagen Tiguan Allspace 2,0 TDI4Motion",
+      "price_raw": "28.970 €¹",
+      "first_registration": "12/2021",
+      "mileage_km": "95000",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan Allspace 2,0 TDI4Motion\n28.970 €¹\nFinanzierung ab 263 € mtl.\nEZ 12/2021 • 95.000 km • 147 kW (200 PS) • Diesel\nWINTER-PAKET\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Mercedes-Benz A 180 d 8G-DCT Advanced",
+      "price_raw": "20.970 €¹",
+      "first_registration": "08/2022",
+      "mileage_km": "114000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz A 180 d 8G-DCT Advanced\n20.970 €¹\nFinanzierung ab 190 € mtl.\nEZ 08/2022 • 114.000 km • 85 kW (116 PS) • Diesel\nPaket: Advanced Plus\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Audi A3 35 TDI Sportback",
+      "price_raw": "22.970 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "110000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A3 35 TDI Sportback\n22.970 €¹\nFinanzierung ab 209 € mtl.\nEZ 05/2021 • 110.000 km • 110 kW (150 PS) • Diesel\nBusiness-Paket\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Mercedes-Benz E 200 4Matic Avantgarde Interieur",
+      "price_raw": "33.970 €",
+      "first_registration": "11/2019",
+      "mileage_km": "29000",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 200 4Matic Avantgarde Interieur\n33.970 €\nFinanzierung ab 308 € mtl.\nEZ 11/2019 • 29.000 km • 135 kW (184 PS) • Benzin\n360° Kamera\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 400d 4Matic AMG Line",
+      "price_raw": "37.970 €¹",
+      "first_registration": "01/2021",
+      "mileage_km": "136000",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 400d 4Matic AMG Line\n37.970 €¹\nFinanzierung ab 344 € mtl.\nEZ 01/2021 • 136.000 km • 243 kW (330 PS) • Diesel\nKamera 360 Grad\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Audi Q3 Sportback 35 TDI S-Line",
+      "price_raw": "30.970 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "88000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q3 Sportback 35 TDI S-Line\n30.970 €¹\nFinanzierung ab 281 € mtl.\nEZ 12/2022 • 88.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "BMW 318 d Touring Automatik",
+      "price_raw": "26.970 €¹",
+      "first_registration": "09/2022",
+      "mileage_km": "64000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 318 d Touring Automatik\n26.970 €¹\nFinanzierung ab 245 € mtl.\nEZ 09/2022 • 64.000 km • 110 kW (150 PS) • Diesel\nAmbiente-Beleuchtung\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Ford C-MAX 1,5 Titanium",
+      "price_raw": "13.970 €",
+      "first_registration": "12/2018",
+      "mileage_km": "85000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford C-MAX 1,5 Titanium\n13.970 €\nFinanzierung ab 127 € mtl.\nEZ 12/2018 • 85.000 km • 110 kW (150 PS) • Benzin\n7 Sitzer\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Audi Q5 40 TDI quattro S-Line",
+      "price_raw": "37.970 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "87000",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q5 40 TDI quattro S-Line\n37.970 €¹\nFinanzierung ab 344 € mtl.\nEZ 04/2023 • 87.000 km • 150 kW (204 PS) • Diesel\nSport-Fahrwerk S-line\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Audi Q5 40 TDI quattro S tronic",
+      "price_raw": "35.970 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "68000",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q5 40 TDI quattro S tronic\n35.970 €¹\nFinanzierung ab 326 € mtl.\nEZ 02/2023 • 68.000 km • 150 kW (204 PS) • Diesel\n360° Kamera\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Volkswagen Golf 2,0 GTDDSG",
+      "price_raw": "23.970 €",
+      "first_registration": "10/2022",
+      "mileage_km": "135000",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf 2,0 GTDDSG\n23.970 €\nFinanzierung ab 218 € mtl.\nEZ 10/2022 • 135.000 km • 147 kW (200 PS) • Diesel\nWINTER-PAKET- RFK\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Hyundai Kona N Line 2WD",
+      "price_raw": "20.970 €",
+      "first_registration": "09/2021",
+      "mileage_km": "74000",
+      "power_kw": "146",
+      "power_hp": "199",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai Kona N Line 2WD\n20.970 €\nFinanzierung ab 190 € mtl.\nEZ 09/2021 • 74.000 km • 146 kW (199 PS) • Benzin\nN Line 2WD\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "Dacia Duster Comfort",
+      "price_raw": "12.970 €¹",
+      "first_registration": "03/2020",
+      "mileage_km": "112000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Duster Comfort\n12.970 €¹\nFinanzierung ab 118 € mtl.\nEZ 03/2020 • 112.000 km • 96 kW (131 PS) • Benzin\nComfort\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    },
+    {
+      "title": "BMW X7 M50d M-Sport",
+      "price_raw": "68.970 €¹",
+      "first_registration": "05/2020",
+      "mileage_km": "97000",
+      "power_kw": "294",
+      "power_hp": "400",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X7 M50d M-Sport\n68.970 €¹\nFinanzierung ab 625 € mtl.\nEZ 05/2020 • 97.000 km • 294 kW (400 PS) • Diesel\nLED-Lichtelemente\nKontakt\nParken",
+      "category_label": "Pkw\n(32)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)202 4304719419",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)202 4304719419"
+    ],
+    "raw_modal_text": "AHW e.K.\n5 Sterne\n(284)\nIhr führender Fahrzeugpartner in Wuppertal\nIhr führender Fahrzeugpartner in Wuppertal\n\nAHW-Ihr kompetenter Fahrzeug-Partner in Wuppertal\n\n\n\n\nWir sind für Sie da, wenn es um Sie und Ihr Fahrzeug geht, dann sind Sie bei uns in bester Betreuung. Zuverlässig kompetent und zeitnah können wir Ihre Dienstleistungswünsche rund um Ihr Fahrzeug erfüllen. Und das zu fairen und transparenten Konditionen.\n\nDarum halten wir ein vielfältiges Spektrum an Leistungen und Angeboten bereit, die Sie als Autofahrer interessieren werden.\n\n\n\n\nIhr AHW- Team freut sich auf Ihren Besuch.\n\n\n\n\nUnsere Service Leistungen :\n\nPKW-Ankauf/Inzahlungnahme\n\nAn -und Abmeldeservice\n\nExportabwicklung\n\nFinanzierung durch die Consors Finanz und Santander Bank\n\nFahrzeuggarantie durch die GSG\n\nFahrzeugaufbereitung\n\n\n\n\nÖffnungszeiten :\n\nMo-Fr: 08.30-18.30 Uhr\n\nSa: 08.30-16.30 Uhr\n\nAdresse\nGräfrather Str.191\nDE-42329 Wuppertal\nKontakt\nTel.: +49 (0)202 4304719419\nWir sprechen\nDeutsch, Français, العربية, English, Română, Polski\nBei mobile.de seit\n14 Jahren\nInternet\nhttp://www.ahwek.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

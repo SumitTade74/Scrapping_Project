@@ -1,0 +1,271 @@
+{
+  "haendler_id": "C0000699",
+  "slug": "ARYOUAUTOMOBILE",
+  "url": "https://home.mobile.de/ARYOUAUTOMOBILE",
+  "deep_scraped": true,
+  "telephone": "+4902215005757",
+  "rating_value": "4.4",
+  "review_count": "25",
+  "vehicle_count": 22,
+  "category_breakdown": {
+    "Pkw\n(20)": 20,
+    "Transporter oder Lkw bis 7,5 t\n(2)": 2
+  },
+  "vehicle_count_found": 22,
+  "vehicles": [
+    {
+      "title": "NEUToyota Aygo AYGO Cool",
+      "price_raw": "3.900 €",
+      "first_registration": "09/2011",
+      "mileage_km": "90000",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUToyota Aygo AYGO Cool\n3.900 €\nFinanzierung ab 41 € mtl.\nEZ 09/2011 • 90.000 km • 50 kW (68 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUVolkswagen Golf VII Lim. Trendline BMT",
+      "price_raw": "6.500 €",
+      "first_registration": "04/2016",
+      "mileage_km": "176000",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUVolkswagen Golf VII Lim. Trendline BMT\n6.500 €\nFinanzierung ab 69 € mtl.\nEZ 04/2016 • 176.000 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUFord Transit Custom Kasten 280 L1",
+      "price_raw": "7.973 €¹",
+      "first_registration": "08/2019",
+      "mileage_km": "154000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUFord Transit Custom Kasten 280 L1\n7.973 €¹\nFinanzierung ab 83 € mtl.\nEZ 08/2019 • 154.000 km • 77 kW (105 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUAudi A6 Avant 2.0 TFSI Navi, Ledersitze, Automatik",
+      "price_raw": "2.550 €",
+      "first_registration": "04/2007",
+      "mileage_km": "153000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUAudi A6 Avant 2.0 TFSI Navi, Ledersitze, Automatik\n2.550 €\nFinanzierung ab 48 € mtl.\nBeschädigt • EZ 04/2007 • 153.000 km • 125 kW (170 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUVolkswagen LT 28 Kombi 9 Sitze Flach + Lang",
+      "price_raw": "9.300 €",
+      "first_registration": "06/2001",
+      "mileage_km": "115000",
+      "power_kw": "61",
+      "power_hp": "83",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUVolkswagen LT 28 Kombi 9 Sitze Flach + Lang\n9.300 €\nFinanzierung ab 97 € mtl.\nEZ 06/2001 • 115.000 km • 61 kW (83 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUFiat Talento Kasten L1H1 1,0t SX Navi Klima",
+      "price_raw": "5.999 €",
+      "first_registration": "12/2018",
+      "mileage_km": "181000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUFiat Talento Kasten L1H1 1,0t SX Navi Klima\n5.999 €\nFinanzierung ab 63 € mtl.\nEZ 12/2018 • 181.000 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUOpel Zafira B Family Klima 7 Sitze",
+      "price_raw": "1.299 €",
+      "first_registration": "12/2011",
+      "mileage_km": "183000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUOpel Zafira B Family Klima 7 Sitze\n1.299 €\nFinanzierung ab 25 € mtl.\nBeschädigt • EZ 12/2011 • 183.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUFord Fiesta Cool & Connect SYNC Navi Klima PDC",
+      "price_raw": "5.500 €",
+      "first_registration": "10/2019",
+      "mileage_km": "195000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFord Fiesta Cool & Connect SYNC Navi Klima PDC\n5.500 €\nFinanzierung ab 58 € mtl.\nEZ 10/2019 • 195.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUCitroën Berlingo 1.6 16V Multispace Plus klima(AC)",
+      "price_raw": "2.799 €",
+      "first_registration": "07/2006",
+      "mileage_km": "159000",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUCitroën Berlingo 1.6 16V Multispace Plus klima(AC)\n2.799 €\nFinanzierung ab 53 € mtl.\nEZ 07/2006 • 159.000 km • 80 kW (109 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUBMW 320i Cabrio, Hardtop",
+      "price_raw": "9.000 €",
+      "first_registration": "05/1996",
+      "mileage_km": "135000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 320i Cabrio, Hardtop\n9.000 €\nFinanzierung ab 94 € mtl.\nUnfallfrei • EZ 05/1996 • 135.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUOpel Adam Jam ecoFlex",
+      "price_raw": "2.999 €",
+      "first_registration": "05/2013",
+      "mileage_km": "240000",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUOpel Adam Jam ecoFlex\n2.999 €\nFinanzierung ab 57 € mtl.\nEZ 05/2013 • 240.000 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUMercedes-Benz C 180 C T-Modell C 180 BlueTec / d T",
+      "price_raw": "6.999 €",
+      "first_registration": "02/2018",
+      "mileage_km": "320000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMercedes-Benz C 180 C T-Modell C 180 BlueTec / d T\n6.999 €\nFinanzierung ab 75 € mtl.\nEZ 02/2018 • 320.000 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUKia ANDERE Ceed Edition 7",
+      "price_raw": "1.899 €",
+      "first_registration": "04/2012",
+      "mileage_km": "249000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUKia ANDERE Ceed Edition 7\n1.899 €\nFinanzierung ab 36 € mtl.\nEZ 04/2012 • 249.000 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUMercedes-Benz E 280 E -Klasse Lim. Avantgard Navi Xenon",
+      "price_raw": "7.500 €",
+      "first_registration": "08/2006",
+      "mileage_km": "240000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMercedes-Benz E 280 E -Klasse Lim. Avantgard Navi Xenon\n7.500 €\nFinanzierung ab 78 € mtl.\nEZ 08/2006 • 240.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUMercedes-Benz CLK 320 AVANTGARDE",
+      "price_raw": "4.500 €",
+      "first_registration": "11/2001",
+      "mileage_km": "225000",
+      "power_kw": "160",
+      "power_hp": "218",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUMercedes-Benz CLK 320 AVANTGARDE\n4.500 €\nFinanzierung ab 48 € mtl.\nEZ 11/2001 • 225.000 km • 160 kW (218 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUBMW 320 3 Cabrio 320 Cd",
+      "price_raw": "7.500 €",
+      "first_registration": "05/2006",
+      "mileage_km": "259000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUBMW 320 3 Cabrio 320 Cd\n7.500 €\nFinanzierung ab 78 € mtl.\nEZ 05/2006 • 259.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUMercedes-Benz E 280 CDI, Avantgard, Navi Xenon Leder Klima",
+      "price_raw": "5.999 €",
+      "first_registration": "06/2007",
+      "mileage_km": "290000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMercedes-Benz E 280 CDI, Avantgard, Navi Xenon Leder Klima\n5.999 €\nFinanzierung ab 63 € mtl.\nEZ 06/2007 • 290.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUFord Focus C-MAX Trend",
+      "price_raw": "999 €",
+      "first_registration": "07/2004",
+      "mileage_km": "230000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFord Focus C-MAX Trend\n999 €\nFinanzierung ab 19 € mtl.\nEZ 07/2004 • 230.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUOpel Astra H Caravan Edition",
+      "price_raw": "850 €",
+      "first_registration": "07/2008",
+      "mileage_km": "280000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUOpel Astra H Caravan Edition\n850 €\nFinanzierung ab 16 € mtl.\nBeschädigt • EZ 07/2008 • 280.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUVolkswagen New Beetle 2.0 Gasanlage (LPG) ATM. 83000 KM",
+      "price_raw": "999 €",
+      "first_registration": "02/2000",
+      "mileage_km": "255000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "LPG",
+      "raw_text": "NEUVolkswagen New Beetle 2.0 Gasanlage (LPG) ATM. 83000 KM\n999 €\nFinanzierung ab 19 € mtl.\nEZ 02/2000 • 255.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEURenault Trafic Kasten L2H1 2,9t delux klima Tempomat",
+      "price_raw": "4.999 €",
+      "first_registration": "06/2015",
+      "mileage_km": "175000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "NEURenault Trafic Kasten L2H1 2,9t delux klima Tempomat\n4.999 €\nFinanzierung ab 54 € mtl.\nBeschädigt • Kastenwagen • EZ 06/2015 • 175.000 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    },
+    {
+      "title": "NEUFord Transit Pritsche FT 350 M Doppelkabine",
+      "price_raw": "6.750 €",
+      "first_registration": "09/2008",
+      "mileage_km": "180000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUFord Transit Pritsche FT 350 M Doppelkabine\n6.750 €\nFinanzierung ab 72 € mtl.\nPritsche • EZ 09/2008 • 180.000 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)221 2920584619",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)221 2920584619"
+    ],
+    "raw_modal_text": "Aryou Automobile\n4.4 Sterne\n(25)\nAryou Automobile\nAdresse\nOskar-Jäger-Str. 147\nDE-50825 Köln\nKontakt\nTel.: +49 (0)221 2920584619\nWir sprechen\nDeutsch\nBei mobile.de seit\n10 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

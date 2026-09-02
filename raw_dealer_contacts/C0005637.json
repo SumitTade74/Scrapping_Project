@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0005637",
+  "slug": "PIPERAUTOMOBILEGMBH",
+  "url": "https://home.mobile.de/PIPERAUTOMOBILEGMBH",
+  "deep_scraped": true,
+  "telephone": "+49057182948400",
+  "rating_value": "5",
+  "review_count": "31",
+  "vehicle_count": 33,
+  "category_breakdown": {
+    "Pkw\n(33)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "NEUMazda 6 SKYACTIV-G 192 AT Nakama Intense Leder Acc GSD",
+      "price_raw": "16.990 €",
+      "first_registration": "01/2017",
+      "mileage_km": "103351",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUMazda 6 SKYACTIV-G 192 AT Nakama Intense Leder Acc GSD\n16.990 €\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 01/2017 • 103.351 km • 141 kW (192 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "NEUVolkswagen T-Cross 1.0 TSI Life Life PDC RFK ACC 1. Hand",
+      "price_raw": "18.490 €",
+      "first_registration": "04/2021",
+      "mileage_km": "44939",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUVolkswagen T-Cross 1.0 TSI Life Life PDC RFK ACC 1. Hand\n18.490 €\nFinanzierung ab 177 € mtl.\nUnfallfrei • EZ 04/2021 • 44.939 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda CX-30 SKYACTIV-X 2.0 M Hybrid Selection Bose Des",
+      "price_raw": "19.990 €",
+      "first_registration": "04/2020",
+      "mileage_km": "74862",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mazda CX-30 SKYACTIV-X 2.0 M Hybrid Selection Bose Des\n19.990 €\nFinanzierung ab 192 € mtl.\nUnfallfrei • EZ 04/2020 • 74.862 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda 6 SKYACTIV-G 165 FWD 121 kW (165 PS) 6GS AL-EXC",
+      "price_raw": "16.490 €",
+      "first_registration": "08/2016",
+      "mileage_km": "65495",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 6 SKYACTIV-G 165 FWD 121 kW (165 PS) 6GS AL-EXC\n16.490 €\nFinanzierung ab 158 € mtl.\nUnfallfrei • EZ 08/2016 • 65.495 km • 121 kW (165 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda CX-5 SKYACTIV-D 184 AWD 5T 6AG AL-SPORTS LEDER-S",
+      "price_raw": "21.990 €",
+      "first_registration": "04/2019",
+      "mileage_km": "114919",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "Mazda CX-5 SKYACTIV-D 184 AWD 5T 6AG AL-SPORTS LEDER-S\n21.990 €\nFinanzierung ab 211 € mtl.\nUnfallfrei • EZ 04/2019 • 114.919 km • 135 kW (184 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "NEUMazda CX-30 SKYACTIV-X 2.0 M HYBRID 6AG AL-SELECTION A",
+      "price_raw": "23.990 €",
+      "first_registration": "05/2023",
+      "mileage_km": "56760",
+      "power_kw": "137",
+      "power_hp": "186",
+      "fuel_type": "HYBRID",
+      "raw_text": "NEUMazda CX-30 SKYACTIV-X 2.0 M HYBRID 6AG AL-SELECTION A\n23.990 €\nFinanzierung ab 230 € mtl.\nUnfallfrei • EZ 05/2023 • 56.760 km • 137 kW (186 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda CX-5 2.5L SKYACTIV G 194 6AT FWD HOMURA COMH",
+      "price_raw": "33.990 €",
+      "first_registration": "10/2023",
+      "mileage_km": "40660",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-5 2.5L SKYACTIV G 194 6AT FWD HOMURA COMH\n33.990 €\nFinanzierung ab 326 € mtl.\nUnfallfrei • EZ 10/2023 • 40.660 km • 143 kW (194 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda CX-30 SKYACTIV-X 2.0 M HYBRID 6GS AL-HOMURA PRE-",
+      "price_raw": "22.990 €",
+      "first_registration": "09/2022",
+      "mileage_km": "31870",
+      "power_kw": "137",
+      "power_hp": "186",
+      "fuel_type": "HYBRID",
+      "raw_text": "Mazda CX-30 SKYACTIV-X 2.0 M HYBRID 6GS AL-HOMURA PRE-\n22.990 €\nFinanzierung ab 220 € mtl.\nEZ 09/2022 • 31.870 km • 137 kW (186 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda CX-30 SKYACTIV-G 2.0 M Hybrid 6AG AL-SELECTION A",
+      "price_raw": "20.490 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "29911",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mazda CX-30 SKYACTIV-G 2.0 M Hybrid 6AG AL-SELECTION A\n20.490 €¹\nFinanzierung ab 197 € mtl.\nUnfallfrei • EZ 03/2022 • 29.911 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda 3 2.5L e-SKYACTIV G 140ps 6MT FWD Homura",
+      "price_raw": "24.990 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "3311",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 3 2.5L e-SKYACTIV G 140ps 6MT FWD Homura\n24.990 €¹\nFinanzierung ab 240 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 02/2026 • 3.311 km • 103 kW (140 PS) • Benzin\n6,0 l/100km (komb.) • 135 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda CX-30 2.5L e-SKYACTIV G 140ps Takumi Leder PDC 3",
+      "price_raw": "27.990 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "20700",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-30 2.5L e-SKYACTIV G 140ps Takumi Leder PDC 3\n27.990 €¹\nFinanzierung ab 268 € mtl.\nEZ 12/2024 • 20.700 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda 3 2.5L e-SKYACTIV G 140ps 6MT FWD Takumi",
+      "price_raw": "24.990 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": "21753",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 3 2.5L e-SKYACTIV G 140ps 6MT FWD Takumi\n24.990 €¹\nFinanzierung ab 240 € mtl.\nEZ 04/2025 • 21.753 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda CX-30 2.5L e-SKYACTIV G 140ps 6AT FWD Takumi BLO",
+      "price_raw": "27.990 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "19960",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-30 2.5L e-SKYACTIV G 140ps 6AT FWD Takumi BLO\n27.990 €¹\nFinanzierung ab 268 € mtl.\nUnfallfrei • EZ 03/2025 • 19.960 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda CX-60 3.3L e-SKYACTIV D 254ps 8AT AWD Homura Plu",
+      "price_raw": "53.990 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "4368",
+      "power_kw": "187",
+      "power_hp": "254",
+      "fuel_type": "Diesel",
+      "raw_text": "Mazda CX-60 3.3L e-SKYACTIV D 254ps 8AT AWD Homura Plu\n53.990 €¹\nFinanzierung ab 517 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 02/2026 • 4.368 km • 187 kW (254 PS) • Diesel\n5,4 l/100km (komb.) • 140 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda CX-30 2.5L e-SKYACTIV G 140ps Center-Line DASO P",
+      "price_raw": "26.890 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "10040",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-30 2.5L e-SKYACTIV G 140ps Center-Line DASO P\n26.890 €¹\nFinanzierung ab 258 € mtl.\nUnfallfrei • EZ 07/2025 • 10.040 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda 2 Hybrid 1.5L Hybrid VVT-i 116 Centre-Line Allwe",
+      "price_raw": "21.490 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "4494",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mazda 2 Hybrid 1.5L Hybrid VVT-i 116 Centre-Line Allwe\n21.490 €¹\nFinanzierung ab 206 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 12/2025 • 4.494 km • 85 kW (116 PS) • Hybrid (Benzin/Elektro)\n3,8 l/100km (komb.) • 87 g CO₂/km (komb.) • CO₂-Klasse B (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda MX-5 1.5L SKYACTIV-G 6MT RWD Exclusive-line",
+      "price_raw": "30.990 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "2543",
+      "power_kw": "97",
+      "power_hp": "132",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda MX-5 1.5L SKYACTIV-G 6MT RWD Exclusive-line\n30.990 €¹\nFinanzierung ab 297 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 03/2026 • 2.543 km • 97 kW (132 PS) • Benzin\n6,2 l/100km (komb.) • 140 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda CX-60 2.5L e-SKYACTIV PHEV 327ps AWD Homura COSO",
+      "price_raw": "48.590 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "4195",
+      "power_kw": "241",
+      "power_hp": "328",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mazda CX-60 2.5L e-SKYACTIV PHEV 327ps AWD Homura COSO\n48.590 €¹\nFinanzierung ab 465 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 02/2026 • 4.195 km • 241 kW (328 PS) • Hybrid (Benzin/Elektro)\n23,0 kWh/100km + 1,4 l/100km (gew. komb.), 7,8 l/100km (entladen, komb.) • 32 g CO₂/km (gew. komb.) • CO₂-Klasse B (gew. komb.), G (entladen, komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda CX-30 2.5L e-SKYACTIV G 140ps Nagisa",
+      "price_raw": "28.990 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "1005",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-30 2.5L e-SKYACTIV G 140ps Nagisa\n28.990 €¹\nFinanzierung ab 278 € mtl.\nUnfallfrei • Tageszulassung • EZ 03/2026 • 1.005 km • 103 kW (140 PS) • Benzin\n6,5 l/100km (komb.) • 147 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    },
+    {
+      "title": "Mazda 3 2.5L e-SKYACTIV G 140ps 6AT FWD Exclusive-Line",
+      "price_raw": "29.990 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "11",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 3 2.5L e-SKYACTIV G 140ps 6AT FWD Exclusive-Line\n29.990 €¹\nFinanzierung ab 287 € mtl.\nUnfallfrei • EZ 02/2026 • 11 km • 103 kW (140 PS) • Benzin\n6,3 l/100km (komb.) • 141 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(33)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)571 7846576402",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)571 7846576402"
+    ],
+    "raw_modal_text": "Piper Automobile GmbH\n5 Sterne\n(31)\nPiper Automobile GmbH\nHerzlich Willkommen auf unserer Händlerwebsite von Mobile.de\n\nHerzlichen Willkommen bei Piper Automobile GmbH.\n\nfair...persönlich...kompetent\n\nAdresse\nSollingweg 28\nDE-32427 Minden\nKontakt\nTel.: +49 (0)571 7846576402\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n10 Jahren\nInternet\nhttps://www.piper-automobile.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

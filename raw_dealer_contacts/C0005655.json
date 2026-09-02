@@ -1,0 +1,73 @@
+{
+  "haendler_id": "C0005655",
+  "slug": "PockrandtHandelmitBaumaschinenLKW",
+  "url": "https://home.mobile.de/PockrandtHandelmitBaumaschinenLKW",
+  "deep_scraped": true,
+  "telephone": "+490526299955",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Baumaschine\n(2)": 2,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 2
+  },
+  "vehicle_count_found": 4,
+  "vehicles": [
+    {
+      "title": "Andere Z T-25",
+      "price_raw": "14.580 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere Z T-25\n14.580 € (Netto)¹\n17.350 € (Brutto)\nNeufahrzeug • Radlader • BJ 2026\nKontakt\nParken",
+      "category_label": "Baumaschine\n(2)"
+    },
+    {
+      "title": "Andere BMD 700",
+      "price_raw": "91.000 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere BMD 700\n91.000 € (Netto)¹\n108.290 € (Brutto)\nAndere Baumaschinen • BJ 2016\nVermietung\nKontakt\nParken",
+      "category_label": "Baumaschine\n(2)"
+    },
+    {
+      "title": "Andere Z T-25",
+      "price_raw": "14.580 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere Z T-25\n14.580 € (Netto)¹\n17.350 € (Brutto)\nNeufahrzeug • Radlader • BJ 2026\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Andere BMD 700",
+      "price_raw": "91.000 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere BMD 700\n91.000 € (Netto)¹\n108.290 € (Brutto)\nAndere Baumaschinen • BJ 2016\nVermietung\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5262 570900937",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5262 570900937"
+    ],
+    "raw_modal_text": "Pockrandt,Handel mit Baumaschinen & LKW\nPockrandt,Handel mit Baumaschinen & LKW\nAdresse\nHabichtweg 12\nDE-32699 Extertal\nKontakt\nTel.: +49 (0)5262 570900937\nWir sprechen\nDeutsch\nBei mobile.de seit\n16 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,83 @@
+{
+  "haendler_id": "C0004975",
+  "slug": "MARKUSKESSELBESONDEREFAHRZEUGEGUTKOETTGESHOF",
+  "url": "https://home.mobile.de/MARKUSKESSELBESONDEREFAHRZEUGEGUTKOETTGESHOF",
+  "deep_scraped": true,
+  "telephone": "+4901716936700",
+  "rating_value": "4.9",
+  "review_count": "293",
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Pkw\n(5)": 5
+  },
+  "vehicle_count_found": 5,
+  "vehicles": [
+    {
+      "title": "BMW 225 xe Active Tourer Sport Line Allrad 1.Hand",
+      "price_raw": "13.500 €",
+      "first_registration": "12/2018",
+      "mileage_km": "109987",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW 225 xe Active Tourer Sport Line Allrad 1.Hand\n13.500 €\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 12/2018 • 109.987 km • 165 kW (224 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "NEUPorsche 997 S Cabrio PDK C00 Sportchrono Plus",
+      "price_raw": "68.997 €",
+      "first_registration": "07/2009",
+      "mileage_km": "118994",
+      "power_kw": "283",
+      "power_hp": "385",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUPorsche 997 S Cabrio PDK C00 Sportchrono Plus\n68.997 €\nFinanzierung ab 732 € mtl.\nUnfallfrei • EZ 07/2009 • 118.994 km • 283 kW (385 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Andere Daimler SP 250 Dart RHD",
+      "price_raw": "24.900 €",
+      "first_registration": "10/1963",
+      "mileage_km": "56178",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Andere Daimler SP 250 Dart RHD\n24.900 €\nFinanzierung ab 264 € mtl.\nEZ 10/1963 • 56.178 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "NEUPorsche 964 C4 Cabrio C00 Schalter Klima",
+      "price_raw": "68.500 €",
+      "first_registration": "03/1990",
+      "mileage_km": "156789",
+      "power_kw": "184",
+      "power_hp": "250",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUPorsche 964 C4 Cabrio C00 Schalter Klima\n68.500 €\nFinanzierung ab 727 € mtl.\nEZ 03/1990 • 156.789 km • 184 kW (250 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Mercedes-Benz 220S Ponton Cabrio WGA 2plus deutsche EZ",
+      "price_raw": "109.999 €",
+      "first_registration": "07/1957",
+      "mileage_km": "65363",
+      "power_kw": "78",
+      "power_hp": "106",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz 220S Ponton Cabrio WGA 2plus deutsche EZ\n109.999 €\nFinanzierung ab 1.167 € mtl.\nEZ 07/1957 • 65.363 km • 78 kW (106 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2421 480666571",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2421 480666571"
+    ],
+    "raw_modal_text": "Markus Kessel\n4.9 Sterne\n(293)\nMarkus Kessel - Besondere Fahrzeuge\nAdresse\nValencienner Straße 83\nDE-52355 Düren\nKontakt\nTel.: +49 (0)2421 480666571\nWir sprechen\nDeutsch, English, Français\nBei mobile.de seit\n14 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

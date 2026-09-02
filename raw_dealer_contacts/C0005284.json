@@ -1,0 +1,28 @@
+{
+  "haendler_id": "C0005284",
+  "slug": "MOTORRADPAGEL",
+  "url": "https://home.mobile.de/MOTORRADPAGEL",
+  "deep_scraped": true,
+  "telephone": "+491737722290",
+  "rating_value": "4.8",
+  "review_count": "131",
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 2238 8425696",
+    "mobile_phone": "+49 173 7722290",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 173 7722290",
+      "+49 2238 8425696"
+    ],
+    "raw_modal_text": "Motorrad Pagel\n4.8 Sterne\n(131)\nMotorrad Pagel\nAdresse\nHauptstraße 2-4\nDE-50259 Pulheim / Stommeln\nKontakt\nTel.: +49 173 7722290\nTel. 2: +49 2238 8425696\nWir sprechen\nDeutsch\nBei mobile.de seit\n18 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

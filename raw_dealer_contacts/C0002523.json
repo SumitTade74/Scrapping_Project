@@ -1,0 +1,73 @@
+{
+  "haendler_id": "C0002523",
+  "slug": "BADDEBAUMASCHINENGMBH",
+  "url": "https://home.mobile.de/BADDEBAUMASCHINENGMBH",
+  "deep_scraped": true,
+  "telephone": "+4902369200066",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 4,
+  "category_breakdown": {
+    "Baumaschine\n(3)": 3,
+    "Lkw über 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 4,
+  "vehicles": [
+    {
+      "title": "Volvo EWR 150 E",
+      "price_raw": "56.500 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Volvo EWR 150 E\n56.500 € (Netto)¹\n67.235 € (Brutto)\nMobilbagger • BJ 2016 • 9.000 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(3)"
+    },
+    {
+      "title": "Liebherr A 924",
+      "price_raw": "26.500 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Liebherr A 924\n26.500 € (Netto)¹\n31.535 € (Brutto)\nMobilbagger • BJ 2006\nKontakt\nParken",
+      "category_label": "Baumaschine\n(3)"
+    },
+    {
+      "title": "Liebherr R 926",
+      "price_raw": "56.500 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Liebherr R 926\n56.500 € (Netto)¹\n67.235 € (Brutto)\nKettenbagger • BJ 2015 • 9.500 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(3)"
+    },
+    {
+      "title": "Magirus Deutz Feuerwehr",
+      "price_raw": "10.500 € (Netto)¹",
+      "first_registration": "01/1972",
+      "mileage_km": "18720",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Magirus Deutz Feuerwehr\n10.500 € (Netto)¹\n12.495 € (Brutto)\nAndere Lkw über 7,5 t • EZ 01/1972 • 18.720 km • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 1630014042",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 1630014042"
+    ],
+    "raw_modal_text": "Badde Baumaschinen GmbH\nBadde Baumaschinen GmbH\nKONTAKT WHATS|APP ☎ +49 1630014042\nAdresse\nDülmener Straße 205\nDE-46286 Dorsten\nKontakt\nTel.:\n+49 (0)... ...\nWir sprechen\nDeutsch\nBei mobile.de seit\n17 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

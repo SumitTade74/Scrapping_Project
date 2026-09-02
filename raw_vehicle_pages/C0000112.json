@@ -1,0 +1,240 @@
+{
+  "haendler_id": "C0000112",
+  "slug": "AUTOCENTERAMWASSERTURM",
+  "url": "https://home.mobile.de/AUTOCENTERAMWASSERTURM",
+  "contact": {
+    "telephone": "+4915228520898",
+    "rating_value": "4.5",
+    "review_count": "59"
+  },
+  "category_breakdown": {
+    "default": {
+      "found": 20,
+      "stated": null
+    }
+  },
+  "vehicle_count_found": 20,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf Plus VI 1.4 TSI Match 1.Hand|Navi|PDC|SHZ",
+      "price_raw": "6.890 €",
+      "first_registration": "04/2012",
+      "mileage_km": "118800",
+      "power_kw": "90",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Plus VI 1.4 TSI Match 1.Hand|Navi|PDC|SHZ\n6.890 €\nFinanzierung ab 74 € mtl.\nUnfallfrei • EZ 04/2012 • 118.800 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz C 180 Aut. Limousine Kompressor|Xenon|Navi|PDC",
+      "price_raw": "8.490 €",
+      "first_registration": "11/2008",
+      "mileage_km": "118100",
+      "power_kw": "115",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 Aut. Limousine Kompressor|Xenon|Navi|PDC\n8.490 €\nFinanzierung ab 91 € mtl.\nUnfallfrei • EZ 11/2008 • 118.100 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Land Rover Discovery Sport HSE Luxury 1.Hand|Pano|Leder|EU6",
+      "price_raw": "17.490 €",
+      "first_registration": "11/2015",
+      "mileage_km": "88100",
+      "power_kw": "132",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Discovery Sport HSE Luxury 1.Hand|Pano|Leder|EU6\n17.490 €\nFinanzierung ab 186 € mtl.\nUnfallfrei • EZ 11/2015 • 88.100 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Ford Fiesta 1.0 Trend 87TKM|Klima|BT|SHZ",
+      "price_raw": "4.990 €",
+      "first_registration": "11/2013",
+      "mileage_km": "87200",
+      "power_kw": "48",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta 1.0 Trend 87TKM|Klima|BT|SHZ\n4.990 €\nFinanzierung ab 53 € mtl.\nUnfallfrei • EZ 11/2013 • 87.200 km • 48 kW (65 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Peugeot 208 1.2 Active Klima|BT|PDC",
+      "price_raw": "4.290 €",
+      "first_registration": "09/2017",
+      "mileage_km": "125400",
+      "power_kw": "50",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 208 1.2 Active Klima|BT|PDC\n4.290 €\nFinanzierung ab 46 € mtl.\nUnfallfrei • EZ 09/2017 • 125.400 km • 50 kW (68 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Audi A5 Sportback 2.0 TFSI Aut. quattro|Xenon|TotW",
+      "price_raw": "9.490 €",
+      "first_registration": "01/2010",
+      "mileage_km": "141500",
+      "power_kw": "155",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A5 Sportback 2.0 TFSI Aut. quattro|Xenon|TotW\n9.490 €\nFinanzierung ab 101 € mtl.\nUnfallfrei • EZ 01/2010 • 141.500 km • 155 kW (211 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Renault Twingo Dynamique 1.Hand|Klima|BT|PDC|Start-Stop",
+      "price_raw": "4.790 €",
+      "first_registration": "08/2015",
+      "mileage_km": "135700",
+      "power_kw": "52",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Twingo Dynamique 1.Hand|Klima|BT|PDC|Start-Stop\n4.790 €\nFinanzierung ab 51 € mtl.\nUnfallfrei • EZ 08/2015 • 135.700 km • 52 kW (71 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Chevrolet Spark 1.2 LS+ 1.Hand|Klima|56TKM",
+      "price_raw": "4.190 €",
+      "first_registration": "10/2012",
+      "mileage_km": "56500",
+      "power_kw": "60",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Spark 1.2 LS+ 1.Hand|Klima|56TKM\n4.190 €\nFinanzierung ab 45 € mtl.\nUnfallfrei • EZ 10/2012 • 56.500 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Dacia Duster 1.2 I Celebration 4x2 Euro6|AHK",
+      "price_raw": "4.690 €",
+      "first_registration": "08/2015",
+      "mileage_km": "141000",
+      "power_kw": "92",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Duster 1.2 I Celebration 4x2 Euro6|AHK\n4.690 €\nFinanzierung ab 50 € mtl.\nUnfallfrei • EZ 08/2015 • 141.000 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Volkswagen Polo V 1.2 Highline|Pano|Xenon|Navi|PDC",
+      "price_raw": "4.490 €",
+      "first_registration": "03/2012",
+      "mileage_km": "163200",
+      "power_kw": "77",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo V 1.2 Highline|Pano|Xenon|Navi|PDC\n4.490 €\nFinanzierung ab 48 € mtl.\nUnfallfrei • EZ 03/2012 • 163.200 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Kia Rio 1.4 EX Basis 1.Hand|66TKM",
+      "price_raw": "2.990 €",
+      "first_registration": "09/2009",
+      "mileage_km": "66750",
+      "power_kw": "71",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Rio 1.4 EX Basis 1.Hand|66TKM\n2.990 €\nFinanzierung ab 57 € mtl.\nUnfallfrei • EZ 09/2009 • 66.750 km • 71 kW (97 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Renault Scenic III 1.5 dCi Grand Aut. BOSE Edition|7Sitz",
+      "price_raw": "6.490 €",
+      "first_registration": "12/2011",
+      "mileage_km": "130000",
+      "power_kw": "81",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Scenic III 1.5 dCi Grand Aut. BOSE Edition|7Sitz\n6.490 €\nFinanzierung ab 69 € mtl.\nUnfallfrei • EZ 12/2011 • 130.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Renault Espace 1.6 V Business Edition Aut.|Pano|Led|Kam",
+      "price_raw": "12.490 €",
+      "first_registration": "05/2018",
+      "mileage_km": "152000",
+      "power_kw": "118",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Espace 1.6 V Business Edition Aut.|Pano|Led|Kam\n12.490 €\nFinanzierung ab 133 € mtl.\nUnfallfrei • EZ 05/2018 • 152.000 km • 118 kW (160 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Kia Picanto Edition 7 1.Hand|Klima",
+      "price_raw": "3.290 €",
+      "first_registration": "12/2013",
+      "mileage_km": "152500",
+      "power_kw": "51",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Picanto Edition 7 1.Hand|Klima\n3.290 €\nFinanzierung ab 35 € mtl.\nUnfallfrei • EZ 12/2013 • 152.500 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Skoda Rapid 1.2 Spaceback Active|1.Hand|Euro6|PDC|SHZ",
+      "price_raw": "5.690 €",
+      "first_registration": "03/2017",
+      "mileage_km": "163500",
+      "power_kw": "66",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Rapid 1.2 Spaceback Active|1.Hand|Euro6|PDC|SHZ\n5.690 €\nFinanzierung ab 61 € mtl.\nUnfallfrei • EZ 03/2017 • 163.500 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Skoda Octavia 1.6 TDI Combi Ambition Aut.|Navi|EU6",
+      "price_raw": "8.490 €",
+      "first_registration": "07/2016",
+      "mileage_km": "173320",
+      "power_kw": "81",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Octavia 1.6 TDI Combi Ambition Aut.|Navi|EU6\n8.490 €\nFinanzierung ab 89 € mtl.\nUnfallfrei • EZ 07/2016 • 173.320 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Skoda Fabia 1.2 Classic Klima|Euro5",
+      "price_raw": "2.990 €",
+      "first_registration": "04/2010",
+      "mileage_km": "164500",
+      "power_kw": "44",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia 1.2 Classic Klima|Euro5\n2.990 €\nFinanzierung ab 57 € mtl.\nUnfallfrei • EZ 04/2010 • 164.500 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "BMW 218 i Coupé Sport Line Aut.|Navi|Keyless",
+      "price_raw": "7.890 €",
+      "first_registration": "11/2015",
+      "mileage_km": "246500",
+      "power_kw": "100",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 218 i Coupé Sport Line Aut.|Navi|Keyless\n7.890 €\nFinanzierung ab 84 € mtl.\nUnfallfrei • EZ 11/2015 • 246.500 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Ford Galaxy 2.0 Tdci Aut. Titanium|Xenon|Pano|7Sitzer",
+      "price_raw": "7.490 €",
+      "first_registration": "02/2020",
+      "mileage_km": "202000",
+      "power_kw": "140",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Galaxy 2.0 Tdci Aut. Titanium|Xenon|Pano|7Sitzer\n7.490 €\nFinanzierung ab 80 € mtl.\nBeschädigt • Unfallfrei • Nicht fahrtauglich • EZ 02/2020 • 202.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "BMW 328i Cabrio|1.Hand|M-Paket|Leder|Klima|PDC",
+      "price_raw": "10.490 €",
+      "first_registration": "04/1996",
+      "mileage_km": "211500",
+      "power_kw": "142",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 328i Cabrio|1.Hand|M-Paket|Leder|Klima|PDC\n10.490 €\nFinanzierung ab 112 € mtl.\nUnfallfrei • EZ 04/1996 • 211.500 km • 142 kW (193 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    }
+  ]
+}

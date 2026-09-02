@@ -1,0 +1,246 @@
+{
+  "haendler_id": "C0002785",
+  "slug": "BREMMEKAMP",
+  "url": "https://home.mobile.de/BREMMEKAMP",
+  "deep_scraped": true,
+  "telephone": "+49203519050",
+  "rating_value": "4.9",
+  "review_count": "19",
+  "vehicle_count": 28,
+  "category_breakdown": {
+    "Pkw\n(28)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Skoda Karoq 1.0 TSI Clever, Navi, Panoramadach",
+      "price_raw": "18.950 €",
+      "first_registration": "06/2021",
+      "mileage_km": "67400",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Karoq 1.0 TSI Clever, Navi, Panoramadach\n18.950 €\nFinanzierung ab 172 € mtl.\nUnfallfrei • EZ 06/2021 • 67.400 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Skoda Kamiq 1.0 TSI DSG Tour",
+      "price_raw": "17.950 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "68300",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Kamiq 1.0 TSI DSG Tour\n17.950 €¹\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 07/2022 • 68.300 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Seat Arona 1.0 TSI DSG Xperience, LED, Navi, PLA",
+      "price_raw": "17.950 €¹",
+      "first_registration": "01/2023",
+      "mileage_km": "69700",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Arona 1.0 TSI DSG Xperience, LED, Navi, PLA\n17.950 €¹\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 01/2023 • 69.700 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Skoda Kamiq 1.0l TSI 81kW CLEVER, Kamera, PDC, AHK",
+      "price_raw": "16.850 €¹",
+      "first_registration": "09/2021",
+      "mileage_km": "57000",
+      "power_kw": "81",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Kamiq 1.0l TSI 81kW CLEVER, Kamera, PDC, AHK\n16.850 €¹\nFinanzierung ab 153 € mtl.\nUnfallfrei • EZ 09/2021 • 57.000 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Suzuki Swift 1.2 Comfort",
+      "price_raw": "14.950 €",
+      "first_registration": "09/2021",
+      "mileage_km": "51453",
+      "power_kw": "61",
+      "power_hp": "83",
+      "fuel_type": "Benzin",
+      "raw_text": "Suzuki Swift 1.2 Comfort\n14.950 €\nFinanzierung ab 136 € mtl.\nUnfallfrei • EZ 09/2021 • 51.453 km • 61 kW (83 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Skoda Superb Combi 2.0 TDi DSG Ambition, AHK, Navi",
+      "price_raw": "21.950 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "84000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Superb Combi 2.0 TDi DSG Ambition, AHK, Navi\n21.950 €¹\nFinanzierung ab 199 € mtl.\nUnfallfrei • EZ 04/2023 • 84.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Skoda Octavia Combi 2.0 TDI DSG Tour, Columbus",
+      "price_raw": "19.950 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "101600",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Octavia Combi 2.0 TDI DSG Tour, Columbus\n19.950 €¹\nFinanzierung ab 181 € mtl.\nUnfallfrei • EZ 06/2023 • 101.600 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Skoda Superb Combi 2.0 TDI DSG Ambition, AHK",
+      "price_raw": "19.950 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "107000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Superb Combi 2.0 TDI DSG Ambition, AHK\n19.950 €¹\nFinanzierung ab 181 € mtl.\nUnfallfrei • EZ 04/2023 • 107.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Seat Ibiza 1.0 TSI Style Beats, LED, Full LINK",
+      "price_raw": "14.950 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "54000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Ibiza 1.0 TSI Style Beats, LED, Full LINK\n14.950 €¹\nFinanzierung ab 136 € mtl.\nUnfallfrei • EZ 02/2023 • 54.000 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Skoda Octavia Combi 2.0 TSI DSG RS PLUS 4x4, AHK",
+      "price_raw": "25.950 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "128500",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Octavia Combi 2.0 TSI DSG RS PLUS 4x4, AHK\n25.950 €¹\nFinanzierung ab 236 € mtl.\nUnfallfrei • EZ 05/2023 • 128.500 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Skoda Octavia Combi 2.0 TDI DSG Sportline, Colum., AHK",
+      "price_raw": "27.950 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "46900",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Octavia Combi 2.0 TDI DSG Sportline, Colum., AHK\n27.950 €¹\nFinanzierung ab 254 € mtl.\nUnfallfrei • EZ 06/2023 • 46.900 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Skoda Kamiq Selection",
+      "price_raw": "17.500 €",
+      "first_registration": "01/2024",
+      "mileage_km": "39570",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Kamiq Selection\n17.500 €\nFinanzierung ab 159 € mtl.\nUnfallfrei • EZ 01/2024 • 39.570 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Skoda Kamiq 1.0 TSI Active, Cool & Sound",
+      "price_raw": "15.750 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "29100",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Kamiq 1.0 TSI Active, Cool & Sound\n15.750 €¹\nFinanzierung ab 143 € mtl.\nUnfallfrei • EZ 06/2023 • 29.100 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Skoda Kodiaq 2.0 TDI DSG Style, AHK, Columbus, Kamera",
+      "price_raw": "37.950 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "40300",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Kodiaq 2.0 TDI DSG Style, AHK, Columbus, Kamera\n37.950 €¹\nFinanzierung ab 344 € mtl.\nUnfallfrei • EZ 04/2024 • 40.300 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Skoda Scala Selection",
+      "price_raw": "19.900 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "27000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Scala Selection\n19.900 €¹\nFinanzierung ab 181 € mtl.\nUnfallfrei • EZ 04/2024 • 27.000 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Suzuki (SX4) S-Cross 1.4 Comfort+ Hybrid ALLGRIP",
+      "price_raw": "29.950 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "7500",
+      "power_kw": "95",
+      "power_hp": "129",
+      "fuel_type": "Hybrid",
+      "raw_text": "Suzuki (SX4) S-Cross 1.4 Comfort+ Hybrid ALLGRIP\n29.950 €¹\nFinanzierung ab 272 € mtl.\nUnfallfrei • EZ 12/2025 • 7.500 km • 95 kW (129 PS) • Benzin\n5,7 l/100km (komb.) • 131 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Suzuki S-Cross 1.4 Comfort+ ALLGRIP AT 5Jahre Garantie",
+      "price_raw": "32.750 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Suzuki S-Cross 1.4 Comfort+ ALLGRIP AT 5Jahre Garantie\n32.750 €¹\nFinanzierung ab 297 € mtl.\nNeuwagen • 81 kW (110 PS) • Benzin\n6,1 l/100km (komb.) • 141 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Suzuki Vitara \"X-ITE\" 1.4 BOOSTERJET HYBRID AT Comfort+",
+      "price_raw": "29.950 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "HYBRID",
+      "raw_text": "Suzuki Vitara \"X-ITE\" 1.4 BOOSTERJET HYBRID AT Comfort+\n29.950 €¹\nFinanzierung ab 272 € mtl.\nNeuwagen • 81 kW (110 PS) • Benzin\n5,7 l/100km (komb.) • 130 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Suzuki (SX4) S-Cross 1.4 BOOSTERJET Hybrid Comfort AT",
+      "price_raw": "29.950 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Hybrid",
+      "raw_text": "Suzuki (SX4) S-Cross 1.4 BOOSTERJET Hybrid Comfort AT\n29.950 €¹\nFinanzierung ab 272 € mtl.\nNeuwagen • 81 kW (110 PS) • Benzin\n5,8 l/100km (komb.) • 132 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Suzuki Vitara 1.4 BOOSTERJET Hybrid Comfort+ X-ITE",
+      "price_raw": "26.950 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Hybrid",
+      "raw_text": "Suzuki Vitara 1.4 BOOSTERJET Hybrid Comfort+ X-ITE\n26.950 €¹\nFinanzierung ab 245 € mtl.\nNeuwagen • 81 kW (110 PS) • Benzin\n5,3 l/100km (komb.) • 120 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [],
+    "raw_modal_text": "Auto Bremmekamp GmbH\n4.9 Sterne\n(19)\nAuto Bremmekamp GmbH Skoda Vertragspartner\nHerzlich Willkommen bei Auto Bremmekamp GmbH!\n\nSkoda Vertragshändler\n\nHerzlich Willkommen bei Auto Bremmekamp GmbH\n\nWir sind offizieller Händler der Marke Skoda im Großraum Ruhrgebiet und Niederrhein. Unser engagiertes und top-qualifiziertes Team wird Sie gern bei allen Fragen rund um Fahrzeugkauf, Fahrzeugreparatur, Service sowie Teile- und Zubehörverkauf kompetent und individuell beraten.\n\nVerkauf von Neu- und Gebrauchtwagen\nHerzlich Willkommen bei Auto Bremmekamp GmbH\nWartungsarbeiten\n\nWir führen gern alle gewünschten Wartungs- und Verschleißarbeiten an Ihrem Fahrzeug nach Herstellerstandart für Sie durch.\n\nUnfall-Dienstleistungen\n\nWir setzen Ihr Fahrzeug nach einem Unfallschaden für Sie instand und helfen bei der Versicherungsabwicklung und halten Sie mit einem Ersatzwagen mobil.\n\nDie Karosserie- und Lackarbeiten werden nach Herstellervorgaben durchgeführt.\n\nAdresse\nWiener Straße 60\nDE-47167 Duisburg\nKontakt\nTel.:\n+49 (0)... ...\nWir sprechen\nDeutsch\nBei mobile.de seit\n24 Jahren\nInternet\nhttps://www.bremmekamp.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

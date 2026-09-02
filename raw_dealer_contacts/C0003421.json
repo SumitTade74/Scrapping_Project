@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0003421",
+  "slug": "ELMAREISEMOBILE",
+  "url": "https://home.mobile.de/ELMAREISEMOBILE",
+  "deep_scraped": true,
+  "telephone": "+4922354777716",
+  "rating_value": "4.7",
+  "review_count": "29",
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(1)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Fendt Platin 510 TF Mod.2000, Autark! Reisefertig!",
+      "price_raw": "6.850 €",
+      "first_registration": "04/1999",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Unsere Empfehlung\nFendt Platin 510 TF Mod.2000, Autark! Reisefertig!\n6.850 €\nFinanzierung ab 73 € mtl.\nWohnwagen • 7.000 mm • Bis 1.500 kg • EZ 04/1999\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    },
+    {
+      "title": "Fendt Platin 510 TF Mod.2000, Autark! Reisefertig!",
+      "price_raw": "6.850 €",
+      "first_registration": "04/1999",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Fendt Platin 510 TF Mod.2000, Autark! Reisefertig!\n6.850 €\nFinanzierung ab 73 € mtl.\nWohnwagen • 7.000 mm • Bis 1.500 kg • EZ 04/1999\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2235 794641324",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2235 794641324"
+    ],
+    "raw_modal_text": "ELMA Reisemobile\n4.7 Sterne\n(29)\nELMA Reisemobile\n\"SICHER KAUFEN & GLÜCKLICH REISEN! !Seit 2001 auf dem Markt! WIR WISSEN IMMER: WAS WIR VERKAUFEN!\nAn und Verkauf Wohnmobile,Wohnwagen,Reisetechnik aller Art!\n25 Jahre auf dem Mark!\nAdresse\nWeilerswister Straße 33\nDE-50374 Erftstadt-Friesheim\nKontakt\nTel.: +49 (0)2235 794641324\nWir sprechen\nDeutsch\nBei mobile.de seit\n7 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

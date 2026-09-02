@@ -1,0 +1,107 @@
+{
+  "haendler_id": "C0006014",
+  "slug": "SARNOWAUTOMOBILEGMBH",
+  "url": "https://home.mobile.de/SARNOWAUTOMOBILEGMBH",
+  "deep_scraped": true,
+  "telephone": "+491634242123",
+  "rating_value": "5",
+  "review_count": "16",
+  "vehicle_count": 7,
+  "category_breakdown": {
+    "Pkw\n(5)": 5,
+    "Wohnmobil oder -wagen\n(1)": 1,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 7,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz C 180 C T-Modell C 180 CGI",
+      "price_raw": "13.990 €",
+      "first_registration": "07/2016",
+      "mileage_km": "151746",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 C T-Modell C 180 CGI\n13.990 €\nFinanzierung ab 149 € mtl.\nUnfallfrei • EZ 07/2016 • 151.746 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "BMW 220 2 Cabrio 220 d Advantage",
+      "price_raw": "14.990 €",
+      "first_registration": "06/2018",
+      "mileage_km": "140000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 220 2 Cabrio 220 d Advantage\n14.990 €\nFinanzierung ab 159 € mtl.\nUnfallfrei • EZ 06/2018 • 140.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Land Rover Defender 110 S",
+      "price_raw": "45.890 €¹",
+      "first_registration": "10/2021",
+      "mileage_km": "63453",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Defender 110 S\n45.890 €¹\nFinanzierung ab 487 € mtl.\nUnfallfrei • EZ 10/2021 • 63.453 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Fiat 500 Pop",
+      "price_raw": "890 €",
+      "first_registration": "03/2011",
+      "mileage_km": "148934",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat 500 Pop\n890 €\nFinanzierung ab 17 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 03/2011 • 148.934 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Volkswagen Golf VII Variant Trendline BMT",
+      "price_raw": "1.690 €",
+      "first_registration": "11/2013",
+      "mileage_km": "440025",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VII Variant Trendline BMT\n1.690 €\nFinanzierung ab 32 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 11/2013 • 440.025 km • 77 kW (105 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "VARIO mobil 950Alkoven",
+      "price_raw": "124.999 €",
+      "first_registration": "06/2003",
+      "mileage_km": "202000",
+      "power_kw": "206",
+      "power_hp": "280",
+      "fuel_type": "Diesel",
+      "raw_text": "VARIO mobil 950Alkoven\n124.999 €\nFinanzierung ab 1.326 € mtl.\nIntegrierter • 9.800 mm • Bis 11.999 kg • EZ 06/2003 • 202.000 km • 206 kW (280 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    },
+    {
+      "title": "Fiat Ducato Grossr.-Kasten 35 130 L4H2 RS: 4035 mm",
+      "price_raw": "7.555 € (Netto)¹",
+      "first_registration": "01/2019",
+      "mileage_km": "369643",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Fiat Ducato Grossr.-Kasten 35 130 L4H2 RS: 4035 mm\n7.555 € (Netto)¹\n8.990 € (Brutto)\nFinanzierung ab 96 € mtl.\nKühlkastenwagen • EZ 01/2019 • 369.643 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2235 794860711",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2235 794860711"
+    ],
+    "raw_modal_text": "Sarnow Automobile GmbH\n5 Sterne\n(16)\nSarnow Automobile GmbH\nAdresse\nKlosengartenstr.34\nDE-50374 Erftstadt\nKontakt\nTel.: +49 (0)2235 794860711\nWir sprechen\nDeutsch\nBei mobile.de seit\n23 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

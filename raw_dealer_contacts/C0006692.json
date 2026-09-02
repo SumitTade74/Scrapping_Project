@@ -1,0 +1,239 @@
+{
+  "haendler_id": "C0006692",
+  "slug": "WEBERTRUCKSGMBH",
+  "url": "https://home.mobile.de/WEBERTRUCKSGMBH",
+  "deep_scraped": true,
+  "telephone": "+491722690918",
+  "rating_value": "4.7",
+  "review_count": "32",
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Transporter oder Lkw bis 7,5 t\n(12)": 12,
+    "Lkw über 7,5 t\n(4)": 4,
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 19,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz 709D LF 8 Feuerwehr Wohnmobil Camper",
+      "price_raw": "4.990 €",
+      "first_registration": "11/1988",
+      "mileage_km": "19300",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 709D LF 8 Feuerwehr Wohnmobil Camper\n4.990 €\nFinanzierung ab 53 € mtl.\nKastenwagen • EZ 11/1988 • 19.300 km • 66 kW (90 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(12)"
+    },
+    {
+      "title": "MAN L20 TLF 8/18 Feuerwehr Tanklöschfahrzeug",
+      "price_raw": "21.490 €",
+      "first_registration": "05/2001",
+      "mileage_km": "21100",
+      "power_kw": "104",
+      "power_hp": "141",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN L20 TLF 8/18 Feuerwehr Tanklöschfahrzeug\n21.490 €\nFinanzierung ab 228 € mtl.\nAndere Transporter/Lkw bis 7,5 t • EZ 05/2001 • 21.100 km • 104 kW (141 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter Kombi 313 CDI Feuerwehr ELW 1",
+      "price_raw": "19.990 €",
+      "first_registration": "03/2004",
+      "mileage_km": "15550",
+      "power_kw": "95",
+      "power_hp": "129",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter Kombi 313 CDI Feuerwehr ELW 1\n19.990 €\nFinanzierung ab 208 € mtl.\nKastenwagen • EZ 03/2004 • 15.550 km • 95 kW (129 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(12)"
+    },
+    {
+      "title": "Hako Citymaster 400 Kehrmaschine Winterdienst",
+      "price_raw": "69.990 € (Netto)¹",
+      "first_registration": "01/2025",
+      "mileage_km": "50",
+      "power_kw": "25",
+      "power_hp": "34",
+      "fuel_type": "Benzin",
+      "raw_text": "Hako Citymaster 400 Kehrmaschine Winterdienst\n69.990 € (Netto)¹\n83.288 € (Brutto)\nFinanzierung ab 884 € mtl.\nKehrmaschine • EZ 01/2025 • 50 km • 25 kW (34 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz 814 F ECO Power LF 8/6 Löschfahrzeug Feuerwehr",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": "07/1998",
+      "mileage_km": "18380",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 814 F ECO Power LF 8/6 Löschfahrzeug Feuerwehr\nPreis auf Anfrage\nAndere Transporter/Lkw bis 7,5 t • EZ 07/1998 • 18.380 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(12)"
+    },
+    {
+      "title": "Hako Citymaster 1600 4x4 Kehrmaschine",
+      "price_raw": "12.590 € (Netto)¹",
+      "first_registration": "03/2018",
+      "mileage_km": "35705",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Diesel",
+      "raw_text": "Hako Citymaster 1600 4x4 Kehrmaschine\n12.590 € (Netto)¹\n14.982 € (Brutto)\nFinanzierung ab 159 € mtl.\nBeschädigt • Kehrmaschine • EZ 03/2018 • 35.705 km • 55 kW (75 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz 612D Vario Feuerwehr Hochdrucklöschanlage",
+      "price_raw": "13.490 €",
+      "first_registration": "03/2001",
+      "mileage_km": "11100",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": null,
+      "raw_text": "Mercedes-Benz 612D Vario Feuerwehr Hochdrucklöschanlage\n13.490 €\nAndere Transporter/Lkw bis 7,5 t • EZ 03/2001 • 11.100 km • 63 kW (86 PS)\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter 416 CDI Feuerwehr Hochleistungslüfter",
+      "price_raw": "19.990 € (Netto)¹",
+      "first_registration": "02/2001",
+      "mileage_km": "7900",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter 416 CDI Feuerwehr Hochleistungslüfter\n19.990 € (Netto)¹\n23.788 € (Brutto)\nFinanzierung ab 253 € mtl.\nAndere Transporter/Lkw bis 7,5 t • EZ 02/2001 • 7.900 km • 115 kW (156 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz Vito Kasten 113 CDI lang Marktwagen Eventmobil",
+      "price_raw": "17.990 € (Netto)¹",
+      "first_registration": "02/2011",
+      "mileage_km": "58500",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito Kasten 113 CDI lang Marktwagen Eventmobil\n17.990 € (Netto)¹\n21.408 € (Brutto)\nFinanzierung ab 227 € mtl.\nAndere Transporter/Lkw bis 7,5 t • EZ 02/2011 • 58.500 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(12)"
+    },
+    {
+      "title": "Volkswagen LT 35 Feuerwehr TSF / Gerätewagen",
+      "price_raw": "13.025 € (Netto)¹",
+      "first_registration": "07/2000",
+      "mileage_km": "17700",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": null,
+      "raw_text": "Volkswagen LT 35 Feuerwehr TSF / Gerätewagen\n13.025 € (Netto)¹\n15.500 € (Brutto)\nFinanzierung ab 165 € mtl.\nAndere Transporter/Lkw bis 7,5 t • EZ 07/2000 • 17.700 km • 105 kW (143 PS)\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter 310D Turbo Feuerwehr 4x2 TOP Zustand",
+      "price_raw": "15.350 € (Netto)¹",
+      "first_registration": "02/2001",
+      "mileage_km": "65800",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter 310D Turbo Feuerwehr 4x2 TOP Zustand\n15.350 € (Netto)¹\n18.266 € (Brutto)\nFinanzierung ab 194 € mtl.\nKastenwagen • EZ 02/2001 • 65.800 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(12)"
+    },
+    {
+      "title": "Iveco Daily 55 S 4x4 Allrad Rettungswagen AMBULANCE",
+      "price_raw": "67.226 € (Netto)¹",
+      "first_registration": "01/2018",
+      "mileage_km": "450",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco Daily 55 S 4x4 Allrad Rettungswagen AMBULANCE\n67.226 € (Netto)¹\n79.999 € (Brutto)\nFinanzierung ab 849 € mtl.\nRettungswagen • EZ 01/2018 • 450 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(12)"
+    },
+    {
+      "title": "Iveco 95 E 21 Feuerwehr Tanklöschfahrzeug TLF",
+      "price_raw": "23.490 € (Netto)¹",
+      "first_registration": "10/1997",
+      "mileage_km": "21650",
+      "power_kw": "152",
+      "power_hp": "207",
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco 95 E 21 Feuerwehr Tanklöschfahrzeug TLF\n23.490 € (Netto)¹\n27.953 € (Brutto)\nAndere Lkw über 7,5 t • Bis 10.000 kg • EZ 10/1997 • 21.650 km • 152 kW (207 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(4)"
+    },
+    {
+      "title": "Mercedes-Benz 1124 F DLK 18/12 Feuerwehr Drehleiter",
+      "price_raw": "39.990 €",
+      "first_registration": "04/1999",
+      "mileage_km": "34300",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 1124 F DLK 18/12 Feuerwehr Drehleiter\n39.990 €\nAndere Lkw über 7,5 t • Bis 12.000 kg • EZ 04/1999 • 34.300 km • 177 kW (241 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(4)"
+    },
+    {
+      "title": "MAN TGX 18.360 TGX 4x2 BL Feuerwehr Fahrschule",
+      "price_raw": "39.990 €",
+      "first_registration": "02/2009",
+      "mileage_km": "206700",
+      "power_kw": "265",
+      "power_hp": "360",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN TGX 18.360 TGX 4x2 BL Feuerwehr Fahrschule\n39.990 €\nPritsche + Plane • Bis 18.000 kg • EZ 02/2009 • 206.700 km • 265 kW (360 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(4)"
+    },
+    {
+      "title": "MAN L200 8.169 Feuerwehr Einsatzleitwagen ELW2",
+      "price_raw": "32.490 €",
+      "first_registration": "07/2001",
+      "mileage_km": "19650",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN L200 8.169 Feuerwehr Einsatzleitwagen ELW2\n32.490 €\nKoffer • Bis 8.400 kg • EZ 07/2001 • 19.650 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(4)"
+    },
+    {
+      "title": "Volkswagen T5 Caravelle Notarzt NEF Rettungsdienst",
+      "price_raw": "15.490 €",
+      "first_registration": "09/2013",
+      "mileage_km": "134200",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T5 Caravelle Notarzt NEF Rettungsdienst\n15.490 €\nFinanzierung ab 165 € mtl.\nUnfallfrei • EZ 09/2013 • 134.200 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Volkswagen T3 Syncro 4x4 Pritsche Doka Feuerwehr",
+      "price_raw": "23.990 €",
+      "first_registration": "09/1991",
+      "mileage_km": "53000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T3 Syncro 4x4 Pritsche Doka Feuerwehr\n23.990 €\nFinanzierung ab 255 € mtl.\nUnfallfrei • EZ 09/1991 • 53.000 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Volkswagen T2 Feuerwehr Kasten",
+      "price_raw": "31.900 €",
+      "first_registration": "12/1973",
+      "mileage_km": "14700",
+      "power_kw": "37",
+      "power_hp": "50",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T2 Feuerwehr Kasten\n31.900 €\nFinanzierung ab 339 € mtl.\nUnfallfrei • EZ 12/1973 • 14.700 km • 37 kW (50 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)221 2924633576",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)221 2924633576"
+    ],
+    "raw_modal_text": "Webertrucks GmbH\n4.7 Sterne\n(32)\nWebertrucks GmbH\nAdresse\nKöhlstraße 10a\nDE-50827 Köln\nKontakt\nTel.: +49 (0)221 2924633576\nWir sprechen\nDeutsch\nBei mobile.de seit\n12 Jahren\nInternet\nhttps://www.webertrucks.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

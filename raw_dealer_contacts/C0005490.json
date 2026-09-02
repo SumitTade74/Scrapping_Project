@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0005490",
+  "slug": "NUTZFAHRZEUGESAHRAIE",
+  "url": "https://home.mobile.de/NUTZFAHRZEUGESAHRAIE",
+  "deep_scraped": true,
+  "telephone": "+4901715282947",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Volkswagen T6 Transporter",
+      "price_raw": "13.685 €¹",
+      "first_registration": "03/2017",
+      "mileage_km": "453500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6 Transporter\n13.685 €¹\nFinanzierung ab 146 € mtl.\nEZ 03/2017 • 453.500 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)201 8904774007",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)201 8904774007"
+    ],
+    "raw_modal_text": "Nutzfahrzeuge Sahraie\nNutzfahrzeuge Sahraie\n\nUnsere Firma ist in dem Bereich Nutzfahrzeughandel seit 25 Jahren Tätig , Wir kaufen und verkaufen Fahrzeuge aller Art , Unser Moto ist den Kunden überzeugen und nicht überreden!!!\n\nAdresse\nDaniel-Eckhardt Straße 46\nDE-45356 Essen\nKontakt\nTel.: +49 (0)201 8904774007\nWir sprechen\nDeutsch, English, Türkçe\nBei mobile.de seit\n17 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

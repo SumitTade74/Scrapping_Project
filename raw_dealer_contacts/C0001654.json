@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0001654",
+  "slug": "AUTOHAUSNORDKOELN1",
+  "url": "https://home.mobile.de/AUTOHAUSNORDKOELN1",
+  "deep_scraped": true,
+  "telephone": "+4922116895430",
+  "rating_value": "4.9",
+  "review_count": "623",
+  "vehicle_count": 52,
+  "category_breakdown": {
+    "Pkw\n(52)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Ford Transit Connect 1.5 EcoBlue 240 L1 NAVI*ACC*AHK*",
+      "price_raw": "16.900 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "73154",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nFord Transit Connect 1.5 EcoBlue 240 L1 NAVI*ACC*AHK*\n16.900 €¹\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 06/2022 • 73.154 km • 74 kW (101 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Volkswagen T6 2.0 TDI BMT KLIMA*PDC*BT*SHZ*REGAL-SYSTEM* De",
+      "price_raw": "19.900 €¹",
+      "first_registration": "01/2020",
+      "mileage_km": "75595",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6 2.0 TDI BMT KLIMA*PDC*BT*SHZ*REGAL-SYSTEM* De\n19.900 €¹\nFinanzierung ab 170 € mtl.\nUnfallfrei • EZ 01/2020 • 75.595 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Mercedes-Benz Vito 114 CDI 9G-TRONIC*LED*NAVI*DIST*SORTIMO-EIN",
+      "price_raw": "22.900 €¹",
+      "first_registration": "09/2022",
+      "mileage_km": "135962",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito 114 CDI 9G-TRONIC*LED*NAVI*DIST*SORTIMO-EIN\n22.900 €¹\nFinanzierung ab 195 € mtl.\nEZ 09/2022 • 135.962 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Ford Transit Connect 1.5 EB 230 L2 S&S XENON*ACC*NAVI",
+      "price_raw": "16.900 €¹",
+      "first_registration": "09/2020",
+      "mileage_km": "86934",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Connect 1.5 EB 230 L2 S&S XENON*ACC*NAVI\n16.900 €¹\nFinanzierung ab 144 € mtl.\nEZ 09/2020 • 86.934 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Ford Transit Connect 1.5 EcoBlue 230 L2 S&S NAVI*ACC*",
+      "price_raw": "17.900 €¹",
+      "first_registration": "04/2021",
+      "mileage_km": "82820",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Connect 1.5 EcoBlue 230 L2 S&S NAVI*ACC*\n17.900 €¹\nFinanzierung ab 153 € mtl.\nUnfallfrei • EZ 04/2021 • 82.820 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Ford Transit Connect 1.5 EcoBlue 240 L1 NAVI*ACC*AHK*",
+      "price_raw": "16.900 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "73154",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Connect 1.5 EcoBlue 240 L1 NAVI*ACC*AHK*\n16.900 €¹\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 06/2022 • 73.154 km • 74 kW (101 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Opel Grandland 1.5 D MATRIX*ACC*NAVI* Deutsches Mod.",
+      "price_raw": "18.900 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "68973",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Grandland 1.5 D MATRIX*ACC*NAVI* Deutsches Mod.\n18.900 €¹\nFinanzierung ab 161 € mtl.\nEZ 04/2023 • 68.973 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Opel Grandland 1.5 D EDITION*AHK*ACC* Deutsches Mod.",
+      "price_raw": "16.900 €¹",
+      "first_registration": "10/2022",
+      "mileage_km": "62000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Grandland 1.5 D EDITION*AHK*ACC* Deutsches Mod.\n16.900 €¹\nFinanzierung ab 144 € mtl.\nEZ 10/2022 • 62.000 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Ford Transit Connect 230 L1 *NAVI*STANDHEIZUNG*REGAL*",
+      "price_raw": "16.900 €¹",
+      "first_registration": "12/2023",
+      "mileage_km": "74275",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Connect 230 L1 *NAVI*STANDHEIZUNG*REGAL*\n16.900 €¹\nFinanzierung ab 144 € mtl.\nEZ 12/2023 • 74.275 km • 74 kW (101 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Ford Transit Connect 1.5 EB 220L1 XENON*NAVI*RFK*DAB*",
+      "price_raw": "14.900 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "53759",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Connect 1.5 EB 220L1 XENON*NAVI*RFK*DAB*\n14.900 €¹\nFinanzierung ab 127 € mtl.\nUnfallfrei • EZ 07/2022 • 53.759 km • 74 kW (101 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Volkswagen T-Roc 1.5 TSI R-LINE DSG*MATRIX-LED*PAN*AHK*19''",
+      "price_raw": "32.900 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "24513",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc 1.5 TSI R-LINE DSG*MATRIX-LED*PAN*AHK*19''\n32.900 €¹\nFinanzierung ab 280 € mtl.\nUnfallfrei • EZ 01/2026 • 24.513 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Volkswagen T-Roc 1.5 TSI R-LINE DSG*MATRIX-LED*PAN*AHK*19''",
+      "price_raw": "32.900 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "21266",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc 1.5 TSI R-LINE DSG*MATRIX-LED*PAN*AHK*19''\n32.900 €¹\nFinanzierung ab 280 € mtl.\nUnfallfrei • EZ 11/2025 • 21.266 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Ford Transit Connect 230 L2 1.5 EB NAVI*SPUR*RFK*CARP",
+      "price_raw": "18.900 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "45183",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Connect 230 L2 1.5 EB NAVI*SPUR*RFK*CARP\n18.900 €¹\nFinanzierung ab 161 € mtl.\nEZ 06/2022 • 45.183 km • 74 kW (101 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Volkswagen Polo 1.0 l TSI OPF R-LINE DSG*MATRIX*ACC*PAN*RFK",
+      "price_raw": "24.900 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "22402",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo 1.0 l TSI OPF R-LINE DSG*MATRIX*ACC*PAN*RFK\n24.900 €¹\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 12/2025 • 22.402 km • 70 kW (95 PS) • Benzin\n-- l/100km (komb.) • 129 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Ford Transit Connect 1.5 EB 220L1 AUTOMATIK*NAVI*ACC*",
+      "price_raw": "17.900 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "48531",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Connect 1.5 EB 220L1 AUTOMATIK*NAVI*ACC*\n17.900 €¹\nFinanzierung ab 153 € mtl.\nUnfallfrei • EZ 03/2023 • 48.531 km • 74 kW (101 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Opel Grandland 1.5 D MATRIX-LED*ACC* Deutsches Mod.",
+      "price_raw": "19.900 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "46487",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Grandland 1.5 D MATRIX-LED*ACC* Deutsches Mod.\n19.900 €¹\nFinanzierung ab 170 € mtl.\nUnfallfrei • EZ 06/2023 • 46.487 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Ford Puma ST X 1.5 EB Gold Edition 445 / 999 Performa",
+      "price_raw": "23.900 €",
+      "first_registration": "03/2023",
+      "mileage_km": "24410",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Puma ST X 1.5 EB Gold Edition 445 / 999 Performa\n23.900 €\nFinanzierung ab 204 € mtl.\nUnfallfrei • EZ 03/2023 • 24.410 km • 147 kW (200 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "NEUVolkswagen Golf VIII R 2.0 TSI R-PERFORMANCE *BLACK-STYLE*",
+      "price_raw": "50.900 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "13237",
+      "power_kw": "245",
+      "power_hp": "333",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUVolkswagen Golf VIII R 2.0 TSI R-PERFORMANCE *BLACK-STYLE*\n50.900 €¹\nFinanzierung ab 433 € mtl.\nUnfallfrei • EZ 11/2025 • 13.237 km • 245 kW (333 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Ford Transit Custom 280 L1H1 MHEV Hybrid NAVI*RFK*CAR",
+      "price_raw": "23.900 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "35888",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Transit Custom 280 L1H1 MHEV Hybrid NAVI*RFK*CAR\n23.900 €¹\nFinanzierung ab 204 € mtl.\nEZ 12/2022 • 35.888 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Volkswagen Tiguan 2.0 TDI R-Line 4x4*HUD*AHK*PAN*BLACK-PACK",
+      "price_raw": "47.900 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "31886",
+      "power_kw": "142",
+      "power_hp": "193",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan 2.0 TDI R-Line 4x4*HUD*AHK*PAN*BLACK-PACK\n47.900 €¹\nFinanzierung ab 407 € mtl.\nUnfallfrei • EZ 12/2025 • 31.886 km • 142 kW (193 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Volkswagen Golf VIII 2.0 TDI R-Line DSG*HUD*AHK*PAN*360°*18",
+      "price_raw": "33.900 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "18783",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VIII 2.0 TDI R-Line DSG*HUD*AHK*PAN*360°*18\n33.900 €¹\nFinanzierung ab 288 € mtl.\nUnfallfrei • EZ 01/2026 • 18.783 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)221 7179978447",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)221 7179978447"
+    ],
+    "raw_modal_text": "Nord Automobile TA GmbH & Co. KG / Autohaus Nord\n4.9 Sterne\n(623)\nNord Automobile TA GmbH & Co.KG / Autohaus Nord\n\nSofern nicht anders beschrieben, sind alle Preise nur für Händler und Gewerbetreibende gültig.\n\nEndkunden zahlen zzgl. 450,- EURO für 1 Jahr Gebrauchtwagengarantie.\n\nFür weitere Fragen stehen wir ihnen zu den oben genannten\n\nÖffnungszeiten gerne zur Verfügung.\n\nEvtl. auch Inzahlungnahme ihres gebrauchten Pkw´s. Alle Angaben ohne Gewähr/Irrtümer und Zwischenverkauf vorbehalten.\n\nService:\n\nNach dem Kauf Ihres neuen Gebrauchten bei Autohaus Nord / Nordautomobile TA GmbH & Co. KG, können\n\nSie sich nicht nur über das neue Fahrzeug freuen, sondern wir bieten Ihnen auch auf Wunsch noch viele weitere Services rund\n\num Ihr neues Fahrzeug an.\n\nZulassung/Zollabwicklung:\n\nFalls Sie es wünschen, besorgen wir für Ihr Fahrzeug innerhalb eines Tages auch Zollpapiere, Zollkennzeichen oder Kurzzeitkennzeichen. Übergeben Sie uns dazu einfach die dazu erforderlichen Dokumente. Dieser Service ist kostenpflichtig.\n\nFinanzierung:\n\nAuf Wunsch ist eine Finanzierung über die Consors Finanz GmbH auch ohne Anzahlung bis zu 96 Monaten möglich.\n\nAdresse\nRiehler Strasse 225\nDE-50735 Köln-Riehl\nKontakt\nTel.: +49 (0)221 7179978447\nWir sprechen\nDeutsch, English, Español, Türkçe\nBei mobile.de seit\n18 Jahren\nInternet\nhttps://www.autohausnord.com/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

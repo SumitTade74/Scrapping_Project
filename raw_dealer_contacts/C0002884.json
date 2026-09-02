@@ -1,0 +1,237 @@
+{
+  "haendler_id": "C0002884",
+  "slug": "CARATAS",
+  "url": "https://home.mobile.de/CARATAS",
+  "deep_scraped": true,
+  "telephone": "+492122335291",
+  "rating_value": "5",
+  "review_count": "151",
+  "vehicle_count": 19,
+  "category_breakdown": {
+    "Pkw\n(19)": 19
+  },
+  "vehicle_count_found": 19,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz E 200 NAVI COMAND LEDER ILS LED TEMP PARK ASSIST",
+      "price_raw": "17.480 €",
+      "first_registration": "07/2013",
+      "mileage_km": "114000",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 200 NAVI COMAND LEDER ILS LED TEMP PARK ASSIST\n17.480 €\nFinanzierung ab 168 € mtl.\nUnfallfrei • EZ 07/2013 • 114.000 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 350 d 4Matic GSHD NAVI COMAND LEDER PDC TEMP",
+      "price_raw": "27.980 €",
+      "first_registration": "06/2016",
+      "mileage_km": "112000",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLE 350 d 4Matic GSHD NAVI COMAND LEDER PDC TEMP\n27.980 €\nFinanzierung ab 268 € mtl.\nUnfallfrei • EZ 06/2016 • 112.000 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Mercedes-Benz S 400 d LANG AMG LINE PANORAMA BURMESTER MEMORY",
+      "price_raw": "47.980 €",
+      "first_registration": "07/2018",
+      "mileage_km": "99500",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz S 400 d LANG AMG LINE PANORAMA BURMESTER MEMORY\n47.980 €\nFinanzierung ab 460 € mtl.\nUnfallfrei • EZ 07/2018 • 99.500 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Audi Q8 55 TFSI S-LINE*B&O*SOFT CLOSE* 360° *PANO AHK",
+      "price_raw": "49.980 €",
+      "first_registration": "08/2019",
+      "mileage_km": "84000",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi Q8 55 TFSI S-LINE*B&O*SOFT CLOSE* 360° *PANO AHK\n49.980 €\nFinanzierung ab 479 € mtl.\nUnfallfrei • EZ 08/2019 • 84.000 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Volkswagen Tiguan Highline 4Motion AUT. DIGITAL LEDER AHK",
+      "price_raw": "19.980 €",
+      "first_registration": "07/2017",
+      "mileage_km": "125000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Highline 4Motion AUT. DIGITAL LEDER AHK\n19.980 €\nFinanzierung ab 192 € mtl.\nEZ 07/2017 • 125.000 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Volkswagen Polo 1.0 LED LIGHTS LANE ASSIST TEMPOMAT DAB PDC",
+      "price_raw": "11.880 €",
+      "first_registration": "05/2022",
+      "mileage_km": "71500",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo 1.0 LED LIGHTS LANE ASSIST TEMPOMAT DAB PDC\n11.880 €\nFinanzierung ab 114 € mtl.\nUnfallfrei • EZ 05/2022 • 71.500 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Skoda Citigo Monte Carlo 1.0 MPI DAB SITZHEIZUNG KLIMA",
+      "price_raw": "6.480 €",
+      "first_registration": "02/2016",
+      "mileage_km": "85200",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Citigo Monte Carlo 1.0 MPI DAB SITZHEIZUNG KLIMA\n6.480 €\nFinanzierung ab 63 € mtl.\nUnfallfrei • EZ 02/2016 • 85.200 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Peugeot Partner Tepee Allure 1.2 Pure Tech Klimaaut.Temp",
+      "price_raw": "7.770 €",
+      "first_registration": "04/2017",
+      "mileage_km": "122000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot Partner Tepee Allure 1.2 Pure Tech Klimaaut.Temp\n7.770 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 04/2017 • 122.000 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Audi A7 3.0 TDI S LINE QUATTRO 4 x KLIMA WEBASTO",
+      "price_raw": "21.880 €",
+      "first_registration": "01/2016",
+      "mileage_km": "149000",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A7 3.0 TDI S LINE QUATTRO 4 x KLIMA WEBASTO\n21.880 €\nFinanzierung ab 210 € mtl.\nEZ 01/2016 • 149.000 km • 200 kW (272 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Volkswagen T5 Multivan Comfortline 2.0 TDI MOTORSCHADEN",
+      "price_raw": "11.900 €¹",
+      "first_registration": "06/2010",
+      "mileage_km": "123000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T5 Multivan Comfortline 2.0 TDI MOTORSCHADEN\n11.900 €¹\nFinanzierung ab 114 € mtl.\nBeschädigt • Nicht fahrtauglich • EZ 06/2010 • 123.000 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "BMW M4 Competition H&K FROZEN WHITE CARBON ASR ABGAS",
+      "price_raw": "69.480 €",
+      "first_registration": "10/2022",
+      "mileage_km": "49315",
+      "power_kw": "375",
+      "power_hp": "510",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M4 Competition H&K FROZEN WHITE CARBON ASR ABGAS\n69.480 €\nFinanzierung ab 665 € mtl.\nUnfallfrei • EZ 10/2022 • 49.315 km • 375 kW (510 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Opel Combo Life Elegance XL ROLLSTUHLUMBAU FOCACCIA",
+      "price_raw": "22.480 €",
+      "first_registration": "07/2021",
+      "mileage_km": "43000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Combo Life Elegance XL ROLLSTUHLUMBAU FOCACCIA\n22.480 €\nFinanzierung ab 216 € mtl.\nUnfallfrei • EZ 07/2021 • 43.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Seat Leon FR DSG NAVI BEATS ACC LED WINTER PAKET PDC",
+      "price_raw": "16.660 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "116000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Seat Leon FR DSG NAVI BEATS ACC LED WINTER PAKET PDC\n16.660 €¹\nFinanzierung ab 160 € mtl.\nUnfallfrei • EZ 04/2022 • 116.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "MINI ONE JCW BLACK PAK FAHRBEREIT KETTEN GERÄUSCHE",
+      "price_raw": "6.980 €",
+      "first_registration": "09/2016",
+      "mileage_km": "144000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI ONE JCW BLACK PAK FAHRBEREIT KETTEN GERÄUSCHE\n6.980 €\nFinanzierung ab 67 € mtl.\nUnfallfrei • EZ 09/2016 • 144.000 km • 75 kW (102 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Audi A6 3.0 TDI competition LIM. ACC HEAD UP WEBASTO",
+      "price_raw": "25.480 €",
+      "first_registration": "06/2015",
+      "mileage_km": "171000",
+      "power_kw": "240",
+      "power_hp": "326",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A6 3.0 TDI competition LIM. ACC HEAD UP WEBASTO\n25.480 €\nFinanzierung ab 244 € mtl.\nEZ 06/2015 • 171.000 km • 240 kW (326 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Dacia Duster II Comfort LED PDC 1.HAND SCHECKHEFT TEMP",
+      "price_raw": "16.480 €",
+      "first_registration": "01/2023",
+      "mileage_km": "37400",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Duster II Comfort LED PDC 1.HAND SCHECKHEFT TEMP\n16.480 €\nFinanzierung ab 158 € mtl.\nUnfallfrei • EZ 01/2023 • 37.400 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Land Rover Range Rover 3.0 TDV6 Autobiography PANO*ACC*AHK",
+      "price_raw": "23.880 €",
+      "first_registration": "05/2014",
+      "mileage_km": "175000",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover 3.0 TDV6 Autobiography PANO*ACC*AHK\n23.880 €\nFinanzierung ab 229 € mtl.\nEZ 05/2014 • 175.000 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "NIO ET5 360 kW Baas 100Kw UNFALLFAHRZEUG FAHRBEREIT",
+      "price_raw": "24.880 €",
+      "first_registration": "10/2025",
+      "mileage_km": "1000",
+      "power_kw": "360",
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "NIO ET5 360 kW Baas 100Kw UNFALLFAHRZEUG FAHRBEREIT\n24.880 €\nzzgl. Batteriemiete\nFinanzierung ab 239 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 10/2025 • 1.000 km • 360 kW (489 PS) • Elektro\n19,3 kWh/100km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Mercedes-Benz G 63 AMG NIGHT GSHD 360° BURMESTER AHK MULTIBEAM",
+      "price_raw": "149.880 €",
+      "first_registration": "05/2020",
+      "mileage_km": "18561",
+      "power_kw": "430",
+      "power_hp": "585",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz G 63 AMG NIGHT GSHD 360° BURMESTER AHK MULTIBEAM\n149.880 €\nFinanzierung ab 1.435 € mtl.\nUnfallfrei • EZ 05/2020 • 18.561 km • 430 kW (585 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)212 2508610911",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)212 2508610911"
+    ],
+    "raw_modal_text": "CAR ATAS GMBH\n5 Sterne\n(151)\nHERZLICH WILLKOMMEN !!!!\nFinanzierung - Leasing - Garantie - Inzahlungnahme - Meisterwerkstatt - Turbolader Instandsetzung\nHerzlich Willkommen bei Ihrem Car Atas Team\nAdresse\nMerscheider Str: 41\nDE-42699 Solingen\nKontakt\nTel.: +49 (0)212 2508610911\nWir sprechen\nDeutsch, Español, Türkçe, English, Русский, Polski\nBei mobile.de seit\n19 Jahren\nInternet\nhttps://caratas.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

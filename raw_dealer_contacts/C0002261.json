@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0002261",
+  "slug": "AutoSchmiedeLaouiniInhAymenLaouini",
+  "url": "https://home.mobile.de/AutoSchmiedeLaouiniInhAymenLaouini",
+  "deep_scraped": true,
+  "telephone": "+4915754809465",
+  "rating_value": "5",
+  "review_count": "4",
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(2)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Volkswagen Polo VI Move Matrix LED*Pano*Kamera*CarPlay*Klim",
+      "price_raw": "17.499 €¹",
+      "first_registration": "11/2023",
+      "mileage_km": "27640",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nVolkswagen Polo VI Move Matrix LED*Pano*Kamera*CarPlay*Klim\n17.499 €¹\nFinanzierung ab 186 € mtl.\nUnfallfrei • EZ 11/2023 • 27.640 km • 70 kW (95 PS) • Benzin\nLED Kamera Carplay\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Volkswagen Tiguan 1.4 TSI DSG Sound 4Motion Navi, AHK",
+      "price_raw": "16.500 €",
+      "first_registration": "04/2017",
+      "mileage_km": "121606",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan 1.4 TSI DSG Sound 4Motion Navi, AHK\n16.500 €\nFinanzierung ab 175 € mtl.\nUnfallfrei • EZ 04/2017 • 121.606 km • 110 kW (150 PS) • Benzin\nAHK ALLRAD Automatik\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Volkswagen Polo VI Move Matrix LED*Pano*Kamera*CarPlay*Klim",
+      "price_raw": "17.499 €¹",
+      "first_registration": "11/2023",
+      "mileage_km": "27640",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo VI Move Matrix LED*Pano*Kamera*CarPlay*Klim\n17.499 €¹\nFinanzierung ab 186 € mtl.\nUnfallfrei • EZ 11/2023 • 27.640 km • 70 kW (95 PS) • Benzin\nLED Kamera Carplay\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)208 3067592828",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)208 3067592828"
+    ],
+    "raw_modal_text": "Auto Schmiede Laouini Inh. Aymen Laouini\n5 Sterne\n(4)\nAuto Schmiede Laouini Inh. A. Laouini\nWas macht die Auto Schmiede Laouini?\nAdresse\nLothringer Strasse 107\nDE-46045 Oberhausen\nKontakt\nTel.: +49 (0)208 3067592828\nWir sprechen\nDeutsch, Français, العربية, English\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

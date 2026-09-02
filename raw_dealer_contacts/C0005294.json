@@ -1,0 +1,260 @@
+{
+  "haendler_id": "C0005294",
+  "slug": "MOVENDIGMBHCOKG",
+  "url": "https://home.mobile.de/MOVENDIGMBHCOKG",
+  "deep_scraped": true,
+  "telephone": "+4902117888016",
+  "rating_value": "4.9",
+  "review_count": "98",
+  "vehicle_count": 36,
+  "category_breakdown": {
+    "Pkw\n(35)": 20,
+    "Motorrad\n(1)": 1
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Porsche 997 Carrera 4S Cabriolet, Handschalter",
+      "price_raw": "69.500 €",
+      "first_registration": "06/2008",
+      "mileage_km": "77975",
+      "power_kw": "261",
+      "power_hp": "355",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 997 Carrera 4S Cabriolet, Handschalter\n69.500 €\nFinanzierung ab 737 € mtl.\nEZ 06/2008 • 77.975 km • 261 kW (355 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Bentley Continental GTC 4.0 V8 4WD Automatik",
+      "price_raw": "79.500 €",
+      "first_registration": "03/2014",
+      "mileage_km": "66068",
+      "power_kw": "373",
+      "power_hp": "507",
+      "fuel_type": "Benzin",
+      "raw_text": "Bentley Continental GTC 4.0 V8 4WD Automatik\n79.500 €\nFinanzierung ab 843 € mtl.\nUnfallfrei • EZ 03/2014 • 66.068 km • 373 kW (507 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "BMW 325i Cabriolet, Scheckh, Motorrevision",
+      "price_raw": "29.900 €",
+      "first_registration": "05/1991",
+      "mileage_km": "119580",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 325i Cabriolet, Scheckh, Motorrevision\n29.900 €\nFinanzierung ab 317 € mtl.\nUnfallfrei • Oldtimer • EZ 05/1991 • 119.580 km • 125 kW (170 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz SL 450, 1. Lack, Matching Numbers",
+      "price_raw": "32.500 €",
+      "first_registration": "07/1980",
+      "mileage_km": "69507",
+      "power_kw": "160",
+      "power_hp": "218",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SL 450, 1. Lack, Matching Numbers\n32.500 €\nFinanzierung ab 338 € mtl.\nOldtimer • EZ 07/1980 • 69.507 km • 160 kW (218 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Morgan Roadster V6 3,0 L V6, 1. Hand",
+      "price_raw": "53.500 €",
+      "first_registration": "02/2005",
+      "mileage_km": "24024",
+      "power_kw": "166",
+      "power_hp": "226",
+      "fuel_type": "Benzin",
+      "raw_text": "Morgan Roadster V6 3,0 L V6, 1. Hand\n53.500 €\nFinanzierung ab 568 € mtl.\nEZ 02/2005 • 24.024 km • 166 kW (226 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche 924 Targa, Martini Edition",
+      "price_raw": "19.900 €",
+      "first_registration": "08/1977",
+      "mileage_km": "89140",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 924 Targa, Martini Edition\n19.900 €\nFinanzierung ab 211 € mtl.\nOldtimer • EZ 08/1977 • 89.140 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Alfa Romeo 2000 Sprint Coupé, 1 von 704 gebauten",
+      "price_raw": "39.900 €",
+      "first_registration": "03/1961",
+      "mileage_km": "83032",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Alfa Romeo 2000 Sprint Coupé, 1 von 704 gebauten\n39.900 €\nFinanzierung ab 424 € mtl.\nOldtimer • EZ 03/1961 • 83.032 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Pontiac GTO Cabrio, Dt. H-Zulassung, Schalter",
+      "price_raw": "41.900 €",
+      "first_registration": "07/1968",
+      "mileage_km": "83764",
+      "power_kw": "201",
+      "power_hp": "273",
+      "fuel_type": "Benzin",
+      "raw_text": "Pontiac GTO Cabrio, Dt. H-Zulassung, Schalter\n41.900 €\nFinanzierung ab 445 € mtl.\nOldtimer • EZ 07/1968 • 83.764 km • 201 kW (273 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche 996 GT3 MK I, Deutsches Fahrzeug",
+      "price_raw": "88.900 €",
+      "first_registration": "01/2000",
+      "mileage_km": "96645",
+      "power_kw": "265",
+      "power_hp": "360",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 996 GT3 MK I, Deutsches Fahrzeug\n88.900 €\nFinanzierung ab 943 € mtl.\nUnfallfrei • EZ 01/2000 • 96.645 km • 265 kW (360 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz 220 A W 187, gewölbte Frontscheibe+Amaturenbrett",
+      "price_raw": "75.000 €",
+      "first_registration": "07/1954",
+      "mileage_km": "54113",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz 220 A W 187, gewölbte Frontscheibe+Amaturenbrett\n75.000 €\nFinanzierung ab 796 € mtl.\nOldtimer • EZ 07/1954 • 54.113 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "NEUPorsche 928 GTS, geringe Laufleistung",
+      "price_raw": "72.900 €",
+      "first_registration": "12/1992",
+      "mileage_km": "65028",
+      "power_kw": "257",
+      "power_hp": "349",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUPorsche 928 GTS, geringe Laufleistung\n72.900 €\nFinanzierung ab 773 € mtl.\nOldtimer • EZ 12/1992 • 65.028 km • 257 kW (349 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "MG Deutsche Erstauslieferung 2. Hand",
+      "price_raw": "19.900 €",
+      "first_registration": "05/1972",
+      "mileage_km": "45148",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "MG Deutsche Erstauslieferung 2. Hand\n19.900 €\nFinanzierung ab 211 € mtl.\nOldtimer • EZ 05/1972 • 45.148 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz 280 SL Pagode, komplett restauriert, Hardtop",
+      "price_raw": "89.900 €",
+      "first_registration": "07/1969",
+      "mileage_km": "79842",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz 280 SL Pagode, komplett restauriert, Hardtop\n89.900 €\nFinanzierung ab 954 € mtl.\nUnfallfrei • Oldtimer • EZ 07/1969 • 79.842 km • 125 kW (170 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz 300 SE Coupé, unrestauriert, 68.838 km",
+      "price_raw": "89.500 €",
+      "first_registration": "06/1965",
+      "mileage_km": "68838",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz 300 SE Coupé, unrestauriert, 68.838 km\n89.500 €\nFinanzierung ab 949 € mtl.\nUnfallfrei • Oldtimer • EZ 06/1965 • 68.838 km • 125 kW (170 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz E 500, Dt. Fahrzeug, Scheckheft.",
+      "price_raw": "72.500 €",
+      "first_registration": "07/1994",
+      "mileage_km": "191012",
+      "power_kw": "235",
+      "power_hp": "320",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 500, Dt. Fahrzeug, Scheckheft.\n72.500 €\nFinanzierung ab 769 € mtl.\nOldtimer • EZ 07/1994 • 191.012 km • 235 kW (320 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Jeep Willys CJ 5 komplett restauriert",
+      "price_raw": "22.900 €",
+      "first_registration": "03/1969",
+      "mileage_km": "7817",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Jeep Willys CJ 5 komplett restauriert\n22.900 €\nFinanzierung ab 243 € mtl.\nOldtimer • EZ 03/1969 • 7.817 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz 230 G Puch Cabrio SWB, Zustand 1",
+      "price_raw": "72.900 €",
+      "first_registration": "07/1980",
+      "mileage_km": "6593",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz 230 G Puch Cabrio SWB, Zustand 1\n72.900 €\nFinanzierung ab 773 € mtl.\nUnfallfrei • Oldtimer • EZ 07/1980 • 6.593 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Aston Martin Vanquish S, wenig KM, Scheckheftgepflegt",
+      "price_raw": "178.500 €",
+      "first_registration": "04/2017",
+      "mileage_km": "24801",
+      "power_kw": "444",
+      "power_hp": "604",
+      "fuel_type": "Benzin",
+      "raw_text": "Aston Martin Vanquish S, wenig KM, Scheckheftgepflegt\n178.500 €\nFinanzierung ab 1.893 € mtl.\nUnfallfrei • EZ 04/2017 • 24.801 km • 444 kW (604 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz 190 SL Matching No., restauriert",
+      "price_raw": "82.500 €",
+      "first_registration": "07/1962",
+      "mileage_km": "21528",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz 190 SL Matching No., restauriert\n82.500 €\nFinanzierung ab 875 € mtl.\nOldtimer • EZ 07/1962 • 21.528 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Toyota Land Cruiser BJ 40 kompl. restauriert, H-Kennz.",
+      "price_raw": "59.900 €",
+      "first_registration": "03/1980",
+      "mileage_km": "28554",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Diesel",
+      "raw_text": "Toyota Land Cruiser BJ 40 kompl. restauriert, H-Kennz.\n59.900 €\nFinanzierung ab 636 € mtl.\nUnfallfrei • Oldtimer • EZ 03/1980 • 28.554 km • 59 kW (80 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "MV Agusta Brutale 1000 Serio ORO-neuwertig",
+      "price_raw": "39.900 €",
+      "first_registration": "04/2020",
+      "mileage_km": "1944",
+      "power_kw": "153",
+      "power_hp": "208",
+      "fuel_type": "Benzin",
+      "raw_text": "MV Agusta Brutale 1000 Serio ORO-neuwertig\n39.900 €\nFinanzierung ab 424 € mtl.\nNaked Bike • EZ 04/2020 • 1.944 km • 153 kW (208 PS) • 998 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)211 5425618205",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)211 5425618205"
+    ],
+    "raw_modal_text": "Movendi GmbH & Co.KG\n4.9 Sterne\n(98)\nMovendi GmbH & Co.KG\nAdresse\nHarffstraße 110 A\nDE-40591 Düsseldorf\nKontakt\nTel.: +49 (0)211 5425618205\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n18 Jahren\nInternet\nhttps://www.mo-vendi.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

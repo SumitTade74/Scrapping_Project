@@ -1,0 +1,151 @@
+{
+  "haendler_id": "C0005834",
+  "slug": "RENAULTAUTOHAUSSCHELLBERGGMBH",
+  "url": "https://home.mobile.de/RENAULTAUTOHAUSSCHELLBERGGMBH",
+  "deep_scraped": true,
+  "telephone": "+4922678720950",
+  "rating_value": "5",
+  "review_count": "8",
+  "vehicle_count": 11,
+  "category_breakdown": {
+    "Pkw\n(9)": 9,
+    "Wohnmobil oder -wagen\n(1)": 1,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 11,
+  "vehicles": [
+    {
+      "title": "Ford Focus Turnier Cool & Connect",
+      "price_raw": "9.500 €",
+      "first_registration": "05/2018",
+      "mileage_km": "89004",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Cool & Connect\n9.500 €\nFinanzierung ab 96 € mtl.\nUnfallfrei • EZ 05/2018 • 89.004 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Dacia Sandero III Stepway Comfort",
+      "price_raw": "12.900 €",
+      "first_registration": "08/2021",
+      "mileage_km": "49961",
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Sandero III Stepway Comfort\n12.900 €\nFinanzierung ab 130 € mtl.\nUnfallfrei • EZ 08/2021 • 49.961 km • 67 kW (91 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Renault Megane E-Tech Electric Techno",
+      "price_raw": "32.000 €¹",
+      "first_registration": "08/2023",
+      "mileage_km": "26500",
+      "power_kw": "160",
+      "power_hp": "218",
+      "fuel_type": "Electric",
+      "raw_text": "Renault Megane E-Tech Electric Techno\n32.000 €¹\nFinanzierung ab 305 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 08/2023 • 26.500 km • 160 kW (218 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Renault Clio V Evolution",
+      "price_raw": "19.400 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "12000",
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio V Evolution\n19.400 €¹\nFinanzierung ab 185 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 06/2024 • 12.000 km • 67 kW (91 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Renault Austral Evolution",
+      "price_raw": "33.500 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "650",
+      "power_kw": "116",
+      "power_hp": "158",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Austral Evolution\n33.500 €¹\nFinanzierung ab 320 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 11/2025 • 650 km • 116 kW (158 PS) • Benzin\n6,5 l/100km (komb.) • 146 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Renault Clio V Techno",
+      "price_raw": "22.900 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "2500",
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio V Techno\n22.900 €¹\nFinanzierung ab 219 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 12/2025 • 2.500 km • 67 kW (91 PS) • Benzin\n5,2 l/100km (komb.) • 119 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Renault Rafale 300 E-Tech Plug-in Hybrid 4x4 Atelier Alp",
+      "price_raw": "55.200 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "21000",
+      "power_kw": "221",
+      "power_hp": "300",
+      "fuel_type": "Hybrid",
+      "raw_text": "Renault Rafale 300 E-Tech Plug-in Hybrid 4x4 Atelier Alp\n55.200 €¹\nFinanzierung ab 526 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 11/2024 • 21.000 km • 221 kW (300 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Dacia Spring Electric Essential",
+      "price_raw": "13.900 €",
+      "first_registration": "08/2023",
+      "mileage_km": "8051",
+      "power_kw": "33",
+      "power_hp": "45",
+      "fuel_type": "Electric",
+      "raw_text": "Dacia Spring Electric Essential\n13.900 €\nFinanzierung ab 140 € mtl.\nUnfallfrei • EZ 08/2023 • 8.051 km • 33 kW (45 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Renault Kangoo III Techno VERFÜGBAR",
+      "price_raw": "31.495 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Kangoo III Techno VERFÜGBAR\n31.495 €¹\nFinanzierung ab 300 € mtl.\nNeuwagen • 96 kW (131 PS) • Benzin\n7,0 l/100km (komb.) • 158 g CO₂/km (komb.) • CO₂-Klasse F (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Ahorn T690 First Edition verfügbar !",
+      "price_raw": "67.500 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Ahorn T690 First Edition verfügbar !\n67.500 €¹\nFinanzierung ab 716 € mtl.\nNeufahrzeug • Teilintegrierter • 699 mm • Bis 3.500 kg • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    },
+    {
+      "title": "Renault Trafic Kasten L1H1 3,0t Komfort",
+      "price_raw": "28.250 € (Netto)¹",
+      "first_registration": "11/2024",
+      "mileage_km": "10",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Trafic Kasten L1H1 3,0t Komfort\n28.250 € (Netto)¹\n33.618 € (Brutto)\nFinanzierung ab 357 € mtl.\nTageszulassung • Kastenwagen • EZ 11/2024 • 10 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2267 656969569",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2267 656969569"
+    ],
+    "raw_modal_text": "Renault Autohaus Schellberg GmbH\n5 Sterne\n(8)\nRenault Autohaus Schellberg GmbH\nAdresse\nBahnstraße 25\nDE-51688 Wipperfürth\nKontakt\nTel.: +49 (0)2267 656969569\nWir sprechen\nDeutsch, Français, English\nBei mobile.de seit\n17 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

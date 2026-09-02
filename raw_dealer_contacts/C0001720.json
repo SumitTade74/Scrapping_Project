@@ -1,0 +1,305 @@
+{
+  "haendler_id": "C0001720",
+  "slug": "AUTOHAUSSIEGGMBH",
+  "url": "https://home.mobile.de/AUTOHAUSSIEGGMBH",
+  "deep_scraped": true,
+  "telephone": "+494441912130",
+  "rating_value": "4.5",
+  "review_count": "51",
+  "vehicle_count": 41,
+  "category_breakdown": {
+    "Pkw\n(39)": 21,
+    "Wohnmobil oder -wagen\n(1)": 2,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 2
+  },
+  "vehicle_count_found": 25,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz C 220 d T 4M AVANTGARDE Adv+Kam+AHK+Navi+LED+SHZ",
+      "price_raw": "38.394 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "70195",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nMercedes-Benz C 220 d T 4M AVANTGARDE Adv+Kam+AHK+Navi+LED+SHZ\n38.394 €¹\nFinanzierung ab 408 € mtl.\nEZ 05/2024 • 70.195 km • 145 kW (197 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz C 250 d AMG+Kam+LED+Distr.+HuD+AIRSCARF+Navi+SHZ",
+      "price_raw": "25.884 €",
+      "first_registration": "05/2017",
+      "mileage_km": "71224",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C 250 d AMG+Kam+LED+Distr.+HuD+AIRSCARF+Navi+SHZ\n25.884 €\nFinanzierung ab 275 € mtl.\nEZ 05/2017 • 71.224 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 220 d SB Progressive+Night+DISTR+LED+SHZ+Kam",
+      "price_raw": "23.844 €",
+      "first_registration": "07/2020",
+      "mileage_km": "84966",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz CLA 220 d SB Progressive+Night+DISTR+LED+SHZ+Kam\n23.844 €\nFinanzierung ab 253 € mtl.\nEZ 07/2020 • 84.966 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz GLA 200 AMG+Night+360°+Distronic+Kamera+LED+Navi",
+      "price_raw": "30.644 €¹",
+      "first_registration": "01/2023",
+      "mileage_km": "57054",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLA 200 AMG+Night+360°+Distronic+Kamera+LED+Navi\n30.644 €¹\nFinanzierung ab 325 € mtl.\nUnfallfrei • EZ 01/2023 • 57.054 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 200 AMG+NIGHT+AHK+KAM+LED+NAV+APPLE+",
+      "price_raw": "32.644 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "46529",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLA 200 AMG+NIGHT+AHK+KAM+LED+NAV+APPLE+\n32.644 €¹\nFinanzierung ab 347 € mtl.\nUnfallfrei • EZ 03/2022 • 46.529 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz V 220 Lang MBUX*AHK 2,5t*Kamera*LED*Tempo*Navi",
+      "price_raw": "46.900 €¹",
+      "first_registration": "10/2022",
+      "mileage_km": "76450",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz V 220 Lang MBUX*AHK 2,5t*Kamera*LED*Tempo*Navi\n46.900 €¹\nFinanzierung ab 498 € mtl.\nUnfallfrei • EZ 10/2022 • 76.450 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz GLB 200 d 4M AHK+Kam+SHZ+Navi+LED+Komfortfahrw.",
+      "price_raw": "31.434 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "98521",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLB 200 d 4M AHK+Kam+SHZ+Navi+LED+Komfortfahrw.\n31.434 €¹\nFinanzierung ab 334 € mtl.\nUnfallfrei • EZ 04/2024 • 98.521 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz GLB 200 d 4M AHK+Kam+LED+Navi+SHZ+PTS+Advanced+",
+      "price_raw": "27.844 €¹",
+      "first_registration": "01/2024",
+      "mileage_km": "106410",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLB 200 d 4M AHK+Kam+LED+Navi+SHZ+PTS+Advanced+\n27.844 €¹\nFinanzierung ab 296 € mtl.\nUnfallfrei • EZ 01/2024 • 106.410 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz GLB 220 d 4M Progressive Adv.+LED+Navi+Kam+SHZ+",
+      "price_raw": "34.494 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "75774",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLB 220 d 4M Progressive Adv.+LED+Navi+Kam+SHZ+\n34.494 €¹\nFinanzierung ab 366 € mtl.\nUnfallfrei • EZ 03/2024 • 75.774 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 220 d 4M AVANTGARDE Adv+Kam+AHK+Distr.+LED+",
+      "price_raw": "42.194 €¹",
+      "first_registration": "02/2024",
+      "mileage_km": "110150",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 220 d 4M AVANTGARDE Adv+Kam+AHK+Distr.+LED+\n42.194 €¹\nFinanzierung ab 448 € mtl.\nUnfallfrei • EZ 02/2024 • 110.150 km • 145 kW (197 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 300 4M AMG+Night+DISTR.+HA-Lenkg.+Pano+Burm.",
+      "price_raw": "52.644 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "50268",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 300 4M AMG+Night+DISTR.+HA-Lenkg.+Pano+Burm.\n52.644 €¹\nFinanzierung ab 559 € mtl.\nUnfallfrei • EZ 02/2023 • 50.268 km • 190 kW (258 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz C 220 d T 4M AVANTGARDE Adv+Kam+AHK+Navi+LED+SHZ",
+      "price_raw": "38.394 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "70195",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C 220 d T 4M AVANTGARDE Adv+Kam+AHK+Navi+LED+SHZ\n38.394 €¹\nFinanzierung ab 408 € mtl.\nEZ 05/2024 • 70.195 km • 145 kW (197 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 220 d 4M AVANTGARDE Adv+Distr.+LED+Kam+AHK+",
+      "price_raw": "41.884 €¹",
+      "first_registration": "02/2024",
+      "mileage_km": "68051",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 220 d 4M AVANTGARDE Adv+Distr.+LED+Kam+AHK+\n41.884 €¹\nFinanzierung ab 445 € mtl.\nEZ 02/2024 • 68.051 km • 145 kW (197 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz E 220 d EXKLUSIVE+Pano+DISTR.+Burm.+LED+Memory+",
+      "price_raw": "37.934 €",
+      "first_registration": "05/2023",
+      "mileage_km": "51584",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 220 d EXKLUSIVE+Pano+DISTR.+Burm.+LED+Memory+\n37.934 €\nFinanzierung ab 403 € mtl.\nEZ 05/2023 • 51.584 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 220 d 4M AVANTGARDE+Distr.+AHK+LEd+Navi+SHZ+",
+      "price_raw": "36.844 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "129910",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 220 d 4M AVANTGARDE+Distr.+AHK+LEd+Navi+SHZ+\n36.844 €¹\nFinanzierung ab 391 € mtl.\nUnfallfrei • EZ 03/2024 • 129.910 km • 145 kW (197 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "BMW X3 xDrive 20i LED+Sitzhzg.+Kam+PDC+Navi+LMR+",
+      "price_raw": "38.374 €",
+      "first_registration": "04/2024",
+      "mileage_km": "33265",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X3 xDrive 20i LED+Sitzhzg.+Kam+PDC+Navi+LMR+\n38.374 €\nFinanzierung ab 407 € mtl.\nUnfallfrei • EZ 04/2024 • 33.265 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz V 250 Marco Polo MBUX*Tempo*Navi*Kamera*Parktro",
+      "price_raw": "57.900 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "40900",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz V 250 Marco Polo MBUX*Tempo*Navi*Kamera*Parktro\n57.900 €¹\nFinanzierung ab 602 € mtl.\nUnfallfrei • EZ 03/2022 • 40.900 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz A 200 Progr.+AHK+DISTR+KAM+LED+NAVI+TOTW+W-PAKET",
+      "price_raw": "27.144 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "28094",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 200 Progr.+AHK+DISTR+KAM+LED+NAVI+TOTW+W-PAKET\n27.144 €¹\nFinanzierung ab 288 € mtl.\nUnfallfrei • EZ 03/2025 • 28.094 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 250 e SB AMG+Kam+LED+Navi+SHZ+Night+DISTRON.",
+      "price_raw": "28.734 €¹",
+      "first_registration": "08/2022",
+      "mileage_km": "41305",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz CLA 250 e SB AMG+Kam+LED+Navi+SHZ+Night+DISTRON.\n28.734 €¹\nFinanzierung ab 305 € mtl.\nUnfallfrei • EZ 08/2022 • 41.305 km • 118 kW (160 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz C 200 AMG+Night+360°+Kamera+KeyLess+LED+Navi+PDC",
+      "price_raw": "42.684 €¹",
+      "first_registration": "08/2024",
+      "mileage_km": "18396",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 200 AMG+Night+360°+Kamera+KeyLess+LED+Navi+PDC\n42.684 €¹\nFinanzierung ab 453 € mtl.\nUnfallfrei • EZ 08/2024 • 18.396 km • 150 kW (204 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz E 220 d AMG Adv.Plus+Burm.+Distr+LED+Pano+Night",
+      "price_raw": "49.694 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "37569",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 220 d AMG Adv.Plus+Burm.+Distr+LED+Pano+Night\n49.694 €¹\nFinanzierung ab 527 € mtl.\nUnfallfrei • EZ 02/2025 • 37.569 km • 145 kW (197 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 220 d SB Progressive+Night+DISTR+LED+SHZ+Kam",
+      "price_raw": "23.844 €",
+      "first_registration": "07/2020",
+      "mileage_km": "84966",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nMercedes-Benz CLA 220 d SB Progressive+Night+DISTR+LED+SHZ+Kam\n23.844 €\nFinanzierung ab 253 € mtl.\nEZ 07/2020 • 84.966 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    },
+    {
+      "title": "Mercedes-Benz Marco Polo 300 4M 360°+AHK+Distronic+Navi+PDC+LM",
+      "price_raw": "91.450 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "3000",
+      "power_kw": "174",
+      "power_hp": "237",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Marco Polo 300 4M 360°+AHK+Distronic+Navi+PDC+LM\n91.450 €¹\nFinanzierung ab 970 € mtl.\nWohnmobil andere • Bis 3.200 kg • EZ 03/2026 • 3.000 km • 174 kW (237 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 220 d 4M +AMG+SHZ+KeyLess+Edi.+AHK+Night+LM",
+      "price_raw": "52.850 €¹",
+      "first_registration": "08/2025",
+      "mileage_km": "13500",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nMercedes-Benz GLC 220 d 4M +AMG+SHZ+KeyLess+Edi.+AHK+Night+LM\n52.850 €¹\nFinanzierung ab 561 € mtl.\nUnfallfrei • Jahreswagen • EZ 08/2025 • 13.500 km • 145 kW (197 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter 317 Kasten L3H2 MBUX*Klima*2xSchiebetür",
+      "price_raw": "42.690 € (Netto)¹",
+      "first_registration": "03/2026",
+      "mileage_km": "500",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter 317 Kasten L3H2 MBUX*Klima*2xSchiebetür\n42.690 € (Netto)¹\n50.801 € (Brutto)\nFinanzierung ab 539 € mtl.\nKastenwagen • EZ 03/2026 • 500 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5741 237995708",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5741 237995708"
+    ],
+    "raw_modal_text": "Autohaus Anders Ostwestfalen GmbH\n4.5 Sterne\n(51)\nAnders Ostwestfalen GmbH\nAutorisierter Mercedes-Benz Pkw und Transporter Verkauf & Service\n\nHerzlich willkommen bei der Autohaus Anders-Gruppe!\n\n \n\nAn 17 Standorten dreht sich bei uns alles um Ihre Mobilität. Wir bieten Ihnen eine riesige Auswahl an PKW, Transportern und Trucks von Top-Marken wie Mercedes-Benz, Hyundai, Skoda oder smart. Neben einem breiten Gebrauchtwagen-Angebot finden Sie bei uns alles zum Thema Mobilität: von erstklassigem Service über die professionelle Felgenaufbereitung bis hin zu Fahrrädern. Wir beraten Sie leidenschaftlich gern. Wir freuen uns auf Sie!\n\nDie Anders-Gruppe. Wir wollen Ihr verlässlicher Partner sein.Seit der Gründung 1982 verfolgen wir bei Anders vor allem ein Ziel: Aus Interessenten für unsere Fahrzeuge sollen in unseren Autohäusern dauerhaft zufriedene Kunden werden.\n\nWir sind Anders!\nBei uns finden Sie Ihr zukünftiges Traumauto.\nAutokauf ist Vertrauenssache\n\nDenn bei der Vielzahl an Modellen und Ausstattungsmerkmalen gibt es eine nahezu unbegrenzte Anzahl von Möglichkeiten, Ihr Wunsch-Fahrzeug zu konfigurieren oder zu finden. Wir beraten unsere Neu- und Stammkunden professionell – mit Kompetenz und Leidenschaft fürs Automobil. Als der automobile Dienstleister in unserer Region wollen wir die Erwartungen unserer Kunden noch übertreffen.\n\nPKW- und Transporter- Vertragshändler für\n\nMercedes-Benz\n\nPKW- und Transporter- Servicepartner für\n\nMercedes-Benz\n\nMehr als nur ein Autokauf\n\nTeile & Zubehör\n\nCar Clean Profi (Reinigung und Aufbereitung)\n\nCar Color Profi (Lackierung und Smart Repair)\n\nTire Care Profi (Rädereinlagerung und Felgenaufbereitung)\n\nAnders Classic (Restauration für Old- und Youngtimer)\n\nAnders Bike (Verkauf und Service von E-Bikes)\n\nJust Rent (Fahrzeugvermietung)\n\nu.v.m.\n\nAdresse\nRahdener Straße 139\nDE-32312 Lübbecke\nKontakt\nTel.: +49 (0)5741 237995708\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n17 Jahren\nInternet\nhttps://www.autohaus-anders.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

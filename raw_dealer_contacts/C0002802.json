@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0002802",
+  "slug": "BRUEGGEMANN-DORTMUND",
+  "url": "https://home.mobile.de/BRUEGGEMANN-DORTMUND",
+  "deep_scraped": true,
+  "telephone": "+4923184900",
+  "rating_value": "4.7",
+  "review_count": "155",
+  "vehicle_count": 169,
+  "category_breakdown": {
+    "Pkw\n(169)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Volvo XC40 T3 2WD R-DESIGN LED GRA WINTER LM",
+      "price_raw": "24.490 €",
+      "first_registration": "08/2020",
+      "mileage_km": "60660",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Volvo XC40 T3 2WD R-DESIGN LED GRA WINTER LM\n24.490 €\nFinanzierung ab 229 € mtl.\nUnfallfrei • EZ 08/2020 • 60.660 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Nissan QASHQAI 1.3 DIG-T TEKNA+ DYNAMIC NAVI LED LEDER",
+      "price_raw": "17.890 €",
+      "first_registration": "03/2020",
+      "mileage_km": "63080",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan QASHQAI 1.3 DIG-T TEKNA+ DYNAMIC NAVI LED LEDER\n17.890 €\nFinanzierung ab 167 € mtl.\nReparierter Unfallschaden • EZ 03/2020 • 63.080 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Kia CEED 1.4 T-GDI DCT SPIRIT LED ACC WINTER DAB",
+      "price_raw": "16.950 €",
+      "first_registration": "02/2020",
+      "mileage_km": "51328",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia CEED 1.4 T-GDI DCT SPIRIT LED ACC WINTER DAB\n16.950 €\nFinanzierung ab 158 € mtl.\nUnfallfrei • EZ 02/2020 • 51.328 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Volkswagen POLO 1.0 TSI DSG GOAL NAVI LED APP-CONNECT",
+      "price_raw": "22.990 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "15803",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen POLO 1.0 TSI DSG GOAL NAVI LED APP-CONNECT\n22.990 €¹\nFinanzierung ab 215 € mtl.\nUnfallfrei • Jahreswagen • EZ 12/2025 • 15.803 km • 85 kW (116 PS) • Benzin\n5,6 l/100km (komb.) • 128 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nSitzh.v. PDC Kamera LM\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Mercedes-Benz A 180 DCT AMG LINE NAVI LED MBUX WINTER KAMERA L",
+      "price_raw": "28.990 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "25200",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 180 DCT AMG LINE NAVI LED MBUX WINTER KAMERA L\n28.990 €¹\nFinanzierung ab 270 € mtl.\nUnfallfrei • EZ 05/2025 • 25.200 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Volkswagen 1.0 TSI LIFE APP-CONNECT KAMERA",
+      "price_raw": "17.890 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "29810",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen 1.0 TSI LIFE APP-CONNECT KAMERA\n17.890 €¹\nFinanzierung ab 167 € mtl.\nUnfallfrei • EZ 04/2024 • 29.810 km • 70 kW (95 PS) • Benzin\nGRA Sichtp. DAB LM\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Kia SPORTAGE 1.6 GDI VISION 2WD GRA WINTER",
+      "price_raw": "17.490 €",
+      "first_registration": "02/2022",
+      "mileage_km": "41880",
+      "power_kw": "97",
+      "power_hp": "132",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia SPORTAGE 1.6 GDI VISION 2WD GRA WINTER\n17.490 €\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 02/2022 • 41.880 km • 97 kW (132 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Volkswagen 1.0 TSI DSG R-LINE NAVI MATRIX LM18",
+      "price_raw": "24.490 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "24120",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen 1.0 TSI DSG R-LINE NAVI MATRIX LM18\n24.490 €¹\nFinanzierung ab 229 € mtl.\nUnfallfrei • EZ 05/2024 • 24.120 km • 81 kW (110 PS) • Benzin\nPano P-Assist Kamera\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Kia SPORTAGE 1.6 T-GDI DCT GT LINE 4WD ACC AHK",
+      "price_raw": "22.490 €",
+      "first_registration": "08/2020",
+      "mileage_km": "28522",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia SPORTAGE 1.6 T-GDI DCT GT LINE 4WD ACC AHK\n22.490 €\nFinanzierung ab 210 € mtl.\nUnfallfrei • EZ 08/2020 • 28.522 km • 130 kW (177 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Volkswagen 1.0 TSI LIFE NAVI LED KAMERA ACC LM",
+      "price_raw": "19.890 €¹",
+      "first_registration": "02/2024",
+      "mileage_km": "17850",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen 1.0 TSI LIFE NAVI LED KAMERA ACC LM\n19.890 €¹\nFinanzierung ab 186 € mtl.\nUnfallfrei • EZ 02/2024 • 17.850 km • 70 kW (95 PS) • Benzin\nTravel Pilot - Sichtp.\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "NEUVolkswagen POLO 1.0 TSI DSG GOAL NAVI LED APP-CONNECT",
+      "price_raw": "22.990 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "24237",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUVolkswagen POLO 1.0 TSI DSG GOAL NAVI LED APP-CONNECT\n22.990 €¹\nFinanzierung ab 215 € mtl.\nUnfallfrei • Jahreswagen • EZ 12/2025 • 24.237 km • 85 kW (116 PS) • Benzin\n5,3 l/100km (komb.) • 121 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nSitzh.v. PDC Kamera LM\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Volkswagen CADDY 2.0 TDI L1H1 KLIMA GRA 5-SITZE PDC",
+      "price_raw": "23.890 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "29515",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen CADDY 2.0 TDI L1H1 KLIMA GRA 5-SITZE PDC\n23.890 €¹\nFinanzierung ab 223 € mtl.\nUnfallfrei • EZ 06/2025 • 29.515 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Volkswagen POLO 1.0 TSI DSG GOAL NAVI LED APP-CONNECT",
+      "price_raw": "22.990 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "14965",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen POLO 1.0 TSI DSG GOAL NAVI LED APP-CONNECT\n22.990 €¹\nFinanzierung ab 215 € mtl.\nUnfallfrei • Jahreswagen • EZ 12/2025 • 14.965 km • 85 kW (116 PS) • Benzin\n5,3 l/100km (komb.) • 121 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nSitzh.v. PDC Kamera LM\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "NEUVolkswagen POLO 1.0 TSI DSG GOAL NAVI LED APP-CONNECT",
+      "price_raw": "22.990 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "11372",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUVolkswagen POLO 1.0 TSI DSG GOAL NAVI LED APP-CONNECT\n22.990 €¹\nFinanzierung ab 215 € mtl.\nUnfallfrei • Jahreswagen • EZ 12/2025 • 11.372 km • 85 kW (116 PS) • Benzin\n5,6 l/100km (komb.) • 128 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nSitzh.v. PDC Kamera LM\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Audi A3 35 TFSI DSG SPORTBACK S LINE LED KAMERA LM18",
+      "price_raw": "33.890 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "5120",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 35 TFSI DSG SPORTBACK S LINE LED KAMERA LM18\n33.890 €¹\nFinanzierung ab 316 € mtl.\nUnfallfrei • Jahreswagen • EZ 10/2025 • 5.120 km • 110 kW (150 PS) • Benzin\nP-Assist selbstlenkend\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Opel CORSA 1.2 HYBRID GS LED KOMFORT-PAKET",
+      "price_raw": "21.990 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "25",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "HYBRID",
+      "raw_text": "Opel CORSA 1.2 HYBRID GS LED KOMFORT-PAKET\n21.990 €¹\nFinanzierung ab 205 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2026 • 25 km • 107 kW (145 PS) • Benzin\n4,6 l/100km (komb.) • 104 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nWinter-Paket LM16\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Ford KUGA 1.5 EB AUTO. ST-LINE NAVI LED KLIMAAUTO WIN",
+      "price_raw": "27.490 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "18931",
+      "power_kw": "137",
+      "power_hp": "186",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford KUGA 1.5 EB AUTO. ST-LINE NAVI LED KLIMAAUTO WIN\n27.490 €¹\nFinanzierung ab 257 € mtl.\nUnfallfrei • EZ 05/2025 • 18.931 km • 137 kW (186 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Ford 1.5 EB AUTO. ST-LINE NAVI LED KLIMAAUTO WINTER S",
+      "price_raw": "27.490 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "18200",
+      "power_kw": "137",
+      "power_hp": "186",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford 1.5 EB AUTO. ST-LINE NAVI LED KLIMAAUTO WINTER S\n27.490 €¹\nFinanzierung ab 257 € mtl.\nUnfallfrei • EZ 05/2025 • 18.200 km • 137 kW (186 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Volkswagen TOURAN 1.5 TSI DSG COMFORTLINE NAVI LED ACC SPUR",
+      "price_raw": "37.890 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "25",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen TOURAN 1.5 TSI DSG COMFORTLINE NAVI LED ACC SPUR\n37.890 €¹\nFinanzierung ab 353 € mtl.\nUnfallfrei • Tageszulassung • EZ 03/2026 • 25 km • 110 kW (150 PS) • Benzin\n6,4 l/100km (komb.) • 147 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Volkswagen TOURAN 1.5 TSI DSG COMFORTLINE NAVI LED ACC SPUR",
+      "price_raw": "37.890 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "25",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen TOURAN 1.5 TSI DSG COMFORTLINE NAVI LED ACC SPUR\n37.890 €¹\nFinanzierung ab 353 € mtl.\nUnfallfrei • Tageszulassung • EZ 03/2026 • 25 km • 110 kW (150 PS) • Benzin\n6,4 l/100km (komb.) • 147 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)231 9976381244",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)231 9976381244"
+    ],
+    "raw_modal_text": "Autohaus Brüggemann GmbH & Co KG\n4.7 Sterne\n(155)\n\nAutohaus BRÜGGEMANN\n\n...die Vielfalt auf Rädern!\n\nFür Sie wollen wir das beste Autohaus sein - an 365 Tagen im Jahr.\n\nDaran arbeiten wir seit 1962 mit Erfolg. Unsere Bestrebungen haben dazu geführt, dass wir mit rund 12.000 verkauften Autos pro Jahr längst zu den größten Autohäusern Deutschlands gehören.\n\nBei uns finden Sie die Markenwelt von Abarth, Alfa-Romeo, Fiat, Fiat Professional, Jeep, Kia und Nissan. Darüber hinaus Tageszulassungen, Jahreswagen und junge Gebrauchtwagen zum Beispiel von Audi, BMW, Ford, Opel, Seat, VW und vielen weiteren Herstellern.\n\nAdresse\nLindenhorster Straße 43\nDE-44147 Dortmund\nKontakt\nTel.: +49 (0)231 9976381244\nWir sprechen\nDeutsch\nBei mobile.de seit\n23 Jahren\nInternet\nhttps://www.autohaus-brueggemann.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

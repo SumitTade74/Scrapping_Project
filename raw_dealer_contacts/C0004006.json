@@ -1,0 +1,293 @@
+{
+  "haendler_id": "C0004006",
+  "slug": "HANS-HEINRICHS",
+  "url": "https://home.mobile.de/HANS-HEINRICHS",
+  "deep_scraped": true,
+  "telephone": "+4952328195",
+  "rating_value": "4.9",
+  "review_count": "282",
+  "vehicle_count": 23,
+  "category_breakdown": {
+    "Pkw\n(21)": 21,
+    "Transporter oder Lkw bis 7,5 t\n(2)": 3
+  },
+  "vehicle_count_found": 24,
+  "vehicles": [
+    {
+      "title": "NEUOpel MOVANO CARGO KASTEN L4H2 3,5t VERSTÄRKT PDC BT",
+      "price_raw": "20.480 €¹",
+      "first_registration": "07/2024",
+      "mileage_km": "34700",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nNEUOpel MOVANO CARGO KASTEN L4H2 3,5t VERSTÄRKT PDC BT\n20.480 €¹\nFinanzierung ab 142 € mtl.\nEZ 07/2024 • 34.700 km • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mercedes-Benz C 200 T Avantgarde 9G STANDHEIZ LED KAMERA AHK",
+      "price_raw": "20.780 €",
+      "first_registration": "01/2019",
+      "mileage_km": "98600",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 200 T Avantgarde 9G STANDHEIZ LED KAMERA AHK\n20.780 €\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 01/2019 • 98.600 km • 135 kW (184 PS) • Benzin\nLED High Performance\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mercedes-Benz B 180 SITZHEIZUNG KLIMA NAVI TEMPOMAT",
+      "price_raw": "11.980 €",
+      "first_registration": "02/2017",
+      "mileage_km": "116335",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 180 SITZHEIZUNG KLIMA NAVI TEMPOMAT\n11.980 €\nFinanzierung ab 83 € mtl.\nUnfallfrei • EZ 02/2017 • 116.335 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Volkswagen Passat Variant GTE ACC KAMERA BUSINESS PAKET",
+      "price_raw": "20.480 €",
+      "first_registration": "07/2020",
+      "mileage_km": "80900",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Hybrid",
+      "raw_text": "Volkswagen Passat Variant GTE ACC KAMERA BUSINESS PAKET\n20.480 €\nFinanzierung ab 142 € mtl.\nReparierter Unfallschaden • EZ 07/2020 • 80.900 km • 115 kW (156 PS) • Hybrid (Benzin/Elektro)\nDigital Cockpit\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Opel Crossland Edition LED SHZ LHZ KAMERA PDC V+H",
+      "price_raw": "12.840 €",
+      "first_registration": "08/2017",
+      "mileage_km": "50100",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Crossland Edition LED SHZ LHZ KAMERA PDC V+H\n12.840 €\nFinanzierung ab 89 € mtl.\nUnfallfrei • EZ 08/2017 • 50.100 km • 96 kW (131 PS) • Benzin\nWINTERPAKET KAMERA\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "BMW 118i Aut. Sport Line LED SHZ KAMERA Cockpit Prof",
+      "price_raw": "23.380 €¹",
+      "first_registration": "10/2023",
+      "mileage_km": "29200",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118i Aut. Sport Line LED SHZ KAMERA Cockpit Prof\n23.380 €¹\nFinanzierung ab 162 € mtl.\nEZ 10/2023 • 29.200 km • 100 kW (136 PS) • Benzin\nLive Cockpit Prof.\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "NEUOpel VIVARO CARGO EDITION M BT NAVI KLIMA PDC L2",
+      "price_raw": "18.480 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "59800",
+      "power_kw": "106",
+      "power_hp": "144",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUOpel VIVARO CARGO EDITION M BT NAVI KLIMA PDC L2\n18.480 €¹\nFinanzierung ab 128 € mtl.\nUnfallfrei • EZ 03/2022 • 59.800 km • 106 kW (144 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Opel Corsa F Edition 75PS WINTERPAKET PDC KLIMA TEMP",
+      "price_raw": "10.980 €",
+      "first_registration": "02/2021",
+      "mileage_km": "37020",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa F Edition 75PS WINTERPAKET PDC KLIMA TEMP\n10.980 €\nFinanzierung ab 76 € mtl.\nUnfallfrei • EZ 02/2021 • 37.020 km • 55 kW (75 PS) • Benzin\nWINTERPAKET\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Opel GRANDLAND 48V MILD-HYBRID 145 PS +DSG+LED+NAVI",
+      "price_raw": "24.840 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "38950",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "HYBRID",
+      "raw_text": "Opel GRANDLAND 48V MILD-HYBRID 145 PS +DSG+LED+NAVI\n24.840 €¹\nFinanzierung ab 172 € mtl.\nUnfallfrei • EZ 03/2025 • 38.950 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Opel CORSA 100PS WINTERPAKET RFK PDC V+H LED",
+      "price_raw": "14.880 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "40000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel CORSA 100PS WINTERPAKET RFK PDC V+H LED\n14.880 €¹\nFinanzierung ab 103 € mtl.\nUnfallfrei • EZ 03/2024 • 40.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "NEUOpel MOVANO KASTEN L4H2 140 PS VERKLEIDET KAMERA NAVI",
+      "price_raw": "20.480 €¹",
+      "first_registration": "09/2024",
+      "mileage_km": "51881",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUOpel MOVANO KASTEN L4H2 140 PS VERKLEIDET KAMERA NAVI\n20.480 €¹\nFinanzierung ab 142 € mtl.\nUnfallfrei • EZ 09/2024 • 51.881 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Opel CROSSLAND 110 PS ELEGANCE RFK PDC NAVI SHZ",
+      "price_raw": "15.280 €¹",
+      "first_registration": "12/2023",
+      "mileage_km": "45600",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel CROSSLAND 110 PS ELEGANCE RFK PDC NAVI SHZ\n15.280 €¹\nFinanzierung ab 106 € mtl.\nUnfallfrei • EZ 12/2023 • 45.600 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Opel Astra SportsTourer GS WINTERPAKET KAMERA ACC AHK",
+      "price_raw": "21.990 €",
+      "first_registration": "10/2024",
+      "mileage_km": "26480",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra SportsTourer GS WINTERPAKET KAMERA ACC AHK\n21.990 €\nFinanzierung ab 153 € mtl.\nUnfallfrei • EZ 10/2024 • 26.480 km • 96 kW (131 PS) • Benzin\nACC,LED,AHK,WINTERPAKE\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Opel CORSA GS LINE 100 PS AUTOMATIK PDC V+H KAMERA",
+      "price_raw": "17.900 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "21330",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel CORSA GS LINE 100 PS AUTOMATIK PDC V+H KAMERA\n17.900 €¹\nFinanzierung ab 124 € mtl.\nUnfallfrei • EZ 04/2024 • 21.330 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Opel Mokka Edition KAMERA ACC WINTERPAKET LED NAVI",
+      "price_raw": "19.990 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "26300",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka Edition KAMERA ACC WINTERPAKET LED NAVI\n19.990 €¹\nFinanzierung ab 139 € mtl.\nUnfallfrei • EZ 05/2025 • 26.300 km • 96 kW (131 PS) • Benzin\nTech-Paket 1\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "NEUOpel MOVANO CARGO KASTEN L4H2 3,5t VERSTÄRKT PDC BT",
+      "price_raw": "20.480 €¹",
+      "first_registration": "07/2024",
+      "mileage_km": "34700",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUOpel MOVANO CARGO KASTEN L4H2 3,5t VERSTÄRKT PDC BT\n20.480 €¹\nFinanzierung ab 142 € mtl.\nEZ 07/2024 • 34.700 km • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Opel CORSA ELEGANCE AUTOMATIK NAVI",
+      "price_raw": "15.940 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "15200",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel CORSA ELEGANCE AUTOMATIK NAVI\n15.940 €¹\nFinanzierung ab 111 € mtl.\nEZ 05/2023 • 15.200 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Opel CORSA EDITION 100 PS AUTOMATIK EDITION PDC SHZ",
+      "price_raw": "17.680 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "17400",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel CORSA EDITION 100 PS AUTOMATIK EDITION PDC SHZ\n17.680 €¹\nFinanzierung ab 123 € mtl.\nEZ 03/2025 • 17.400 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Opel Astra L Edition 130PS WINTERPAKET KAMERA NAVI",
+      "price_raw": "19.780 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "16800",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra L Edition 130PS WINTERPAKET KAMERA NAVI\n19.780 €¹\nFinanzierung ab 137 € mtl.\nUnfallfrei • EZ 07/2025 • 16.800 km • 96 kW (131 PS) • Benzin\nErgonomiesitz VL LED\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Opel ASTRA SPORTS TOURER EDITION ACC WINTERPAKET PDC",
+      "price_raw": "22.400 €¹",
+      "first_registration": "09/2025",
+      "mileage_km": "5500",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel ASTRA SPORTS TOURER EDITION ACC WINTERPAKET PDC\n22.400 €¹\nFinanzierung ab 155 € mtl.\nUnfallfrei • EZ 09/2025 • 5.500 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Opel Frontera Electric GS 83 kW LED 11kW KAMERA",
+      "price_raw": "22.380 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "18220",
+      "power_kw": "83",
+      "power_hp": null,
+      "fuel_type": "Electric",
+      "raw_text": "Opel Frontera Electric GS 83 kW LED 11kW KAMERA\n22.380 €¹\nFinanzierung ab 155 € mtl.\nUnfallfrei • EZ 06/2025 • 18.220 km • 83 kW (113 PS) • Elektro\n11 kW 3-phase laden\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "NEUOpel VIVARO CARGO EDITION M BT NAVI KLIMA PDC L2",
+      "price_raw": "18.480 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "59800",
+      "power_kw": "106",
+      "power_hp": "144",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nNEUOpel VIVARO CARGO EDITION M BT NAVI KLIMA PDC L2\n18.480 €¹\nFinanzierung ab 128 € mtl.\nUnfallfrei • EZ 03/2022 • 59.800 km • 106 kW (144 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    },
+    {
+      "title": "NEUOpel MOVANO CARGO KASTEN L4H2 3,5t VERSTÄRKT PDC",
+      "price_raw": "17.210 € (Netto)¹",
+      "first_registration": "06/2024",
+      "mileage_km": "34700",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUOpel MOVANO CARGO KASTEN L4H2 3,5t VERSTÄRKT PDC\n17.210 € (Netto)¹\n20.480 € (Brutto)\nFinanzierung ab 218 € mtl.\nKastenwagen • EZ 06/2024 • 34.700 km • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    },
+    {
+      "title": "Opel MOVANO KASTEN L4H2 140 PS VERKLEIDET KAMERA NAVI",
+      "price_raw": "17.630 € (Netto)¹",
+      "first_registration": "09/2024",
+      "mileage_km": "51881",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel MOVANO KASTEN L4H2 140 PS VERKLEIDET KAMERA NAVI\n17.630 € (Netto)¹\n20.980 € (Brutto)\nFinanzierung ab 223 € mtl.\nKastenwagen • EZ 09/2024 • 51.881 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5232 690403611",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5232 690403611"
+    ],
+    "raw_modal_text": "Hans Heinrichs GmbH\n4.9 Sterne\n(282)\nHans Heinrichs GmbH\nWillkommen bei uns, wir hoffen auch Sie bald freundlich bei uns zu begrüssen!\n\nUnsere Öffnungszeiten: Mo - Do 7.30 - 18.00 Fr 7.30 - 17.00 Sa 9.00 - 12.00 und immer wenn Kunden da sind gerne abends länger!\n\nAdresse\nStoddartstrasse 18\nDE-32758 Detmold\nKontakt\nTel.: +49 (0)5232 690403611\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n20 Jahren\nInternet\nhttps://www.opel-heinrichs.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

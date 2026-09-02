@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0003956",
+  "slug": "GUEVENAUTOMOBILE",
+  "url": "https://home.mobile.de/GUEVENAUTOMOBILE",
+  "deep_scraped": true,
+  "telephone": "+491707900065",
+  "rating_value": "4.9",
+  "review_count": "129",
+  "vehicle_count": 20,
+  "category_breakdown": {
+    "Pkw\n(20)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz S 350d BT AMG LANG FOND ENTERTAINMENT *MAX VOLL*",
+      "price_raw": "44.000 €",
+      "first_registration": "06/2016",
+      "mileage_km": "77700",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz S 350d BT AMG LANG FOND ENTERTAINMENT *MAX VOLL*\n44.000 €\nFinanzierung ab 467 € mtl.\nEZ 06/2016 • 77.700 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "BMW 420d xDrive M SPORT 1.HAND KEYLESS CAM TOTW SPUR",
+      "price_raw": "20.880 €",
+      "first_registration": "02/2015",
+      "mileage_km": "76242",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 420d xDrive M SPORT 1.HAND KEYLESS CAM TOTW SPUR\n20.880 €\nFinanzierung ab 222 € mtl.\nEZ 02/2015 • 76.242 km • 135 kW (184 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz C 220 d AMG Line 9G-Tronic LED KAMERA LEDER AHK",
+      "price_raw": "27.900 €",
+      "first_registration": "09/2020",
+      "mileage_km": "64953",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C 220 d AMG Line 9G-Tronic LED KAMERA LEDER AHK\n27.900 €\nFinanzierung ab 296 € mtl.\nEZ 09/2020 • 64.953 km • 143 kW (194 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Audi A6 40 TDI KAMERA NAVI 4xKLIMA LED SERVICE NEU",
+      "price_raw": "26.880 €",
+      "first_registration": "04/2021",
+      "mileage_km": "86973",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A6 40 TDI KAMERA NAVI 4xKLIMA LED SERVICE NEU\n26.880 €\nFinanzierung ab 285 € mtl.\nEZ 04/2021 • 86.973 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "BMW Z4 sDrive 23i M-PAKET LEDER NAVI BI-XENON STZHZG",
+      "price_raw": "15.800 €",
+      "first_registration": "05/2010",
+      "mileage_km": "129792",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW Z4 sDrive 23i M-PAKET LEDER NAVI BI-XENON STZHZG\n15.800 €\nFinanzierung ab 168 € mtl.\nEZ 05/2010 • 129.792 km • 150 kW (204 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan VII 1.HD ACC DCC BLIND KAM TOTW",
+      "price_raw": "9.750 €",
+      "first_registration": "07/2015",
+      "mileage_km": "142110",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf Sportsvan VII 1.HD ACC DCC BLIND KAM TOTW\n9.750 €\nFinanzierung ab 104 € mtl.\nEZ 07/2015 • 142.110 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Audi e-tron S Sportback 21Z`S-SITZE ACC AHK HUD",
+      "price_raw": "38.880 €¹",
+      "first_registration": "03/2021",
+      "mileage_km": "66600",
+      "power_kw": "370",
+      "power_hp": "503",
+      "fuel_type": "Elektro",
+      "raw_text": "Audi e-tron S Sportback 21Z`S-SITZE ACC AHK HUD\n38.880 €¹\nFinanzierung ab 413 € mtl.\nEZ 03/2021 • 66.600 km • 370 kW (503 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen Tiguan R-LINE 4Motion LED KAMERA DYNAUDIO LEDER",
+      "price_raw": "11.500 €",
+      "first_registration": "09/2013",
+      "mileage_km": "165025",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan R-LINE 4Motion LED KAMERA DYNAUDIO LEDER\n11.500 €\nFinanzierung ab 122 € mtl.\nEZ 09/2013 • 165.025 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "BMW 525d M SPORT PANO NAV PDC LEDER LED EUR6",
+      "price_raw": "15.900 €",
+      "first_registration": "04/2016",
+      "mileage_km": "172626",
+      "power_kw": "160",
+      "power_hp": "218",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 525d M SPORT PANO NAV PDC LEDER LED EUR6\n15.900 €\nFinanzierung ab 169 € mtl.\nEZ 04/2016 • 172.626 km • 160 kW (218 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Land Rover Range Rover Evoque Dynamic WHITE MEMORY LEDER",
+      "price_raw": "15.400 €",
+      "first_registration": "11/2014",
+      "mileage_km": "159500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover Evoque Dynamic WHITE MEMORY LEDER\n15.400 €\nFinanzierung ab 164 € mtl.\nEZ 11/2014 • 159.500 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "BMW X1 xDrive 20d M SPORT HUD LEDER PANO KAMERA",
+      "price_raw": "15.900 €",
+      "first_registration": "02/2017",
+      "mileage_km": "188450",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X1 xDrive 20d M SPORT HUD LEDER PANO KAMERA\n15.900 €\nFinanzierung ab 169 € mtl.\nEZ 02/2017 • 188.450 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Audi A6 Lim. 3.0 TDI COMPETITION 20`LM KAM LEDER NAV",
+      "price_raw": "19.880 €",
+      "first_registration": "04/2015",
+      "mileage_km": "200249",
+      "power_kw": "240",
+      "power_hp": "326",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A6 Lim. 3.0 TDI COMPETITION 20`LM KAM LEDER NAV\n19.880 €\nFinanzierung ab 211 € mtl.\nEZ 04/2015 • 200.249 km • 240 kW (326 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Audi A5 Cabriolet 2.0 TDI quattro S-LINE AHK LED NAV",
+      "price_raw": "11.880 €",
+      "first_registration": "04/2016",
+      "mileage_km": "209605",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A5 Cabriolet 2.0 TDI quattro S-LINE AHK LED NAV\n11.880 €\nFinanzierung ab 126 € mtl.\nEZ 04/2016 • 209.605 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen Golf VII Variant 1.6 TDI LOUNGE BMT LED TEMPOMAT",
+      "price_raw": "8.800 €",
+      "first_registration": "12/2015",
+      "mileage_km": "228112",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VII Variant 1.6 TDI LOUNGE BMT LED TEMPOMAT\n8.800 €\nFinanzierung ab 94 € mtl.\nEZ 12/2015 • 228.112 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Audi A6 Avant 3.0 TDI Q S-LINE ACC PANO STANDHZG KAM",
+      "price_raw": "11.880 €",
+      "first_registration": "03/2015",
+      "mileage_km": "241031",
+      "power_kw": "160",
+      "power_hp": "218",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A6 Avant 3.0 TDI Q S-LINE ACC PANO STANDHZG KAM\n11.880 €\nFinanzierung ab 126 € mtl.\nEZ 03/2015 • 241.031 km • 160 kW (218 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "BMW 520d Touring Aut. KAMERA NAVI LED STZHZG",
+      "price_raw": "7.700 €",
+      "first_registration": "05/2014",
+      "mileage_km": "238922",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 520d Touring Aut. KAMERA NAVI LED STZHZG\n7.700 €\nFinanzierung ab 82 € mtl.\nEZ 05/2014 • 238.922 km • 135 kW (184 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Skoda Superb 2.0 TSI ELEGANCE AHK BI-XENON MEMORY",
+      "price_raw": "5.500 €",
+      "first_registration": "01/2011",
+      "mileage_km": "236551",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Superb 2.0 TSI ELEGANCE AHK BI-XENON MEMORY\n5.500 €\nFinanzierung ab 59 € mtl.\nEZ 01/2011 • 236.551 km • 147 kW (200 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "BMW 850CSi E31 *BRD* *1 v 1.510* *SAMMLER* *TOP*",
+      "price_raw": "94.000 €",
+      "first_registration": "05/1995",
+      "mileage_km": "87135",
+      "power_kw": "280",
+      "power_hp": "381",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 850CSi E31 *BRD* *1 v 1.510* *SAMMLER* *TOP*\n94.000 €\nFinanzierung ab 978 € mtl.\nEZ 05/1995 • 87.135 km • 280 kW (381 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz E 250 CDI BE T-LEDER NAV MFL STZHZG KLIMAAUT",
+      "price_raw": "4.550 €",
+      "first_registration": "02/2012",
+      "mileage_km": "305560",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 250 CDI BE T-LEDER NAV MFL STZHZG KLIMAAUT\n4.550 €\nFinanzierung ab 49 € mtl.\nEZ 02/2012 • 305.560 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz E 350 CDI Coupe BE AMG LM KAMERA MEMORY H&K LEDE",
+      "price_raw": "6.660 €",
+      "first_registration": "10/2009",
+      "mileage_km": "281623",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 350 CDI Coupe BE AMG LM KAMERA MEMORY H&K LEDE\n6.660 €\nFinanzierung ab 71 € mtl.\nEZ 10/2009 • 281.623 km • 170 kW (231 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2334 493751061",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2334 493751061"
+    ],
+    "raw_modal_text": "Güven Automobile\n4.9 Sterne\n(129)\nGÜVEN AUTOMOBILE\nHERZLICH WILLKOMMEN BEI GÜVEN AUTOMOBILE\n\nHerzlich Willkommen bei Güven Automobile in Hagen\n\nWir freuen uns sehr, Sie auf unserer Seite begrüßen zu dürfen und Ihnen Informationen über uns und unsere Fahrzeuge anzubieten.\n\nInformieren Sie sich über unseren aktuellen Fahrzeugbestand und profitieren Sie von der Erfahrung, dem Service und der Kompetenz unseres Unternehmens.\n\nWir freuen uns, Sie als Kunden bei Güven Automobile begrüßen zu dürfen.\n\nwww.guevenautomobile.de\n\nGÜVEN AUTOMOBILE - Der Händler Ihres Vertrauens\nWir freuen uns, Sie als Kunden bei GÜVEN AUTOMOBILE begrüßen zu dürfen\nAdresse\nHohenlimburger Str. 118\nDE-58093 Hagen\nKontakt\nTel.: +49 (0)2334 493751061\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n13 Jahren\nInternet\nhttps://www.guevenautomobile.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

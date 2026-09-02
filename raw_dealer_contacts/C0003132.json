@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0003132",
+  "slug": "DAHLHUES",
+  "url": "https://home.mobile.de/DAHLHUES",
+  "deep_scraped": true,
+  "telephone": "+492581789800",
+  "rating_value": "4.4",
+  "review_count": "65",
+  "vehicle_count": 31,
+  "category_breakdown": {
+    "Motorrad\n(31)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "BMW R 1200 RS",
+      "price_raw": "9.790 €",
+      "first_registration": "02/2018",
+      "mileage_km": "34876",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1200 RS\n9.790 €\nFinanzierung ab 116 € mtl.\nTourer • EZ 02/2018 • 34.876 km • 92 kW (125 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "BMW RnineT Scrambler",
+      "price_raw": "11.990 €",
+      "first_registration": "03/2018",
+      "mileage_km": "15650",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW RnineT Scrambler\n11.990 €\nFinanzierung ab 141 € mtl.\nNaked Bike • EZ 03/2018 • 15.650 km • 81 kW (110 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "BMW R 1250 GS Advnt. Koffer/Akra",
+      "price_raw": "20.990 €",
+      "first_registration": "06/2021",
+      "mileage_km": "15135",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 GS Advnt. Koffer/Akra\n20.990 €\nFinanzierung ab 247 € mtl.\nTourer • EZ 06/2021 • 15.135 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "Aprilia Caponord 1200",
+      "price_raw": "7.490 €",
+      "first_registration": "05/2016",
+      "mileage_km": "43644",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Aprilia Caponord 1200\n7.490 €\nFinanzierung ab 88 € mtl.\nTourer • EZ 05/2016 • 43.644 km • 92 kW (125 PS) • 1.197 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "Ducati Panigale V4R",
+      "price_raw": "24.990 €",
+      "first_registration": "03/2019",
+      "mileage_km": "21658",
+      "power_kw": "162",
+      "power_hp": "220",
+      "fuel_type": "Benzin",
+      "raw_text": "Ducati Panigale V4R\n24.990 €\nFinanzierung ab 294 € mtl.\nSportler/Supersportler • EZ 03/2019 • 21.658 km • 162 kW (220 PS) • 998 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "Ducati Multistrada 1200 S Travel",
+      "price_raw": "10.990 €",
+      "first_registration": "08/2017",
+      "mileage_km": "30454",
+      "power_kw": "112",
+      "power_hp": "152",
+      "fuel_type": "Benzin",
+      "raw_text": "Ducati Multistrada 1200 S Travel\n10.990 €\nFinanzierung ab 130 € mtl.\nTourer • EZ 08/2017 • 30.454 km • 112 kW (152 PS) • 1.198 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "Ducati Panigale 959",
+      "price_raw": "12.990 €",
+      "first_registration": "02/2016",
+      "mileage_km": "23845",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Ducati Panigale 959\n12.990 €\nFinanzierung ab 153 € mtl.\nSportler/Supersportler • EZ 02/2016 • 23.845 km • 110 kW (150 PS) • 955 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "BMW F900R *alle Pakete*",
+      "price_raw": "8.590 €",
+      "first_registration": "03/2021",
+      "mileage_km": "11386",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW F900R *alle Pakete*\n8.590 €\nFinanzierung ab 101 € mtl.\nNaked Bike • EZ 03/2021 • 11.386 km • 77 kW (105 PS) • 895 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "Ducati Multistrada 950 Traveler+Navi",
+      "price_raw": "9.590 €",
+      "first_registration": "09/2020",
+      "mileage_km": "31000",
+      "power_kw": "83",
+      "power_hp": "113",
+      "fuel_type": "Benzin",
+      "raw_text": "Ducati Multistrada 950 Traveler+Navi\n9.590 €\nFinanzierung ab 113 € mtl.\nTourer • EZ 09/2020 • 31.000 km • 83 kW (113 PS) • 937 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "Moto Guzzi California 1400",
+      "price_raw": "9.490 €",
+      "first_registration": "03/2013",
+      "mileage_km": "25745",
+      "power_kw": "71",
+      "power_hp": "97",
+      "fuel_type": "Benzin",
+      "raw_text": "Moto Guzzi California 1400\n9.490 €\nFinanzierung ab 112 € mtl.\nChopper/Cruiser • EZ 03/2013 • 25.745 km • 71 kW (97 PS) • 1.380 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "Ducati Hypermotard 950 mit Termignoni",
+      "price_raw": "10.990 €",
+      "first_registration": "03/2019",
+      "mileage_km": "19305",
+      "power_kw": "84",
+      "power_hp": "114",
+      "fuel_type": "Benzin",
+      "raw_text": "Ducati Hypermotard 950 mit Termignoni\n10.990 €\nFinanzierung ab 130 € mtl.\nSuper Moto • EZ 03/2019 • 19.305 km • 84 kW (114 PS) • 937 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "Ducati 1199 Panigale R",
+      "price_raw": "18.990 €",
+      "first_registration": "10/2013",
+      "mileage_km": "9989",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Ducati 1199 Panigale R\n18.990 €\nFinanzierung ab 224 € mtl.\nSportler/Supersportler • EZ 10/2013 • 9.989 km • 135 kW (184 PS) • 1.198 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "KTM 1050 Adventure Alu Koffer&TC",
+      "price_raw": "7.990 €",
+      "first_registration": "03/2016",
+      "mileage_km": "12050",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 1050 Adventure Alu Koffer&TC\n7.990 €\nFinanzierung ab 94 € mtl.\nTourer • EZ 03/2016 • 12.050 km • 70 kW (95 PS) • 1.050 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "BMW G 310 R 1500€ Zubehör",
+      "price_raw": "4.590 €",
+      "first_registration": "11/2024",
+      "mileage_km": "15278",
+      "power_kw": "25",
+      "power_hp": "34",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW G 310 R 1500€ Zubehör\n4.590 €\nFinanzierung ab 54 € mtl.\nNaked Bike • EZ 11/2024 • 15.278 km • 25 kW (34 PS) • 313 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "Triumph Tiger 900 Rally Pro",
+      "price_raw": "12.590 €",
+      "first_registration": "05/2022",
+      "mileage_km": "16302",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Triumph Tiger 900 Rally Pro\n12.590 €\nFinanzierung ab 148 € mtl.\nEnduro/Reiseenduro • EZ 05/2022 • 16.302 km • 70 kW (95 PS) • 888 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "Harley-Davidson Low Rider S Custom Bike",
+      "price_raw": "33.098 €",
+      "first_registration": "05/2022",
+      "mileage_km": "550",
+      "power_kw": "69",
+      "power_hp": "94",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Low Rider S Custom Bike\n33.098 €\nFinanzierung ab 389 € mtl.\nChopper/Cruiser • EZ 05/2022 • 550 km • 69 kW (94 PS) • 1.868 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "Suzuki SV 650 X AM3 Cafe Racer",
+      "price_raw": "6.590 €",
+      "first_registration": "12/2022",
+      "mileage_km": "3991",
+      "power_kw": "54",
+      "power_hp": "73",
+      "fuel_type": "Benzin",
+      "raw_text": "Suzuki SV 650 X AM3 Cafe Racer\n6.590 €\nFinanzierung ab 78 € mtl.\nNaked Bike • EZ 12/2022 • 3.991 km • 54 kW (73 PS) • 645 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "Ducati PANIGALE V2S 35/70/88KW mögl",
+      "price_raw": "17.490 €",
+      "first_registration": "09/2025",
+      "mileage_km": "3519",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Ducati PANIGALE V2S 35/70/88KW mögl\n17.490 €\nFinanzierung ab 206 € mtl.\nSportler/Supersportler • EZ 09/2025 • 3.519 km • 88 kW (120 PS) • 890 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "Ducati STREETFIGHTER V4",
+      "price_raw": "21.590 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "1400",
+      "power_kw": "157",
+      "power_hp": "213",
+      "fuel_type": "Benzin",
+      "raw_text": "Ducati STREETFIGHTER V4\n21.590 €¹\nFinanzierung ab 254 € mtl.\nNaked Bike • EZ 02/2026 • 1.400 km • 157 kW (213 PS) • 1.103 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    },
+    {
+      "title": "Indian Scout 101 Jekill & Hide uvm.",
+      "price_raw": "19.990 €",
+      "first_registration": "03/2026",
+      "mileage_km": "2450",
+      "power_kw": "82",
+      "power_hp": "111",
+      "fuel_type": "Benzin",
+      "raw_text": "Indian Scout 101 Jekill & Hide uvm.\n19.990 €\nFinanzierung ab 235 € mtl.\nChopper/Cruiser • EZ 03/2026 • 2.450 km • 82 kW (111 PS) • 1.250 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(31)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2581 988490434",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2581 988490434"
+    ],
+    "raw_modal_text": "Zweirad Dahlhues Motorrad GmbH & Co.KG\n4.4 Sterne\n(65)\nZweirad Dahlhues Motorrad GmbH & Co.KG\nWillkommen bei Motorrad Dahlhues - Ihrem zuverlässigen Partner für Neu- und Gebrauchtmotorräder!!\n\nWillkommen bei Motorrad Dahlhues – deinem Fachgeschäft für Ducati, Yamaha und Suzuki Motorräder in NRW. Ob Neu- oder Gebrauchtmaschine, hochwertiges Zubehör, Motorradbekleidung oder zuverlässiger Werkstattservice – bei uns bekommst du alles aus einer Hand. Seit über 30 Jahren sind wir mit Leidenschaft für unsere Kunden da.\n\nAdresse\nWaterstroate 19\nDE-48231 Warendorf\nKontakt\nTel.: +49 (0)2581 988490434\nWir sprechen\nDeutsch\nBei mobile.de seit\n5 Jahren\nInternet\nhttps://www.motorraddahlhues.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

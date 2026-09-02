@@ -1,0 +1,227 @@
+{
+  "haendler_id": "C0000650",
+  "slug": "AnundVeraufvonKfzHobbywerkstatt",
+  "url": "https://home.mobile.de/AnundVeraufvonKfzHobbywerkstatt",
+  "deep_scraped": true,
+  "telephone": "+4915772093175",
+  "rating_value": "4.7",
+  "review_count": "4",
+  "vehicle_count": 10,
+  "category_breakdown": {
+    "Pkw\n(9)": 9,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 9
+  },
+  "vehicle_count_found": 18,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf Sportsvan VII Comfortline BMT/Start-Stopp",
+      "price_raw": "9.800 €",
+      "first_registration": "12/2014",
+      "mileage_km": "90000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Sportsvan VII Comfortline BMT/Start-Stopp\n9.800 €\nFinanzierung ab 104 € mtl.\nReparierter Unfallschaden • EZ 12/2014 • 90.000 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen T6 Transporter Kasten-Kombi Kombi",
+      "price_raw": "18.950 €",
+      "first_registration": "07/2016",
+      "mileage_km": "118000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6 Transporter Kasten-Kombi Kombi\n18.950 €\nFinanzierung ab 201 € mtl.\nEZ 07/2016 • 118.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Nissan Micra N-Tec",
+      "price_raw": "5.950 €",
+      "first_registration": "07/2016",
+      "mileage_km": "79000",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Micra N-Tec\n5.950 €\nFinanzierung ab 64 € mtl.\nReparierter Unfallschaden • EZ 07/2016 • 79.000 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen Touran Active Start-Stopp",
+      "price_raw": "24.444 €",
+      "first_registration": "11/2022",
+      "mileage_km": "35000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran Active Start-Stopp\n24.444 €\nFinanzierung ab 260 € mtl.\nReparierter Unfallschaden • EZ 11/2022 • 35.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen Scirocco 1.4 TSI 118 kW",
+      "price_raw": "2.950 €",
+      "first_registration": "01/2010",
+      "mileage_km": "164000",
+      "power_kw": "118",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Scirocco 1.4 TSI 118 kW\n2.950 €\nFinanzierung ab 56 € mtl.\nBeschädigt • EZ 01/2010 • 164.000 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Honda Jazz 1.2 Trend",
+      "price_raw": "2.850 €",
+      "first_registration": "08/2010",
+      "mileage_km": "145000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda Jazz 1.2 Trend\n2.850 €\nFinanzierung ab 54 € mtl.\nEZ 08/2010 • 145.000 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen Golf Plus VI Trendline",
+      "price_raw": "3.950 €",
+      "first_registration": "05/2009",
+      "mileage_km": "166000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf Plus VI Trendline\n3.950 €\nFinanzierung ab 42 € mtl.\nUnfallfrei • EZ 05/2009 • 166.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Ford Kuga Titanium",
+      "price_raw": "4.950 €",
+      "first_registration": "02/2016",
+      "mileage_km": "179000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Kuga Titanium\n4.950 €\nFinanzierung ab 53 € mtl.\nEZ 02/2016 • 179.000 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen Touran Trendline",
+      "price_raw": "2.850 €",
+      "first_registration": "12/2006",
+      "mileage_km": "230000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Touran Trendline\n2.850 €\nFinanzierung ab 54 € mtl.\nEZ 12/2006 • 230.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan VII Comfortline BMT/Start-Stopp",
+      "price_raw": "9.800 €",
+      "first_registration": "12/2014",
+      "mileage_km": "90000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Sportsvan VII Comfortline BMT/Start-Stopp\n9.800 €\nFinanzierung ab 104 € mtl.\nReparierter Unfallschaden • EZ 12/2014 • 90.000 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Volkswagen T6 Transporter Kasten-Kombi Kombi",
+      "price_raw": "18.950 €",
+      "first_registration": "07/2016",
+      "mileage_km": "118000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6 Transporter Kasten-Kombi Kombi\n18.950 €\nFinanzierung ab 201 € mtl.\nEZ 07/2016 • 118.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Nissan Micra N-Tec",
+      "price_raw": "5.950 €",
+      "first_registration": "07/2016",
+      "mileage_km": "79000",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Micra N-Tec\n5.950 €\nFinanzierung ab 64 € mtl.\nReparierter Unfallschaden • EZ 07/2016 • 79.000 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Volkswagen Touran Active Start-Stopp",
+      "price_raw": "24.444 €",
+      "first_registration": "11/2022",
+      "mileage_km": "35000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran Active Start-Stopp\n24.444 €\nFinanzierung ab 260 € mtl.\nReparierter Unfallschaden • EZ 11/2022 • 35.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Volkswagen Scirocco 1.4 TSI 118 kW",
+      "price_raw": "2.950 €",
+      "first_registration": "01/2010",
+      "mileage_km": "164000",
+      "power_kw": "118",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Scirocco 1.4 TSI 118 kW\n2.950 €\nFinanzierung ab 56 € mtl.\nBeschädigt • EZ 01/2010 • 164.000 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Honda Jazz 1.2 Trend",
+      "price_raw": "2.850 €",
+      "first_registration": "08/2010",
+      "mileage_km": "145000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda Jazz 1.2 Trend\n2.850 €\nFinanzierung ab 54 € mtl.\nEZ 08/2010 • 145.000 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Volkswagen Golf Plus VI Trendline",
+      "price_raw": "3.950 €",
+      "first_registration": "05/2009",
+      "mileage_km": "166000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf Plus VI Trendline\n3.950 €\nFinanzierung ab 42 € mtl.\nUnfallfrei • EZ 05/2009 • 166.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Ford Kuga Titanium",
+      "price_raw": "4.950 €",
+      "first_registration": "02/2016",
+      "mileage_km": "179000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Kuga Titanium\n4.950 €\nFinanzierung ab 53 € mtl.\nEZ 02/2016 • 179.000 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Volkswagen Touran Trendline",
+      "price_raw": "2.850 €",
+      "first_registration": "12/2006",
+      "mileage_km": "230000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Touran Trendline\n2.850 €\nFinanzierung ab 54 € mtl.\nEZ 12/2006 • 230.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)201 8909620014",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)201 8909620014"
+    ],
+    "raw_modal_text": "Autohaus am Schloss\n4.7 Sterne\n(4)\nAn-und Verauf von Kfz, Hobbywerkstatt\nAdresse\nSchloßstrasse 46\nDE-45355 Essen\nKontakt\nTel.: +49 (0)201 8909620014\nWir sprechen\nDeutsch\nBei mobile.de seit\n5 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

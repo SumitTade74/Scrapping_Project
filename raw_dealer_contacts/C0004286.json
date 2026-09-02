@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0004286",
+  "slug": "J-HOCH",
+  "url": "https://home.mobile.de/J-HOCH",
+  "deep_scraped": true,
+  "telephone": "+4917632611793",
+  "rating_value": "5",
+  "review_count": "10",
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Citroën 2 CV6",
+      "price_raw": "18.500 €",
+      "first_registration": "03/1986",
+      "mileage_km": "59056",
+      "power_kw": "21",
+      "power_hp": "29",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën 2 CV6\n18.500 €\nFinanzierung ab 197 € mtl.\nUnfallfrei • Oldtimer • EZ 03/1986 • 59.056 km • 21 kW (29 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Citroën DS 21 Cabriolet",
+      "price_raw": "133.000 €",
+      "first_registration": "08/1964",
+      "mileage_km": "49980",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën DS 21 Cabriolet\n133.000 €\nFinanzierung ab 1.383 € mtl.\nUnfallfrei • Oldtimer • EZ 08/1964 • 49.980 km • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)201 89074244",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)201 89074244"
+    ],
+    "raw_modal_text": "Jochen Hoch\n5 Sterne\n(10)\nJochen Hoch\nSeit 1982 sind wir auf französische Klassiker spezialisiert. Bei uns kaufen Sie Sicherheit.\n\nWir lieben und leben Citroën DS seit über 35 Jahren.\n\nIn den 80igern hielten wir schon die Göttinnen als Alltagsfahrzeuge fit.\n\nSie finden bei uns die hervorragend erhaltene Göttin bis hin zu einer perfekt restaurierten. Ihre Sicherheit ist unser Ansporn.\n\nBei uns erhalten Sie alles rund um die DS. Wir haben über 2500 Referenzen ständig am Lager. Egal wo auf der Welt Sie zu Hause sind, denn wir versenden alle Ersatzteile täglich.\n\nDS Wartung, Restaurierung, Reparatur\n35 Jahre DS-Leidenschaft\nWir\n\nSeit 1982 gilt unser Hauptinteresse der DS-Modelle. Neben allen Ersatzteilen für diese Fahrzeuge, kümmern wir uns auch um Reparatur und Unterhalt. Unser Karosseriebaumeister ist in der Lage eine DS originalgetreu zu restaurieren.\n\nService\n\nInspektion\n\nReparatur\n\nMotorenüberholung\n\nHydraulikkomponenenten\n\nFahrwerksinstandsetzung\n\nRestaurierung\n\nLackierung\n\nAdresse\nWestendstr. 12a\nDE-45143 Essen\nKontakt\nTel.: +49 (0)201 89074244\nWir sprechen\nDeutsch, English, Français\nBei mobile.de seit\n22 Jahren\nInternet\nhttp://www.jochenhoch.com/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

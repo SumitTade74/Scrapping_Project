@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0003825",
+  "slug": "GeisenGmbH",
+  "url": "https://home.mobile.de/GeisenGmbH",
+  "deep_scraped": true,
+  "telephone": "+4952939320404",
+  "rating_value": "5",
+  "review_count": "5",
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Ford Focus Turnier Titanium",
+      "price_raw": "12.390 €¹",
+      "first_registration": "11/2021",
+      "mileage_km": "99631",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Titanium\n12.390 €¹\nFinanzierung ab 129 € mtl.\nUnfallfrei • EZ 11/2021 • 99.631 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Ford Focus Turnier Titanium",
+      "price_raw": "13.490 €¹",
+      "first_registration": "11/2021",
+      "mileage_km": "79630",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Titanium\n13.490 €¹\nFinanzierung ab 141 € mtl.\nUnfallfrei • EZ 11/2021 • 79.630 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5293 259985018",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5293 259985018"
+    ],
+    "raw_modal_text": "Geisen GmbH\n5 Sterne\n(5)\nGeisen Automobile Borchen\nAdresse\nWarburger Straße 3a\nDE-33178 Borchen\nKontakt\nTel.: +49 (0)5293 259985018\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

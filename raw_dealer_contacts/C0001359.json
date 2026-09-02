@@ -1,0 +1,237 @@
+{
+  "haendler_id": "C0001359",
+  "slug": "AutohausAksuGmbH",
+  "url": "https://home.mobile.de/AutohausAksuGmbH",
+  "deep_scraped": true,
+  "telephone": "+4920518077765",
+  "rating_value": "5",
+  "review_count": "167",
+  "vehicle_count": 18,
+  "category_breakdown": {
+    "Pkw\n(18)": 19
+  },
+  "vehicle_count_found": 19,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz SL 63 AMG BRABUS 750 °MANUFAKTUR°MAGNO°LIFT°",
+      "price_raw": "159.000 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "27700",
+      "power_kw": "552",
+      "power_hp": "751",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nMercedes-Benz SL 63 AMG BRABUS 750 °MANUFAKTUR°MAGNO°LIFT°\n159.000 €¹\nFinanzierung ab 1.465 € mtl.\nUnfallfrei • EZ 05/2023 • 27.700 km • 552 kW (751 PS) • Benzin\ninkl Umbau 280.000 LNP\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Maserati Levante GT Hybrid°FACELIFT°PANO°H&K°21\"ACC°360°",
+      "price_raw": "46.990 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "95500",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Hybrid",
+      "raw_text": "Maserati Levante GT Hybrid°FACELIFT°PANO°H&K°21\"ACC°360°\n46.990 €¹\nFinanzierung ab 433 € mtl.\nUnfallfrei • EZ 03/2022 • 95.500 km • 243 kW (330 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz EQS 580 4M°AMG°PREMIUM+°HAL 10°HYPERS°360°HUD°21",
+      "price_raw": "63.900 €¹",
+      "first_registration": "02/2022",
+      "mileage_km": "82900",
+      "power_kw": "385",
+      "power_hp": "523",
+      "fuel_type": "Elektro",
+      "raw_text": "Mercedes-Benz EQS 580 4M°AMG°PREMIUM+°HAL 10°HYPERS°360°HUD°21\n63.900 €¹\nFinanzierung ab 589 € mtl.\nUnfallfrei • EZ 02/2022 • 82.900 km • 385 kW (523 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Maserati Levante GT Hybrid°FACELIFT°PANO°H&K°21\"ACC°360°",
+      "price_raw": "46.990 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "95500",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Hybrid",
+      "raw_text": "Maserati Levante GT Hybrid°FACELIFT°PANO°H&K°21\"ACC°360°\n46.990 €¹\nFinanzierung ab 433 € mtl.\nUnfallfrei • EZ 03/2022 • 95.500 km • 243 kW (330 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz SL 63 AMG°MANUFAKTUR°BURMESTER-HIGHEND°PREMIUM+°",
+      "price_raw": "101.900 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "109000",
+      "power_kw": "430",
+      "power_hp": "585",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SL 63 AMG°MANUFAKTUR°BURMESTER-HIGHEND°PREMIUM+°\n101.900 €¹\nFinanzierung ab 939 € mtl.\nUnfallfrei • EZ 03/2023 • 109.000 km • 430 kW (585 PS) • Benzin\nJunge Sterne Garantie\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Kia Sorento°PLATINUM°4WD°P7-SEATS°PANO°HUD°",
+      "price_raw": "23.990 €¹",
+      "first_registration": "03/2021",
+      "mileage_km": "158700",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Hybrid",
+      "raw_text": "Kia Sorento°PLATINUM°4WD°P7-SEATS°PANO°HUD°\n23.990 €¹\nFinanzierung ab 221 € mtl.\nBeschädigt • EZ 03/2021 • 158.700 km • 195 kW (265 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz 450 SLC V8°1.HD°BYZANZGOLD°LEDER°ESSD°SAMMLER",
+      "price_raw": "29.450 €",
+      "first_registration": "05/1975",
+      "mileage_km": "109000",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz 450 SLC V8°1.HD°BYZANZGOLD°LEDER°ESSD°SAMMLER\n29.450 €\nFinanzierung ab 313 € mtl.\nUnfallfrei • EZ 05/1975 • 109.000 km • 165 kW (224 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz E 300 de°HUD°WIDESCREEN°SHD°MULTIBEAM°360-KAM°19",
+      "price_raw": "26.900 €¹",
+      "first_registration": "03/2021",
+      "mileage_km": "212000",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz E 300 de°HUD°WIDESCREEN°SHD°MULTIBEAM°360-KAM°19\n26.900 €¹\nFinanzierung ab 248 € mtl.\nUnfallfrei • EZ 03/2021 • 212.000 km • 143 kW (194 PS) • Hybrid (Diesel/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz S 580 e AMG °DESIGNO°MAGNO°BURM-4D°FOND-TV°EXKL°",
+      "price_raw": "97.800 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "7950",
+      "power_kw": "270",
+      "power_hp": "367",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz S 580 e AMG °DESIGNO°MAGNO°BURM-4D°FOND-TV°EXKL°\n97.800 €¹\nFinanzierung ab 901 € mtl.\nUnfallfrei • EZ 05/2021 • 7.950 km • 270 kW (367 PS) • Benzin\nJunge Sterne Garantie\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz S 580 e AMG °DESIGNO°MAGNO°BURM-4D°FOND-TV°EXKL°",
+      "price_raw": "97.800 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "7950",
+      "power_kw": "270",
+      "power_hp": "367",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz S 580 e AMG °DESIGNO°MAGNO°BURM-4D°FOND-TV°EXKL°\n97.800 €¹\nFinanzierung ab 901 € mtl.\nUnfallfrei • EZ 05/2021 • 7.950 km • 270 kW (367 PS) • Hybrid (Benzin/Elektro)\nJunge Sterne Garantie\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW M70°INDIVIDUAL°PANO°SKY-L°CINEMA°B&W°CARBON°ICON",
+      "price_raw": "109.900 €¹",
+      "first_registration": "11/2023",
+      "mileage_km": "29900",
+      "power_kw": "485",
+      "power_hp": "659",
+      "fuel_type": "Elektro",
+      "raw_text": "BMW M70°INDIVIDUAL°PANO°SKY-L°CINEMA°B&W°CARBON°ICON\n109.900 €¹\nFinanzierung ab 1.013 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 11/2023 • 29.900 km • 485 kW (659 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz SL 63 AMG BRABUS 750 °MANUFAKTUR°MAGNO°LIFT°",
+      "price_raw": "159.000 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "27700",
+      "power_kw": "552",
+      "power_hp": "751",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SL 63 AMG BRABUS 750 °MANUFAKTUR°MAGNO°LIFT°\n159.000 €¹\nFinanzierung ab 1.465 € mtl.\nUnfallfrei • EZ 05/2023 • 27.700 km • 552 kW (751 PS) • Benzin\ninkl Umbau 280.000 LNP\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz SLS AMG°GT-OPTIK°B&O°CARBON°KERAMIK°BESTZUSTAND",
+      "price_raw": "319.963 €¹",
+      "first_registration": "10/2013",
+      "mileage_km": "19000",
+      "power_kw": "420",
+      "power_hp": "571",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SLS AMG°GT-OPTIK°B&O°CARBON°KERAMIK°BESTZUSTAND\n319.963 €¹\nFinanzierung ab 2.947 € mtl.\nUnfallfrei • EZ 10/2013 • 19.000 km • 420 kW (571 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz MAYBACH CABRIO°1/300°DAS MAXIMUM°1.HD°SAMMLER",
+      "price_raw": "289.650 €",
+      "first_registration": "03/2018",
+      "mileage_km": "15000",
+      "power_kw": "463",
+      "power_hp": "630",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz MAYBACH CABRIO°1/300°DAS MAXIMUM°1.HD°SAMMLER\n289.650 €\nFinanzierung ab 2.668 € mtl.\nUnfallfrei • EZ 03/2018 • 15.000 km • 463 kW (630 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz Mercedes-AMG G 63 4x4²MANUFAKTUR°GARANTIE 3/2028",
+      "price_raw": "234.630 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "9990",
+      "power_kw": "430",
+      "power_hp": "585",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz Mercedes-AMG G 63 4x4²MANUFAKTUR°GARANTIE 3/2028\n234.630 €¹\nFinanzierung ab 2.162 € mtl.\nUnfallfrei • EZ 11/2022 • 9.990 km • 430 kW (585 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Maybach S650 CONVERTIBLE°1/300°DAS MAXIMUM°1.HD°SAMMLER",
+      "price_raw": "289.650 €",
+      "first_registration": "03/2018",
+      "mileage_km": "14850",
+      "power_kw": "463",
+      "power_hp": "630",
+      "fuel_type": "Benzin",
+      "raw_text": "Maybach S650 CONVERTIBLE°1/300°DAS MAXIMUM°1.HD°SAMMLER\n289.650 €\nFinanzierung ab 2.668 € mtl.\nUnfallfrei • EZ 03/2018 • 14.850 km • 463 kW (630 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "McLaren 600LT Coupe °MSO°CARBON°LIFT°CLUBSPORT PRO°",
+      "price_raw": "204.990 €¹",
+      "first_registration": "05/2019",
+      "mileage_km": "14250",
+      "power_kw": "441",
+      "power_hp": "600",
+      "fuel_type": "Benzin",
+      "raw_text": "McLaren 600LT Coupe °MSO°CARBON°LIFT°CLUBSPORT PRO°\n204.990 €¹\nFinanzierung ab 1.889 € mtl.\nUnfallfrei • EZ 05/2019 • 14.250 km • 441 kW (600 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Maybach SL 680 MAYBACH MONOGRAM SERIES°WHITE AMBIENCE°",
+      "price_raw": "233.680 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "4850",
+      "power_kw": "430",
+      "power_hp": "585",
+      "fuel_type": "Benzin",
+      "raw_text": "Maybach SL 680 MAYBACH MONOGRAM SERIES°WHITE AMBIENCE°\n233.680 €¹\nFinanzierung ab 2.153 € mtl.\nUnfallfrei • EZ 06/2025 • 4.850 km • 430 kW (585 PS) • Benzin\nGarantieverlängerung\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz 230 SL Pagode°BETTER THAN NEW DELIVERY°COLLECTOR",
+      "price_raw": "219.900 €",
+      "first_registration": "10/1964",
+      "mileage_km": "1000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz 230 SL Pagode°BETTER THAN NEW DELIVERY°COLLECTOR\n219.900 €\nFinanzierung ab 1.830 € mtl.\nUnfallfrei • EZ 10/1964 • 1.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2051 423921233",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2051 423921233"
+    ],
+    "raw_modal_text": "Autohaus Aksu GmbH\n5 Sterne\n(167)\nMercedes-Benz Jahres- und Gebrauchtwagen Autohaus AKSU GmbH since 1991\nWir freuen uns, Sie auf unserer Händlerseite begrüßen zu dürfen. Hier finden Sie unseren gesamten Fahrzeugbestand. Für Fragen rund um die Themen Ankauf, Verkauf und Finanzierung stehen wir Ihnen gerne zur Verfügung!\n\nWir sind seit 1991 in der Automobilbranche tätig und beraten Sie gerne.\n\nAlles was sie wissen müssen:\n\n**\n\nGerne bieten wir Ihnen auch die Möglichkeit, **Ihr derzeitiges Fahrzeug in unserem Haus in Zahlung zu geben.\n\nInzahlungnahme Ihres Fahrzeugs.\n\nAnkauf aller Fabrikate.\n\nAblösung Ihrer Finanzierung.\n\nGebrauchtwagenbewertung.\n\nAn- und Abmeldeservice.\n\nFolgende Dienste übernehmen wir gerne für Sie.\n\nKFZ-Zulassung\n\nKFZ-Abmeldung\n\nBundesweite Auslieferung unserer Fahrzeuge.\n\n\n\n\nFinanzierung\n\nGerne können Sie Ihr Wunschfahrzeug auch finanzieren.\n\nFinanzierung auch ohne Anzahlung möglich.\n\nLaufzeit und Ratenhöhe ganz nach Ihren Wünschen.\n\nAdresse\nZeiss Straße 15\nDE-42551 Velbert\nKontakt\nTel.: +49 (0)2051 423921233\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n6 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

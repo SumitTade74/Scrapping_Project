@@ -1,0 +1,230 @@
+{
+  "haendler_id": "C0004137",
+  "slug": "HOEKE-GMBH",
+  "url": "https://home.mobile.de/HOEKE-GMBH",
+  "deep_scraped": true,
+  "telephone": "+4952233190",
+  "rating_value": "4.9",
+  "review_count": "266",
+  "vehicle_count": 18,
+  "category_breakdown": {
+    "Auflieger\n(6)": 6,
+    "Sattelzugmaschine (SZM)\n(4)": 4,
+    "Lkw über 7,5 t\n(4)": 4,
+    "Anhänger\n(2)": 2,
+    "Transporter oder Lkw bis 7,5 t\n(2)": 2
+  },
+  "vehicle_count_found": 18,
+  "vehicles": [
+    {
+      "title": "Schwarzmüller S1 Power-Line Tautliner/Schiebeverdeck/Lift/LASI",
+      "price_raw": "16.850 € (Netto)¹",
+      "first_registration": "02/2023",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Schwarzmüller S1 Power-Line Tautliner/Schiebeverdeck/Lift/LASI\n16.850 € (Netto)¹\n20.052 € (Brutto)\nPritsche + Plane • Bis 36.000 kg • EZ 02/2023\nKontakt\nParken",
+      "category_label": "Auflieger\n(6)"
+    },
+    {
+      "title": "Schmitz Cargobull SKI 24 Kippmulde 50 m³/Kombitüren/Lift/Rollplane",
+      "price_raw": "29.850 € (Netto)¹",
+      "first_registration": "04/2022",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Schmitz Cargobull SKI 24 Kippmulde 50 m³/Kombitüren/Lift/Rollplane\n29.850 € (Netto)¹\n35.522 € (Brutto)\nKipper • Bis 36.000 kg • EZ 04/2022\nKontakt\nParken",
+      "category_label": "Auflieger\n(6)"
+    },
+    {
+      "title": "Schmitz Cargobull SKO 24/L FP 60 Doppelstock/Thermo-King/1721 Std.",
+      "price_raw": "31.350 € (Netto)¹",
+      "first_registration": "04/2018",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Schmitz Cargobull SKO 24/L FP 60 Doppelstock/Thermo-King/1721 Std.\n31.350 € (Netto)¹\n37.306 € (Brutto)\nKühlkoffer • Bis 36.000 kg • EZ 04/2018\nKontakt\nParken",
+      "category_label": "Auflieger\n(6)"
+    },
+    {
+      "title": "Schmitz Cargobull SKO 24/L FP 60 Doppelstock/Thermo-King/1721 Std.",
+      "price_raw": "31.350 € (Netto)¹",
+      "first_registration": "04/2018",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Schmitz Cargobull SKO 24/L FP 60 Doppelstock/Thermo-King/1721 Std.\n31.350 € (Netto)¹\n37.306 € (Brutto)\nTiefkühl • Bis 36.000 kg • EZ 04/2018\nKontakt\nParken",
+      "category_label": "Auflieger\n(6)"
+    },
+    {
+      "title": "Schmitz Cargobull SKO 24/L FP45 Multitemp/Doppelst/Thermo-King/LBW",
+      "price_raw": "31.850 € (Netto)¹",
+      "first_registration": "05/2018",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Schmitz Cargobull SKO 24/L FP45 Multitemp/Doppelst/Thermo-King/LBW\n31.850 € (Netto)¹\n37.902 € (Brutto)\nKühlkoffer • Bis 36.000 kg • EZ 05/2018\nKontakt\nParken",
+      "category_label": "Auflieger\n(6)"
+    },
+    {
+      "title": "Schmitz Cargobull SKO 24/L FP45 Multitemp/Doppelst/Thermo-King/LBW",
+      "price_raw": "31.850 € (Netto)¹",
+      "first_registration": "05/2018",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Schmitz Cargobull SKO 24/L FP45 Multitemp/Doppelst/Thermo-King/LBW\n31.850 € (Netto)¹\n37.902 € (Brutto)\nTiefkühl • Bis 36.000 kg • EZ 05/2018\nKontakt\nParken",
+      "category_label": "Auflieger\n(6)"
+    },
+    {
+      "title": "NEUScania R 460A Ret/Hydr/Leder/Sonderpreis für kurze Zeit",
+      "price_raw": "81.850 € (Netto)¹",
+      "first_registration": "04/2024",
+      "mileage_km": "215650",
+      "power_kw": "338",
+      "power_hp": "460",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUScania R 460A Ret/Hydr/Leder/Sonderpreis für kurze Zeit\n81.850 € (Netto)¹\n97.402 € (Brutto)\nStandard-SZM • Bis 18.000 kg • EZ 04/2024 • 215.650 km • 338 kW (460 PS) • Diesel\nKipphydraulik\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(4)"
+    },
+    {
+      "title": "NEUScania R 460A Ret/Hydr/Leder/Sonderpreis für kurze Zeit",
+      "price_raw": "81.850 € (Netto)¹",
+      "first_registration": "04/2024",
+      "mileage_km": "215650",
+      "power_kw": "338",
+      "power_hp": "460",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUScania R 460A Ret/Hydr/Leder/Sonderpreis für kurze Zeit\n81.850 € (Netto)¹\n97.402 € (Brutto)\nStandard-SZM • Bis 18.000 kg • EZ 04/2024 • 215.650 km • 338 kW (460 PS) • Diesel\nKipphydraulik\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(4)"
+    },
+    {
+      "title": "DAF XF 530 FT SSC/Skylight/Ret/Safety/2xTank/Standkl",
+      "price_raw": "38.850 € (Netto)¹",
+      "first_registration": "04/2022",
+      "mileage_km": "406800",
+      "power_kw": "390",
+      "power_hp": "530",
+      "fuel_type": "Diesel",
+      "raw_text": "DAF XF 530 FT SSC/Skylight/Ret/Safety/2xTank/Standkl\n38.850 € (Netto)¹\n46.232 € (Brutto)\nStandard-SZM • Bis 18.000 kg • EZ 04/2022 • 406.800 km • 390 kW (530 PS) • Diesel\nStandklimaanlage\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(4)"
+    },
+    {
+      "title": "Iveco AS 440 S 53 T/P S-Way/Ret./Hydr./2xTank/Standkli",
+      "price_raw": "62.850 € (Netto)¹",
+      "first_registration": "04/2024",
+      "mileage_km": "88770",
+      "power_kw": "387",
+      "power_hp": "526",
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco AS 440 S 53 T/P S-Way/Ret./Hydr./2xTank/Standkli\n62.850 € (Netto)¹\n74.792 € (Brutto)\nStandard-SZM • Bis 18.000 kg • EZ 04/2024 • 88.770 km • 387 kW (526 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(4)"
+    },
+    {
+      "title": "DAF XF 460 FAR SSC/Kühlkoffer 7,3m/Ret/2xTank/Safety",
+      "price_raw": "23.850 € (Netto)¹",
+      "first_registration": "05/2014",
+      "mileage_km": "464900",
+      "power_kw": "340",
+      "power_hp": "462",
+      "fuel_type": "Diesel",
+      "raw_text": "DAF XF 460 FAR SSC/Kühlkoffer 7,3m/Ret/2xTank/Safety\n23.850 € (Netto)¹\n28.382 € (Brutto)\nKoffer • Bis 26.000 kg • EZ 05/2014 • 464.900 km • 340 kW (462 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(4)"
+    },
+    {
+      "title": "DAF XF 460 FAR SSC/Kühlkoffer 7,3m/Ret/2xTank/Safety",
+      "price_raw": "23.850 € (Netto)¹",
+      "first_registration": "05/2014",
+      "mileage_km": "464900",
+      "power_kw": "340",
+      "power_hp": "462",
+      "fuel_type": "Diesel",
+      "raw_text": "DAF XF 460 FAR SSC/Kühlkoffer 7,3m/Ret/2xTank/Safety\n23.850 € (Netto)¹\n28.382 € (Brutto)\nKühlkoffer • Bis 26.000 kg • EZ 05/2014 • 464.900 km • 340 kW (462 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(4)"
+    },
+    {
+      "title": "Mercedes-Benz 1223 L Atego 4/Pritsche 7,2m/LBW/AHK/Klima/98tkm",
+      "price_raw": "55.850 € (Netto)¹",
+      "first_registration": "08/2023",
+      "mileage_km": "98400",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 1223 L Atego 4/Pritsche 7,2m/LBW/AHK/Klima/98tkm\n55.850 € (Netto)¹\n66.462 € (Brutto)\nPritsche • Bis 11.990 kg • EZ 08/2023 • 98.400 km • 170 kW (231 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(4)"
+    },
+    {
+      "title": "Mercedes-Benz 1223 L Atego 4/Pritsche 7,2m/LBW/AHK/Klima/98tkm",
+      "price_raw": "55.850 € (Netto)¹",
+      "first_registration": "08/2023",
+      "mileage_km": "98400",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 1223 L Atego 4/Pritsche 7,2m/LBW/AHK/Klima/98tkm\n55.850 € (Netto)¹\n66.462 € (Brutto)\nPritsche + Plane • Bis 11.990 kg • EZ 08/2023 • 98.400 km • 170 kW (231 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(4)"
+    },
+    {
+      "title": "Hüffermann HSA20.71 Schlitten/SAF/ADR/LED/Neu/Sonderpreis !",
+      "price_raw": "27.350 € (Netto)¹",
+      "first_registration": "05/2026",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hüffermann HSA20.71 Schlitten/SAF/ADR/LED/Neu/Sonderpreis !\n27.350 € (Netto)¹\n32.546 € (Brutto)\nAbrollanhänger • Bis 18.000 kg • EZ 05/2026\nKontakt\nParken",
+      "category_label": "Anhänger\n(2)"
+    },
+    {
+      "title": "Hüffermann HSA20.71 Schlitten/SAF/ADR/LED/Neu/Sonderpreis !",
+      "price_raw": "27.350 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hüffermann HSA20.71 Schlitten/SAF/ADR/LED/Neu/Sonderpreis !\n27.350 € (Netto)¹\n32.546 € (Brutto)\nNeufahrzeug • Abrollanhänger • Bis 18.000 kg\nKontakt\nParken",
+      "category_label": "Anhänger\n(2)"
+    },
+    {
+      "title": "Iveco 70 C 18 DoKa/Kipper/Palfinger Kran/Greifer/2xAHK",
+      "price_raw": "51.850 € (Netto)¹",
+      "first_registration": "10/2018",
+      "mileage_km": "88150",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco 70 C 18 DoKa/Kipper/Palfinger Kran/Greifer/2xAHK\n51.850 € (Netto)¹\n61.702 € (Brutto)\nFinanzierung ab 655 € mtl.\nKipper • EZ 10/2018 • 88.150 km • 132 kW (179 PS) • Diesel\nPalfinger Kran\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    },
+    {
+      "title": "Iveco 70 C 18 DoKa/Kipper/Palfinger Kran/Greifer/2xAHK",
+      "price_raw": "51.850 € (Netto)¹",
+      "first_registration": "10/2018",
+      "mileage_km": "88150",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco 70 C 18 DoKa/Kipper/Palfinger Kran/Greifer/2xAHK\n51.850 € (Netto)¹\n61.702 € (Brutto)\nFinanzierung ab 655 € mtl.\nDreiseitenkipper • EZ 10/2018 • 88.150 km • 132 kW (179 PS) • Diesel\nPalfinger Kran\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5223 794429730",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5223 794429730"
+    ],
+    "raw_modal_text": "Höke Nutzfahrzeuge GmbH\n4.9 Sterne\n(266)\nWir freuen uns Sie auf der Internetseite der Höke Nutzfahrzeuge GmbH begrüßen zu dürfen.\n\nDie Firma Höke Nutzfahrzeuge GmbH ist seit 2002 ein kompetenter Ansprechpartner für gebrauchte und neuwertige Fahrzeuge jeglicher Art. Geschäftsführer Eckart Höke ist seit Juli 1991 im Gebrauchtwagenhandel tätig und war davon von Januar 1993 - Januar 2002 leitender Verkäufer (Neu- und Gebrauchtwagen) bei Mercedes-Benz Nutzfahrzeuge. Auf dieser Internetseite erhalten Sie einen Überblick über unseren aktuellen Fahrzeugbestand und haben die Möglichkeit mit uns Kontakt aufzunehmen.\n\nAdresse\nLiebermannstraße 2\nDE-32257 Bünde\nKontakt\nTel.: +49 (0)5223 794429730\nWir sprechen\nDeutsch, English, Русский\nBei mobile.de seit\n22 Jahren\nInternet\nhttps://www.hoeke-trucks.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

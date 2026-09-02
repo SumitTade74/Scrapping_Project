@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0002392",
+  "slug": "AUTOWOLTERSGMBH",
+  "url": "https://home.mobile.de/AUTOWOLTERSGMBH",
+  "deep_scraped": true,
+  "telephone": "+4921317450423",
+  "rating_value": "5",
+  "review_count": "25",
+  "vehicle_count": 37,
+  "category_breakdown": {
+    "Pkw\n(37)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Volkswagen T-Roc Style PDC Smartlink",
+      "price_raw": "15.700 €",
+      "first_registration": "07/2020",
+      "mileage_km": "60700",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc Style PDC Smartlink\n15.700 €\nFinanzierung ab 167 € mtl.\nUnfallfrei • EZ 07/2020 • 60.700 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Superb Combi Style",
+      "price_raw": "25.700 €",
+      "first_registration": "07/2022",
+      "mileage_km": "59250",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Superb Combi Style\n25.700 €\nFinanzierung ab 273 € mtl.\nReparierter Unfallschaden • EZ 07/2022 • 59.250 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda KAROQ SPORTLINE MATRIX LEDER EL Sitze",
+      "price_raw": "26.100 €¹",
+      "first_registration": "09/2022",
+      "mileage_km": "44704",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda KAROQ SPORTLINE MATRIX LEDER EL Sitze\n26.100 €¹\nFinanzierung ab 277 € mtl.\nUnfallfrei • EZ 09/2022 • 44.704 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda KAMIQ SELECTION NAVI KLIMA ALLWETTER",
+      "price_raw": "22.100 €¹",
+      "first_registration": "02/2024",
+      "mileage_km": "45000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda KAMIQ SELECTION NAVI KLIMA ALLWETTER\n22.100 €¹\nFinanzierung ab 235 € mtl.\nUnfallfrei • EZ 02/2024 • 45.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Scala Drive 125",
+      "price_raw": "10.900 €¹",
+      "first_registration": "12/2020",
+      "mileage_km": "78615",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Erdgas",
+      "raw_text": "Skoda Scala Drive 125\n10.900 €¹\nFinanzierung ab 116 € mtl.\nReparierter Unfallschaden • EZ 12/2020 • 78.615 km • 66 kW (90 PS) • Erdgas (CNG)\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Superb Combi L&K",
+      "price_raw": "38.500 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "42000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Superb Combi L&K\n38.500 €¹\nFinanzierung ab 409 € mtl.\nVorführfahrzeug • EZ 04/2024 • 42.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Superb Combi 1.5 TSI iV 150 kW Selection",
+      "price_raw": "32.600 €",
+      "first_registration": "09/2024",
+      "mileage_km": "60758",
+      "power_kw": "150",
+      "power_hp": null,
+      "fuel_type": "Hybrid",
+      "raw_text": "Skoda Superb Combi 1.5 TSI iV 150 kW Selection\n32.600 €\nFinanzierung ab 346 € mtl.\nUnfallfrei • EZ 09/2024 • 60.758 km • 110 kW (150 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda SCALA DRIVE ACC KLIMA MATRIX",
+      "price_raw": "26.090 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "10000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda SCALA DRIVE ACC KLIMA MATRIX\n26.090 €¹\nFinanzierung ab 277 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 06/2025 • 10.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Kamiq Monte Carlo",
+      "price_raw": "24.300 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "8000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Kamiq Monte Carlo\n24.300 €¹\nFinanzierung ab 253 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 10/2025 • 8.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Scala Balance",
+      "price_raw": "31.250 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "3000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Scala Balance\n31.250 €¹\nFinanzierung ab 332 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 02/2026 • 3.000 km • 110 kW (150 PS) • Benzin\n5,5 l/100km (komb.) • 125 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Scala Monte Carlo Alu Klima Kamera Sport",
+      "price_raw": "26.490 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "4000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Scala Monte Carlo Alu Klima Kamera Sport\n26.490 €¹\nFinanzierung ab 276 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 02/2026 • 4.000 km • 85 kW (116 PS) • Benzin\n5,6 l/100km (komb.) • 126 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Octavia Combi Balance 1,5 TSI mHEV 110 kW 7-Gang",
+      "price_raw": "37.000 €¹",
+      "first_registration": "07/2026",
+      "mileage_km": "5000",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Octavia Combi Balance 1,5 TSI mHEV 110 kW 7-Gang\n37.000 €¹\nFinanzierung ab 393 € mtl.\nVerfügbarkeit: Ab 09.10.2026\nUnfallfrei • Vorführfahrzeug • EZ 07/2026 • 5.000 km • 110 kW (150 PS) • Benzin\n5,3 l/100km (komb.) • 120 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Fabia Jubiläumsedition 1,5 TSI 130 kW 7-Gang-DSG",
+      "price_raw": "30.100 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "4000",
+      "power_kw": "130",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia Jubiläumsedition 1,5 TSI 130 kW 7-Gang-DSG\n30.100 €¹\nFinanzierung ab 320 € mtl.\nVerfügbarkeit: In 4 Wochen ab Bestellung verfügbar\nUnfallfrei • Vorführfahrzeug • EZ 06/2026 • 4.000 km • 130 kW (177 PS) • Benzin\n5,6 l/100km (komb.) • 128 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Fabia Selection",
+      "price_raw": "21.490 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "4000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia Selection\n21.490 €¹\nFinanzierung ab 228 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 12/2025 • 4.000 km • 85 kW (116 PS) • Benzin\n5,0 l/100km (komb.) • 113 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Fabia Balance",
+      "price_raw": "20.190 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "2000",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia Balance\n20.190 €¹\nFinanzierung ab 215 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 02/2026 • 2.000 km • 59 kW (80 PS) • Benzin\n5,1 l/100km (komb.) • 117 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Superb Combi Sportline",
+      "price_raw": "44.500 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "7500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Superb Combi Sportline\n44.500 €¹\nFinanzierung ab 472 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 02/2026 • 7.500 km • 110 kW (150 PS) • Diesel\n5,1 l/100km (komb.) • 135 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Karoq Tour",
+      "price_raw": "35.100 €",
+      "first_registration": "05/2026",
+      "mileage_km": "5000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Karoq Tour\n35.100 €\nFinanzierung ab 373 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 05/2026 • 5.000 km • 110 kW (150 PS) • Diesel\n5,1 l/100km (komb.) • 133 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Enyaq Coupé 85 Suite",
+      "price_raw": "42.900 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "14000",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Elektro",
+      "raw_text": "Skoda Enyaq Coupé 85 Suite\n42.900 €¹\nFinanzierung ab 455 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 02/2025 • 14.000 km • 210 kW (286 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Enyaq 60 Loft Navi 20´´ Clima LED",
+      "price_raw": "39.900 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "5000",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Elektro",
+      "raw_text": "Skoda Enyaq 60 Loft Navi 20´´ Clima LED\n39.900 €¹\nFinanzierung ab 424 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 10/2025 • 5.000 km • 150 kW (204 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Skoda Kamiq Monte Carlo",
+      "price_raw": "32.300 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Kamiq Monte Carlo\n32.300 €¹\nFinanzierung ab 343 € mtl.\nNeuwagen • 85 kW (116 PS) • Benzin\n5,8 l/100km (komb.) • 130 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2131 751997342",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2131 751997342"
+    ],
+    "raw_modal_text": "Auto Wolters GmbH\n5 Sterne\n(25)\nAuto Wolters GmbH\nAdresse\nRömerstraße 196\nDE-41462 Neuss\nKontakt\nTel.: +49 (0)2131 751997342\nWir sprechen\nDeutsch, English, Italiano\nBei mobile.de seit\n20 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

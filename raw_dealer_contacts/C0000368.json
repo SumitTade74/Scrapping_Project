@@ -1,0 +1,348 @@
+{
+  "haendler_id": "C0000368",
+  "slug": "AH-ESPEY",
+  "url": "https://home.mobile.de/AH-ESPEY",
+  "deep_scraped": true,
+  "telephone": "+49028429144 0",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 49,
+  "category_breakdown": {
+    "Pkw\n(42)": 21,
+    "Transporter oder Lkw bis 7,5 t\n(7)": 8
+  },
+  "vehicle_count_found": 29,
+  "vehicles": [
+    {
+      "title": "Ford Ranger Wildtrak Doppelkabine Automatik",
+      "price_raw": "46.210 € (Netto)¹",
+      "first_registration": "12/2025",
+      "mileage_km": "17",
+      "power_kw": "151",
+      "power_hp": "205",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nFord Ranger Wildtrak Doppelkabine Automatik\n46.210 € (Netto)¹\n54.990 € (Brutto)\nFinanzierung ab 583 € mtl.\nTageszulassung • Andere Transporter/Lkw bis 7,5 t • EZ 12/2025 • 17 km • 151 kW (205 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Kuga ST-Line Panorama Schiebedach",
+      "price_raw": "14.990 €",
+      "first_registration": "05/2017",
+      "mileage_km": "83695",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Kuga ST-Line Panorama Schiebedach\n14.990 €\nFinanzierung ab 110 € mtl.\nUnfallfrei • EZ 05/2017 • 83.695 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Mazda 6 Kombi Exclusive-Line",
+      "price_raw": "17.990 €",
+      "first_registration": "01/2019",
+      "mileage_km": "82914",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 6 Kombi Exclusive-Line\n17.990 €\nFinanzierung ab 132 € mtl.\nUnfallfrei • EZ 01/2019 • 82.914 km • 107 kW (145 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Focus Lim. Cool & Connect AHK abnehmbar",
+      "price_raw": "12.990 €",
+      "first_registration": "12/2017",
+      "mileage_km": "89527",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Lim. Cool & Connect AHK abnehmbar\n12.990 €\nFinanzierung ab 96 € mtl.\nUnfallfrei • EZ 12/2017 • 89.527 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Focus Turnier ST-Line Navigation",
+      "price_raw": "13.990 €",
+      "first_registration": "02/2019",
+      "mileage_km": "102411",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier ST-Line Navigation\n13.990 €\nFinanzierung ab 103 € mtl.\nUnfallfrei • EZ 02/2019 • 102.411 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Tourneo Courier Titanium",
+      "price_raw": "10.490 €",
+      "first_registration": "10/2017",
+      "mileage_km": "86667",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Tourneo Courier Titanium\n10.490 €\nFinanzierung ab 77 € mtl.\nUnfallfrei • EZ 10/2017 • 86.667 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford EcoSport Titanium",
+      "price_raw": "10.490 €",
+      "first_registration": "06/2016",
+      "mileage_km": "78450",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford EcoSport Titanium\n10.490 €\nFinanzierung ab 77 € mtl.\nUnfallfrei • EZ 06/2016 • 78.450 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Opel Crossland Innovation",
+      "price_raw": "11.990 €",
+      "first_registration": "06/2019",
+      "mileage_km": "88761",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Crossland Innovation\n11.990 €\nFinanzierung ab 88 € mtl.\nUnfallfrei • EZ 06/2019 • 88.761 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Renault Clio IV Grandtour Dynamique",
+      "price_raw": "7.990 €",
+      "first_registration": "05/2016",
+      "mileage_km": "79142",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio IV Grandtour Dynamique\n7.990 €\nFinanzierung ab 59 € mtl.\nUnfallfrei • EZ 05/2016 • 79.142 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Fiesta Trend",
+      "price_raw": "6.790 €",
+      "first_registration": "11/2014",
+      "mileage_km": "112615",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Trend\n6.790 €\nFinanzierung ab 50 € mtl.\nUnfallfrei • EZ 11/2014 • 112.615 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Fiesta Titanium",
+      "price_raw": "8.990 €",
+      "first_registration": "12/2016",
+      "mileage_km": "63440",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Titanium\n8.990 €\nFinanzierung ab 66 € mtl.\nUnfallfrei • EZ 12/2016 • 63.440 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford C-MAX Titanium Rückfahrk. Navigation",
+      "price_raw": "11.990 €",
+      "first_registration": "10/2016",
+      "mileage_km": "51986",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford C-MAX Titanium Rückfahrk. Navigation\n11.990 €\nFinanzierung ab 88 € mtl.\nUnfallfrei • EZ 10/2016 • 51.986 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Focus Turnier ST-Line X",
+      "price_raw": "17.990 €",
+      "first_registration": "10/2020",
+      "mileage_km": "54950",
+      "power_kw": "114",
+      "power_hp": "155",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier ST-Line X\n17.990 €\nFinanzierung ab 132 € mtl.\nUnfallfrei • EZ 10/2020 • 54.950 km • 114 kW (155 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Focus Lim. ST-Line S",
+      "price_raw": "8.990 €",
+      "first_registration": "04/2017",
+      "mileage_km": "133245",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Lim. ST-Line S\n8.990 €\nFinanzierung ab 66 € mtl.\nUnfallfrei • EZ 04/2017 • 133.245 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford EcoSport ST-Line Navigation RFK",
+      "price_raw": "16.990 €",
+      "first_registration": "08/2021",
+      "mileage_km": "54798",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford EcoSport ST-Line Navigation RFK\n16.990 €\nFinanzierung ab 125 € mtl.\nUnfallfrei • EZ 08/2021 • 54.798 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Fiesta Active",
+      "price_raw": "13.690 €",
+      "first_registration": "12/2020",
+      "mileage_km": "53151",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Active\n13.690 €\nFinanzierung ab 101 € mtl.\nUnfallfrei • EZ 12/2020 • 53.151 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Puma Titanium X",
+      "price_raw": "18.990 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "50791",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Puma Titanium X\n18.990 €¹\nFinanzierung ab 140 € mtl.\nUnfallfrei • EZ 07/2022 • 50.791 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Fiesta Titanium 5 türig DAB",
+      "price_raw": "14.790 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "38583",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Titanium 5 türig DAB\n14.790 €¹\nFinanzierung ab 109 € mtl.\nUnfallfrei • EZ 06/2022 • 38.583 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford EcoSport Titanium 22.000 km",
+      "price_raw": "11.490 €",
+      "first_registration": "06/2016",
+      "mileage_km": "22000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford EcoSport Titanium 22.000 km\n11.490 €\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 06/2016 • 22.008 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford EcoSport Titanium",
+      "price_raw": "16.490 €",
+      "first_registration": "07/2020",
+      "mileage_km": "24000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford EcoSport Titanium\n16.490 €\nFinanzierung ab 121 € mtl.\nUnfallfrei • EZ 07/2020 • 24.000 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Mustang Mach-E EXTENDED Range 258 kW AWD Dual",
+      "price_raw": "32.990 €¹",
+      "first_registration": "11/2021",
+      "mileage_km": "58127",
+      "power_kw": "258",
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "Ford Mustang Mach-E EXTENDED Range 258 kW AWD Dual\n32.990 €¹\nFinanzierung ab 242 € mtl.\nUnfallfrei • EZ 11/2021 • 58.127 km • 258 kW (351 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(42)"
+    },
+    {
+      "title": "Ford Ranger Wildtrak e-4WD Doppelkabine Automatik",
+      "price_raw": "46.210 € (Netto)¹",
+      "first_registration": "12/2025",
+      "mileage_km": "17",
+      "power_kw": "151",
+      "power_hp": "205",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nFord Ranger Wildtrak e-4WD Doppelkabine Automatik\n46.210 € (Netto)¹\n54.990 € (Brutto)\nFinanzierung ab 583 € mtl.\nTageszulassung • Pritsche • EZ 12/2025 • 17 km • 151 kW (205 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(7)"
+    },
+    {
+      "title": "Ford Transit Custom 300 L2 Trend Regalsystem",
+      "price_raw": "28.990 € (Netto)¹",
+      "first_registration": "01/2023",
+      "mileage_km": "15446",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Custom 300 L2 Trend Regalsystem\n28.990 € (Netto)¹\n34.498 € (Brutto)\nKastenwagen • EZ 01/2023 • 15.446 km • 77 kW (105 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(7)"
+    },
+    {
+      "title": "Ford Ranger Wildtrak e-4WD Doppelkabine Automatik",
+      "price_raw": "46.210 € (Netto)¹",
+      "first_registration": "12/2025",
+      "mileage_km": "17",
+      "power_kw": "151",
+      "power_hp": "205",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Ranger Wildtrak e-4WD Doppelkabine Automatik\n46.210 € (Netto)¹\n54.990 € (Brutto)\nFinanzierung ab 583 € mtl.\nTageszulassung • Pritsche • EZ 12/2025 • 17 km • 151 kW (205 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(7)"
+    },
+    {
+      "title": "Ford Ranger Wildtrak Doppelkabine Automatik",
+      "price_raw": "46.210 € (Netto)¹",
+      "first_registration": "12/2025",
+      "mileage_km": "17",
+      "power_kw": "151",
+      "power_hp": "205",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Ranger Wildtrak Doppelkabine Automatik\n46.210 € (Netto)¹\n54.990 € (Brutto)\nFinanzierung ab 583 € mtl.\nTageszulassung • Andere Transporter/Lkw bis 7,5 t • EZ 12/2025 • 17 km • 151 kW (205 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(7)"
+    },
+    {
+      "title": "Ford Transit Custom Kasten 300 Trend Tageszulassung",
+      "price_raw": "29.992 € (Netto)¹",
+      "first_registration": "09/2024",
+      "mileage_km": "45",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Custom Kasten 300 Trend Tageszulassung\n29.992 € (Netto)¹\n35.690 € (Brutto)\nTageszulassung • Kastenwagen • EZ 09/2024 • 45 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(7)"
+    },
+    {
+      "title": "Ford Transit Custom Kasten 280 Trend Tageszulassung",
+      "price_raw": "29.992 € (Netto)¹",
+      "first_registration": "09/2024",
+      "mileage_km": "45",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Custom Kasten 280 Trend Tageszulassung\n29.992 € (Netto)¹\n35.690 € (Brutto)\nTageszulassung • Kastenwagen • EZ 09/2024 • 45 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(7)"
+    },
+    {
+      "title": "Ford Transit Custom Kasten 280 L1 Trend",
+      "price_raw": "14.277 € (Netto)¹",
+      "first_registration": "09/2020",
+      "mileage_km": "69847",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Custom Kasten 280 L1 Trend\n14.277 € (Netto)¹\n16.990 € (Brutto)\nFinanzierung ab 181 € mtl.\nKastenwagen • EZ 09/2020 • 69.847 km • 77 kW (105 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(7)"
+    },
+    {
+      "title": "Ford Transit Kasten 350 L3 Trend 170 PS AHK",
+      "price_raw": "20.160 € (Netto)¹",
+      "first_registration": "02/2021",
+      "mileage_km": "53491",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Kasten 350 L3 Trend 170 PS AHK\n20.160 € (Netto)¹\n23.990 € (Brutto)\nFinanzierung ab 255 € mtl.\nKastenwagen hoch + lang • EZ 02/2021 • 53.491 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(7)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2842 219485412",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2842 219485412"
+    ],
+    "raw_modal_text": "Autohaus Espey GmbH & Co. KG HRB 6505\nFord TransitCenter 2.0 - Gewerbepartner\nHerzlich willkommen beim AUTOHAUS ESPEY\nAdresse\nPrinzenstrasse 101\nDE-47475 Kamp-Lintfort\nKontakt\nTel.: +49 (0)2842 219485412\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n24 Jahren\nInternet\nhttps://www.autohaus-espey.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,83 @@
+{
+  "haendler_id": "C0005998",
+  "slug": "SALEHGBR",
+  "url": "https://home.mobile.de/SALEHGBR",
+  "deep_scraped": true,
+  "telephone": "+491708920135",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Bus\n(5)": 5
+  },
+  "vehicle_count_found": 5,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz Travego 16 RHD M",
+      "price_raw": "179.500 € (Netto)¹",
+      "first_registration": "08/2017",
+      "mileage_km": "329000",
+      "power_kw": "315",
+      "power_hp": "428",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Travego 16 RHD M\n179.500 € (Netto)¹\n213.605 € (Brutto)\nFinanzierung ab 1.861 € mtl.\nReisebus • 52 Sitze • EZ 08/2017 • 329.000 km • 315 kW (428 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Bus\n(5)"
+    },
+    {
+      "title": "Setra 516 HD",
+      "price_raw": "129.500 € (Netto)¹",
+      "first_registration": "04/2014",
+      "mileage_km": "579500",
+      "power_kw": "315",
+      "power_hp": "428",
+      "fuel_type": "Diesel",
+      "raw_text": "Setra 516 HD\n129.500 € (Netto)¹\n154.105 € (Brutto)\nFinanzierung ab 1.634 € mtl.\nReisebus • 46 Sitze • EZ 04/2014 • 579.500 km • 315 kW (428 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Bus\n(5)"
+    },
+    {
+      "title": "Setra 517 HD",
+      "price_raw": "219.500 € (Netto)¹",
+      "first_registration": "01/2017",
+      "mileage_km": "449500",
+      "power_kw": "315",
+      "power_hp": "428",
+      "fuel_type": "Diesel",
+      "raw_text": "Setra 517 HD\n219.500 € (Netto)¹\n261.205 € (Brutto)\nReisebus • 60 Sitze • EZ 01/2017 • 449.500 km • 315 kW (428 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Bus\n(5)"
+    },
+    {
+      "title": "MAN R07 Lion´s Coach",
+      "price_raw": "269.500 € (Netto)¹",
+      "first_registration": "11/2024",
+      "mileage_km": "69500",
+      "power_kw": "324",
+      "power_hp": "441",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN R07 Lion´s Coach\n269.500 € (Netto)¹\n320.705 € (Brutto)\nReisebus • 55 Sitze • EZ 11/2024 • 69.500 km • 324 kW (441 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Bus\n(5)"
+    },
+    {
+      "title": "MAN Lion´s Coach R09",
+      "price_raw": "159.500 € (Netto)¹",
+      "first_registration": "06/2019",
+      "mileage_km": "412900",
+      "power_kw": "338",
+      "power_hp": "460",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN Lion´s Coach R09\n159.500 € (Netto)¹\n189.805 € (Brutto)\nReisebus • 55 Sitze • EZ 06/2019 • 412.900 km • 338 kW (460 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Bus\n(5)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2237 506990113",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2237 506990113"
+    ],
+    "raw_modal_text": "Saleh GmbH\nSaleh GmbH\nHerzlich willkommen bei Saleh GmbH\n\nBesuchen Sie unsere Website.\n\nhome.mobile.de/SALEHGBR#ses\n\n\n\n\nWWW.SALEH-BUS.DE\n\nHerzlich willkommen bei Saleh GmbH\nHerzlich willkommen bei Saleh GmbH\nAdresse\nMax-Planck Str.11\nDE-50171 Kerpen bei Köln\nKontakt\nTel.: +49 (0)2237 506990113\nWir sprechen\nDeutsch\nBei mobile.de seit\n20 Jahren\nInternet\nhttps://www.saleh-bus.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

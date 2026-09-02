@@ -1,0 +1,27 @@
+{
+  "haendler_id": "C0003290",
+  "slug": "DorukAutomobile",
+  "url": "https://home.mobile.de/DorukAutomobile",
+  "deep_scraped": true,
+  "telephone": "+491628838831",
+  "rating_value": "5",
+  "review_count": "8",
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 162 8838831",
+    "fax": "+49 162 8838831",
+    "all_numbers_found": [
+      "+49 162 8838831"
+    ],
+    "raw_modal_text": "Doruk Automobile\n5 Sterne\n(8)\nDoruk Automobile\nDoruk Automobile\nAdresse\nAn der Aue 14\nDE-45739 Oer-Erkenschwick\nKontakt\nTel.: +49 162 8838831\nTel. 2: +49 162 8838831\nMobil: +49 162 8838831\nFax: +49 162 8838831\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

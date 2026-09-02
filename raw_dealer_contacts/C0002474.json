@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0002474",
+  "slug": "AvantiFahrraederHalle",
+  "url": "https://home.mobile.de/AvantiFahrraederHalle",
+  "deep_scraped": true,
+  "telephone": "+4952015707",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 51,
+  "category_breakdown": {
+    "E-Bike\n(51)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Stevens E-Comuna 7.4.1 HT L",
+      "price_raw": "3.699 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Stevens E-Comuna 7.4.1 HT L\n3.699 €¹\nNeufahrzeug • Trekkingrad • 400 Wh • 21 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "Stevens E-Getaway 7.4.1 FEQ 56 cm",
+      "price_raw": "3.999 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Stevens E-Getaway 7.4.1 FEQ 56 cm\n3.999 €¹\nNeufahrzeug • Rennrad • 400 Wh • 19 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "Stevens E-Livenza 6.4.1 HT L",
+      "price_raw": "3.299 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Stevens E-Livenza 6.4.1 HT L\n3.299 €¹\nNeufahrzeug • Trekkingrad • 400 Wh • 20 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "Stevens E-Livenza 7.4.1 LT M",
+      "price_raw": "3.599 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Stevens E-Livenza 7.4.1 LT M\n3.599 €¹\nNeufahrzeug • Trekkingrad • 400 Wh • 21 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "Stevens E-6X Tour LT LT 46cm",
+      "price_raw": "2.499 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Stevens E-6X Tour LT LT 46cm\n2.499 €¹\nNeufahrzeug • Crossrad • 545 Wh • 25 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "Stevens E-6X Tour HT HT 58cm",
+      "price_raw": "3.419 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Stevens E-6X Tour HT HT 58cm\n3.419 €¹\nNeufahrzeug • Crossrad • 545 Wh • 25 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "Moustache Mardi 27.2 45 cm - M",
+      "price_raw": "3.699 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Moustache Mardi 27.2 45 cm - M\n3.699 €¹\nNeufahrzeug • Crossrad • 540 Wh • 28 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "Stevens E-4X Tour LT LT 50cm",
+      "price_raw": "3.199 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Stevens E-4X Tour LT LT 50cm\n3.199 €¹\nNeufahrzeug • Mountainbike • 400 Wh • 22 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "i:SY Speed R14 ZR F 47 cm / 20\"",
+      "price_raw": "6.649 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "i:SY Speed R14 ZR F 47 cm / 20\"\n6.649 €¹\nNeufahrzeug • Citybike • 20 Zoll • 500 Wh • 24 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "i:SY S8 K 47 cm",
+      "price_raw": "3.999 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "i:SY S8 K 47 cm\n3.999 €¹\nNeufahrzeug • Citybike • 20 Zoll • 545 Wh\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "i:SY N3.8 ZR 47 cm",
+      "price_raw": "4.699 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "i:SY N3.8 ZR 47 cm\n4.699 €¹\nNeufahrzeug • Citybike • 20 Zoll • 545 Wh\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "i:SY N3.8 ZR 47 cm",
+      "price_raw": "4.599 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "i:SY N3.8 ZR 47 cm\n4.599 €¹\nNeufahrzeug • Citybike • 20 Zoll • 545 Wh\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "i:SY Skyfly S10 47 cm",
+      "price_raw": "4.000 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "i:SY Skyfly S10 47 cm\n4.000 €¹\nNeufahrzeug • Citybike • 20 Zoll • 545 Wh • 18 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "i:SY Skyfly E5 ZR F 47 cm",
+      "price_raw": "5.599 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "i:SY Skyfly E5 ZR F 47 cm\n5.599 €¹\nNeufahrzeug • Citybike • 20 Zoll • 545 Wh • 19 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "i:SY S8 ZR F 47 cm",
+      "price_raw": "3.899 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "i:SY S8 ZR F 47 cm\n3.899 €¹\nNeufahrzeug • Citybike • 20 Zoll • 545 Wh • 24 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "i:SY S10 Adventure 47 cm",
+      "price_raw": "4.599 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "i:SY S10 Adventure 47 cm\n4.599 €¹\nNeufahrzeug • Citybike • 20 Zoll • 545 Wh • 25 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "Stevens E-6X Tour HT HT 55cm",
+      "price_raw": "3.799 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Stevens E-6X Tour HT HT 55cm\n3.799 €¹\nNeufahrzeug • Mountainbike • 545 Wh • 24 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "i:SY E5 ZR F CX Century 47 cm",
+      "price_raw": "4.999 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "i:SY E5 ZR F CX Century 47 cm\n4.999 €¹\nNeufahrzeug • Citybike • 20 Zoll • 545 Wh • 24 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "i:SY E5 ZR F CX Century 47 cm",
+      "price_raw": "4.999 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "i:SY E5 ZR F CX Century 47 cm\n4.999 €¹\nNeufahrzeug • Citybike • 20 Zoll • 545 Wh • 24 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    },
+    {
+      "title": "i:SY Cargo P12 ZR Maxi Long John 47 cm",
+      "price_raw": "7.299 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "i:SY Cargo P12 ZR Maxi Long John 47 cm\n7.299 €¹\nNeufahrzeug • Andere • 20 Zoll • 800 Wh • 33 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(51)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5201 5707",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5201 5707"
+    ],
+    "raw_modal_text": "Avanti Fahrräder - Halle\nAvanti Fahrräder - Halle\nAdresse\nLange Str. 70\nDE-33790 Halle\nKontakt\nTel.: +49 (0)5201 5707\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

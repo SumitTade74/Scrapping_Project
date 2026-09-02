@@ -1,0 +1,240 @@
+{
+  "haendler_id": "C0000583",
+  "slug": "IMPERIALCARS",
+  "url": "https://home.mobile.de/IMPERIALCARS",
+  "contact": {
+    "telephone": "+4915206310205",
+    "rating_value": "5",
+    "review_count": "105"
+  },
+  "category_breakdown": {
+    "default": {
+      "found": 20,
+      "stated": null
+    }
+  },
+  "vehicle_count_found": 20,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz C 400 4Matic Lim./1.HAND/89TKM/SCHIEBEDACH/EXCLU",
+      "price_raw": "29.990 €¹",
+      "first_registration": "11/2018",
+      "mileage_km": "88786",
+      "power_kw": "245",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 400 4Matic Lim./1.HAND/89TKM/SCHIEBEDACH/EXCLU\n29.990 €¹\nFinanzierung ab 287 € mtl.\nUnfallfrei • EZ 11/2018 • 88.786 km • 245 kW (333 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz C 180 Coupe/55TKM/PANORAMADACH/BI-XENON/LEDER/",
+      "price_raw": "23.990 €",
+      "first_registration": "04/2017",
+      "mileage_km": "55373",
+      "power_kw": "115",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 Coupe/55TKM/PANORAMADACH/BI-XENON/LEDER/\n23.990 €\nFinanzierung ab 230 € mtl.\nUnfallfrei • EZ 04/2017 • 55.373 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Audi Q5 quattro design S-LINE/LEDER/R-KAMERA/OPTIK/SH",
+      "price_raw": "27.990 €",
+      "first_registration": "08/2018",
+      "mileage_km": "115383",
+      "power_kw": "185",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Audi Q5 quattro design S-LINE/LEDER/R-KAMERA/OPTIK/SH\n27.990 €\nFinanzierung ab 268 € mtl.\nUnfallfrei • EZ 08/2018 • 115.383 km • 185 kW (252 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz E 220 d T-Modell/1.HAND/70TKM/NAVI/SHZ/PDC/",
+      "price_raw": "25.990 €",
+      "first_registration": "08/2019",
+      "mileage_km": "70455",
+      "power_kw": "143",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 220 d T-Modell/1.HAND/70TKM/NAVI/SHZ/PDC/\n25.990 €\nFinanzierung ab 249 € mtl.\nUnfallfrei • EZ 08/2019 • 70.455 km • 143 kW (194 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz Vito Tourer CDI Pro extralang/9-SITZER/AUTOMATIK",
+      "price_raw": "34.990 €¹",
+      "first_registration": "03/2021",
+      "mileage_km": "104646",
+      "power_kw": "140",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito Tourer CDI Pro extralang/9-SITZER/AUTOMATIK\n34.990 €¹\nFinanzierung ab 335 € mtl.\nEZ 03/2021 • 104.646 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Volkswagen Sharan Comfortline BMT/7-SITZER/91TKM/2.HAND/GEP",
+      "price_raw": "14.750 €",
+      "first_registration": "05/2011",
+      "mileage_km": "90576",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Sharan Comfortline BMT/7-SITZER/91TKM/2.HAND/GEP\n14.750 €\nFinanzierung ab 142 € mtl.\nUnfallfrei • EZ 05/2011 • 90.576 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Audi S4 Avant 3.0 TFSI quattro/KEYLESS/MEMORY-S/XENON",
+      "price_raw": "23.990 €",
+      "first_registration": "04/2014",
+      "mileage_km": "134647",
+      "power_kw": "245",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Audi S4 Avant 3.0 TFSI quattro/KEYLESS/MEMORY-S/XENON\n23.990 €\nFinanzierung ab 230 € mtl.\nUnfallfrei • EZ 04/2014 • 134.647 km • 245 kW (333 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Volkswagen Crafter Kasten 35 mittellang/VOLLAUSSTATTUNG/XEN",
+      "price_raw": "26.990 €¹",
+      "first_registration": "09/2020",
+      "mileage_km": "122456",
+      "power_kw": "130",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter Kasten 35 mittellang/VOLLAUSSTATTUNG/XEN\n26.990 €¹\nFinanzierung ab 259 € mtl.\nUnfallfrei • EZ 09/2020 • 122.456 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz A 160/2.HAND/75TKM/KLIMA/GEPFLEGT/ELEGANCE/SHZ//",
+      "price_raw": "6.990 €",
+      "first_registration": "03/2010",
+      "mileage_km": "75676",
+      "power_kw": "70",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 160/2.HAND/75TKM/KLIMA/GEPFLEGT/ELEGANCE/SHZ//\n6.990 €\nFinanzierung ab 67 € mtl.\nUnfallfrei • EZ 03/2010 • 75.676 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Ford Mondeo Turnier Titanium/AUTOMATIK/XENON/89TKM/GE",
+      "price_raw": "14.990 €",
+      "first_registration": "06/2015",
+      "mileage_km": "89464",
+      "power_kw": "176",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Mondeo Turnier Titanium/AUTOMATIK/XENON/89TKM/GE\n14.990 €\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 06/2015 • 89.464 km • 176 kW (239 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Opel Insignia B Grand Sport Innovation/NAVI/R-KAMERA/",
+      "price_raw": "15.990 €",
+      "first_registration": "05/2019",
+      "mileage_km": "86564",
+      "power_kw": "121",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Insignia B Grand Sport Innovation/NAVI/R-KAMERA/\n15.990 €\nFinanzierung ab 154 € mtl.\nUnfallfrei • EZ 05/2019 • 86.564 km • 121 kW (165 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Smart ForTwo coupe/AUTOMATIK/1.HAND/KLIMAAUTO/94TKM/",
+      "price_raw": "10.490 €",
+      "first_registration": "06/2018",
+      "mileage_km": "94737",
+      "power_kw": "52",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Smart ForTwo coupe/AUTOMATIK/1.HAND/KLIMAAUTO/94TKM/\n10.490 €\nFinanzierung ab 101 € mtl.\nUnfallfrei • EZ 06/2018 • 94.737 km • 52 kW (71 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Volkswagen Golf VI Highline 1.8T/AUTOMATIK/2.HAND/NAVI/SHZ/",
+      "price_raw": "8.450 €",
+      "first_registration": "12/2009",
+      "mileage_km": "126383",
+      "power_kw": "118",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VI Highline 1.8T/AUTOMATIK/2.HAND/NAVI/SHZ/\n8.450 €\nFinanzierung ab 81 € mtl.\nUnfallfrei • EZ 12/2009 • 126.383 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Iveco Daily Fahrgestell Doppelkabine 35 S Pritsche/99",
+      "price_raw": "16.990 €",
+      "first_registration": "12/2017",
+      "mileage_km": "99377",
+      "power_kw": "85",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco Daily Fahrgestell Doppelkabine 35 S Pritsche/99\n16.990 €\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 12/2017 • 99.377 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Ford Grand Tourneo Connect Titanium 2.Hand/7-SITZER/P",
+      "price_raw": "21.990 €",
+      "first_registration": "01/2020",
+      "mileage_km": "90383",
+      "power_kw": "88",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Grand Tourneo Connect Titanium 2.Hand/7-SITZER/P\n21.990 €\nFinanzierung ab 211 € mtl.\nUnfallfrei • EZ 01/2020 • 90.383 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "BMW 116 i/2.HAND/STEUERKETTE-NEU/XENON/GEPFLEGT/KLIM",
+      "price_raw": "7.450 €",
+      "first_registration": "03/2012",
+      "mileage_km": "144757",
+      "power_kw": "100",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 116 i/2.HAND/STEUERKETTE-NEU/XENON/GEPFLEGT/KLIM\n7.450 €\nFinanzierung ab 72 € mtl.\nUnfallfrei • EZ 03/2012 • 144.757 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Audi Q5 50 TFSI e quattro sport/S-LINE/R-KAMERA/2.HAN",
+      "price_raw": "29.990 €",
+      "first_registration": "04/2021",
+      "mileage_km": "106353",
+      "power_kw": "185",
+      "power_hp": null,
+      "fuel_type": "Hybrid",
+      "raw_text": "Audi Q5 50 TFSI e quattro sport/S-LINE/R-KAMERA/2.HAN\n29.990 €\nFinanzierung ab 287 € mtl.\nUnfallfrei • EZ 04/2021 • 106.353 km • 185 kW (252 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Dodge Grand Caravan/7-SITZER/VOLLAUSSTATTUNG/132TKM/GE",
+      "price_raw": "14.990 €",
+      "first_registration": "07/2014",
+      "mileage_km": "132373",
+      "power_kw": "208",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Dodge Grand Caravan/7-SITZER/VOLLAUSSTATTUNG/132TKM/GE\n14.990 €\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 07/2014 • 132.373 km • 208 kW (283 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Land Rover Defender S/FRONT-R-KAMERA/2.HAND/91TKM/GEPFLEGT/",
+      "price_raw": "45.990 €¹",
+      "first_registration": "03/2021",
+      "mileage_km": "91637",
+      "power_kw": "147",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Defender S/FRONT-R-KAMERA/2.HAND/91TKM/GEPFLEGT/\n45.990 €¹\nFinanzierung ab 441 € mtl.\nUnfallfrei • EZ 03/2021 • 91.637 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mitsubishi Eclipse Cross DIAMANT EDITION 2WD/51TKM/1.HAND/G",
+      "price_raw": "19.990 €",
+      "first_registration": "11/2020",
+      "mileage_km": "51304",
+      "power_kw": "120",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Eclipse Cross DIAMANT EDITION 2WD/51TKM/1.HAND/G\n19.990 €\nFinanzierung ab 192 € mtl.\nUnfallfrei • EZ 11/2020 • 51.304 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    }
+  ]
+}

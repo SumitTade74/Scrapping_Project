@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0005057",
+  "slug": "MDTUNINGKFZSERVICE",
+  "url": "https://home.mobile.de/MDTUNINGKFZSERVICE",
+  "deep_scraped": true,
+  "telephone": "+4901729505554",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Ford Transit Courier Trend",
+      "price_raw": "6.900 €",
+      "first_registration": "04/2018",
+      "mileage_km": "141950",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Transit Courier Trend\n6.900 €\nFinanzierung ab 72 € mtl.\nEZ 04/2018 • 141.950 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Land Rover Range Rover V8 TD Westminster",
+      "price_raw": "9.900 €",
+      "first_registration": "05/2011",
+      "mileage_km": "207503",
+      "power_kw": "230",
+      "power_hp": "313",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover V8 TD Westminster\n9.900 €\nFinanzierung ab 103 € mtl.\nBeschädigt • EZ 05/2011 • 207.503 km • 230 kW (313 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Ford Mondeo Turnier Titanium S",
+      "price_raw": "4.250 €",
+      "first_registration": "02/2014",
+      "mileage_km": "269899",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Mondeo Turnier Titanium S\n4.250 €\nFinanzierung ab 45 € mtl.\nEZ 02/2014 • 269.899 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2243 848994013",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2243 848994013"
+    ],
+    "raw_modal_text": "MD TUNING KFZ-SERVICE\nMD TUNING KFZ-SERVICE\nAdresse\nIM AUEL 39\nDE-53783 EITORF\nKontakt\nTel.: +49 (0)2243 848994013\nWir sprechen\nDeutsch\nBei mobile.de seit\n9 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

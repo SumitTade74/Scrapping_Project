@@ -1,0 +1,249 @@
+{
+  "haendler_id": "C0004254",
+  "slug": "INNOBEKOGMBHCOKG",
+  "url": "https://home.mobile.de/INNOBEKOGMBHCOKG",
+  "deep_scraped": true,
+  "telephone": "+4952539355401",
+  "rating_value": "4.6",
+  "review_count": "83",
+  "vehicle_count": 20,
+  "category_breakdown": {
+    "Pkw\n(18)": 18,
+    "Motorrad\n(2)": 2
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Audi A6 Avant 2.0 TFSI quattro S tronic S Line Sportp",
+      "price_raw": "27.980 €",
+      "first_registration": "08/2018",
+      "mileage_km": "86458",
+      "power_kw": "185",
+      "power_hp": "252",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A6 Avant 2.0 TFSI quattro S tronic S Line Sportp\n27.980 €\nFinanzierung ab 254 € mtl.\nEZ 08/2018 • 86.458 km • 185 kW (252 PS) • Benzin\nSitzheizung*Navi\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW 218i Gran Tourer Aut. Sport Line*Pano*Sitzheizun",
+      "price_raw": "15.480 €¹",
+      "first_registration": "04/2016",
+      "mileage_km": "84800",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 218i Gran Tourer Aut. Sport Line*Pano*Sitzheizun\n15.480 €¹\nFinanzierung ab 141 € mtl.\nEZ 04/2016 • 84.800 km • 100 kW (136 PS) • Benzin\nPano*Sitzheizung\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW 520d xDrive Touring Aut.*M Sport Paket*HeadUp*AH",
+      "price_raw": "30.980 €",
+      "first_registration": "08/2020",
+      "mileage_km": "100000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 520d xDrive Touring Aut.*M Sport Paket*HeadUp*AH\n30.980 €\nFinanzierung ab 281 € mtl.\nEZ 08/2020 • 100.000 km • 140 kW (190 PS) • Diesel\nAHK*HeadUp*\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 400 d 4Matic 9G-TRONIC AMG Line Plus*AHK*Kam",
+      "price_raw": "44.980 €",
+      "first_registration": "02/2022",
+      "mileage_km": "83500",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 400 d 4Matic 9G-TRONIC AMG Line Plus*AHK*Kam\n44.980 €\nFinanzierung ab 408 € mtl.\nEZ 02/2022 • 83.500 km • 243 kW (330 PS) • Diesel\nAHK*Kamera*Leder\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW X3 xDrive30d Aut. Luxury Line*PANO*STAND*AHK",
+      "price_raw": "29.480 €",
+      "first_registration": "08/2018",
+      "mileage_km": "129479",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X3 xDrive30d Aut. Luxury Line*PANO*STAND*AHK\n29.480 €\nFinanzierung ab 267 € mtl.\nEZ 08/2018 • 129.479 km • 195 kW (265 PS) • Diesel\nAnhängerkupplung\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 250 d 4Matic 9G-TRONIC Exclusive*Pano*Sitzhe",
+      "price_raw": "24.480 €",
+      "first_registration": "01/2016",
+      "mileage_km": "136074",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 250 d 4Matic 9G-TRONIC Exclusive*Pano*Sitzhe\n24.480 €\nFinanzierung ab 222 € mtl.\nEZ 01/2016 • 136.074 km • 150 kW (204 PS) • Diesel\nPano*Sitzheizung\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz EQC 400 4Matic AMG Line*AHK*Allrad*Sitzh",
+      "price_raw": "29.980 €¹",
+      "first_registration": "10/2020",
+      "mileage_km": "106500",
+      "power_kw": "300",
+      "power_hp": "408",
+      "fuel_type": "Elektro",
+      "raw_text": "Mercedes-Benz EQC 400 4Matic AMG Line*AHK*Allrad*Sitzh\n29.980 €¹\nFinanzierung ab 272 € mtl.\nEZ 10/2020 • 106.500 km • 300 kW (408 PS) • Elektro\nAHK*Allrad*Sitzh\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Jeep Renegade 1.4 MultiAir DSG Longitude*Navi*Klima",
+      "price_raw": "11.980 €",
+      "first_registration": "08/2017",
+      "mileage_km": "93300",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Jeep Renegade 1.4 MultiAir DSG Longitude*Navi*Klima\n11.980 €\nFinanzierung ab 109 € mtl.\nTageszulassung • EZ 08/2017 • 93.300 km • 103 kW (140 PS) • Benzin\nNAVI*Klima\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Audi e-tron 50 quattro Launch Edition Plus Pro Line*A",
+      "price_raw": "25.980 €¹",
+      "first_registration": "12/2019",
+      "mileage_km": "72500",
+      "power_kw": "230",
+      "power_hp": "313",
+      "fuel_type": "Elektro",
+      "raw_text": "Audi e-tron 50 quattro Launch Edition Plus Pro Line*A\n25.980 €¹\nFinanzierung ab 236 € mtl.\nEZ 12/2019 • 72.500 km • 230 kW (313 PS) • Elektro\nPano*Sitzheizung*AHK\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Corvette C7 6.2 Stingray Cabrio*XENON*NAV*LEDER*HINGUCKER",
+      "price_raw": "49.980 €",
+      "first_registration": "01/2014",
+      "mileage_km": "45299",
+      "power_kw": "343",
+      "power_hp": "466",
+      "fuel_type": "Benzin",
+      "raw_text": "Corvette C7 6.2 Stingray Cabrio*XENON*NAV*LEDER*HINGUCKER\n49.980 €\nFinanzierung ab 453 € mtl.\nReparierter Unfallschaden • EZ 01/2014 • 45.299 km • 343 kW (466 PS) • Benzin\nNAVI+XENON\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Jeep Cherokee 2.2 MJ II Automatik*Limited",
+      "price_raw": "9.980 €",
+      "first_registration": "11/2018",
+      "mileage_km": "105939",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Diesel",
+      "raw_text": "Jeep Cherokee 2.2 MJ II Automatik*Limited\n9.980 €\nFinanzierung ab 91 € mtl.\nTageszulassung • EZ 11/2018 • 105.939 km • 143 kW (194 PS) • Diesel\nXENON*Sitzheizung\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Kia Sportage 2.0 CRDi Platinum Edition 4WD*Pano*Navi",
+      "price_raw": "7.990 €",
+      "first_registration": "04/2015",
+      "mileage_km": "116500",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Kia Sportage 2.0 CRDi Platinum Edition 4WD*Pano*Navi\n7.990 €\nFinanzierung ab 73 € mtl.\nBeschädigt • Unfallfrei • Nicht fahrtauglich • EZ 04/2015 • 116.500 km • 100 kW (136 PS) • Diesel\nXENON*Pano*AHK\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Renault Koleo dCi 190 4WD X-tronic INITIALE PARIS*AHK",
+      "price_raw": "18.790 €¹",
+      "first_registration": "05/2020",
+      "mileage_km": "52571",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Koleo dCi 190 4WD X-tronic INITIALE PARIS*AHK\n18.790 €¹\nFinanzierung ab 171 € mtl.\nUnfallfrei • EZ 05/2020 • 52.571 km • 140 kW (190 PS) • Diesel\nschwenkbare AHK\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Peugeot 208 Blue-HDi 120 Stop&Start Allure*Leder*Sitzhei",
+      "price_raw": "7.890 €",
+      "first_registration": "09/2017",
+      "mileage_km": "138718",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot 208 Blue-HDi 120 Stop&Start Allure*Leder*Sitzhei\n7.890 €\nFinanzierung ab 72 € mtl.\nEZ 09/2017 • 138.718 km • 88 kW (120 PS) • Diesel\nSitzheizung*Leder\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Jaguar XE 20d*360Kamera*Sitzheizung",
+      "price_raw": "11.980 €",
+      "first_registration": "07/2015",
+      "mileage_km": "145096",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Jaguar XE 20d*360Kamera*Sitzheizung\n11.980 €\nFinanzierung ab 109 € mtl.\nEZ 07/2015 • 145.096 km • 132 kW (179 PS) • Diesel\n360Kamera*Sitzheizung\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW 840Ci*TÜV NEU*NEUE LACKIERUNG*HINGUCKER",
+      "price_raw": "29.480 €",
+      "first_registration": "04/1995",
+      "mileage_km": "115000",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 840Ci*TÜV NEU*NEUE LACKIERUNG*HINGUCKER\n29.480 €\nFinanzierung ab 313 € mtl.\nEZ 04/1995 • 115.000 km • 210 kW (286 PS) • Benzin\nHingucker\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "NEUBMW Z3 roadster 2.8*M Felgen",
+      "price_raw": "17.980 €",
+      "first_registration": "04/2001",
+      "mileage_km": "167000",
+      "power_kw": "142",
+      "power_hp": "193",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW Z3 roadster 2.8*M Felgen\n17.980 €\nFinanzierung ab 191 € mtl.\nEZ 04/2001 • 167.000 km • 142 kW (193 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW Z3 roadster 2.0 M Sportlenkrad*SHZ*KLIMA*LEDER",
+      "price_raw": "6.980 €",
+      "first_registration": "05/2000",
+      "mileage_km": "236427",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW Z3 roadster 2.0 M Sportlenkrad*SHZ*KLIMA*LEDER\n6.980 €\nFinanzierung ab 74 € mtl.\nEZ 05/2000 • 236.427 km • 110 kW (150 PS) • Benzin\nLEDER*M LENKRAD\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW R 1200 GS*Dynamik+Komfort+Touring Paket*LED",
+      "price_raw": "9.980 €",
+      "first_registration": "01/2017",
+      "mileage_km": "19900",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1200 GS*Dynamik+Komfort+Touring Paket*LED\n9.980 €\nFinanzierung ab 106 € mtl.\nEnduro/Reiseenduro • EZ 01/2017 • 19.900 km • 92 kW (125 PS) • 1.170 cm³ • Benzin\nTouring Paket\nKontakt\nParken",
+      "category_label": "Motorrad\n(2)"
+    },
+    {
+      "title": "Harley-Davidson Dyna (FXDL)*absoluter Hingucker",
+      "price_raw": "8.890 €",
+      "first_registration": "03/2002",
+      "mileage_km": "19500",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Dyna (FXDL)*absoluter Hingucker\n8.890 €\nFinanzierung ab 95 € mtl.\nChopper/Cruiser • EZ 03/2002 • 19.500 km • 50 kW (68 PS) • 1.449 cm³ • Benzin\n*absoluter Hingucker*\nKontakt\nParken",
+      "category_label": "Motorrad\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5253 972990674",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5253 972990674"
+    ],
+    "raw_modal_text": "Autohaus innobeko GmbH & Co.KG Innovation-Begeisterung-Kompetenz\n4.6 Sterne\n(83)\nAutohaus innobeko\nAdresse\nDringenberger Str. 62\nDE-33014 Bad Driburg\nKontakt\nTel.: +49 (0)5253 972990674\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n8 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0003203",
+  "slug": "DEINHARDTAUTOHANDEL",
+  "url": "https://home.mobile.de/DEINHARDTAUTOHANDEL",
+  "deep_scraped": true,
+  "telephone": "+491732751538",
+  "rating_value": "5",
+  "review_count": "131",
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "NEUMercedes-Benz S 500 AMG 4Matic,M-Hybrid;Designo,FULL!52857,-€",
+      "price_raw": "62.900 €¹",
+      "first_registration": "08/2024",
+      "mileage_km": "34200",
+      "power_kw": "347",
+      "power_hp": "472",
+      "fuel_type": "Hybrid",
+      "raw_text": "NEUMercedes-Benz S 500 AMG 4Matic,M-Hybrid;Designo,FULL!52857,-€\n62.900 €¹\nFinanzierung ab 667 € mtl.\nBeschädigt • Unfallfrei • EZ 08/2024 • 34.200 km • 347 kW (472 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "NEUFerrari FF f151,Carbon,Keramic,deutsches Fahrzeug 661PS",
+      "price_raw": "89.900 €",
+      "first_registration": "02/2016",
+      "mileage_km": "63000",
+      "power_kw": "486",
+      "power_hp": "661",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFerrari FF f151,Carbon,Keramic,deutsches Fahrzeug 661PS\n89.900 €\nFinanzierung ab 935 € mtl.\nBeschädigt • EZ 02/2016 • 63.000 km • 486 kW (661 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "NEUPorsche 911 GT3 CLUBSPORT,Liftsystem,Carbon,117563,-€",
+      "price_raw": "139.900 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "15000",
+      "power_kw": "375",
+      "power_hp": "510",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUPorsche 911 GT3 CLUBSPORT,Liftsystem,Carbon,117563,-€\n139.900 €¹\nFinanzierung ab 1.484 € mtl.\nBeschädigt • EZ 07/2022 • 15.000 km • 375 kW (510 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2306 374483823",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2306 374483823"
+    ],
+    "raw_modal_text": "Deinhardt Auto-/Baumaschinenhandel\n5 Sterne\n(131)\nDeinhardt Auto/Baumaschinenhandel\nAdresse\nGahmener Str.199\nDE-44532 Lünen\nKontakt\nTel.: +49 (0)2306 374483823\nWir sprechen\nDeutsch, Polski\nBei mobile.de seit\n20 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

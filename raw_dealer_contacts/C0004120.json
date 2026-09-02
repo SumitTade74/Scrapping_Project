@@ -1,0 +1,83 @@
+{
+  "haendler_id": "C0004120",
+  "slug": "HILLEBRAND-HUGE",
+  "url": "https://home.mobile.de/HILLEBRAND-HUGE",
+  "deep_scraped": true,
+  "telephone": "+49025333567",
+  "rating_value": "5",
+  "review_count": "92",
+  "vehicle_count": 4,
+  "category_breakdown": {
+    "Pkw\n(4)": 5
+  },
+  "vehicle_count_found": 5,
+  "vehicles": [
+    {
+      "title": "Porsche Cayman S",
+      "price_raw": "47.890 €",
+      "first_registration": "08/2010",
+      "mileage_km": "55856",
+      "power_kw": "235",
+      "power_hp": "320",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nPorsche Cayman S\n47.890 €\nFinanzierung ab 508 € mtl.\nUnfallfrei • EZ 08/2010 • 55.856 km • 235 kW (320 PS) • Benzin\nSport-Auspuffanlage\nSport-Chrono-Paket +\nSportsitze\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "Renault Kadjar TCe 160 EDC GPF Bose Edition",
+      "price_raw": "15.690 €",
+      "first_registration": "12/2019",
+      "mileage_km": "71418",
+      "power_kw": "117",
+      "power_hp": "159",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Kadjar TCe 160 EDC GPF Bose Edition\n15.690 €\nFinanzierung ab 167 € mtl.\nUnfallfrei • EZ 12/2019 • 71.418 km • 117 kW (159 PS) • Benzin\nAnhängerkupplung\nSoundsystem\nRückfahrkamera\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "Porsche Cayman S",
+      "price_raw": "47.890 €",
+      "first_registration": "08/2010",
+      "mileage_km": "55856",
+      "power_kw": "235",
+      "power_hp": "320",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Cayman S\n47.890 €\nFinanzierung ab 508 € mtl.\nUnfallfrei • EZ 08/2010 • 55.856 km • 235 kW (320 PS) • Benzin\nSport-Auspuffanlage\nSport-Chrono-Paket +\nSportsitze\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "Renault Clio TCe 90 Techno",
+      "price_raw": "16.990 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "19127",
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio TCe 90 Techno\n16.990 €¹\nFinanzierung ab 181 € mtl.\nUnfallfrei • EZ 05/2025 • 19.127 km • 67 kW (91 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "MGF 1.8i 88 kW",
+      "price_raw": "3.990 €",
+      "first_registration": "01/2001",
+      "mileage_km": "64968",
+      "power_kw": "88",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "MGF 1.8i 88 kW\n3.990 €\nFinanzierung ab 43 € mtl.\nEZ 01/2001 • 64.968 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2533 642991619",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2533 642991619"
+    ],
+    "raw_modal_text": "Autohaus Hillebrand & Huge GmbH\n5 Sterne\n(92)\nAutohaus Hillebrand & Huge GmbH\nBesuchen Sie uns und testen Sie unseren Service!\n\nDie Firma Hillebrand & Huge GmbH begann im Jahr 1985 als Mehrmarken-Händler für \"Jahreswagen\" und \"Junge Gebrauchtfahrzeuge\". Das Unternehmen betreibt zusätzlich eine Kraftfahrzeug-Meisterwerkstatt und bietet seinen Kunden einen umfassenden Werkstattservice für alle Fabrikate. Seit 1989 ist die Firma Hillebrand & Huge GmbH der Renault Organisation als Renault Servicebetrieb verbunden. Beratung, kompetenter Service sowie Kundenzufriedenheit stehen für uns an erster Stelle. Service der überzeugt!\n\nAdresse\nFeldstiege 54\nDE-48161 Muenster\nKontakt\nTel.: +49 (0)2533 642991619\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n24 Jahren\nInternet\nhttps://www.renault-muenster.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

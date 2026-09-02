@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0002294",
+  "slug": "AUTOSHOPSOLINGEN",
+  "url": "https://home.mobile.de/AUTOSHOPSOLINGEN",
+  "deep_scraped": true,
+  "telephone": "+491779039884",
+  "rating_value": "4.7",
+  "review_count": "36",
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Skoda Fabia 1.2l TSI 63kW Monte Carlo /Allwetterreifen",
+      "price_raw": "5.290 €",
+      "first_registration": "05/2014",
+      "mileage_km": "99655",
+      "power_kw": "63",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia 1.2l TSI 63kW Monte Carlo /Allwetterreifen\n5.290 €\nFinanzierung ab 57 € mtl.\nEZ 05/2014 • 99.655 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Volkswagen up! cross up! Navigation/SitzH/Klima/COC Pa",
+      "price_raw": "5.100 €",
+      "first_registration": "11/2014",
+      "mileage_km": "159700",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen up! cross up! Navigation/SitzH/Klima/COC Pa\n5.100 €\nFinanzierung ab 55 € mtl.\nEZ 11/2014 • 159.700 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)212 2508005921",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)212 2508005921"
+    ],
+    "raw_modal_text": "Auto Shop Solingen\n4.7 Sterne\n(36)\nAdresse\nLöhdorfer Str. 70\nDE-42699 Solingen\nKontakt\nTel.: +49 (0)212 2508005921\nWir sprechen\nDeutsch, Français, English\nBei mobile.de seit\n5 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

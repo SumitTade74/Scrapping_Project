@@ -1,0 +1,27 @@
+{
+  "haendler_id": "C0006554",
+  "slug": "UlrichLuebke",
+  "url": "https://home.mobile.de/UlrichLuebke",
+  "deep_scraped": true,
+  "telephone": "+491722700967",
+  "rating_value": "5",
+  "review_count": "1",
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 172 2700967",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 172 2700967"
+    ],
+    "raw_modal_text": "Ulrich Lübke\n5 Sterne\n(1)\nUlrich Lübke\nAdresse\nZum Engelsknapp 5\nDE-58642 Iserlohn\nKontakt\nTel.: +49 172 2700967\nTel. 2: +49 172 2700967\nMobil: +49 172 2700967\nWir sprechen\nDeutsch\nBei mobile.de seit\n3 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

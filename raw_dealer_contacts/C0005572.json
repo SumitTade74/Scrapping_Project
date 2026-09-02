@@ -1,0 +1,28 @@
+{
+  "haendler_id": "C0005572",
+  "slug": "PamAutoundTransport",
+  "url": "https://home.mobile.de/PamAutoundTransport",
+  "deep_scraped": true,
+  "telephone": "+491796824740",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 179 6824740",
+    "mobile_phone": "01796824740",
+    "fax": null,
+    "all_numbers_found": [
+      "01796824740",
+      "+49 179 6824740"
+    ],
+    "raw_modal_text": "Pam Auto und Transport\nPam Auto und Transport\n01796824740\n\nMontag bis Freitag 08:00-18:30\n\nPam Auto 01796824740\n\nAdresse\nRöntgenstr. 89a\nDE-50169 Kerpen\nKontakt\nTel.: +49 179 6824740\nTel. 2: +49 179 6824740\nMobil: +49 179 6824740\nWir sprechen\nDeutsch, Türkçe\nBei mobile.de seit\n9 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

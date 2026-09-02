@@ -1,0 +1,370 @@
+{
+  "haendler_id": "C0006622",
+  "slug": "VN",
+  "url": "https://home.mobile.de/VN",
+  "deep_scraped": true,
+  "telephone": "+492381955013",
+  "rating_value": "4.7",
+  "review_count": "469",
+  "vehicle_count": 160,
+  "category_breakdown": {
+    "Pkw\n(151)": 21,
+    "Transporter oder Lkw bis 7,5 t\n(9)": 10
+  },
+  "vehicle_count_found": 31,
+  "vehicles": [
+    {
+      "title": "Mitsubishi Space Star SELECT+ 1.2 Automatik Kamera SHz Temp",
+      "price_raw": "14.950 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "29932",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nMitsubishi Space Star SELECT+ 1.2 Automatik Kamera SHz Temp\n14.950 €¹\nFinanzierung ab 150 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 04/2024 • 29.932 km • 52 kW (71 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "Mercedes-Benz C 300 Cabrio 4M AMG-Line KLIMASITZE AIR BURM 360",
+      "price_raw": "34.800 €",
+      "first_registration": "08/2020",
+      "mileage_km": "103139",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 300 Cabrio 4M AMG-Line KLIMASITZE AIR BURM 360\n34.800 €\nFinanzierung ab 349 € mtl.\nUnfallfrei • EZ 08/2020 • 103.139 km • 190 kW (258 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "Volkswagen Tiguan 2.0 TSI 4M Highline NAVI PANO ACC RFK LED",
+      "price_raw": "20.950 €",
+      "first_registration": "10/2017",
+      "mileage_km": "94167",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan 2.0 TSI 4M Highline NAVI PANO ACC RFK LED\n20.950 €\nFinanzierung ab 211 € mtl.\nUnfallfrei • EZ 10/2017 • 94.167 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "BMW 220 Active Tourer d Aut. M Sport LED SitzHz Navi",
+      "price_raw": "18.640 €",
+      "first_registration": "09/2018",
+      "mileage_km": "83300",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 220 Active Tourer d Aut. M Sport LED SitzHz Navi\n18.640 €\nFinanzierung ab 187 € mtl.\nUnfallfrei • EZ 09/2018 • 83.300 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "Mercedes-Benz A 35 AMG 4M BURMESTER HUD PANO 360 DISTR+ MEMORY",
+      "price_raw": "37.730 €",
+      "first_registration": "08/2021",
+      "mileage_km": "47713",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 35 AMG 4M BURMESTER HUD PANO 360 DISTR+ MEMORY\n37.730 €\nFinanzierung ab 379 € mtl.\nUnfallfrei • EZ 08/2021 • 47.713 km • 225 kW (306 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "BMW X1 sDrive20i M SPORT MEMORY H/K 360 DA+ HUD ALED",
+      "price_raw": "36.630 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "58646",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X1 sDrive20i M SPORT MEMORY H/K 360 DA+ HUD ALED\n36.630 €¹\nFinanzierung ab 368 € mtl.\nUnfallfrei • EZ 03/2023 • 58.646 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "BMW 540 D xDrive M-SPORT LC-PRO HUD DAP PA LASER HK",
+      "price_raw": "39.930 €",
+      "first_registration": "09/2022",
+      "mileage_km": "79670",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 540 D xDrive M-SPORT LC-PRO HUD DAP PA LASER HK\n39.930 €\nFinanzierung ab 401 € mtl.\nUnfallfrei • EZ 09/2022 • 79.670 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "Mercedes-Benz V 300 AVANT EDIT LANG 4M PANO BURMESTER AIRMATIC",
+      "price_raw": "52.890 €",
+      "first_registration": "10/2022",
+      "mileage_km": "74400",
+      "power_kw": "174",
+      "power_hp": "237",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz V 300 AVANT EDIT LANG 4M PANO BURMESTER AIRMATIC\n52.890 €\nFinanzierung ab 531 € mtl.\nEZ 10/2022 • 74.400 km • 174 kW (237 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "Mitsubishi Eclipse Cross TOP NAVI HUD PANO ACC 4XSHZ 360°",
+      "price_raw": "17.170 €",
+      "first_registration": "03/2020",
+      "mileage_km": "97519",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Eclipse Cross TOP NAVI HUD PANO ACC 4XSHZ 360°\n17.170 €\nFinanzierung ab 173 € mtl.\nEZ 03/2020 • 97.519 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "Volkswagen T-Roc 2.0 TSI 4M R-Line AHK KEYLESS NAVI-PRO RFK",
+      "price_raw": "26.390 €",
+      "first_registration": "07/2022",
+      "mileage_km": "45381",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc 2.0 TSI 4M R-Line AHK KEYLESS NAVI-PRO RFK\n26.390 €\nFinanzierung ab 265 € mtl.\nUnfallfrei • EZ 07/2022 • 45.381 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "Renault Espace V Intens HUD Massage Kamera Navi SHZ",
+      "price_raw": "13.990 €",
+      "first_registration": "09/2016",
+      "mileage_km": "86815",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Espace V Intens HUD Massage Kamera Navi SHZ\n13.990 €\nFinanzierung ab 141 € mtl.\nEZ 09/2016 • 86.815 km • 118 kW (160 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "Land Rover Discovery Sport R-Dynamic AWD D180 PANO AMBIENTE",
+      "price_raw": "23.400 €",
+      "first_registration": "12/2020",
+      "mileage_km": "78367",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Discovery Sport R-Dynamic AWD D180 PANO AMBIENTE\n23.400 €\nFinanzierung ab 235 € mtl.\nUnfallfrei • EZ 12/2020 • 78.367 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "BMW M135 i xD LC-PROF HUD PANO ACC H/K MEMORY RFK",
+      "price_raw": "37.960 €¹",
+      "first_registration": "08/2024",
+      "mileage_km": "38508",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M135 i xD LC-PROF HUD PANO ACC H/K MEMORY RFK\n37.960 €¹\nFinanzierung ab 381 € mtl.\nUnfallfrei • EZ 08/2024 • 38.508 km • 225 kW (306 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "BMW M2 Coupe M-SITZE MEMORY H/K M-DRIVERS M-LEUCHTEN",
+      "price_raw": "59.450 €¹",
+      "first_registration": "09/2023",
+      "mileage_km": "48753",
+      "power_kw": "338",
+      "power_hp": "460",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M2 Coupe M-SITZE MEMORY H/K M-DRIVERS M-LEUCHTEN\n59.450 €¹\nFinanzierung ab 596 € mtl.\nUnfallfrei • EZ 09/2023 • 48.753 km • 338 kW (460 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "Audi A6 Avant 50 quattro S-tronic MATRIX ACC Navi RFK",
+      "price_raw": "28.650 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "83655",
+      "power_kw": "220",
+      "power_hp": "299",
+      "fuel_type": "Hybrid",
+      "raw_text": "Audi A6 Avant 50 quattro S-tronic MATRIX ACC Navi RFK\n28.650 €¹\nFinanzierung ab 288 € mtl.\nUnfallfrei • EZ 02/2023 • 83.655 km • 220 kW (299 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "BMW 330 e Touring M SPORT MEMORY PANO ACC LASER HUD",
+      "price_raw": "32.700 €¹",
+      "first_registration": "02/2022",
+      "mileage_km": "58451",
+      "power_kw": "215",
+      "power_hp": "292",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW 330 e Touring M SPORT MEMORY PANO ACC LASER HUD\n32.700 €¹\nFinanzierung ab 328 € mtl.\nUnfallfrei • EZ 02/2022 • 58.451 km • 215 kW (292 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "MINI John Cooper Works Cabrio KAMERA ACC HK HUD LEDER",
+      "price_raw": "30.300 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "45415",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI John Cooper Works Cabrio KAMERA ACC HK HUD LEDER\n30.300 €¹\nFinanzierung ab 304 € mtl.\nUnfallfrei • EZ 06/2022 • 45.415 km • 170 kW (231 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "Opel Mokka Elegance Navi LED SzHz Kamera",
+      "price_raw": "14.410 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "55900",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka Elegance Navi LED SzHz Kamera\n14.410 €¹\nFinanzierung ab 145 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 07/2022 • 55.900 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "NEUMercedes-Benz GLA 200 AMG LINE ADVAN+ HUD PANO 360°CAM MEMORY",
+      "price_raw": "39.930 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "23100",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUMercedes-Benz GLA 200 AMG LINE ADVAN+ HUD PANO 360°CAM MEMORY\n39.930 €¹\nFinanzierung ab 401 € mtl.\nUnfallfrei • EZ 12/2024 • 23.100 km • 130 kW (177 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "BMW X2 xDrive20d M SPORT M SITZE PANO ICONIC 360 DA+",
+      "price_raw": "41.410 €¹",
+      "first_registration": "10/2024",
+      "mileage_km": "41668",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X2 xDrive20d M SPORT M SITZE PANO ICONIC 360 DA+\n41.410 €¹\nFinanzierung ab 416 € mtl.\nUnfallfrei • EZ 10/2024 • 41.668 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "NEUBMW 420 Gran Coupe xD MSPORT-PRO HUD GSD HK MEMORY",
+      "price_raw": "45.390 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "45955",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUBMW 420 Gran Coupe xD MSPORT-PRO HUD GSD HK MEMORY\n45.390 €¹\nFinanzierung ab 456 € mtl.\nUnfallfrei • EZ 03/2025 • 45.955 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(151)"
+    },
+    {
+      "title": "Renault Master L2H2 Extra 130 AHK Navi Kamera Beheiz WSS",
+      "price_raw": "40.877 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nRenault Master L2H2 Extra 130 AHK Navi Kamera Beheiz WSS\n40.877 €¹\nFinanzierung ab 410 € mtl.\nNeuwagen • 96 kW (131 PS) • Diesel\n7,7 l/100km (komb.) • 203 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(9)"
+    },
+    {
+      "title": "Renault Master L3H2 150 Extra Kamera AHK NAVI WSS-Heizba",
+      "price_raw": "34.400 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Master L3H2 150 Extra Kamera AHK NAVI WSS-Heizba\n34.400 € (Netto)¹\n40.936 € (Brutto)\nFinanzierung ab 434 € mtl.\nNeufahrzeug • Kastenwagen hoch + lang • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(9)"
+    },
+    {
+      "title": "Renault Master L2H2 Extra 130 AHK Navi Kamera Beheiz WSS",
+      "price_raw": "34.350 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Master L2H2 Extra 130 AHK Navi Kamera Beheiz WSS\n34.350 € (Netto)¹\n40.877 € (Brutto)\nFinanzierung ab 434 € mtl.\nNeufahrzeug • Kastenwagen hoch + lang • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(9)"
+    },
+    {
+      "title": "Fiat Scudo L2 ''Worksite'' Techno/Nav AT AHK Allwette",
+      "price_raw": "22.370 € (Netto)¹",
+      "first_registration": "01/2024",
+      "mileage_km": "15900",
+      "power_kw": "106",
+      "power_hp": "144",
+      "fuel_type": "Diesel",
+      "raw_text": "Fiat Scudo L2 ''Worksite'' Techno/Nav AT AHK Allwette\n22.370 € (Netto)¹\n26.620 € (Brutto)\nFinanzierung ab 283 € mtl.\nKastenwagen • EZ 01/2024 • 15.900 km • 106 kW (144 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(9)"
+    },
+    {
+      "title": "Fiat Ducato -e L2 H1 (großer Akku) 79 kWh Navi Kamera",
+      "price_raw": "35.530 € (Netto)¹",
+      "first_registration": "06/2023",
+      "mileage_km": "1080",
+      "power_kw": "79",
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "Fiat Ducato -e L2 H1 (großer Akku) 79 kWh Navi Kamera\n35.530 € (Netto)¹\n42.281 € (Brutto)\nFinanzierung ab 449 € mtl.\nKastenwagen • EZ 06/2023 • 1.080 km • 90 kW (122 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(9)"
+    },
+    {
+      "title": "Fiat Ducato Kasten 35 L2H1 140 Kamera PDC AHK Kl.Aut",
+      "price_raw": "27.546 € (Netto)¹",
+      "first_registration": "03/2025",
+      "mileage_km": "24750",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Fiat Ducato Kasten 35 L2H1 140 Kamera PDC AHK Kl.Aut\n27.546 € (Netto)¹\n32.780 € (Brutto)\nFinanzierung ab 348 € mtl.\nKastenwagen lang • EZ 03/2025 • 24.750 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(9)"
+    },
+    {
+      "title": "Fiat Ducato Kasten 35 L2H1 140 Kamera PDC AHK Kl.Aut",
+      "price_raw": "27.546 € (Netto)¹",
+      "first_registration": "03/2025",
+      "mileage_km": "24750",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Fiat Ducato Kasten 35 L2H1 140 Kamera PDC AHK Kl.Aut\n27.546 € (Netto)¹\n32.780 € (Brutto)\nFinanzierung ab 348 € mtl.\nKastenwagen lang • EZ 03/2025 • 24.750 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(9)"
+    },
+    {
+      "title": "Fiat Doblo Kastenwagen XL 1.5 Diesel Kamera CarPlay A",
+      "price_raw": "21.412 € (Netto)¹",
+      "first_registration": "06/2026",
+      "mileage_km": "50",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Fiat Doblo Kastenwagen XL 1.5 Diesel Kamera CarPlay A\n21.412 € (Netto)¹\n25.480 € (Brutto)\nFinanzierung ab 271 € mtl.\nKastenwagen • EZ 06/2026 • 50 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(9)"
+    },
+    {
+      "title": "Fiat Ducato H2 Kastenwagen 33 L2H2 140 Kamera PDC Car",
+      "price_raw": "28.471 € (Netto)¹",
+      "first_registration": "06/2026",
+      "mileage_km": "50",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Fiat Ducato H2 Kastenwagen 33 L2H2 140 Kamera PDC Car\n28.471 € (Netto)¹\n33.880 € (Brutto)\nFinanzierung ab 360 € mtl.\nKastenwagen hoch + lang • EZ 06/2026 • 50 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(9)"
+    },
+    {
+      "title": "Fiat Scudo e L2 Navi 11kW OBC Connect LED ACC Comfort",
+      "price_raw": "33.521 € (Netto)¹",
+      "first_registration": "01/2025",
+      "mileage_km": "15",
+      "power_kw": "11",
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "Fiat Scudo e L2 Navi 11kW OBC Connect LED ACC Comfort\n33.521 € (Netto)¹\n39.890 € (Brutto)\nFinanzierung ab 423 € mtl.\nTageszulassung • Kastenwagen • EZ 01/2025 • 15 km • 100 kW (136 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(9)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2381 995022705",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2381 995022705"
+    ],
+    "raw_modal_text": "KIFFE V & N GmbH\n4.7 Sterne\n(469)\nOpel | Renault | Fiat | MITSUBISHI | Vertragshändler\nin Hamm NRW | Opel | Renault | Fiat | MITSUBISHI | Vertragshändler / BMW - MINI / Jung- und Gebauchtwagenverkauf -- Tel.: 02381 / 30 595 30 Mobil/WhatsApp: 0163/3059531\n\nOpel Vertragshändler in Hamm |Renault Vertragshändler in Hamm | Fiat Vertragshändler in Hamm | MITSUBISHI Vertragshändler in Hamm |\n\nUnser Service: * Verkauf\n\nWerkstatt\n\nZubehör\n\nReifenservice\n\nAutoaufbereitung\n\nAdresse\nWerler Str.171-177\nDE-59063 Hamm\nKontakt\nTel.: +49 (0)2381 995022705\nWir sprechen\nDeutsch, Türkçe, Français, English, Русский, Slovenčina\nBei mobile.de seit\n19 Jahren\nInternet\nhttps://www.vn-autohaus.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

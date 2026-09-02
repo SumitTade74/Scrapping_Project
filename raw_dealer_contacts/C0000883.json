@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0000883",
+  "slug": "AUTO-TRAEGER",
+  "url": "https://home.mobile.de/AUTO-TRAEGER",
+  "deep_scraped": true,
+  "telephone": "+49202750549",
+  "rating_value": "4.9",
+  "review_count": "485",
+  "vehicle_count": 43,
+  "category_breakdown": {
+    "Pkw\n(43)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Kia XCeed Steel Edition // R-Kam, ACC, DAB, LED",
+      "price_raw": "27.390 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "8",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nKia XCeed Steel Edition // R-Kam, ACC, DAB, LED\n27.390 €¹\nFinanzierung ab 249 € mtl.\nUnfallfrei • Tageszulassung • EZ 02/2026 • 8 km • 132 kW (179 PS) • Benzin\n6,8 l/100km (komb.) • 155 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Mercedes-Benz A 220 4Matic AMG Line /360°/ACC/Totwinkel/Memory",
+      "price_raw": "25.690 €",
+      "first_registration": "04/2019",
+      "mileage_km": "39950",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 220 4Matic AMG Line /360°/ACC/Totwinkel/Memory\n25.690 €\nFinanzierung ab 233 € mtl.\nUnfallfrei • EZ 04/2019 • 39.950 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 200 4Matic AMG / / Virtl, AHK, R-Kam",
+      "price_raw": "38.990 €",
+      "first_registration": "05/2022",
+      "mileage_km": "53126",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 200 4Matic AMG / / Virtl, AHK, R-Kam\n38.990 €\nFinanzierung ab 354 € mtl.\nUnfallfrei • EZ 05/2022 • 53.126 km • 145 kW (197 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen Tiguan R-Line BMT 4Motion // Pano, Virtl, R-Kam",
+      "price_raw": "28.490 €",
+      "first_registration": "07/2020",
+      "mileage_km": "53615",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan R-Line BMT 4Motion // Pano, Virtl, R-Kam\n28.490 €\nFinanzierung ab 259 € mtl.\nUnfallfrei • EZ 07/2020 • 53.615 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "BMW X3 xDrive 20 i xLine //360°/HUD/AHK/Leder/Memory",
+      "price_raw": "27.990 €",
+      "first_registration": "04/2019",
+      "mileage_km": "41745",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X3 xDrive 20 i xLine //360°/HUD/AHK/Leder/Memory\n27.990 €\nFinanzierung ab 254 € mtl.\nUnfallfrei • EZ 04/2019 • 41.745 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Audi SQ2 2.0 TFSI quattro // ACC, R-Kam, Pano, Virtl.",
+      "price_raw": "30.990 €",
+      "first_registration": "08/2020",
+      "mileage_km": "48100",
+      "power_kw": "221",
+      "power_hp": "300",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi SQ2 2.0 TFSI quattro // ACC, R-Kam, Pano, Virtl.\n30.990 €\nFinanzierung ab 281 € mtl.\nUnfallfrei • EZ 08/2020 • 48.100 km • 221 kW (300 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Mercedes-Benz C 200 Coupe AMG Line //MY22/Pano-SHD/Virtual/Kam",
+      "price_raw": "33.690 €",
+      "first_registration": "01/2022",
+      "mileage_km": "37420",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 200 Coupe AMG Line //MY22/Pano-SHD/Virtual/Kam\n33.690 €\nFinanzierung ab 306 € mtl.\nUnfallfrei • EZ 01/2022 • 37.420 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "BMW X2 sDrive 18 d Advantage Plus / LED, R-Kam, Top",
+      "price_raw": "23.490 €",
+      "first_registration": "05/2021",
+      "mileage_km": "61480",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X2 sDrive 18 d Advantage Plus / LED, R-Kam, Top\n23.490 €\nFinanzierung ab 213 € mtl.\nUnfallfrei • EZ 05/2021 • 61.480 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "BMW 128 ti / R-Kam, Pano, Assist, elektr. Sitze",
+      "price_raw": "28.990 €",
+      "first_registration": "11/2023",
+      "mileage_km": "49417",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 128 ti / R-Kam, Pano, Assist, elektr. Sitze\n28.990 €\nFinanzierung ab 263 € mtl.\nUnfallfrei • EZ 11/2023 • 49.417 km • 195 kW (265 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Mercedes-Benz E 200 T Avantgarde Business / R-Kam, LED, Assist",
+      "price_raw": "34.990 €",
+      "first_registration": "04/2023",
+      "mileage_km": "38556",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 200 T Avantgarde Business / R-Kam, LED, Assist\n34.990 €\nFinanzierung ab 317 € mtl.\nUnfallfrei • EZ 04/2023 • 38.556 km • 145 kW (197 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Cupra Formentor VZ 4Drive // Hurricane, Shz, ACC",
+      "price_raw": "24.690 €¹",
+      "first_registration": "12/2021",
+      "mileage_km": "98343",
+      "power_kw": "228",
+      "power_hp": "310",
+      "fuel_type": "Benzin",
+      "raw_text": "Cupra Formentor VZ 4Drive // Hurricane, Shz, ACC\n24.690 €¹\nFinanzierung ab 224 € mtl.\nUnfallfrei • EZ 12/2021 • 98.343 km • 228 kW (310 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Audi A6 Avant 40 TDI S Line / R-Kam, Pano, LED, AHK",
+      "price_raw": "32.990 €",
+      "first_registration": "06/2022",
+      "mileage_km": "54870",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A6 Avant 40 TDI S Line / R-Kam, Pano, LED, AHK\n32.990 €\nFinanzierung ab 299 € mtl.\nUnfallfrei • EZ 06/2022 • 54.870 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen Multivan T6.1 //Sport/Standhzg/Virtual/Kam/Bett",
+      "price_raw": "44.990 €",
+      "first_registration": "02/2023",
+      "mileage_km": "63350",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Multivan T6.1 //Sport/Standhzg/Virtual/Kam/Bett\n44.990 €\nFinanzierung ab 408 € mtl.\nUnfallfrei • EZ 02/2023 • 63.350 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen Arteon Shooting Brake R-Line //360°/Pano/HuD/h-k",
+      "price_raw": "32.890 €",
+      "first_registration": "06/2023",
+      "mileage_km": "59335",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Arteon Shooting Brake R-Line //360°/Pano/HuD/h-k\n32.890 €\nFinanzierung ab 298 € mtl.\nUnfallfrei • EZ 06/2023 • 59.335 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Lim. R-Line / ACC/AHK/H-K/Pano/R-Kam",
+      "price_raw": "26.990 €",
+      "first_registration": "09/2023",
+      "mileage_km": "33598",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Lim. R-Line / ACC/AHK/H-K/Pano/R-Kam\n26.990 €\nFinanzierung ab 245 € mtl.\nUnfallfrei • EZ 09/2023 • 33.598 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Lim. R 4Motion // ACC/DCC/h-k/Kam/Top!",
+      "price_raw": "33.890 €",
+      "first_registration": "08/2023",
+      "mileage_km": "29898",
+      "power_kw": "235",
+      "power_hp": "320",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Lim. R 4Motion // ACC/DCC/h-k/Kam/Top!\n33.890 €\nFinanzierung ab 307 € mtl.\nUnfallfrei • EZ 08/2023 • 29.898 km • 235 kW (320 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Mercedes-Benz GLB 200 AMG Line / LED, R-Kam, Top Zustand",
+      "price_raw": "34.990 €",
+      "first_registration": "06/2023",
+      "mileage_km": "34927",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLB 200 AMG Line / LED, R-Kam, Top Zustand\n34.990 €\nFinanzierung ab 317 € mtl.\nUnfallfrei • EZ 06/2023 • 34.927 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Land Rover R-Dynamic SE // 20\"/Memory/Kamera/AHK/el Heckkl.",
+      "price_raw": "27.990 €",
+      "first_registration": "09/2021",
+      "mileage_km": "66895",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover R-Dynamic SE // 20\"/Memory/Kamera/AHK/el Heckkl.\n27.990 €\nFinanzierung ab 254 € mtl.\nUnfallfrei • EZ 09/2021 • 66.895 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Skoda Kodiaq RS 4x4 // Pano, ACC, 360°",
+      "price_raw": "38.990 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "52100",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Kodiaq RS 4x4 // Pano, ACC, 360°\n38.990 €¹\nFinanzierung ab 354 € mtl.\nUnfallfrei • EZ 02/2023 • 52.100 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Ford Puma ST X / Pano, R-Kam, Assist, Top",
+      "price_raw": "19.690 €",
+      "first_registration": "02/2022",
+      "mileage_km": "50824",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Puma ST X / Pano, R-Kam, Assist, Top\n19.690 €\nFinanzierung ab 179 € mtl.\nUnfallfrei • EZ 02/2022 • 50.824 km • 147 kW (200 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "BMW X2 xDrive 20 i Advantage Plus // ACC/AHK/HUD/Kam",
+      "price_raw": "30.890 €",
+      "first_registration": "03/2022",
+      "mileage_km": "15650",
+      "power_kw": "131",
+      "power_hp": "178",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X2 xDrive 20 i Advantage Plus // ACC/AHK/HUD/Kam\n30.890 €\nFinanzierung ab 280 € mtl.\nUnfallfrei • EZ 03/2022 • 15.650 km • 131 kW (178 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)202 4304516706",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)202 4304516706"
+    ],
+    "raw_modal_text": "Auto-Träger GmbH\n4.9 Sterne\n(485)\nAuto-Träger GmbH\nTrotz Corona für Sie da! Auf der Automeile, direkt an der A46, Ausfahrt Wuppertal-Elberfeld.\n\nAls Familienunternehmen seit 1979 für Sie vor Ort. Wir freuen uns über Ihren Besuch!\n\nAn- & Verkauf gepflegter Neu- & Gebrauchtfahrzeuge, Beratung, Bewertung, Exportgeschäfte, Fahrzeugcheck, Fahrzeugpflege, Finanzierungen, Gewährleistungen, Garantien, Inzahlungnahmen, Probefahrten, Telefonservice, Zulassung, etc., ...\nAdresse\nUellendahler Strasse 254\nDE-42109 Wuppertal\nKontakt\nTel.: +49 (0)202 4304516706\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n26 Jahren\nInternet\nhttps://www.auto-traeger.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

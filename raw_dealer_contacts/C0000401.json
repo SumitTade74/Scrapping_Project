@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0000401",
+  "slug": "AH-KIRFEL",
+  "url": "https://home.mobile.de/AH-KIRFEL",
+  "deep_scraped": true,
+  "telephone": "+49026912583",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Renault Trafic Komfort L2H1 3,0t Energy dCi 170 EDC",
+      "price_raw": "20.168 € (Netto)¹",
+      "first_registration": "05/2020",
+      "mileage_km": "52000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Trafic Komfort L2H1 3,0t Energy dCi 170 EDC\n20.168 € (Netto)¹\n24.000 € (Brutto)\nKastenwagen lang • EZ 05/2020 • 52.000 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2691 459003012",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2691 459003012"
+    ],
+    "raw_modal_text": "Autohaus Kirfel GmbH & Co. KG\nAutohaus Kirfel\n\nRenault Händler\n\nAdresse\nGartenstraße 13\nDE-53518 Adenau\nKontakt\nTel.: +49 (0)2691 459003012\nWir sprechen\nDeutsch\nBei mobile.de seit\n19 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

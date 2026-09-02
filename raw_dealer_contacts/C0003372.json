@@ -1,0 +1,317 @@
+{
+  "haendler_id": "C0003372",
+  "slug": "EDRENTANDSALE",
+  "url": "https://home.mobile.de/EDRENTANDSALE",
+  "deep_scraped": true,
+  "telephone": "+491622381198",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Transporter oder Lkw bis 7,5 t\n(10)": 11,
+    "Lkw über 7,5 t\n(8)": 9,
+    "Pkw\n(3)": 4,
+    "Anhänger\n(1)": 2
+  },
+  "vehicle_count_found": 26,
+  "vehicles": [
+    {
+      "title": "Opel Vivaro Kombi XL 9Sitzer",
+      "price_raw": "29.034 € (Netto)¹",
+      "first_registration": "06/2026",
+      "mileage_km": "5",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nOpel Vivaro Kombi XL 9Sitzer\n29.034 € (Netto)¹\n34.550 € (Brutto)\nFinanzierung ab 367 € mtl.\nTageszulassung • Kombi, Kleinbus bis 9 Sitze • EZ 06/2026 • 5 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Opel Vivaro L3H1 Automatik AHK HolzBoden",
+      "price_raw": "25.126 € (Netto)¹",
+      "first_registration": "05/2026",
+      "mileage_km": "5",
+      "power_kw": "106",
+      "power_hp": "144",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Vivaro L3H1 Automatik AHK HolzBoden\n25.126 € (Netto)¹\n29.900 € (Brutto)\nFinanzierung ab 317 € mtl.\nTageszulassung • Andere Transporter/Lkw bis 7,5 t • EZ 05/2026 • 5 km • 106 kW (144 PS) • Diesel\nsofort Lieferbar\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Opel Vivaro L3H1 144 PS Schalter Allwetter AHK Rückfa",
+      "price_raw": "24.706 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "106",
+      "power_hp": "144",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Vivaro L3H1 144 PS Schalter Allwetter AHK Rückfa\n24.706 € (Netto)¹\n29.400 € (Brutto)\nFinanzierung ab 312 € mtl.\nNeufahrzeug • Kastenwagen • 106 kW (144 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Opel Vivaro Kombi XL 9Sitzer",
+      "price_raw": "29.034 € (Netto)¹",
+      "first_registration": "06/2026",
+      "mileage_km": "5",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Vivaro Kombi XL 9Sitzer\n29.034 € (Netto)¹\n34.550 € (Brutto)\nFinanzierung ab 367 € mtl.\nTageszulassung • Kombi, Kleinbus bis 9 Sitze • EZ 06/2026 • 5 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Opel Vivaro Flex Space AHK/HolzBoden",
+      "price_raw": "26.126 € (Netto)¹",
+      "first_registration": "05/2026",
+      "mileage_km": "5",
+      "power_kw": "106",
+      "power_hp": "144",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Vivaro Flex Space AHK/HolzBoden\n26.126 € (Netto)¹\n31.090 € (Brutto)\nFinanzierung ab 330 € mtl.\nTageszulassung • Andere Transporter/Lkw bis 7,5 t • EZ 05/2026 • 5 km • 106 kW (144 PS) • Diesel\nSofort Lieferbar\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Opel Movano L4 Koffer 3.5t verstärkt+AHK+Autom+Kamera",
+      "price_raw": "43.500 € (Netto)¹",
+      "first_registration": "04/2026",
+      "mileage_km": "10",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Movano L4 Koffer 3.5t verstärkt+AHK+Autom+Kamera\n43.500 € (Netto)¹\n51.765 € (Brutto)\nFinanzierung ab 539 € mtl.\nKoffer • EZ 04/2026 • 10 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Opel Movano C Kasten L3 H2 3,5t Edition Automatik",
+      "price_raw": "29.100 € (Netto)¹",
+      "first_registration": "11/2025",
+      "mileage_km": "5",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Movano C Kasten L3 H2 3,5t Edition Automatik\n29.100 € (Netto)¹\n34.629 € (Brutto)\nFinanzierung ab 368 € mtl.\nKastenwagen • EZ 11/2025 • 5 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Opel Movano L2H2 140 Kasten Rückfahrkam Allwetter++",
+      "price_raw": "26.900 € (Netto)¹",
+      "first_registration": "11/2025",
+      "mileage_km": "5",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Movano L2H2 140 Kasten Rückfahrkam Allwetter++\n26.900 € (Netto)¹\n32.011 € (Brutto)\nFinanzierung ab 340 € mtl.\nKastenwagen • EZ 11/2025 • 5 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Opel Movano L3 H2 - Dreiseiten-Kipper:",
+      "price_raw": "30.168 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Movano L3 H2 - Dreiseiten-Kipper:\n30.168 € (Netto)¹\n35.900 € (Brutto)\nFinanzierung ab 381 € mtl.\nNeufahrzeug • Dreiseitenkipper • 103 kW (140 PS) • Diesel\nsofort Verfügbar\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Opel Movano Autom JPM Kipper 3,5t DoKa L4-Vermietung-",
+      "price_raw": "35.900 € (Netto)¹",
+      "first_registration": "04/2026",
+      "mileage_km": "10",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Movano Autom JPM Kipper 3,5t DoKa L4-Vermietung-\n35.900 € (Netto)¹\n42.721 € (Brutto)\nFinanzierung ab 453 € mtl.\nDreiseitenkipper • EZ 04/2026 • 10 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "MAN TGE 6.160 Autom Schlafkab Vermietung-Rental",
+      "price_raw": "69.900 € (Netto)¹",
+      "first_registration": "11/2025",
+      "mileage_km": "15000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN TGE 6.160 Autom Schlafkab Vermietung-Rental\n69.900 € (Netto)¹\n83.181 € (Brutto)\nFinanzierung ab 882 € mtl.\nAutotransporter • EZ 11/2025 • 15.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(10)"
+    },
+    {
+      "title": "Opel Movano C Kasten L3 H2 3,5t Edition Automatik",
+      "price_raw": "29.100 € (Netto)¹",
+      "first_registration": "11/2025",
+      "mileage_km": "5",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nOpel Movano C Kasten L3 H2 3,5t Edition Automatik\n29.100 € (Netto)¹\n34.629 € (Brutto)\nFinanzierung ab 368 € mtl.\nKastenwagen • EZ 11/2025 • 5 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz Actros 2548 L 9,60 Koffer+ Anhänge+Abstand+Klima",
+      "price_raw": "49.900 € (Netto)¹",
+      "first_registration": "12/2020",
+      "mileage_km": "670000",
+      "power_kw": "315",
+      "power_hp": "428",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Actros 2548 L 9,60 Koffer+ Anhänge+Abstand+Klima\n49.900 € (Netto)¹\n59.381 € (Brutto)\nKoffer • Bis 25.000 kg • EZ 12/2020 • 670.000 km • 315 kW (428 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz Actros 2543 L 9,60 Koffer Anhänge+Abstand+Klima",
+      "price_raw": "59.000 € (Netto)¹",
+      "first_registration": "12/2020",
+      "mileage_km": "469000",
+      "power_kw": "315",
+      "power_hp": "428",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Actros 2543 L 9,60 Koffer Anhänge+Abstand+Klima\n59.000 € (Netto)¹\n70.210 € (Brutto)\nKoffer • Bis 25.000 kg • EZ 12/2020 • 469.000 km • 315 kW (428 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(8)"
+    },
+    {
+      "title": "Scania P450 Koffer EURO6+RETARDER+LBW+AHK",
+      "price_raw": "35.900 € (Netto)¹",
+      "first_registration": "10/2018",
+      "mileage_km": "713300",
+      "power_kw": "331",
+      "power_hp": "450",
+      "fuel_type": null,
+      "raw_text": "Scania P450 Koffer EURO6+RETARDER+LBW+AHK\n35.900 € (Netto)¹\n42.721 € (Brutto)\nKoffer • Bis 26.000 kg • EZ 10/2018 • 713.300 km • 331 kW (450 PS)\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(8)"
+    },
+    {
+      "title": "MAN TGX 18 420 Koffer-LBW-Zu Vermieten-For Rent",
+      "price_raw": "31.900 € (Netto)¹",
+      "first_registration": "12/2017",
+      "mileage_km": "800000",
+      "power_kw": "309",
+      "power_hp": "420",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN TGX 18 420 Koffer-LBW-Zu Vermieten-For Rent\n31.900 € (Netto)¹\n37.961 € (Brutto)\nKoffer • Bis 18.000 kg • EZ 12/2017 • 800.000 km • 309 kW (420 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz Antos 1836 Koffer+LBW+AHK-Vermietung-Rental",
+      "price_raw": "39.900 € (Netto)¹",
+      "first_registration": "09/2018",
+      "mileage_km": "859000",
+      "power_kw": "265",
+      "power_hp": "360",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Antos 1836 Koffer+LBW+AHK-Vermietung-Rental\n39.900 € (Netto)¹\n47.481 € (Brutto)\nKoffer • Bis 18.000 kg • EZ 09/2018 • 859.000 km • 265 kW (360 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(8)"
+    },
+    {
+      "title": "Volvo FH 500 BDF Komplete-zug Vermietung-Rental",
+      "price_raw": "41.900 € (Netto)¹",
+      "first_registration": "10/2019",
+      "mileage_km": "713300",
+      "power_kw": "368",
+      "power_hp": "500",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo FH 500 BDF Komplete-zug Vermietung-Rental\n41.900 € (Netto)¹\n49.861 € (Brutto)\nWechselfahrgestell • Bis 18.000 kg • EZ 10/2019 • 713.300 km • 368 kW (500 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(8)"
+    },
+    {
+      "title": "MAN TGL 12.250 2x AHK, Meiller-Kipper,TÜV Neu",
+      "price_raw": "42.900 € (Netto)¹",
+      "first_registration": "09/2016",
+      "mileage_km": "96000",
+      "power_kw": "184",
+      "power_hp": "250",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN TGL 12.250 2x AHK, Meiller-Kipper,TÜV Neu\n42.900 € (Netto)¹\n51.051 € (Brutto)\nDreiseitenkipper • Bis 11.990 kg • EZ 09/2016 • 96.000 km • 184 kW (250 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz Atego 818 2x AHK, Meiller-Kipper-Vermietung-Rent",
+      "price_raw": "39.500 € (Netto)¹",
+      "first_registration": "06/2019",
+      "mileage_km": "140000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Atego 818 2x AHK, Meiller-Kipper-Vermietung-Rent\n39.500 € (Netto)¹\n47.005 € (Brutto)\nDreiseitenkipper • Bis 7.490 kg • EZ 06/2019 • 140.000 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(8)"
+    },
+    {
+      "title": "Opel Movano L2H2 140 Kasten Rückfahrkam Allwetter++",
+      "price_raw": "26.900 € (Netto)¹",
+      "first_registration": "11/2025",
+      "mileage_km": "5",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nOpel Movano L2H2 140 Kasten Rückfahrkam Allwetter++\n26.900 € (Netto)¹\n32.011 € (Brutto)\nFinanzierung ab 340 € mtl.\nKastenwagen • EZ 11/2025 • 5 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Opel Zafira XL Edition, 2.0 Diesel 177 PS Automatik",
+      "price_raw": "34.986 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Zafira XL Edition, 2.0 Diesel 177 PS Automatik\n34.986 €¹\nFinanzierung ab 335 € mtl.\nNeuwagen • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Opel Combo Cargo L 2 mit Klima*Kamera*PDC*Holzbod",
+      "price_raw": "22.300 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Combo Cargo L 2 mit Klima*Kamera*PDC*Holzbod\n22.300 €¹\nFinanzierung ab 214 € mtl.\nNeuwagen • 75 kW (102 PS) • Diesel\n6,5 l/100km (komb.) • 171 g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Opel Combo Cargo L1*Klima*Kamera*PDC*Holzbod",
+      "price_raw": "21.400 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Combo Cargo L1*Klima*Kamera*PDC*Holzbod\n21.400 €¹\nFinanzierung ab 205 € mtl.\nNeuwagen • 75 kW (102 PS) • Diesel\n6,5 l/100km (komb.) • 171 g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Opel Vivaro Kombi XL 9Sitzer",
+      "price_raw": "29.034 € (Netto)¹",
+      "first_registration": "06/2026",
+      "mileage_km": "5",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nOpel Vivaro Kombi XL 9Sitzer\n29.034 € (Netto)¹\n34.550 € (Brutto)\nFinanzierung ab 367 € mtl.\nTageszulassung • Kombi, Kleinbus bis 9 Sitze • EZ 06/2026 • 5 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Anhänger\n(1)"
+    },
+    {
+      "title": "Web-Trailer WF- Wechselanhänger 7,15 bis 7,45 1020/1320",
+      "price_raw": "8.100 € (Netto)¹",
+      "first_registration": "11/2022",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Web-Trailer WF- Wechselanhänger 7,15 bis 7,45 1020/1320\n8.100 € (Netto)¹\n9.639 € (Brutto)\nWechselfahrgestell • Bis 18.000 kg • EZ 11/2022\nKontakt\nParken",
+      "category_label": "Anhänger\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2175 973832666",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2175 973832666"
+    ],
+    "raw_modal_text": "ED Rent and Sale\nED Rent and Sale\nWillkommen bei ED Rent and Sale\nAdresse\nBremsen 13a\nDE-42799 Leichlingen\nKontakt\nTel.: +49 (0)2175 973832666\nWir sprechen\nDeutsch, Türkçe, English, Polski\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

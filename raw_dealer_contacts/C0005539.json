@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0005539",
+  "slug": "OPTIMISEEUROPEGMBH",
+  "url": "https://home.mobile.de/OPTIMISEEUROPEGMBH",
+  "deep_scraped": true,
+  "telephone": "+491603337007",
+  "rating_value": "4.3",
+  "review_count": "5",
+  "vehicle_count": 49,
+  "category_breakdown": {
+    "Pkw\n(49)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Ford Focus Turnier Business Zahnriemen Neu GRA SHZ",
+      "price_raw": "7.790 €",
+      "first_registration": "02/2017",
+      "mileage_km": "102513",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Business Zahnriemen Neu GRA SHZ\n7.790 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 02/2017 • 102.513 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford Focus Lim. Business ZR Neu SHZ Tempomat AluF",
+      "price_raw": "8.250 €",
+      "first_registration": "03/2015",
+      "mileage_km": "83439",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Lim. Business ZR Neu SHZ Tempomat AluF\n8.250 €\nFinanzierung ab 79 € mtl.\nUnfallfrei • EZ 03/2015 • 83.439 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford Focus Turnier Ambiente Zahnriemen Neu AluF SHZ",
+      "price_raw": "7.250 €",
+      "first_registration": "01/2016",
+      "mileage_km": "101474",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Ambiente Zahnriemen Neu AluF SHZ\n7.250 €\nFinanzierung ab 70 € mtl.\nUnfallfrei • EZ 01/2016 • 101.474 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford Focus Business Zahnriemen Neu Tempomat SHZ",
+      "price_raw": "7.790 €",
+      "first_registration": "10/2014",
+      "mileage_km": "93533",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Business Zahnriemen Neu Tempomat SHZ\n7.790 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 10/2014 • 93.533 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford Focus Turnier Trend Zahnriemen Neu PDC",
+      "price_raw": "6.700 €",
+      "first_registration": "10/2017",
+      "mileage_km": "94388",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Trend Zahnriemen Neu PDC\n6.700 €\nFinanzierung ab 64 € mtl.\nUnfallfrei • EZ 10/2017 • 94.388 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford Grand C-Max Trend Zahnriemen neu PDC Allwetter",
+      "price_raw": "7.490 €",
+      "first_registration": "09/2016",
+      "mileage_km": "110000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Grand C-Max Trend Zahnriemen neu PDC Allwetter\n7.490 €\nFinanzierung ab 72 € mtl.\nUnfallfrei • EZ 09/2016 • 110.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford Focus Turnier Trend Zahnriemen Neu PDC",
+      "price_raw": "7.990 €",
+      "first_registration": "01/2018",
+      "mileage_km": "76874",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Trend Zahnriemen Neu PDC\n7.990 €\nFinanzierung ab 77 € mtl.\nUnfallfrei • EZ 01/2018 • 76.874 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford C-Max Trend Zahnriemen Neu PDC Navi",
+      "price_raw": "6.790 €",
+      "first_registration": "02/2014",
+      "mileage_km": "95743",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford C-Max Trend Zahnriemen Neu PDC Navi\n6.790 €\nFinanzierung ab 65 € mtl.\nUnfallfrei • EZ 02/2014 • 95.743 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford Focus Turnier Zahnriemen neu PDC SHZ",
+      "price_raw": "6.790 €",
+      "first_registration": "07/2017",
+      "mileage_km": "114096",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Zahnriemen neu PDC SHZ\n6.790 €\nFinanzierung ab 65 € mtl.\nUnfallfrei • EZ 07/2017 • 114.096 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford Focus Turnier Trend Zahnriemen neu SHZ",
+      "price_raw": "5.990 €",
+      "first_registration": "10/2015",
+      "mileage_km": "111838",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Trend Zahnriemen neu SHZ\n5.990 €\nFinanzierung ab 58 € mtl.\nUnfallfrei • EZ 10/2015 • 111.838 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford Focus Turnier Ambiente Zahnriemen Neu AluF",
+      "price_raw": "6.490 €",
+      "first_registration": "01/2016",
+      "mileage_km": "119977",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Ambiente Zahnriemen Neu AluF\n6.490 €\nFinanzierung ab 62 € mtl.\nUnfallfrei • EZ 01/2016 • 119.977 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford Fiesta Cool & Connect Zahnriemen neu PDC 2Hand",
+      "price_raw": "7.600 €",
+      "first_registration": "09/2019",
+      "mileage_km": "115355",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Cool & Connect Zahnriemen neu PDC 2Hand\n7.600 €\nFinanzierung ab 73 € mtl.\nUnfallfrei • EZ 09/2019 • 115.355 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford Focus Turnier Business Zahnriemen NEU",
+      "price_raw": "5.990 €",
+      "first_registration": "10/2016",
+      "mileage_km": "121220",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Business Zahnriemen NEU\n5.990 €\nFinanzierung ab 58 € mtl.\nUnfallfrei • EZ 10/2016 • 121.220 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Seat Ibiza Lim. Style Viva AHK Tempomat PDC 2.Hand",
+      "price_raw": "6.490 €",
+      "first_registration": "09/2012",
+      "mileage_km": "87385",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Ibiza Lim. Style Viva AHK Tempomat PDC 2.Hand\n6.490 €\nFinanzierung ab 62 € mtl.\nUnfallfrei • EZ 09/2012 • 87.385 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford Focus Turnier Trend Zahnriemen neu PDC",
+      "price_raw": "5.750 €",
+      "first_registration": "11/2013",
+      "mileage_km": "112580",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Trend Zahnriemen neu PDC\n5.750 €\nFinanzierung ab 55 € mtl.\nUnfallfrei • EZ 11/2013 • 112.580 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford Focus Lim. Trend Zahnriemen neu Klima PDC",
+      "price_raw": "5.850 €",
+      "first_registration": "02/2013",
+      "mileage_km": "110579",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Lim. Trend Zahnriemen neu Klima PDC\n5.850 €\nFinanzierung ab 56 € mtl.\nUnfallfrei • EZ 02/2013 • 110.579 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford Focus Lim. Sync Edition Zahnriemen Neu SHZ AluF",
+      "price_raw": "5.890 €",
+      "first_registration": "10/2013",
+      "mileage_km": "116789",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Lim. Sync Edition Zahnriemen Neu SHZ AluF\n5.890 €\nFinanzierung ab 57 € mtl.\nUnfallfrei • EZ 10/2013 • 116.789 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford C-MAX Trend Zahnriemen neu PDC SHZ",
+      "price_raw": "5.990 €",
+      "first_registration": "02/2014",
+      "mileage_km": "120211",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford C-MAX Trend Zahnriemen neu PDC SHZ\n5.990 €\nFinanzierung ab 58 € mtl.\nUnfallfrei • EZ 02/2014 • 120.211 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford Focus Turnier Trend Zahnriemen neu PDC AluF",
+      "price_raw": "6.490 €",
+      "first_registration": "04/2016",
+      "mileage_km": "127645",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Trend Zahnriemen neu PDC AluF\n6.490 €\nFinanzierung ab 62 € mtl.\nUnfallfrei • EZ 04/2016 • 127.645 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    },
+    {
+      "title": "Ford EcoSport Titanium Zahnriemen neu PDC",
+      "price_raw": "6.990 €",
+      "first_registration": "03/2014",
+      "mileage_km": "124500",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford EcoSport Titanium Zahnriemen neu PDC\n6.990 €\nFinanzierung ab 67 € mtl.\nUnfallfrei • EZ 03/2014 • 124.500 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(49)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)221 2925198632",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)221 2925198632"
+    ],
+    "raw_modal_text": "CarLev Autohaus Betreiber:Optimise Europe GmbH\n4.3 Sterne\n(5)\nCarLev Autohaus\n\nCarLev Autohaus\n\nAutohaus Ihres Vertrauens. Faire Preise, gute Arbeit und zuverlässiger Service zeichnen uns aus. Denn Kundenzufriedenheit steht für uns immer an erster Stelle. Unser freundliches und kompetentes Team freut sich darauf, Sie bei uns willkommen zu heißen.\n\nAdresse\nNeusser Landstraße 317 - 321\nDE-50769 Köln - Worringen\nKontakt\nTel.: +49 (0)221 2925198632\nWir sprechen\nDeutsch, English, Русский\nBei mobile.de seit\n4 Jahren\nInternet\nhttps://www.carlev.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,164 @@
+{
+  "haendler_id": "C0004948",
+  "slug": "MAMEROWNUTZFAHRZEUGE",
+  "url": "https://home.mobile.de/MAMEROWNUTZFAHRZEUGE",
+  "deep_scraped": true,
+  "telephone": "+49245166030",
+  "rating_value": "5",
+  "review_count": "45",
+  "vehicle_count": 7,
+  "category_breakdown": {
+    "Pkw\n(3)": 4,
+    "E-Bike\n(1)": 2,
+    "Motorrad\n(1)": 2,
+    "Sattelzugmaschine (SZM)\n(1)": 2,
+    "Lkw über 7,5 t\n(1)": 2
+  },
+  "vehicle_count_found": 12,
+  "vehicles": [
+    {
+      "title": "DAF XF 450 SSC, Scheibe und Lenkradschloss defekt",
+      "price_raw": "11.750 € (Netto)¹",
+      "first_registration": "07/2019",
+      "mileage_km": "523000",
+      "power_kw": "330",
+      "power_hp": "449",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nDAF XF 450 SSC, Scheibe und Lenkradschloss defekt\n15.172 €\n11.750 € (Netto)¹\n13.982 € (Brutto)\nStandard-SZM • Bis 18.000 kg • EZ 07/2019 • 523.000 km • 330 kW (449 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "BMW 530 e, neuwertig , 19.750€ netto,. Top gepflegt",
+      "price_raw": "23.502 €¹",
+      "first_registration": "11/2021",
+      "mileage_km": "88745",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW 530 e, neuwertig , 19.750€ netto,. Top gepflegt\n23.502 €¹\nFinanzierung ab 250 € mtl.\nUnfallfrei • EZ 11/2021 • 88.745 km • 135 kW (184 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Ford F 350 Pickup, Top Zustand, Vollausstattung",
+      "price_raw": "12.750 €",
+      "first_registration": "04/1983",
+      "mileage_km": "89000",
+      "power_kw": "279",
+      "power_hp": "379",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford F 350 Pickup, Top Zustand, Vollausstattung\n16.500 €\n12.750 €\nFinanzierung ab 133 € mtl.\nUnfallfrei • EZ 04/1983 • 89.000 km • 279 kW (379 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Mercedes-Benz 280 SL, neuwertiger Originalzust. Gutachten 68.",
+      "price_raw": "62.750 €",
+      "first_registration": "08/1985",
+      "mileage_km": "24700",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz 280 SL, neuwertiger Originalzust. Gutachten 68.\n62.750 €\nFinanzierung ab 666 € mtl.\nUnfallfrei • EZ 08/1985 • 24.700 km • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "DAF XF 450 SSC, Scheibe und Lenkradschloss defekt",
+      "price_raw": "11.750 € (Netto)¹",
+      "first_registration": "07/2019",
+      "mileage_km": "523000",
+      "power_kw": "330",
+      "power_hp": "449",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nDAF XF 450 SSC, Scheibe und Lenkradschloss defekt\n15.172 €\n11.750 € (Netto)¹\n13.982 € (Brutto)\nStandard-SZM • Bis 18.000 kg • EZ 07/2019 • 523.000 km • 330 kW (449 PS) • Diesel\nKontakt\nParken",
+      "category_label": "E-Bike\n(1)"
+    },
+    {
+      "title": "Hercules C 50 komplett restauriert, voll Fahrbereit",
+      "price_raw": "2.250 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hercules C 50 komplett restauriert, voll Fahrbereit\n2.250 €\nNeufahrzeug • Citybike\nKontakt\nParken",
+      "category_label": "E-Bike\n(1)"
+    },
+    {
+      "title": "DAF XF 450 SSC, Scheibe und Lenkradschloss defekt",
+      "price_raw": "11.750 € (Netto)¹",
+      "first_registration": "07/2019",
+      "mileage_km": "523000",
+      "power_kw": "330",
+      "power_hp": "449",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nDAF XF 450 SSC, Scheibe und Lenkradschloss defekt\n15.172 €\n11.750 € (Netto)¹\n13.982 € (Brutto)\nStandard-SZM • Bis 18.000 kg • EZ 07/2019 • 523.000 km • 330 kW (449 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Moto Guzzi Airone Sport, restauriert, absolut neuwertig",
+      "price_raw": "9.500 €",
+      "first_registration": "07/1952",
+      "mileage_km": "83",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Moto Guzzi Airone Sport, restauriert, absolut neuwertig\n9.500 €\nFinanzierung ab 101 € mtl.\nMotorrad • EZ 07/1952 • 83 km • 250 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "DAF XF 450 SSC, Scheibe und Lenkradschloss defekt",
+      "price_raw": "11.750 € (Netto)¹",
+      "first_registration": "07/2019",
+      "mileage_km": "523000",
+      "power_kw": "330",
+      "power_hp": "449",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nDAF XF 450 SSC, Scheibe und Lenkradschloss defekt\n15.172 €\n11.750 € (Netto)¹\n13.982 € (Brutto)\nStandard-SZM • Bis 18.000 kg • EZ 07/2019 • 523.000 km • 330 kW (449 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(1)"
+    },
+    {
+      "title": "DAF XF 450 SSC, Scheibe und Lenkradschloss defekt",
+      "price_raw": "11.750 € (Netto)¹",
+      "first_registration": "07/2019",
+      "mileage_km": "523000",
+      "power_kw": "330",
+      "power_hp": "449",
+      "fuel_type": "Diesel",
+      "raw_text": "DAF XF 450 SSC, Scheibe und Lenkradschloss defekt\n15.172 €\n11.750 € (Netto)¹\n13.982 € (Brutto)\nStandard-SZM • Bis 18.000 kg • EZ 07/2019 • 523.000 km • 330 kW (449 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(1)"
+    },
+    {
+      "title": "DAF XF 450 SSC, Scheibe und Lenkradschloss defekt",
+      "price_raw": "11.750 € (Netto)¹",
+      "first_registration": "07/2019",
+      "mileage_km": "523000",
+      "power_kw": "330",
+      "power_hp": "449",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nDAF XF 450 SSC, Scheibe und Lenkradschloss defekt\n15.172 €\n11.750 € (Netto)¹\n13.982 € (Brutto)\nStandard-SZM • Bis 18.000 kg • EZ 07/2019 • 523.000 km • 330 kW (449 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(1)"
+    },
+    {
+      "title": "Mitsubishi Fuso CanterrTiefkükwagem mit Ladenorf",
+      "price_raw": "14.750 € (Netto)¹",
+      "first_registration": "07/2019",
+      "mileage_km": "197000",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mitsubishi Fuso CanterrTiefkükwagem mit Ladenorf\n14.750 € (Netto)¹\n17.552 € (Brutto)\nKühlkoffer • Bis 7.490 kg • EZ 07/2019 • 197.000 km • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2451 943488847",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2451 943488847"
+    ],
+    "raw_modal_text": "Markus Mamerow Nutzfahrzeuge\n5 Sterne\n(45)\nMamerow Nutzfahrzeuge\n\nNEU ab 2014: Ausstellungsgelände Mercedes Benz in 52385 Nideggen bei Euskirchen. Liebergstrasse 66-68\n\nHauptsitz: 52511 Geilenkirchen bei Aachen. Röntgenstr. 4\n\nWeitere Infos unter:\n\n\n\n\nwww.mamerow.de\n\nUnsere Geschichte beginnt im Jahr 1973, der Gründung des MAMEROW Handelsunternehmens für Nutzfahrzeuge mit dem damaligen Firmensitz in Düsseldorf. Herr Markus Mamerow, Sohn des Firmengründers, beteiligte sich nach abgeschlossener Berufsausbildung aktiv am Aufbau und der fortwährenden Expansion des Unternehmens.1984 gründete er sein erstes eigenes Unternehmen. Somit kann er auf eine 30jährige Berufserfahrung zurückblicken.\nAdresse\nRöntgenstrasse 5\nDE-52511 Geilenkirchen\nKontakt\nTel.: +49 (0)2451 943488847\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n14 Jahren\nInternet\nhttps://www.mamerow.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

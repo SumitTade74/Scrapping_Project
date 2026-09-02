@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0003520",
+  "slug": "EXKLUSIVE-CARS",
+  "url": "https://home.mobile.de/EXKLUSIVE-CARS",
+  "deep_scraped": true,
+  "telephone": "+4959039320930",
+  "rating_value": "5",
+  "review_count": "279",
+  "vehicle_count": 90,
+  "category_breakdown": {
+    "Pkw\n(90)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Land Rover RANGE ROVER SPORT P525 AUTOBIOGRAPHY DYNAMIC",
+      "price_raw": "45.750 €¹",
+      "first_registration": "02/2020",
+      "mileage_km": "103111",
+      "power_kw": "386",
+      "power_hp": "525",
+      "fuel_type": "Benzin",
+      "raw_text": "Land Rover RANGE ROVER SPORT P525 AUTOBIOGRAPHY DYNAMIC\n45.750 €¹\nFinanzierung ab 391 € mtl.\nUnfallfrei • EZ 02/2020 • 103.111 km • 386 kW (525 PS) • Benzin\nAUTOBIOGRAPHY\nP525 DYNAMIC\n22 INCH\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Mercedes-Benz C 300 T e | AMG | PANO | ADVANCED SOUND |",
+      "price_raw": "32.750 €¹",
+      "first_registration": "09/2022",
+      "mileage_km": "105000",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz C 300 T e | AMG | PANO | ADVANCED SOUND |\n32.750 €¹\nFinanzierung ab 280 € mtl.\nUnfallfrei • EZ 09/2022 • 105.000 km • 150 kW (204 PS) • Hybrid (Benzin/Elektro)\n///AMG\nHEAD UP\nPANO\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL X 75D | FREE SUPERCHARGER | FULL SELF DRIV",
+      "price_raw": "41.750 €",
+      "first_registration": "04/2017",
+      "mileage_km": "89011",
+      "power_kw": "386",
+      "power_hp": "525",
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL X 75D | FREE SUPERCHARGER | FULL SELF DRIV\n41.750 €\nFinanzierung ab 357 € mtl.\nEZ 04/2017 • 89.011 km • 386 kW (525 PS) • Elektro\nFREE SC01\nFULL SELF DRIVE\nWINTERPACKAGE\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL X LONG RAVEN LONG RANGE | 7 SEATER |",
+      "price_raw": "44.750 €",
+      "first_registration": "09/2019",
+      "mileage_km": "102200",
+      "power_kw": "386",
+      "power_hp": "525",
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL X LONG RAVEN LONG RANGE | 7 SEATER |\n44.750 €\nFinanzierung ab 383 € mtl.\nUnfallfrei • EZ 09/2019 • 102.200 km • 386 kW (525 PS) • Elektro\nHARDWARE 3\nLONG RANGE RAVEN\nCOLDWEATHER\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL X RAVEN PERFORMANCE | 7 SEATER | AP3",
+      "price_raw": "46.750 €¹",
+      "first_registration": "09/2019",
+      "mileage_km": "94999",
+      "power_kw": "585",
+      "power_hp": "795",
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL X RAVEN PERFORMANCE | 7 SEATER | AP3\n46.750 €¹\nFinanzierung ab 400 € mtl.\nUnfallfrei • EZ 09/2019 • 94.999 km • 585 kW (795 PS) • Elektro\nRAVEN PERFORMANCE\n7 SEATER\nVAT DEDUCTIBLE\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL X LONG RAVEN | HARDWARE 3 | 7 SITZER |",
+      "price_raw": "44.950 €¹",
+      "first_registration": "12/2019",
+      "mileage_km": "99555",
+      "power_kw": "386",
+      "power_hp": "525",
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL X LONG RAVEN | HARDWARE 3 | 7 SITZER |\n44.950 €¹\nFinanzierung ab 384 € mtl.\nEZ 12/2019 • 99.555 km • 386 kW (525 PS) • Elektro\n7 SEATER\nHARDWARE 3\nVAT DEDUCTIBLE\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL X LONG RAVEN PLUS + | 103kWh | AP 3.0 |",
+      "price_raw": "42.750 €¹",
+      "first_registration": "11/2020",
+      "mileage_km": "104444",
+      "power_kw": "103",
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL X LONG RAVEN PLUS + | 103kWh | AP 3.0 |\n42.750 €¹\nFinanzierung ab 366 € mtl.\nUnfallfrei • EZ 11/2020 • 104.444 km • 386 kW (525 PS) • Elektro\n103 KWH\nSOH 93%\nCOLDWEATHER\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL S P100D | SUNROOF |",
+      "price_raw": "33.950 €",
+      "first_registration": "11/2017",
+      "mileage_km": "127888",
+      "power_kw": "585",
+      "power_hp": "795",
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL S P100D | SUNROOF |\n33.950 €\nFinanzierung ab 290 € mtl.\nUnfallfrei • EZ 11/2017 • 127.888 km • 585 kW (795 PS) • Elektro\nSUNROOF\nLUDICROUS\nCCS UPGRADE / SUNROOF\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL X LONG RAVEN PLUS | WHITE ON WHITE |",
+      "price_raw": "44.750 €¹",
+      "first_registration": "12/2020",
+      "mileage_km": "102777",
+      "power_kw": "386",
+      "power_hp": "525",
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL X LONG RAVEN PLUS | WHITE ON WHITE |\n44.750 €¹\nFinanzierung ab 383 € mtl.\nUnfallfrei • EZ 12/2020 • 102.777 km • 386 kW (525 PS) • Elektro\n103 KWH\nWHITE ON WHITE\nLONG RANGE PLUS\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Porsche PANAMERA SPORT TURISMO 4 E-Hybrid Edition 10",
+      "price_raw": "53.750 €",
+      "first_registration": "07/2020",
+      "mileage_km": "118888",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Hybrid",
+      "raw_text": "Porsche PANAMERA SPORT TURISMO 4 E-Hybrid Edition 10\n53.750 €\nFinanzierung ab 460 € mtl.\nUnfallfrei • EZ 07/2020 • 118.888 km • 243 kW (330 PS) • Hybrid (Benzin/Elektro)\nSPORT CHRONO PLUS\n22 INCH WHEELS\nAUSTAUSCHMOTOR\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Land Rover RANGE ROVER VOGUE | AUTOBIOGRAPHY | 3.0 SDV6 |",
+      "price_raw": "43.750 €",
+      "first_registration": "02/2015",
+      "mileage_km": "61000",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Hybrid",
+      "raw_text": "Land Rover RANGE ROVER VOGUE | AUTOBIOGRAPHY | 3.0 SDV6 |\n43.750 €\nFinanzierung ab 374 € mtl.\nEZ 02/2015 • 61.000 km • 250 kW (340 PS) • Hybrid (Diesel/Elektro)\nAUTOBIOGRAPHY\nRear Entertainment\nLand Rover Serviced\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL X LONG RAVEN PLUS | FULL SELF DRIVE | 22",
+      "price_raw": "48.750 €¹",
+      "first_registration": "11/2020",
+      "mileage_km": "115111",
+      "power_kw": "386",
+      "power_hp": "525",
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL X LONG RAVEN PLUS | FULL SELF DRIVE | 22\n48.750 €¹\nFinanzierung ab 417 € mtl.\nEZ 11/2020 • 115.111 km • 386 kW (525 PS) • Elektro\nLONG RANGE PLUS\nFULL SELF DRIVE\nVAT DEDUCTIBLE\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL X RAVEN PERFORMANCE | WHITE ON WHITE |",
+      "price_raw": "51.750 €",
+      "first_registration": "12/2019",
+      "mileage_km": "68555",
+      "power_kw": "585",
+      "power_hp": "795",
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL X RAVEN PERFORMANCE | WHITE ON WHITE |\n51.750 €\nFinanzierung ab 443 € mtl.\nUnfallfrei • EZ 12/2019 • 68.555 km • 585 kW (795 PS) • Elektro\nCARBON PACKAGE\n22 INCH\nWHITE ON WHITE\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL 3 PERFORMANCE | 20inch Turbine Wheels |AMD",
+      "price_raw": "33.950 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "74999",
+      "power_kw": "377",
+      "power_hp": "513",
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL 3 PERFORMANCE | 20inch Turbine Wheels |AMD\n33.950 €¹\nFinanzierung ab 290 € mtl.\nUnfallfrei • EZ 12/2022 • 74.999 km • 377 kW (513 PS) • Elektro\nPERFORMANCE\n20 ZOLL UBERTURBINE\nAMD Ryzen\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL X LONG RAVEN | MAXIMALE REICHWEITE |",
+      "price_raw": "40.750 €",
+      "first_registration": "01/2020",
+      "mileage_km": "133000",
+      "power_kw": "386",
+      "power_hp": "525",
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL X LONG RAVEN | MAXIMALE REICHWEITE |\n40.750 €\nFinanzierung ab 349 € mtl.\nUnfallfrei • EZ 01/2020 • 133.000 km • 386 kW (525 PS) • Elektro\nHardware 3\nLONG RANGE RAVEN\nCOLDWEATHER\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL 3 STANDARD RANGE RWD | MATRIX | SOH94,%",
+      "price_raw": "29.750 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "84666",
+      "power_kw": "208",
+      "power_hp": "283",
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL 3 STANDARD RANGE RWD | MATRIX | SOH94,%\n29.750 €¹\nFinanzierung ab 255 € mtl.\nUnfallfrei • EZ 05/2023 • 84.666 km • 208 kW (283 PS) • Elektro\nVAT DEDUCTIBLE\nMATRIX LED\nHARDWARE 3\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL X LONG RAVEN PLUS DUAL MOTOR | 7 SEATER |",
+      "price_raw": "44.750 €¹",
+      "first_registration": "11/2020",
+      "mileage_km": "126999",
+      "power_kw": "386",
+      "power_hp": "525",
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL X LONG RAVEN PLUS DUAL MOTOR | 7 SEATER |\n44.750 €¹\nFinanzierung ab 383 € mtl.\nEZ 11/2020 • 126.999 km • 386 kW (525 PS) • Elektro\n7 SEATER\nHARDWARE 3\nVAT DEDUCTIBLE\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL 3 HIGHLAND LR AWD | HW4 | TOW PACKAGE |",
+      "price_raw": "37.500 €¹",
+      "first_registration": "11/2023",
+      "mileage_km": "98444",
+      "power_kw": "366",
+      "power_hp": "498",
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL 3 HIGHLAND LR AWD | HW4 | TOW PACKAGE |\n37.500 €¹\nFinanzierung ab 321 € mtl.\nUnfallfrei • EZ 11/2023 • 98.444 km • 366 kW (498 PS) • Elektro\nHIGHLAND HARDWARE 4\nTOW PACKAGE\nVAT DEDUCTIBLE\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL X P90D L |MCU2| SC01 | FREE SUPER CHARGE",
+      "price_raw": "39.750 €",
+      "first_registration": "09/2016",
+      "mileage_km": "145999",
+      "power_kw": "585",
+      "power_hp": "795",
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL X P90D L |MCU2| SC01 | FREE SUPER CHARGE\n39.750 €\nFinanzierung ab 340 € mtl.\nUnfallfrei • EZ 09/2016 • 145.999 km • 585 kW (795 PS) • Elektro\nMCU2 / CCS\n6 SEATER\nFREE SUPERCHARGER\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    },
+    {
+      "title": "Tesla MODEL S75D | ENHANCED AP | MCU2 | CCS |",
+      "price_raw": "27.500 €¹",
+      "first_registration": "09/2018",
+      "mileage_km": "144777",
+      "power_kw": "386",
+      "power_hp": "525",
+      "fuel_type": "Elektro",
+      "raw_text": "Tesla MODEL S75D | ENHANCED AP | MCU2 | CCS |\n27.500 €¹\nFinanzierung ab 235 € mtl.\nUnfallfrei • EZ 09/2018 • 144.777 km • 386 kW (525 PS) • Elektro\nMCU 2 UPGRADE\nENHANCED AUTOPILOT\nCCS UPGRADE\nKontakt\nParken",
+      "category_label": "Pkw\n(90)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 5903 9320930",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 5903 9320930"
+    ],
+    "raw_modal_text": "Exclusive Cars GmbH\n5 Sterne\n(279)\nExclusive Cars GmbH\nIndividuality and perfection... Tesla erleben – exklusiv bei uns.\n\nWillkommen bei Exclusive Cars Emsbüren !\n\nIhr Spezialist für Tesla-Fahrzeuge.Entdecken Sie eine exklusive Auswahl sofort verfügbarer Tesla-Modelle – kompetent, unkompliziert und europaweit lieferbar.\n\nSie finden uns hier:\n\nIndrustiegebiet Tiggelwerk\n\nVon-Linde-Straße12\n\n48488 Emsbüren\n\nBesuchen Sie uns vor Ort und entdecken Sie exklusive Tesla-Fahrzeuge in schöner Atmosphäre.\n\nInstagram\n\ninstagram.com/exclusivecars_emsbueren/\n\nWhatsApp Business\n\n+49 5903 9320930\n\nAdresse\nVon-Linde-Straße 12\nDE-48488 Emsbüren\nKontakt\nTel.:\n+49 (0)... ...\nWir sprechen\nDeutsch, Français, English\nBei mobile.de seit\n20 Jahren\nInternet\nhttps://exclusive-cars.net/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,72 @@
+{
+  "haendler_id": "C0006823",
+  "slug": "YES-SPORTWAGEN",
+  "url": "https://home.mobile.de/YES-SPORTWAGEN",
+  "deep_scraped": true,
+  "telephone": "+4920175955807",
+  "rating_value": "4.8",
+  "review_count": "180",
+  "vehicle_count": 4,
+  "category_breakdown": {
+    "Pkw\n(4)": 4
+  },
+  "vehicle_count_found": 4,
+  "vehicles": [
+    {
+      "title": "NEUBMW X6 xDrive M SPORT*360 CAM*HUD*SOFT-CLOSE*",
+      "price_raw": "34.800 €",
+      "first_registration": "11/2016",
+      "mileage_km": "68000",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUBMW X6 xDrive M SPORT*360 CAM*HUD*SOFT-CLOSE*\n34.800 €\nFinanzierung ab 362 € mtl.\nEZ 11/2016 • 68.000 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "Porsche Boxster PDK*20 ZOLL*2.HAND*NAVI*STZHZ*BI-XENON",
+      "price_raw": "52.400 €",
+      "first_registration": "12/2014",
+      "mileage_km": "52606",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Boxster PDK*20 ZOLL*2.HAND*NAVI*STZHZ*BI-XENON\n52.400 €\nFinanzierung ab 556 € mtl.\nEZ 12/2014 • 52.606 km • 195 kW (265 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "NEUPorsche Cayenne SPORT-DESIGN*PANO*LED*LUFT*BOSE*21 ZOLL",
+      "price_raw": "27.900 €",
+      "first_registration": "05/2016",
+      "mileage_km": "193488",
+      "power_kw": "193",
+      "power_hp": "262",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUPorsche Cayenne SPORT-DESIGN*PANO*LED*LUFT*BOSE*21 ZOLL\n27.900 €\nFinanzierung ab 296 € mtl.\nEZ 05/2016 • 193.488 km • 193 kW (262 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "NEUPorsche 992 SPORT-DESIGN*APPROVED*BURMESTER*PANO*CAM",
+      "price_raw": "104.900 €",
+      "first_registration": "07/2020",
+      "mileage_km": "74000",
+      "power_kw": "283",
+      "power_hp": "385",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUPorsche 992 SPORT-DESIGN*APPROVED*BURMESTER*PANO*CAM\n104.900 €\nFinanzierung ab 1.113 € mtl.\nUnfallfrei • EZ 07/2020 • 74.000 km • 283 kW (385 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)201 8909716403",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)201 8909716403"
+    ],
+    "raw_modal_text": "YES - SPORTWAGEN\n4.8 Sterne\n(180)\nYES - SPORTWAGEN\nBITTE NUR NACH TELEFONISCHER TERMINABSPRACHE\n\n \n\nFahrzeug Ausstellung: Limbecker Platz 1 in 45127 Essen\n\nAdresse\nLazarettstraße 50\nDE-45127 Essen\nKontakt\nTel.: +49 (0)201 8909716403\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n26 Jahren\nInternet\nhttps://www.yes-sportwagen.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

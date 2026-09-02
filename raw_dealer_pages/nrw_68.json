@@ -1,0 +1,1287 @@
+{
+  "pageHeader": {
+    "title": "Autohäuser und Autohändler",
+    "subtitle": "In Nordrhein-Westfalen",
+    "description": "Deine Suche in Nordrhein-Westfalen brachte folgende Autohäuser und Autohändler als Ergebnis. Neben den Kontaktmöglichkeiten zu Autohändlern in Nordrhein-Westfalen, findest du auch die Webseiten der Autohäuser in den Kontaktdaten, wo du direkt nach passenden Automobilen aus Nordrhein-Westfalen suchen kannst. Für weitere Ergebnisse zu Autohändlern aus Nordrhein-Westfalen oder der näheren Umgebung klicke dich einfach durch die Seiten durch.",
+    "showZipcodeForm": true,
+    "dealerRelationLinkList": null
+  },
+  "resultCount": 6900,
+  "breadcrumb": [
+    {
+      "label": "Startseite",
+      "isAbsolute": true,
+      "url": "https://www.mobile.de"
+    },
+    {
+      "label": "Regionalverzeichnis",
+      "url": "/regional"
+    },
+    {
+      "label": "Nordrhein-Westfalen",
+      "url": "/regional/nordrhein-westfalen/0.html"
+    }
+  ],
+  "currentPage": 68,
+  "maxPageCount": 198,
+  "dealerList": [
+    {
+      "id": "488368",
+      "name": "Autohandel Rymer Z.",
+      "address": {
+        "city": "Gelsenkirchen",
+        "street": "Freytagstr.7",
+        "zipcode": "45888"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/AH-RYMER",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Gebrauchtwagenhändler"
+    },
+    {
+      "id": "41337803",
+      "name": "CamperKaufenTv Jürgen Lutterkordt",
+      "address": {
+        "city": "Bochum",
+        "street": "Schlüterweg 25",
+        "zipcode": "44799"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/CAMPERKAUFENTV",
+        "masked": false,
+        "omitted": false
+      }
+    },
+    {
+      "id": "456695",
+      "name": "Autohaus Pflanz GmbH",
+      "address": {
+        "city": "Bochum",
+        "street": "Hanielstraße 10",
+        "zipcode": "44801"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/AUTOHAUS-PFLANZ",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Peugeot-Vertragshändler, Fahrzeughandel"
+    },
+    {
+      "id": "471832",
+      "name": "GML Ges. f. Mittelstandsleasing mbH",
+      "address": {
+        "city": "Bochum",
+        "street": "Lise-Meitner-Allee 37",
+        "zipcode": "44801"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/GML",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Gebrauchtwagenhändler, Leasingrückläufer"
+    },
+    {
+      "id": "456878",
+      "name": "Auto Schiller",
+      "address": {
+        "city": "Bochum",
+        "street": "Wittenerstr. 254-256",
+        "zipcode": "44803"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/AUTO-SCHILLER",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Gebrauchtwagenhändler und KFZ Meisterbetrieb seit 1967  in Bochum, mit Reparatur Werkstatt bieten wir den kompletten Service rund ums Auto incl. Inspektions Arbeiten nach Herstellervorschriften, Reifendienst - Klimaservice - HU Abnahmen usw..."
+    },
+    {
+      "id": "18286956",
+      "name": "Discarvery GmbH",
+      "address": {
+        "city": "Bochum",
+        "street": "Auf der Heide 11",
+        "zipcode": "44803"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/KrawietzHoffmannGbR",
+        "masked": false,
+        "omitted": false
+      }
+    },
+    {
+      "id": "457862",
+      "name": "Ebbinghaus Ford Store Bochum",
+      "address": {
+        "city": "Bochum",
+        "street": "Wittener Strasse 270",
+        "zipcode": "44803"
+      },
+      "homepage": {
+        "url": "https://www.ford-ebbinghaus.de/",
+        "masked": true,
+        "omitted": false
+      },
+      "description": "Ford Store, Transit Center,  Opel-Servicepartner, VW Servicepartner, VW NFZ-Servicepartner, Skoda Servicepartner"
+    },
+    {
+      "id": "1481249",
+      "name": "Mittelmotor GmbH",
+      "address": {
+        "city": "Bochum",
+        "street": "Werner Hellweg 27",
+        "zipcode": "44803"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/MITTELMOTORGMBH",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Fahrzeughandel"
+    },
+    {
+      "id": "47298399",
+      "name": "An und Verkauf von Gebrauchtfahrzeugen",
+      "address": {
+        "city": "Bochum",
+        "street": "Castroper Hellweg 279",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/AnundVerkaufvonGebrauchtfahrzeugen",
+        "masked": false,
+        "omitted": false
+      }
+    },
+    {
+      "id": "451668",
+      "name": "Automobile Friedenseiche GmbH",
+      "address": {
+        "city": "Bochum",
+        "street": "Castroper Hellweg 109",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/AUTOMOBILE-FRIEDENSEICHE",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Skoda-Service Partner"
+    },
+    {
+      "id": "3201616",
+      "name": "Automobile Heinrich",
+      "address": {
+        "city": "Bochum- Gerthe",
+        "street": "Daimlerstr. 18a",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/AUTOMOBILEHEINRICH",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Fahrzeughandel"
+    },
+    {
+      "id": "45797554",
+      "name": "Automobile Sallom",
+      "address": {
+        "city": "Bochum",
+        "street": "Castroper Hellweg 372",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/AutomobileSallom",
+        "masked": false,
+        "omitted": false
+      }
+    },
+    {
+      "id": "35869499",
+      "name": "Autozentrum Gerthe",
+      "address": {
+        "city": "Bochum",
+        "street": "Lothringerstraße 59",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/AutozentrumGerthe",
+        "masked": false,
+        "omitted": false
+      }
+    },
+    {
+      "id": "36513336",
+      "name": "BBS-Food Trailer GmbH",
+      "address": {
+        "city": "Bochum",
+        "street": "Gerther Straße 137",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/BBSFoodTrailerGmbH",
+        "masked": false,
+        "omitted": false
+      }
+    },
+    {
+      "id": "493313",
+      "name": "Ducati Bochum",
+      "address": {
+        "city": "Bochum",
+        "street": "Geisental 4",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/DUCATI-BOCHUM",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Ducati-Motorradhandel"
+    },
+    {
+      "id": "472388",
+      "name": "Friedrich Frohn GmbH & Co KG",
+      "address": {
+        "city": "Bochum",
+        "street": "Dieselstrasse 2",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/FRIEDRICH-FROHN",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Herzlich willkommen im Autohaus Frohn. Wir sind Ihr zuverlässiger Partner beim Kauf ihres neuen oder gebrauchten Volkswagens, sowie beim Service Ihres VW, Audi oder Seat."
+    },
+    {
+      "id": "40614699",
+      "name": "MCR Bochum Lutz Walther",
+      "address": {
+        "city": "Bochum",
+        "street": "Dieselstr. 17",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/MCRBochumLutzWalther",
+        "masked": false,
+        "omitted": false
+      }
+    },
+    {
+      "id": "36521552",
+      "name": "Raphael Auto Zentrum",
+      "address": {
+        "city": "Bochum",
+        "street": "Daimlerstr. 7",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/RaphaelAutoZentrum",
+        "masked": false,
+        "omitted": false
+      }
+    },
+    {
+      "id": "462554",
+      "name": "Reimo-Pan GmbH",
+      "address": {
+        "city": "Bochum",
+        "street": "Josef-Baumann-Strasse 16",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/REIMO-PAN-GMBH",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Wohnmobilhandel"
+    },
+    {
+      "id": "9634873",
+      "name": "RICHTER AUTOMOBILE Inh. Olaf Richter",
+      "address": {
+        "city": "Bochum",
+        "street": "Hiltroper Straße 256",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/RICHTERAUTOMOBILEINHOLAFRICHTER",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "ANKAUF, VERKAUF und VERMITTLUNG!! Ihr KFZ-Makler in Bochum: Wir helfen auch Ihnen mit einer professionellen Vermarktung Ihres KFZ, sprechen Sie uns einfach an!"
+    },
+    {
+      "id": "470202",
+      "name": "Robert Stauss Kfz.-Handel GmbH",
+      "address": {
+        "city": "Bochum",
+        "street": "Dieselstraße 23",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/AUTOMOBILE-STAUSS",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Gebrauchtwagen"
+    },
+    {
+      "id": "463482",
+      "name": "S & P Autohandel",
+      "address": {
+        "city": "Bochum",
+        "street": "Gewerkenstr. 12 b",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/SP-AUTOHANDEL",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Gebrauchtwagenhändler"
+    },
+    {
+      "id": "46184187",
+      "name": "Sky Cars",
+      "address": {
+        "city": "Bochum",
+        "street": "Dieselstraße",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/IvoCars",
+        "masked": false,
+        "omitted": false
+      }
+    },
+    {
+      "id": "488491",
+      "name": "Thomas Halka Automobile",
+      "address": {
+        "city": "Bochum",
+        "street": "Daimlerstr. 18",
+        "zipcode": "44805"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/HALKA-AUTOMOBILE",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Gebrauchtwagenhändler"
+    },
+    {
+      "id": "21194281",
+      "name": "Accident Cars NEW CARS   Import  & Export Unfallwagen",
+      "address": {
+        "city": "Bochum",
+        "street": "Flottmannstr 33",
+        "zipcode": "44807"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/AccidentCarsNeuwCars",
+        "masked": false,
+        "omitted": false
+      }
+    },
+    {
+      "id": "465188",
+      "name": "Achim Göldenitz Automobile",
+      "address": {
+        "city": "Bochum",
+        "street": "Oberscheidstrasse 31",
+        "zipcode": "44807"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/GOELDENITZ",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Nutzfahrzeughändler, Unfallfahrzeuge- und Export"
+    },
+    {
+      "id": "11219685",
+      "name": "Autocenter 66",
+      "address": {
+        "city": "Bochum",
+        "street": "Herzogstr.30",
+        "zipcode": "44807"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/AutohandelHerne",
+        "masked": false,
+        "omitted": false
+      }
+    },
+    {
+      "id": "467648",
+      "name": "Autohaus Bentrop GmbH",
+      "address": {
+        "city": "Bochum",
+        "street": "Oberscheidstr 12",
+        "zipcode": "44807"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/BENTROP-GMBH",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Autohaus Bentrop - Ihr Kia Servicepartner in Bochum!Verkauf & Service mit Tradition"
+    },
+    {
+      "id": "40582159",
+      "name": "Autohaus Hochlamark",
+      "address": {
+        "city": "Bochum",
+        "street": "Flottmannstraße 33",
+        "zipcode": "44807"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/AutohausHochlamark",
+        "masked": false,
+        "omitted": false
+      }
+    },
+    {
+      "id": "33895530",
+      "name": "Autohaus Mentes",
+      "address": {
+        "city": "Bochum",
+        "street": "Oberscheidstraße 8b",
+        "zipcode": "44807"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/AutohausMENTES",
+        "masked": false,
+        "omitted": false
+      }
+    },
+    {
+      "id": "656405",
+      "name": "Automobile Jedner",
+      "address": {
+        "city": "Bochum",
+        "street": "Weg am Kötterberg 11",
+        "zipcode": "44807"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/AUTOMOBILEJEDNER",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Fahrzeughandel"
+    },
+    {
+      "id": "459177",
+      "name": "Bullmanns Fun Cars & Parts Thomas Bullmann",
+      "address": {
+        "city": "Bochum",
+        "street": "Hiltroper Str. 156",
+        "zipcode": "44807"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/FUN-CARS",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Gebrauchtwagen"
+    },
+    {
+      "id": "460323",
+      "name": "HS Automobile Spiekermann GBR",
+      "address": {
+        "city": "Bochum",
+        "street": "Cruismannstr. 51-53",
+        "zipcode": "44807"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/HS-AUTOMOBILE",
+        "masked": false,
+        "omitted": false
+      },
+      "description": "Unfallwagen Im- und Export"
+    },
+    {
+      "id": "14907236",
+      "name": "A.Pokorra Autoservice",
+      "address": {
+        "city": "Bochum",
+        "street": "Berggate 5A",
+        "zipcode": "44809"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/APOKORRAAUTOSERVICE",
+        "masked": false,
+        "omitted": false
+      }
+    },
+    {
+      "id": "9270974",
+      "name": "AHAG Bochum GmbH",
+      "address": {
+        "city": "Bochum",
+        "street": "Porschestr. 4",
+        "zipcode": "44809"
+      },
+      "homepage": {
+        "url": "https://home.mobile.de/AHAGBOCHUMGMBHBOCHUM",
+        "masked": false,
+        "omitted": false
+      }
+    }
+  ],
+  "paginationConfig": {
+    "currentPage": 68,
+    "maxPageCount": 198,
+    "paginationUrl": "/regional/nordrhein-westfalen/{0}.html"
+  },
+  "topCities": {
+    "title": "Autohaus in Top-Städten",
+    "list": [
+      {
+        "label": "Köln",
+        "url": "/regional/nordrhein-westfalen/köln.0.html"
+      },
+      {
+        "label": "Dortmund",
+        "url": "/regional/nordrhein-westfalen/dortmund.0.html"
+      },
+      {
+        "label": "Essen",
+        "url": "/regional/nordrhein-westfalen/essen.0.html"
+      },
+      {
+        "label": "Düsseldorf",
+        "url": "/regional/nordrhein-westfalen/düsseldorf.0.html"
+      },
+      {
+        "label": "Duisburg",
+        "url": "/regional/nordrhein-westfalen/duisburg.0.html"
+      }
+    ]
+  },
+  "dealerInArea": {
+    "title": "Autohändler in weiteren Städten",
+    "list": [
+      {
+        "label": "Aachen",
+        "url": "/regional/nordrhein-westfalen/aachen.0.html"
+      },
+      {
+        "label": "Ahaus",
+        "url": "/regional/nordrhein-westfalen/ahaus.0.html"
+      },
+      {
+        "label": "Ahlen",
+        "url": "/regional/nordrhein-westfalen/ahlen.0.html"
+      },
+      {
+        "label": "Alsdorf",
+        "url": "/regional/nordrhein-westfalen/alsdorf.0.html"
+      },
+      {
+        "label": "Arnsberg",
+        "url": "/regional/nordrhein-westfalen/arnsberg.0.html"
+      },
+      {
+        "label": "Bad Oeynhausen",
+        "url": "/regional/nordrhein-westfalen/bad-oeynhausen.0.html"
+      },
+      {
+        "label": "Bad Salzuflen",
+        "url": "/regional/nordrhein-westfalen/bad-salzuflen.0.html"
+      },
+      {
+        "label": "Baesweiler",
+        "url": "/regional/nordrhein-westfalen/baesweiler.0.html"
+      },
+      {
+        "label": "Beckum",
+        "url": "/regional/nordrhein-westfalen/beckum.0.html"
+      },
+      {
+        "label": "Bergheim",
+        "url": "/regional/nordrhein-westfalen/bergheim.0.html"
+      },
+      {
+        "label": "Bergisch Gladbach",
+        "url": "/regional/nordrhein-westfalen/bergisch-gladbach.0.html"
+      },
+      {
+        "label": "Bergkamen",
+        "url": "/regional/nordrhein-westfalen/bergkamen.0.html"
+      },
+      {
+        "label": "Bielefeld",
+        "url": "/regional/nordrhein-westfalen/bielefeld.0.html"
+      },
+      {
+        "label": "Bocholt",
+        "url": "/regional/nordrhein-westfalen/bocholt.0.html"
+      },
+      {
+        "label": "Bochum",
+        "url": "/regional/nordrhein-westfalen/bochum.0.html"
+      },
+      {
+        "label": "Bonn",
+        "url": "/regional/nordrhein-westfalen/bonn.0.html"
+      },
+      {
+        "label": "Borken",
+        "url": "/regional/nordrhein-westfalen/borken.0.html"
+      },
+      {
+        "label": "Bornheim",
+        "url": "/regional/nordrhein-westfalen/bornheim.0.html"
+      },
+      {
+        "label": "Bottrop",
+        "url": "/regional/nordrhein-westfalen/bottrop.0.html"
+      },
+      {
+        "label": "Bretten",
+        "url": "/regional/nordrhein-westfalen/bretten.0.html"
+      },
+      {
+        "label": "Brilon",
+        "url": "/regional/nordrhein-westfalen/brilon.0.html"
+      },
+      {
+        "label": "Brühl",
+        "url": "/regional/nordrhein-westfalen/brühl.0.html"
+      },
+      {
+        "label": "Bünde",
+        "url": "/regional/nordrhein-westfalen/bünde.0.html"
+      },
+      {
+        "label": "Castrop-Rauxel",
+        "url": "/regional/nordrhein-westfalen/castrop-rauxel.0.html"
+      },
+      {
+        "label": "Coesfeld",
+        "url": "/regional/nordrhein-westfalen/coesfeld.0.html"
+      },
+      {
+        "label": "Datteln",
+        "url": "/regional/nordrhein-westfalen/datteln.0.html"
+      },
+      {
+        "label": "Delbrück",
+        "url": "/regional/nordrhein-westfalen/delbrück.0.html"
+      },
+      {
+        "label": "Detmold",
+        "url": "/regional/nordrhein-westfalen/detmold.0.html"
+      },
+      {
+        "label": "Dinslaken",
+        "url": "/regional/nordrhein-westfalen/dinslaken.0.html"
+      },
+      {
+        "label": "Dormagen",
+        "url": "/regional/nordrhein-westfalen/dormagen.0.html"
+      },
+      {
+        "label": "Dorsten",
+        "url": "/regional/nordrhein-westfalen/dorsten.0.html"
+      },
+      {
+        "label": "Dülmen",
+        "url": "/regional/nordrhein-westfalen/dülmen.0.html"
+      },
+      {
+        "label": "Düren",
+        "url": "/regional/nordrhein-westfalen/düren.0.html"
+      },
+      {
+        "label": "Emmerich",
+        "url": "/regional/nordrhein-westfalen/emmerich.0.html"
+      },
+      {
+        "label": "Emsdetten",
+        "url": "/regional/nordrhein-westfalen/emsdetten.0.html"
+      },
+      {
+        "label": "Ennepetal",
+        "url": "/regional/nordrhein-westfalen/ennepetal.0.html"
+      },
+      {
+        "label": "Erftstadt",
+        "url": "/regional/nordrhein-westfalen/erftstadt.0.html"
+      },
+      {
+        "label": "Erkelenz",
+        "url": "/regional/nordrhein-westfalen/erkelenz.0.html"
+      },
+      {
+        "label": "Erkrath",
+        "url": "/regional/nordrhein-westfalen/erkrath.0.html"
+      },
+      {
+        "label": "Eschweiler",
+        "url": "/regional/nordrhein-westfalen/eschweiler.0.html"
+      },
+      {
+        "label": "Espelkamp",
+        "url": "/regional/nordrhein-westfalen/espelkamp.0.html"
+      },
+      {
+        "label": "Euskirchen",
+        "url": "/regional/nordrhein-westfalen/euskirchen.0.html"
+      },
+      {
+        "label": "Frechen",
+        "url": "/regional/nordrhein-westfalen/frechen.0.html"
+      },
+      {
+        "label": "Geldern",
+        "url": "/regional/nordrhein-westfalen/geldern.0.html"
+      },
+      {
+        "label": "Gelsenkirchen",
+        "url": "/regional/nordrhein-westfalen/gelsenkirchen.0.html"
+      },
+      {
+        "label": "Gevelsberg",
+        "url": "/regional/nordrhein-westfalen/gevelsberg.0.html"
+      },
+      {
+        "label": "Gladbeck",
+        "url": "/regional/nordrhein-westfalen/gladbeck.0.html"
+      },
+      {
+        "label": "Goch",
+        "url": "/regional/nordrhein-westfalen/goch.0.html"
+      },
+      {
+        "label": "Greven",
+        "url": "/regional/nordrhein-westfalen/greven.0.html"
+      },
+      {
+        "label": "Grevenbroich",
+        "url": "/regional/nordrhein-westfalen/grevenbroich.0.html"
+      },
+      {
+        "label": "Gronau",
+        "url": "/regional/nordrhein-westfalen/gronau.0.html"
+      },
+      {
+        "label": "Gummersbach",
+        "url": "/regional/nordrhein-westfalen/gummersbach.0.html"
+      },
+      {
+        "label": "Gütersloh",
+        "url": "/regional/nordrhein-westfalen/gütersloh.0.html"
+      },
+      {
+        "label": "Haan",
+        "url": "/regional/nordrhein-westfalen/haan.0.html"
+      },
+      {
+        "label": "Hagen",
+        "url": "/regional/nordrhein-westfalen/hagen.0.html"
+      },
+      {
+        "label": "Haltern",
+        "url": "/regional/nordrhein-westfalen/haltern.0.html"
+      },
+      {
+        "label": "Hamm",
+        "url": "/regional/nordrhein-westfalen/hamm.0.html"
+      },
+      {
+        "label": "Hamminkeln",
+        "url": "/regional/nordrhein-westfalen/hamminkeln.0.html"
+      },
+      {
+        "label": "Hattingen",
+        "url": "/regional/nordrhein-westfalen/hattingen.0.html"
+      },
+      {
+        "label": "Heiligenhaus",
+        "url": "/regional/nordrhein-westfalen/heiligenhaus.0.html"
+      },
+      {
+        "label": "Heinsberg",
+        "url": "/regional/nordrhein-westfalen/heinsberg.0.html"
+      },
+      {
+        "label": "Hemer",
+        "url": "/regional/nordrhein-westfalen/hemer.0.html"
+      },
+      {
+        "label": "Hennef",
+        "url": "/regional/nordrhein-westfalen/hennef.0.html"
+      },
+      {
+        "label": "Herford",
+        "url": "/regional/nordrhein-westfalen/herford.0.html"
+      },
+      {
+        "label": "Herne",
+        "url": "/regional/nordrhein-westfalen/herne.0.html"
+      },
+      {
+        "label": "Herten",
+        "url": "/regional/nordrhein-westfalen/herten.0.html"
+      },
+      {
+        "label": "Herzogenrath",
+        "url": "/regional/nordrhein-westfalen/herzogenrath.0.html"
+      },
+      {
+        "label": "Hilden",
+        "url": "/regional/nordrhein-westfalen/hilden.0.html"
+      },
+      {
+        "label": "Höxter",
+        "url": "/regional/nordrhein-westfalen/höxter.0.html"
+      },
+      {
+        "label": "Hückelhoven",
+        "url": "/regional/nordrhein-westfalen/hückelhoven.0.html"
+      },
+      {
+        "label": "Hürth",
+        "url": "/regional/nordrhein-westfalen/hürth.0.html"
+      },
+      {
+        "label": "Ibbenbüren",
+        "url": "/regional/nordrhein-westfalen/ibbenbüren.0.html"
+      },
+      {
+        "label": "Iserlohn",
+        "url": "/regional/nordrhein-westfalen/iserlohn.0.html"
+      },
+      {
+        "label": "Jülich",
+        "url": "/regional/nordrhein-westfalen/jülich.0.html"
+      },
+      {
+        "label": "Kaarst",
+        "url": "/regional/nordrhein-westfalen/kaarst.0.html"
+      },
+      {
+        "label": "Kamen",
+        "url": "/regional/nordrhein-westfalen/kamen.0.html"
+      },
+      {
+        "label": "Kamp-Lintfort",
+        "url": "/regional/nordrhein-westfalen/kamp-lintfort.0.html"
+      },
+      {
+        "label": "Kempen",
+        "url": "/regional/nordrhein-westfalen/kempen.0.html"
+      },
+      {
+        "label": "Kerpen",
+        "url": "/regional/nordrhein-westfalen/kerpen.0.html"
+      },
+      {
+        "label": "Kevelaer",
+        "url": "/regional/nordrhein-westfalen/kevelaer.0.html"
+      },
+      {
+        "label": "Kleve",
+        "url": "/regional/nordrhein-westfalen/kleve.0.html"
+      },
+      {
+        "label": "Königswinter",
+        "url": "/regional/nordrhein-westfalen/königswinter.0.html"
+      },
+      {
+        "label": "Korschenbroich",
+        "url": "/regional/nordrhein-westfalen/korschenbroich.0.html"
+      },
+      {
+        "label": "Krefeld",
+        "url": "/regional/nordrhein-westfalen/krefeld.0.html"
+      },
+      {
+        "label": "Kreuztal",
+        "url": "/regional/nordrhein-westfalen/kreuztal.0.html"
+      },
+      {
+        "label": "Lage",
+        "url": "/regional/nordrhein-westfalen/lage.0.html"
+      },
+      {
+        "label": "Langenfeld",
+        "url": "/regional/nordrhein-westfalen/langenfeld.0.html"
+      },
+      {
+        "label": "Leichlingen",
+        "url": "/regional/nordrhein-westfalen/leichlingen.0.html"
+      },
+      {
+        "label": "Lemgo",
+        "url": "/regional/nordrhein-westfalen/lemgo.0.html"
+      },
+      {
+        "label": "Lennestadt",
+        "url": "/regional/nordrhein-westfalen/lennestadt.0.html"
+      },
+      {
+        "label": "Leverkusen",
+        "url": "/regional/nordrhein-westfalen/leverkusen.0.html"
+      },
+      {
+        "label": "Lippstadt",
+        "url": "/regional/nordrhein-westfalen/lippstadt.0.html"
+      },
+      {
+        "label": "Lohmar",
+        "url": "/regional/nordrhein-westfalen/lohmar.0.html"
+      },
+      {
+        "label": "Löhne",
+        "url": "/regional/nordrhein-westfalen/löhne.0.html"
+      },
+      {
+        "label": "Lübbecke",
+        "url": "/regional/nordrhein-westfalen/lübbecke.0.html"
+      },
+      {
+        "label": "Lüdenscheid",
+        "url": "/regional/nordrhein-westfalen/lüdenscheid.0.html"
+      },
+      {
+        "label": "Lünen",
+        "url": "/regional/nordrhein-westfalen/lünen.0.html"
+      },
+      {
+        "label": "Marl",
+        "url": "/regional/nordrhein-westfalen/marl.0.html"
+      },
+      {
+        "label": "Mechernich",
+        "url": "/regional/nordrhein-westfalen/mechernich.0.html"
+      },
+      {
+        "label": "Meerbusch",
+        "url": "/regional/nordrhein-westfalen/meerbusch.0.html"
+      },
+      {
+        "label": "Menden",
+        "url": "/regional/nordrhein-westfalen/menden.0.html"
+      },
+      {
+        "label": "Meschede",
+        "url": "/regional/nordrhein-westfalen/meschede.0.html"
+      },
+      {
+        "label": "Mettmann",
+        "url": "/regional/nordrhein-westfalen/mettmann.0.html"
+      },
+      {
+        "label": "Minden",
+        "url": "/regional/nordrhein-westfalen/minden.0.html"
+      },
+      {
+        "label": "Moers",
+        "url": "/regional/nordrhein-westfalen/moers.0.html"
+      },
+      {
+        "label": "Mönchengladbach",
+        "url": "/regional/nordrhein-westfalen/mönchengladbach.0.html"
+      },
+      {
+        "label": "Monheim",
+        "url": "/regional/nordrhein-westfalen/monheim.0.html"
+      },
+      {
+        "label": "Mülheim",
+        "url": "/regional/nordrhein-westfalen/mülheim.0.html"
+      },
+      {
+        "label": "Münster",
+        "url": "/regional/nordrhein-westfalen/münster.0.html"
+      },
+      {
+        "label": "Nettetal",
+        "url": "/regional/nordrhein-westfalen/nettetal.0.html"
+      },
+      {
+        "label": "Neukirchen-Vluyn",
+        "url": "/regional/nordrhein-westfalen/neukirchen-vluyn.0.html"
+      },
+      {
+        "label": "Neuss",
+        "url": "/regional/nordrhein-westfalen/neuss.0.html"
+      },
+      {
+        "label": "Niederkassel",
+        "url": "/regional/nordrhein-westfalen/niederkassel.0.html"
+      },
+      {
+        "label": "Oberhausen",
+        "url": "/regional/nordrhein-westfalen/oberhausen.0.html"
+      },
+      {
+        "label": "Oelde",
+        "url": "/regional/nordrhein-westfalen/oelde.0.html"
+      },
+      {
+        "label": "Oer-Erkenschwick",
+        "url": "/regional/nordrhein-westfalen/oer-erkenschwick.0.html"
+      },
+      {
+        "label": "Olpe",
+        "url": "/regional/nordrhein-westfalen/olpe.0.html"
+      },
+      {
+        "label": "Overath",
+        "url": "/regional/nordrhein-westfalen/overath.0.html"
+      },
+      {
+        "label": "Paderborn",
+        "url": "/regional/nordrhein-westfalen/paderborn.0.html"
+      },
+      {
+        "label": "Petershagen",
+        "url": "/regional/nordrhein-westfalen/petershagen.0.html"
+      },
+      {
+        "label": "Plettenberg",
+        "url": "/regional/nordrhein-westfalen/plettenberg.0.html"
+      },
+      {
+        "label": "Porta Westfalica",
+        "url": "/regional/nordrhein-westfalen/porta-westfalica.0.html"
+      },
+      {
+        "label": "Pulheim",
+        "url": "/regional/nordrhein-westfalen/pulheim.0.html"
+      },
+      {
+        "label": "Ratingen",
+        "url": "/regional/nordrhein-westfalen/ratingen.0.html"
+      },
+      {
+        "label": "Recklinghausen",
+        "url": "/regional/nordrhein-westfalen/recklinghausen.0.html"
+      },
+      {
+        "label": "Remscheid",
+        "url": "/regional/nordrhein-westfalen/remscheid.0.html"
+      },
+      {
+        "label": "Rheda-Wiedenbrück",
+        "url": "/regional/nordrhein-westfalen/rheda-wiedenbrück.0.html"
+      },
+      {
+        "label": "Rheinbach",
+        "url": "/regional/nordrhein-westfalen/rheinbach.0.html"
+      },
+      {
+        "label": "Rheinberg",
+        "url": "/regional/nordrhein-westfalen/rheinberg.0.html"
+      },
+      {
+        "label": "Rheine",
+        "url": "/regional/nordrhein-westfalen/rheine.0.html"
+      },
+      {
+        "label": "Rietberg",
+        "url": "/regional/nordrhein-westfalen/rietberg.0.html"
+      },
+      {
+        "label": "Rösrath",
+        "url": "/regional/nordrhein-westfalen/rösrath.0.html"
+      },
+      {
+        "label": "Sankt Augustin",
+        "url": "/regional/nordrhein-westfalen/sankt-augustin.0.html"
+      },
+      {
+        "label": "Schloß Holte-Stukenbrock",
+        "url": "/regional/nordrhein-westfalen/schloß-holte-stukenbrock.0.html"
+      },
+      {
+        "label": "Schmallenberg",
+        "url": "/regional/nordrhein-westfalen/schmallenberg.0.html"
+      },
+      {
+        "label": "Schwelm",
+        "url": "/regional/nordrhein-westfalen/schwelm.0.html"
+      },
+      {
+        "label": "Schwerte",
+        "url": "/regional/nordrhein-westfalen/schwerte.0.html"
+      },
+      {
+        "label": "Selm",
+        "url": "/regional/nordrhein-westfalen/selm.0.html"
+      },
+      {
+        "label": "Siegburg",
+        "url": "/regional/nordrhein-westfalen/siegburg.0.html"
+      },
+      {
+        "label": "Siegen",
+        "url": "/regional/nordrhein-westfalen/siegen.0.html"
+      },
+      {
+        "label": "Soest",
+        "url": "/regional/nordrhein-westfalen/soest.0.html"
+      },
+      {
+        "label": "Solingen",
+        "url": "/regional/nordrhein-westfalen/solingen.0.html"
+      },
+      {
+        "label": "Sprockhövel",
+        "url": "/regional/nordrhein-westfalen/sprockhövel.0.html"
+      },
+      {
+        "label": "Steinfurt",
+        "url": "/regional/nordrhein-westfalen/steinfurt.0.html"
+      },
+      {
+        "label": "Stolberg",
+        "url": "/regional/nordrhein-westfalen/stolberg.0.html"
+      },
+      {
+        "label": "Sundern",
+        "url": "/regional/nordrhein-westfalen/sundern.0.html"
+      },
+      {
+        "label": "Tönisvorst",
+        "url": "/regional/nordrhein-westfalen/tönisvorst.0.html"
+      },
+      {
+        "label": "Troisdorf",
+        "url": "/regional/nordrhein-westfalen/troisdorf.0.html"
+      },
+      {
+        "label": "Unna",
+        "url": "/regional/nordrhein-westfalen/unna.0.html"
+      },
+      {
+        "label": "Velbert",
+        "url": "/regional/nordrhein-westfalen/velbert.0.html"
+      },
+      {
+        "label": "Viersen",
+        "url": "/regional/nordrhein-westfalen/viersen.0.html"
+      },
+      {
+        "label": "Voerde",
+        "url": "/regional/nordrhein-westfalen/voerde.0.html"
+      },
+      {
+        "label": "Waltrop",
+        "url": "/regional/nordrhein-westfalen/waltrop.0.html"
+      },
+      {
+        "label": "Warendorf",
+        "url": "/regional/nordrhein-westfalen/warendorf.0.html"
+      },
+      {
+        "label": "Warstein",
+        "url": "/regional/nordrhein-westfalen/warstein.0.html"
+      },
+      {
+        "label": "Wegberg",
+        "url": "/regional/nordrhein-westfalen/wegberg.0.html"
+      },
+      {
+        "label": "Werl",
+        "url": "/regional/nordrhein-westfalen/werl.0.html"
+      },
+      {
+        "label": "Wermelskirchen",
+        "url": "/regional/nordrhein-westfalen/wermelskirchen.0.html"
+      },
+      {
+        "label": "Werne",
+        "url": "/regional/nordrhein-westfalen/werne.0.html"
+      },
+      {
+        "label": "Wesel",
+        "url": "/regional/nordrhein-westfalen/wesel.0.html"
+      },
+      {
+        "label": "Wesseling",
+        "url": "/regional/nordrhein-westfalen/wesseling.0.html"
+      },
+      {
+        "label": "Wetter",
+        "url": "/regional/nordrhein-westfalen/wetter.0.html"
+      },
+      {
+        "label": "Willich",
+        "url": "/regional/nordrhein-westfalen/willich.0.html"
+      },
+      {
+        "label": "Witten",
+        "url": "/regional/nordrhein-westfalen/witten.0.html"
+      },
+      {
+        "label": "Wuppertal",
+        "url": "/regional/nordrhein-westfalen/wuppertal.0.html"
+      },
+      {
+        "label": "Würselen",
+        "url": "/regional/nordrhein-westfalen/würselen.0.html"
+      }
+    ]
+  },
+  "srpLinks": {
+    "title": "Gebrauchtwagen in Nordrhein-Westfalen",
+    "list": null
+  },
+  "topMakes": {
+    "title": "Händler der Marken",
+    "list": [
+      {
+        "label": "Audi",
+        "url": "/regional/nordrhein-westfalen/audi-haendler-0.html"
+      },
+      {
+        "label": "BMW",
+        "url": "/regional/nordrhein-westfalen/bmw-haendler-0.html"
+      },
+      {
+        "label": "Fiat",
+        "url": "/regional/nordrhein-westfalen/fiat-haendler-0.html"
+      },
+      {
+        "label": "Ford",
+        "url": "/regional/nordrhein-westfalen/ford-haendler-0.html"
+      },
+      {
+        "label": "Mercedes-Benz",
+        "url": "/regional/nordrhein-westfalen/mercedes-benz-haendler-0.html"
+      },
+      {
+        "label": "Opel",
+        "url": "/regional/nordrhein-westfalen/opel-haendler-0.html"
+      },
+      {
+        "label": "Peugeot",
+        "url": "/regional/nordrhein-westfalen/peugeot-haendler-0.html"
+      },
+      {
+        "label": "Renault",
+        "url": "/regional/nordrhein-westfalen/renault-haendler-0.html"
+      },
+      {
+        "label": "Toyota",
+        "url": "/regional/nordrhein-westfalen/toyota-haendler-0.html"
+      },
+      {
+        "label": "Volkswagen",
+        "url": "/regional/nordrhein-westfalen/volkswagen-haendler-0.html"
+      }
+    ]
+  }
+}

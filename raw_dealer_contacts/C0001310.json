@@ -1,0 +1,73 @@
+{
+  "haendler_id": "C0001310",
+  "slug": "AUTOHAUS-SENDEN-GMBH",
+  "url": "https://home.mobile.de/AUTOHAUS-SENDEN-GMBH",
+  "deep_scraped": true,
+  "telephone": "+4921614064413",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Transporter oder Lkw bis 7,5 t\n(3)": 3,
+    "Lkw über 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 4,
+  "vehicles": [
+    {
+      "title": "Iveco 35S16H3.0A8 Alu Pritsche 3 Liter Motor+ 3,5t AHK",
+      "price_raw": "38.500 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco 35S16H3.0A8 Alu Pritsche 3 Liter Motor+ 3,5t AHK\n38.500 € (Netto)¹\n45.815 € (Brutto)\nFinanzierung ab 486 € mtl.\nNeufahrzeug • Pritsche • 118 kW (160 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Iveco Daily 35S16H3.0D 7-Sitzer 3,5t AHK 3 Liter Motor",
+      "price_raw": "38.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco Daily 35S16H3.0D 7-Sitzer 3,5t AHK 3 Liter Motor\n38.900 € (Netto)¹\n46.291 € (Brutto)\nFinanzierung ab 491 € mtl.\nNeufahrzeug • Pritsche • 118 kW (160 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Iveco Daily 35S16HA8V 3 Liter Automatik",
+      "price_raw": "36.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco Daily 35S16HA8V 3 Liter Automatik\n36.900 € (Netto)¹\n43.911 € (Brutto)\nFinanzierung ab 466 € mtl.\nNeufahrzeug • Kastenwagen hoch • 118 kW (160 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Iveco T-Way AD300X54Z HR OFF",
+      "price_raw": "138.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "397",
+      "power_hp": "540",
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco T-Way AD300X54Z HR OFF\n138.900 € (Netto)¹\n165.291 € (Brutto)\nNeufahrzeug • Dreiseitenkipper • Bis 30.000 kg • 397 kW (540 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2161 277895608",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2161 277895608"
+    ],
+    "raw_modal_text": "Autohaus Heinrich Senden GmbH\nAutohaus Heinrich Senden GmbH\n\nGEMEINSAM STARK FÜR IHRE MOBILITÄT\n\nEin Familienunternehmen zwischen Tradition und Moderne – Senden ist Ihr zuverlässiger und kompetenter Dienstleister für Nutzfahrzeuge und Omnibusse. Senden steht für leidenschaftlichen Innovationsgeist und erfahrene Beständigkeit.\n\nUnsere 3 Standorte werden in dritter Generation von Familienhand geführt und sind über die Jahre zu einem Unternehmen mit ca. 120 Mitarbeitern gewachsen. Qualitätsarbeit und Kundenzufriedenheit definieren unser Werteverständnis und bilden die Basis für unsere tägliche Zusammenarbeit als Senden-Team.\n\nAdresse\nSüchtelner Str. 32-34\nDE-41066 Mönchengladbach\nKontakt\nTel.: +49 (0)2161 277895608\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n18 Jahren\nInternet\nhttps://www.ah-senden.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

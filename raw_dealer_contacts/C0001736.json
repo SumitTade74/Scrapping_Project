@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0001736",
+  "slug": "AUTOHAUSSTEINBOEHMERGMBHCOKG",
+  "url": "https://home.mobile.de/AUTOHAUSSTEINBOEHMERGMBHCOKG",
+  "deep_scraped": true,
+  "telephone": "+4952079916618",
+  "rating_value": "4.9",
+  "review_count": "106",
+  "vehicle_count": 94,
+  "category_breakdown": {
+    "Pkw\n(94)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf GTI 2.0TSI DSG NAV ACC SideAssist Bluetooth",
+      "price_raw": "22.840 €¹",
+      "first_registration": "12/2021",
+      "mileage_km": "73219",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf GTI 2.0TSI DSG NAV ACC SideAssist Bluetooth\n22.840 €¹\nFinanzierung ab 243 € mtl.\nUnfallfrei • EZ 12/2021 • 73.219 km • 180 kW (245 PS) • Benzin\nDSG\nLED-Scheinw.\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Tiguan Move 1.5TSI DSG LED NAV AHK ACC RearView",
+      "price_raw": "25.840 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "74223",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Move 1.5TSI DSG LED NAV AHK ACC RearView\n25.840 €¹\nFinanzierung ab 274 € mtl.\nUnfallfrei • EZ 05/2023 • 74.223 km • 110 kW (150 PS) • Benzin\nDSG\nLED-Scheinw.\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Golf GTI 2.0TSI PANO AppCon LED SHZ Bluetooth",
+      "price_raw": "23.840 €¹",
+      "first_registration": "02/2022",
+      "mileage_km": "46965",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf GTI 2.0TSI PANO AppCon LED SHZ Bluetooth\n23.840 €¹\nFinanzierung ab 253 € mtl.\nUnfallfrei • EZ 02/2022 • 46.965 km • 180 kW (245 PS) • Benzin\nLED-Scheinw.\nSitzhzg.\nBluetooth\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen T-Cross Style 1.0TSI DSG LED AppCon AHK ACC SHZ",
+      "price_raw": "18.440 €",
+      "first_registration": "05/2023",
+      "mileage_km": "80299",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross Style 1.0TSI DSG LED AppCon AHK ACC SHZ\n18.440 €\nFinanzierung ab 196 € mtl.\nUnfallfrei • EZ 05/2023 • 80.299 km • 81 kW (110 PS) • Benzin\nDSG\nLED-Scheinw.\nAHK abn.\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Polo Style 1.0TSI IQ.Light NAV IQ.Drive ACC SHZ",
+      "price_raw": "16.840 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "67629",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo Style 1.0TSI IQ.Light NAV IQ.Drive ACC SHZ\n16.840 €¹\nFinanzierung ab 179 € mtl.\nUnfallfrei • EZ 07/2022 • 67.629 km • 70 kW (95 PS) • Benzin\nNavi\nSitzhzg.\nLight Assist\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Polo ACTIVE 1.0MPI LED AppCon Bluetooth SHZ",
+      "price_raw": "15.840 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "70811",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo ACTIVE 1.0MPI LED AppCon Bluetooth SHZ\n15.840 €¹\nFinanzierung ab 168 € mtl.\nUnfallfrei • EZ 06/2023 • 70.811 km • 59 kW (80 PS) • Benzin\nLED-Scheinw.\nSitzhzg.\nGRA\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Tiguan Elegance 1.5TSI DSG LED NAV ACC SHZ Navi",
+      "price_raw": "25.440 €¹",
+      "first_registration": "02/2022",
+      "mileage_km": "45170",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Elegance 1.5TSI DSG LED NAV ACC SHZ Navi\n25.440 €¹\nFinanzierung ab 270 € mtl.\nUnfallfrei • EZ 02/2022 • 45.170 km • 110 kW (150 PS) • Benzin\nDSG\nLED-Scheinw.\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Taigo Life 1.0TSI RearView LED SHZ AppCon Klima",
+      "price_raw": "15.990 €¹",
+      "first_registration": "10/2022",
+      "mileage_km": "56054",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo Life 1.0TSI RearView LED SHZ AppCon Klima\n15.990 €¹\nFinanzierung ab 170 € mtl.\nUnfallfrei • EZ 10/2022 • 56.054 km • 81 kW (110 PS) • Benzin\nLED-Scheinw.\nSitzhzg.\nBluetooth\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen T-Roc Cabriolet Style 1.5TSI DSG LEDPlus NAV AHK",
+      "price_raw": "24.440 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "44577",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc Cabriolet Style 1.5TSI DSG LEDPlus NAV AHK\n24.440 €¹\nFinanzierung ab 260 € mtl.\nUnfallfrei • EZ 12/2022 • 44.577 km • 110 kW (150 PS) • Benzin\nDSG\nLED-Scheinw.\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Passat Variant 2.0TDI DSG LED NAV SHZ RearView",
+      "price_raw": "20.840 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "74523",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Passat Variant 2.0TDI DSG LED NAV SHZ RearView\n20.840 €¹\nFinanzierung ab 221 € mtl.\nUnfallfrei • EZ 05/2023 • 74.523 km • 90 kW (122 PS) • Diesel\nDSG\nLED-Scheinw.\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Golf Life 1.5TSI LEDPlus NAV SHZ RearView AppCon",
+      "price_raw": "18.440 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "39219",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Life 1.5TSI LEDPlus NAV SHZ RearView AppCon\n18.440 €¹\nFinanzierung ab 196 € mtl.\nEZ 02/2023 • 39.219 km • 96 kW (131 PS) • Benzin\nLED-Scheinw.\nNavi\nSitzhzg.\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Tiguan Life 2.0TDI DSG LED NAV ACC SHZ RearView",
+      "price_raw": "26.840 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "62486",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan Life 2.0TDI DSG LED NAV ACC SHZ RearView\n26.840 €¹\nFinanzierung ab 285 € mtl.\nLeasing ab 260 € mtl.\nEZ 04/2023 • 62.486 km • 110 kW (150 PS) • Diesel\nDSG\nLED-Scheinw.\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Golf GTI 2.0TSI 6-Gang LEDPlus NAV RearView Navi",
+      "price_raw": "24.940 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "34650",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf GTI 2.0TSI 6-Gang LEDPlus NAV RearView Navi\n24.940 €¹\nFinanzierung ab 265 € mtl.\nUnfallfrei • EZ 05/2023 • 34.650 km • 180 kW (245 PS) • Benzin\nLED-Scheinw.\nNavi\nSitzhzg.\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Kia Ceed Sportswagon 1.4T-GDI NAV SHZ CarPlay Kamera",
+      "price_raw": "15.440 €",
+      "first_registration": "04/2021",
+      "mileage_km": "75456",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Ceed Sportswagon 1.4T-GDI NAV SHZ CarPlay Kamera\n15.440 €\nFinanzierung ab 164 € mtl.\nUnfallfrei • EZ 04/2021 • 75.456 km • 103 kW (140 PS) • Benzin\nNavi\nSitzhzg.\nGRA\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Golf R-Line 1.5eTSI DSG LED AppCon SHZ RearView",
+      "price_raw": "23.940 €¹",
+      "first_registration": "01/2024",
+      "mileage_km": "36608",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf R-Line 1.5eTSI DSG LED AppCon SHZ RearView\n23.940 €¹\nFinanzierung ab 254 € mtl.\nUnfallfrei • EZ 01/2024 • 36.608 km • 96 kW (131 PS) • Benzin\nDSG\nLED-Scheinw.\nSitzhzg.\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Taigo R-Line 1.0TSI DSG IQ.Light NAV SHZ Navi",
+      "price_raw": "20.935 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "41317",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo R-Line 1.0TSI DSG IQ.Light NAV SHZ Navi\n20.935 €¹\nFinanzierung ab 222 € mtl.\nUnfallfrei • EZ 03/2023 • 41.317 km • 81 kW (110 PS) • Benzin\nDSG\nNavi\nSitzhzg.\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Taigo Life 1.0TSI DSG IQ.Light NAV AHK ACC SHZ",
+      "price_raw": "18.940 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "34155",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo Life 1.0TSI DSG IQ.Light NAV AHK ACC SHZ\n18.940 €¹\nFinanzierung ab 201 € mtl.\nUnfallfrei • EZ 04/2022 • 34.155 km • 81 kW (110 PS) • Benzin\nDSG\nNavi\nAHK abn.\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen T-Cross Style 1.0TSI DSG LED NAV AHK RearView",
+      "price_raw": "19.840 €¹",
+      "first_registration": "09/2022",
+      "mileage_km": "35438",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross Style 1.0TSI DSG LED NAV AHK RearView\n19.840 €¹\nFinanzierung ab 211 € mtl.\nEZ 09/2022 • 35.438 km • 81 kW (110 PS) • Benzin\nDSG\nLED-Scheinw.\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Taigo R-Line 1.5TSI DSG IQ.Light NAV ACC SHZ LED",
+      "price_raw": "22.940 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "33308",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo R-Line 1.5TSI DSG IQ.Light NAV ACC SHZ LED\n22.940 €¹\nFinanzierung ab 244 € mtl.\nUnfallfrei • EZ 03/2023 • 33.308 km • 110 kW (150 PS) • Benzin\nDSG\nNavi\nSitzhzg.\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen ID.4 Pure Performance 125kW IQ.Light NAV Pano",
+      "price_raw": "26.940 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "59935",
+      "power_kw": "125",
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen ID.4 Pure Performance 125kW IQ.Light NAV Pano\n26.940 €¹\nFinanzierung ab 286 € mtl.\nEZ 07/2022 • 59.935 km • 125 kW (170 PS) • Elektro\nNavi Pro\nS-Dach\nSitzhzg.\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5207 958484132",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5207 958484132"
+    ],
+    "raw_modal_text": "Autohaus Steinböhmer GmbH & Co. KG\n4.9 Sterne\n(106)\nAutohaus Steinböhmer GmbH & Co. KG\nHerzlich Willkommen in Ihrem Autohaus\n\nHerzlich Willkommen in Ihrem Autohaus. Wir bieten den Verkauf von Gebrauchtfahrzeugen, Jahreswagen und EU-Neufahrzeugen an. Mit uns sichern Sie sich Ihre Mobilität im Bereich Finanzierung, Leasing und Versicherung.\n\nVerkauf von Gebrauchtfahrzeugen, Jahreswagen und EU-Neufahrzeugen.\nAdresse\nHauptstr. 43\nDE-33758 Schloß Holte-Stukenbrock\nKontakt\nTel.: +49 (0)5207 958484132\nWir sprechen\nDeutsch, English, Русский\nBei mobile.de seit\n18 Jahren\nInternet\nhttps://www.steinboehmer.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,94 @@
+{
+  "haendler_id": "C0002376",
+  "slug": "AutoweltVelbert",
+  "url": "https://home.mobile.de/AutoweltVelbert",
+  "deep_scraped": true,
+  "telephone": "+4915222979700",
+  "rating_value": "5",
+  "review_count": "8",
+  "vehicle_count": 6,
+  "category_breakdown": {
+    "Pkw\n(6)": 6
+  },
+  "vehicle_count_found": 6,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz GLC 250 4Matic Night/Voll-Leder/Kamera/LED/PANO",
+      "price_raw": "25.990 €",
+      "first_registration": "08/2017",
+      "mileage_km": "94000",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 250 4Matic Night/Voll-Leder/Kamera/LED/PANO\n25.990 €\nFinanzierung ab 276 € mtl.\nUnfallfrei • EZ 08/2017 • 94.000 km • 155 kW (211 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 300 Coupe 4Matic AMG/360°/Amb/Temp/Keyless",
+      "price_raw": "32.999 €",
+      "first_registration": "11/2018",
+      "mileage_km": "82380",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 300 Coupe 4Matic AMG/360°/Amb/Temp/Keyless\n32.999 €\nFinanzierung ab 350 € mtl.\nUnfallfrei • EZ 11/2018 • 82.380 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Mercedes-Benz E 63 AMG DIST/MASSAGE/HK/MEMRY/SHZ/STBL",
+      "price_raw": "39.999 €",
+      "first_registration": "09/2010",
+      "mileage_km": "152000",
+      "power_kw": "386",
+      "power_hp": "525",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 63 AMG DIST/MASSAGE/HK/MEMRY/SHZ/STBL\n39.999 €\nFinanzierung ab 425 € mtl.\nUnfallfrei • EZ 09/2010 • 152.000 km • 386 kW (525 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 35 AMG 4 Matic Aero/Night/Burm/Pano/Mbeam",
+      "price_raw": "33.330 €",
+      "first_registration": "07/2024",
+      "mileage_km": "44000",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLA 35 AMG 4 Matic Aero/Night/Burm/Pano/Mbeam\n33.330 €\nFinanzierung ab 354 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 07/2024 • 44.000 km • 225 kW (306 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Mercedes-Benz GLA 250 AMG Night/MLED/360/Burm/Memry/Carbon/HUD",
+      "price_raw": "31.990 €",
+      "first_registration": "04/2021",
+      "mileage_km": "38785",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz GLA 250 AMG Night/MLED/360/Burm/Memry/Carbon/HUD\n31.990 €\nFinanzierung ab 340 € mtl.\nUnfallfrei • EZ 04/2021 • 38.785 km • 118 kW (160 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "BMW 335i Cabrio M Paket *ALPINA*ACC*LED*NAVI*SHZ*LG7",
+      "price_raw": "19.999 €",
+      "first_registration": "03/2007",
+      "mileage_km": "212520",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 335i Cabrio M Paket *ALPINA*ACC*LED*NAVI*SHZ*LG7\n19.999 €\nFinanzierung ab 213 € mtl.\nUnfallfrei • EZ 03/2007 • 212.520 km • 225 kW (306 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2051 4233717",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2051 4233717"
+    ],
+    "raw_modal_text": "Autowelt Velbert\n5 Sterne\n(8)\nAutowelt Velbert\nWillkommen bei Autowelt Velbert – Ihr Partner für geprüfte Gebrauchtwagen. Wir bieten Ihnen eine sorgfältige Auswahl an hochwertigen Fahrzeugen zu fairen Preisen.\nAn- und Verkauf, Inzahlungnahme, Vermittlung, Finanzierung\nBei uns stehen Sie und Ihr Fahrzeug im Mittelpunkt. Wir bieten Ihnen nicht nur eine hochwertige Auswahl an geprüften Gebrauchtwagen, sondern auch starke Dienstleistungen, die Ihnen den Autokauf oder -verkauf so einfach wie möglich machen.\nAn- und Verkauf\n\nWir kaufen Ihr Fahrzeug zu fairen Konditionen an oder bieten Ihnen geprüfte Gebrauchtwagen zum Top-Preis.\n\nInzahlungnahme\n\nTauschen Sie Ihr altes Fahrzeug unkompliziert ein – der Wert wird direkt auf den Kaufpreis angerechnet.\n\nVermittlung\n\nWir verkaufen Ihr Fahrzeug im Kundenauftrag professionell, sicher und stressfrei – Sie lehnen sich zurück, wir kümmern uns um den Rest.\n\nFinanzierung\n\nIndividuelle Finanzierungsangebote mit attraktiven Konditionen – auch mit Anzahlung oder flexiblen Laufzeiten.\n\nAdresse\nStahlstraße 6\nDE-42551 Velbert\nKontakt\nTel.: +49 (0)2051 4233717\nWir sprechen\nDeutsch\nBei mobile.de seit\n3 Monaten\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,116 @@
+{
+  "haendler_id": "C0003241",
+  "slug": "DieAutoboutique",
+  "url": "https://home.mobile.de/DieAutoboutique",
+  "deep_scraped": true,
+  "telephone": "+4915204147322",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 8,
+  "category_breakdown": {
+    "Pkw\n(8)": 8
+  },
+  "vehicle_count_found": 8,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz A 180 d Widescreen''SZH''SpurH.''Totwinkel''Teil",
+      "price_raw": "16.750 €¹",
+      "first_registration": "10/2020",
+      "mileage_km": "74181",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz A 180 d Widescreen''SZH''SpurH.''Totwinkel''Teil\n16.750 €¹\nFinanzierung ab 175 € mtl.\nUnfallfrei • EZ 10/2020 • 74.181 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Ford EcoSport Titanium''CAM''WP''NAVI''AMBI''Car-Play",
+      "price_raw": "9.450 €",
+      "first_registration": "12/2018",
+      "mileage_km": "80760",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford EcoSport Titanium''CAM''WP''NAVI''AMBI''Car-Play\n9.450 €\nFinanzierung ab 99 € mtl.\nUnfallfrei • EZ 12/2018 • 80.760 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "NEUFiat 500 Club''1.Hand''Klima''Car-Play''Mwst''",
+      "price_raw": "11.350 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "56046",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFiat 500 Club''1.Hand''Klima''Car-Play''Mwst''\n11.350 €¹\nFinanzierung ab 121 € mtl.\nUnfallfrei • EZ 07/2022 • 56.046 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Fiat 500 Club''1.Hand''Klima''Navi''Mwst''Car-Play",
+      "price_raw": "11.350 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "55726",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat 500 Club''1.Hand''Klima''Navi''Mwst''Car-Play\n11.350 €¹\nFinanzierung ab 121 € mtl.\nUnfallfrei • EZ 07/2022 • 55.726 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "BMW Z3 Roadster''El.Sitze''2.Hand''Leder''Klima''El.",
+      "price_raw": "8.900 €",
+      "first_registration": "07/2000",
+      "mileage_km": "170563",
+      "power_kw": "87",
+      "power_hp": "118",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW Z3 Roadster''El.Sitze''2.Hand''Leder''Klima''El.\n8.900 €\nFinanzierung ab 93 € mtl.\nUnfallfrei • EZ 07/2000 • 170.563 km • 87 kW (118 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz C 250 T CDI BlueEfficiency''SZH''2.Hand''Navi''K",
+      "price_raw": "5.950 €",
+      "first_registration": "06/2010",
+      "mileage_km": "227350",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C 250 T CDI BlueEfficiency''SZH''2.Hand''Navi''K\n5.950 €\nFinanzierung ab 64 € mtl.\nEZ 06/2010 • 227.350 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Chevrolet Bel Air Limosine''Radio''Automatik''Note: 2",
+      "price_raw": "39.900 €",
+      "first_registration": "07/1956",
+      "mileage_km": "39448",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Bel Air Limosine''Radio''Automatik''Note: 2\n39.900 €\nFinanzierung ab 424 € mtl.\nUnfallfrei • Oldtimer • EZ 07/1956 • 39.448 km • 121 kW (165 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz CE 230 H-Zulassung''Automatik''Schiebedach''EL.F",
+      "price_raw": "9.250 €",
+      "first_registration": "12/1989",
+      "mileage_km": "198450",
+      "power_kw": "97",
+      "power_hp": "132",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CE 230 H-Zulassung''Automatik''Schiebedach''EL.F\n9.250 €\nFinanzierung ab 97 € mtl.\nUnfallfrei • Oldtimer • EZ 12/1989 • 198.450 km • 97 kW (132 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2273 951533308",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2273 951533308"
+    ],
+    "raw_modal_text": "Die Autoboutique\nDie Autoboutique\nHerzlich willkommen bei Die Autoboutique!\n\nHerzlich Willkommen bei Die Autoboutique\n\n\n\n\nWir freuen uns, Sie auf unserer mobile.de Seite begrüßen zu dürfen.\n\nBei uns finden Sie eine sorgfältig ausgewählte Auswahl an Fahrzeugen von zuverlässigen Alltagsautos bis hin zu besonderen Modellen. Jedes Fahrzeug wird von uns geprüft, aufbereitet und mit grösster Sorgfalt präsentiert.\n\nGerne beraten wir Sie persönlich und stehen Ihnen jederzeit Telefonisch zur Verfügung\n\n\n\n\nwir freuen uns darauf, Sie bald persönlich kennenzulernen!\n\nUnsere Service für Sie\nMehr als nur ein Autohaus- unser Service\nAn- und Verkauf von Gebrauchtwagen\n\nBei Die Autoboutique sind Sie genau richtig,\n\nwenn es um den fairen AN- und Verkauf geht.\n\nWir kaufen ihr Fahrzeug unkompliziert und zu marktgerechten Preisen an.\n\nGleichzeitig finden Sie bei uns eine Auswahl gepflegter Fahrzeuge, die wir mit Sorgfalt prüfen und aufbereiten.\n\n\n\n\nTransparenz, Fairness und Vertrauen stehen bei uns an erster Stelle\n\nKFZ- Aufbereitungen\n\nDamit ihr Fahrzeug nicht nur technisch,\n\nsondern auch optisch überzeugt, bieten wir professionelle Aufbereitung innen und außen.\n\nVom Polieren des Lacks bis hin zur intensiven Innenreinigung\n\n\n\n\nWir bringen ihr Auto wieder zum Strahlen\n\nLackier-& Werkstattservice\n\nOb kleine Kratzer, Dellen, Beulen oder grössere Reparaturen : unser Partnernetzwerk aus Lackierei, Sattlerei Werkstatt und Beulendoktor kümmert sich zuverlässig und fachgerecht um Ihr Fahrzeug.\n\nSo bleibt ihr Fahrzeug nicht nur sicher Auf der Strasse, sondern sieht auch wieder wie neu aus.\n\nAdresse\nAm Gewerbehof 38\nDE-50170 Kerpen\nKontakt\nTel.: +49 (0)2273 951533308\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Jahr\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

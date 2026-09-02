@@ -1,0 +1,94 @@
+{
+  "haendler_id": "C0004630",
+  "slug": "KIMKOEHLER",
+  "url": "https://home.mobile.de/KIMKOEHLER",
+  "deep_scraped": true,
+  "telephone": "+4921158388000",
+  "rating_value": "5",
+  "review_count": "29",
+  "vehicle_count": 6,
+  "category_breakdown": {
+    "Pkw\n(6)": 6
+  },
+  "vehicle_count_found": 6,
+  "vehicles": [
+    {
+      "title": "Porsche 911S Coupé",
+      "price_raw": "56.900 €",
+      "first_registration": "04/1976",
+      "mileage_km": "82900",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 911S Coupé\n56.900 €\nFinanzierung ab 604 € mtl.\nUnfallfrei • EZ 04/1976 • 82.900 km • 121 kW (165 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Porsche 356SC Coupé - 95 PS",
+      "price_raw": "75.000 €",
+      "first_registration": "06/1964",
+      "mileage_km": "99999",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 356SC Coupé - 95 PS\n75.000 €\nFinanzierung ab 796 € mtl.\nUnfallfrei • EZ 06/1964 • 99.999 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Porsche 1970 911 E Coupé 2. Hand, blutorange",
+      "price_raw": "85.911 €",
+      "first_registration": "07/1970",
+      "mileage_km": "98500",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 1970 911 E Coupé 2. Hand, blutorange\n85.911 €\nFinanzierung ab 911 € mtl.\nUnfallfrei • EZ 07/1970 • 98.500 km • 121 kW (165 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Porsche 1973 2.4l 911S Coupé, Vollrestauration, Seeblau",
+      "price_raw": "119.911 €",
+      "first_registration": "04/1973",
+      "mileage_km": "74853",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 1973 2.4l 911S Coupé, Vollrestauration, Seeblau\n119.911 €\nFinanzierung ab 1.272 € mtl.\nUnfallfrei • EZ 04/1973 • 74.853 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Mercedes-Benz 280SE 3.5 Cabriolet papyrusweiss/rot, Klima, eFH",
+      "price_raw": "189.999 €",
+      "first_registration": "07/1970",
+      "mileage_km": "113000",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz 280SE 3.5 Cabriolet papyrusweiss/rot, Klima, eFH\n189.999 €\nFinanzierung ab 1.976 € mtl.\nUnfallfrei • EZ 07/1970 • 113.000 km • 147 kW (200 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Porsche 356B SSD Coupé silber/grün - 100 PS",
+      "price_raw": "99.356 €",
+      "first_registration": "06/1962",
+      "mileage_km": "5200",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 356B SSD Coupé silber/grün - 100 PS\n99.356 €\nFinanzierung ab 1.054 € mtl.\nUnfallfrei • Oldtimer • EZ 06/1962 • 5.200 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2103 789451570",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2103 789451570"
+    ],
+    "raw_modal_text": "Klassik Kontor Kim Köhler\n5 Sterne\n(29)\nKlassik Kontor Düsseldorf\nLegenden. Ikonen. Sammlerstücke. Wertanlagen. Wir bieten Ihnen gepflegte, teil- oder komplett restaurierte Klassiker und Sportwagen aus der Marken Porsche und Mercedes an.\nRestauration/Ankauf von Porsche Klassikern\nWeitere in Restauration befindliche Fahrzeuge stellen wir Ihnen gerne auf Anfrage vor. Sollten Sie einen klassischen Porsche verkaufen wollen, wenden Sie sich gerne an uns.\nAdresse\nNiedenstrasse 137\nDE-40721 Hilden\nKontakt\nTel.: +49 (0)2103 789451570\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n11 Jahren\nInternet\nhttps://www.klassik-kontor.com/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

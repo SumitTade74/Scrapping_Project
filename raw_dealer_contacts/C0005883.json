@@ -1,0 +1,337 @@
+{
+  "haendler_id": "C0005883",
+  "slug": "RKG-EUSKIRCHEN",
+  "url": "https://home.mobile.de/RKG-EUSKIRCHEN",
+  "deep_scraped": true,
+  "telephone": "+4922516503667",
+  "rating_value": "4.7",
+  "review_count": "103",
+  "vehicle_count": 81,
+  "category_breakdown": {
+    "Pkw\n(73)": 20,
+    "Transporter oder Lkw bis 7,5 t\n(8)": 8
+  },
+  "vehicle_count_found": 28,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz GLB 220 4M PROGRESSIVE LEDER PANORAMA SPURPAKET",
+      "price_raw": "39.320 €",
+      "first_registration": "05/2024",
+      "mileage_km": "41202",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLB 220 4M PROGRESSIVE LEDER PANORAMA SPURPAKET\n39.320 €\nFinanzierung ab 417 € mtl.\nUnfallfrei • EZ 05/2024 • 41.202 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 300 de 4M AVANTGARDE NIVEAU DIGITAL-LIGHT",
+      "price_raw": "48.780 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "95705",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz GLC 300 de 4M AVANTGARDE NIVEAU DIGITAL-LIGHT\n48.780 €¹\nFinanzierung ab 518 € mtl.\nEZ 07/2023 • 95.705 km • 145 kW (197 PS) • Hybrid (Diesel/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz EQA 300 4M PROGRESSIVE NIGHT SPURASSIST 360° AHK",
+      "price_raw": "32.760 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "54280",
+      "power_kw": "168",
+      "power_hp": "228",
+      "fuel_type": "Elektro",
+      "raw_text": "Mercedes-Benz EQA 300 4M PROGRESSIVE NIGHT SPURASSIST 360° AHK\n32.760 €¹\nFinanzierung ab 348 € mtl.\nUnfallfrei • EZ 06/2023 • 54.280 km • 168 kW (228 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz E 300 d 4M T AMG NIGHT PANORAMA DISTRONIC 360°",
+      "price_raw": "44.450 €¹",
+      "first_registration": "08/2023",
+      "mileage_km": "33071",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 300 d 4M T AMG NIGHT PANORAMA DISTRONIC 360°\n44.450 €¹\nFinanzierung ab 472 € mtl.\nEZ 08/2023 • 33.071 km • 195 kW (265 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 350 e 4M Coupé AMG NIGHT AIRMATIC TRITTBRETT",
+      "price_raw": "69.780 €¹",
+      "first_registration": "09/2022",
+      "mileage_km": "64949",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz GLE 350 e 4M Coupé AMG NIGHT AIRMATIC TRITTBRETT\n69.780 €¹\nFinanzierung ab 740 € mtl.\nUnfallfrei • EZ 09/2022 • 64.949 km • 155 kW (211 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz B 200 PROGRESSIVE LED KEYLESS KAMERA NAVI AHK",
+      "price_raw": "29.590 €¹",
+      "first_registration": "09/2025",
+      "mileage_km": "9800",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 200 PROGRESSIVE LED KEYLESS KAMERA NAVI AHK\n29.590 €¹\nFinanzierung ab 314 € mtl.\nVorführfahrzeug • EZ 09/2025 • 9.800 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 350 e 4M Coupé AMG NIGHT AIRMATIC DISTRONIC",
+      "price_raw": "67.870 €¹",
+      "first_registration": "09/2021",
+      "mileage_km": "46754",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz GLE 350 e 4M Coupé AMG NIGHT AIRMATIC DISTRONIC\n67.870 €¹\nFinanzierung ab 720 € mtl.\nUnfallfrei • EZ 09/2021 • 46.754 km • 155 kW (211 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz A 180 AMG NIGHT LED PANORAMA DISTRONIC 360° NAVI",
+      "price_raw": "37.580 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "9800",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 180 AMG NIGHT LED PANORAMA DISTRONIC 360° NAVI\n37.580 €¹\nFinanzierung ab 399 € mtl.\nVerfügbarkeit: Ab 15.11.2026\nUnfallfrei • Vorführfahrzeug • EZ 06/2026 • 9.800 km • 100 kW (136 PS) • Benzin\n6,2 l/100km (komb.) • 140 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 300 4M AMG NIGHT PANORAMA DISTRONIC 360° PDC",
+      "price_raw": "54.880 €¹",
+      "first_registration": "08/2024",
+      "mileage_km": "7821",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 300 4M AMG NIGHT PANORAMA DISTRONIC 360° PDC\n54.880 €¹\nFinanzierung ab 582 € mtl.\nUnfallfrei • EZ 08/2024 • 7.821 km • 190 kW (258 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz C 200 EDITION AMG DISTRONIC MEMORY 360° NAVI AHK",
+      "price_raw": "46.580 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "9107",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 200 EDITION AMG DISTRONIC MEMORY 360° NAVI AHK\n46.580 €¹\nFinanzierung ab 494 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 01/2026 • 9.107 km • 150 kW (204 PS) • Benzin\n6,6 l/100km (komb.) • 149 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz VITO 119 CDI 4x4 Mixto Lang SPORT AIRMATIC AHK",
+      "price_raw": "57.290 €¹",
+      "first_registration": "09/2025",
+      "mileage_km": "29500",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz VITO 119 CDI 4x4 Mixto Lang SPORT AIRMATIC AHK\n57.290 €¹\nFinanzierung ab 608 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 09/2025 • 29.500 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 EDITION AMG NIGHT PANORAMA DISTRONIC 360°",
+      "price_raw": "45.690 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "9800",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 EDITION AMG NIGHT PANORAMA DISTRONIC 360°\n45.690 €¹\nFinanzierung ab 485 € mtl.\nVerfügbarkeit: Ab 02.12.2026\nUnfallfrei • Vorführfahrzeug • EZ 06/2026 • 9.800 km • 125 kW (170 PS) • Benzin\n6,5 l/100km (komb.) • 147 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 200 AMG NIGHT LED PANO KEYLESS KAMERA AHK",
+      "price_raw": "49.790 €¹",
+      "first_registration": "04/2026",
+      "mileage_km": "9800",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLA 200 AMG NIGHT LED PANO KEYLESS KAMERA AHK\n49.790 €¹\nFinanzierung ab 528 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 04/2026 • 9.800 km • 120 kW (163 PS) • Benzin\n5,2 l/100km (komb.) • 118 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz GLB 200 AMG 7-SITZER PANO DISTRONIC KAMERA AHK",
+      "price_raw": "51.770 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "9800",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLB 200 AMG 7-SITZER PANO DISTRONIC KAMERA AHK\n51.770 €¹\nFinanzierung ab 549 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 03/2026 • 9.800 km • 120 kW (163 PS) • Benzin\n7,2 l/100km (komb.) • 164 g CO₂/km (komb.) • CO₂-Klasse F (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz B 180 PROGRESSIVE SPURASSIST PARKASSIST KAMERA",
+      "price_raw": "33.310 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "817",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 180 PROGRESSIVE SPURASSIST PARKASSIST KAMERA\n33.310 €¹\nFinanzierung ab 354 € mtl.\nUnfallfrei • Jahreswagen • EZ 02/2026 • 817 km • 100 kW (136 PS) • Benzin\n6,0 l/100km (komb.) • 136 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 EDITION AVANTGARDE PANORAMA DISTRONIC 360°",
+      "price_raw": "41.780 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "2104",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 EDITION AVANTGARDE PANORAMA DISTRONIC 360°\n41.780 €¹\nFinanzierung ab 443 € mtl.\nUnfallfrei • Jahreswagen • EZ 02/2026 • 2.104 km • 125 kW (170 PS) • Benzin\n6,3 l/100km (komb.) • 144 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz GLB 220 d 4M PROGRESSIVE NIGHT SPURASSIST KAMERA",
+      "price_raw": "42.890 €¹",
+      "first_registration": "01/2025",
+      "mileage_km": "8660",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLB 220 d 4M PROGRESSIVE NIGHT SPURASSIST KAMERA\n42.890 €¹\nFinanzierung ab 455 € mtl.\nUnfallfrei • EZ 01/2025 • 8.660 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 200 4M EDITION AMG NIGHT DISTRONIC AHK 360°",
+      "price_raw": "54.570 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "4254",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 200 4M EDITION AMG NIGHT DISTRONIC AHK 360°\n54.570 €¹\nFinanzierung ab 579 € mtl.\nUnfallfrei • EZ 03/2025 • 4.254 km • 150 kW (204 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz GLB 200 PROGRESSIVE PANO 7-SITZER DISTRONIC 360°",
+      "price_raw": "52.780 €¹",
+      "first_registration": "07/2026",
+      "mileage_km": "9800",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLB 200 PROGRESSIVE PANO 7-SITZER DISTRONIC 360°\n52.780 €¹\nFinanzierung ab 560 € mtl.\nVerfügbarkeit: Ab 31.12.2026\nUnfallfrei • Vorführfahrzeug • EZ 07/2026 • 9.800 km • 120 kW (163 PS) • Benzin\n6,0 l/100km (komb.) • 137 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz B 200 d PROGRESSIVE PANO SPURASSIST KAMERA AHK",
+      "price_raw": "33.590 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "9800",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz B 200 d PROGRESSIVE PANO SPURASSIST KAMERA AHK\n33.590 €¹\nFinanzierung ab 357 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 11/2025 • 9.800 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(73)"
+    },
+    {
+      "title": "Mercedes-Benz VITO 119 CDI 4x4 Mixto Lang NAVI STANDHEIZ AHK",
+      "price_raw": "58.815 € (Netto)¹",
+      "first_registration": "03/2026",
+      "mileage_km": "15000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz VITO 119 CDI 4x4 Mixto Lang NAVI STANDHEIZ AHK\n58.815 € (Netto)¹\n69.990 € (Brutto)\nFinanzierung ab 743 € mtl.\nVerfügbarkeit: Ab 28.09.2026\nKombi, Kleinbus bis 9 Sitze • EZ 03/2026 • 15.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz V 300 d 4M EXCLUSIVE Lang AMG NIGHT AIRMATIV 360",
+      "price_raw": "83.437 € (Netto)¹",
+      "first_registration": "03/2026",
+      "mileage_km": "15000",
+      "power_kw": "174",
+      "power_hp": "237",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz V 300 d 4M EXCLUSIVE Lang AMG NIGHT AIRMATIV 360\n83.437 € (Netto)¹\n99.290 € (Brutto)\nFinanzierung ab 1.053 € mtl.\nVerfügbarkeit: Ab 25.09.2026\nKombi, Kleinbus bis 9 Sitze • EZ 03/2026 • 15.000 km • 174 kW (237 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz VITO 119 CDI 4x4 Mixto Lang SPORT AIRMATIC AHK",
+      "price_raw": "48.143 € (Netto)¹",
+      "first_registration": "09/2025",
+      "mileage_km": "29500",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz VITO 119 CDI 4x4 Mixto Lang SPORT AIRMATIC AHK\n48.143 € (Netto)¹\n57.290 € (Brutto)\nFinanzierung ab 608 € mtl.\nKombi, Kleinbus bis 9 Sitze • EZ 09/2025 • 29.500 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz VITO 116 CDI 4x4 Mixto Lang DISTRONIC PARKPAKET",
+      "price_raw": "44.782 € (Netto)¹",
+      "first_registration": "02/2026",
+      "mileage_km": "15000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz VITO 116 CDI 4x4 Mixto Lang DISTRONIC PARKPAKET\n44.782 € (Netto)¹\n53.290 € (Brutto)\nFinanzierung ab 565 € mtl.\nKombi, Kleinbus bis 9 Sitze • EZ 02/2026 • 15.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz VITO 116 CDI Tourer SELECT Lang NAVI PARKPAKET",
+      "price_raw": "46.880 € (Netto)¹",
+      "first_registration": "06/2026",
+      "mileage_km": "100",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz VITO 116 CDI Tourer SELECT Lang NAVI PARKPAKET\n46.880 € (Netto)¹\n55.787 € (Brutto)\nFinanzierung ab 592 € mtl.\nVerfügbarkeit: Ab 31.08.2026\nKombi, Kleinbus bis 9 Sitze • EZ 06/2026 • 100 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz VITO 116 CDI Tourer SELECT Lang NAVI SPURPAKET",
+      "price_raw": "46.880 € (Netto)¹",
+      "first_registration": "06/2026",
+      "mileage_km": "100",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz VITO 116 CDI Tourer SELECT Lang NAVI SPURPAKET\n46.880 € (Netto)¹\n55.787 € (Brutto)\nFinanzierung ab 592 € mtl.\nVerfügbarkeit: Ab 31.08.2026\nKombi, Kleinbus bis 9 Sitze • EZ 06/2026 • 100 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz V 300 d 4M EXCLUSIVE Lang NIGHT EXCLUSIVE AHK",
+      "price_raw": "87.387 € (Netto)¹",
+      "first_registration": "06/2026",
+      "mileage_km": "15000",
+      "power_kw": "174",
+      "power_hp": "237",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz V 300 d 4M EXCLUSIVE Lang NIGHT EXCLUSIVE AHK\n87.387 € (Netto)¹\n103.990 € (Brutto)\nFinanzierung ab 1.103 € mtl.\nKombi, Kleinbus bis 9 Sitze • EZ 06/2026 • 15.000 km • 174 kW (237 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz VITO 119 CDI 4x4 Mixto Lang NAVI AIRMATIC STANDH",
+      "price_raw": "59.403 € (Netto)¹",
+      "first_registration": "05/2026",
+      "mileage_km": "15000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz VITO 119 CDI 4x4 Mixto Lang NAVI AIRMATIC STANDH\n59.403 € (Netto)¹\n70.690 € (Brutto)\nFinanzierung ab 750 € mtl.\nVerfügbarkeit: Ab 11.12.2026\nKombi, Kleinbus bis 9 Sitze • EZ 05/2026 • 15.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2251 863091357",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2251 863091357"
+    ],
+    "raw_modal_text": "RKG Rheinische Kraftwagengesellschaft mbH & Co. KG - Autorisierter Mercedes-Benz Verkauf & Service\n4.7 Sterne\n(103)\nRheinische Kraftwagen Gesellschaft mbh & Co.KG\nAutorisierter Mercedes-Benz Verkauf & Service\n\nUnsere \"Jungen Sterne\" für Sie:\n\nul type=\"disc\"* Probefahrt nach Vereinbarung;\n\n24 Monate \"Junge Sterne\"- Garantie *;\n\n10 Tage Umtauschrecht;\n\nGünstige Leasing- / Finanzierungskonditionen\n\nKostenlose Fahrzeugbewertung\n\nInzahlungnahme (alle Fabrikate)\n\n* Die Garantiebedingungen zur \"jungen Sterne\"-Garantie finden Sie unter http://www.mercedes-benz.de/junge-sterne\n\nWir halten für Sie ein großes Angebot von ca. 700 Gebrauchtfahrzeugen ständig an unseren Standorten bereit. Sollte Ihr Wunschfahrzeug nicht bei uns verfügbar sein, so suchen wir gerne Deutschlandweit. Unsere Mitarbeiter verstehen sich als Ihre Partner und stehen für individuelle Beratung. Wir helfen Ihnen bei Fragen zur Finanzierung und Versicherung. Wir würden uns freuen, wenn Sie uns auf die Probe stellen würden. Die Mitarbeiter der RKG freuen sich auf Ihren Besuch.\nAdresse\nKölner Straße 245\nDE-53879 Euskirchen\nKontakt\nTel.: +49 (0)2251 863091357\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n24 Jahren\nInternet\nhttps://www.rkg.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

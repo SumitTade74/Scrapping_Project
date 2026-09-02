@@ -1,0 +1,42 @@
+{
+  "haendler_id": "C0000236",
+  "slug": "AutomobileLeonhard",
+  "url": "https://home.mobile.de/AutomobileLeonhard",
+  "contact": {
+    "telephone": "+4915774740829",
+    "rating_value": null,
+    "review_count": null
+  },
+  "category_breakdown": {
+    "default": {
+      "found": 2,
+      "stated": null
+    }
+  },
+  "vehicle_count_found": 2,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "Volkswagen 1,5 TSI Highline/R-Line/Matrix/DAB/7 Sitzer",
+      "price_raw": "24.700 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "87610",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen 1,5 TSI Highline/R-Line/Matrix/DAB/7 Sitzer\n24.700 €¹\nFinanzierung ab 257 € mtl.\nUnfallfrei • EZ 04/2023 • 87.610 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "BMW 218i Active Tourer M Sport DAB/H.Kardon",
+      "price_raw": "25.200 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "57720",
+      "power_kw": "100",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 218i Active Tourer M Sport DAB/H.Kardon\n25.200 €¹\nFinanzierung ab 262 € mtl.\nUnfallfrei • EZ 06/2023 • 57.720 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    }
+  ]
+}

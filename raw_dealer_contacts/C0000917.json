@@ -1,0 +1,260 @@
+{
+  "haendler_id": "C0000917",
+  "slug": "AUTOARENAMEIDERICHALTINTASAYDOGDUGBR",
+  "url": "https://home.mobile.de/AUTOARENAMEIDERICHALTINTASAYDOGDUGBR",
+  "deep_scraped": true,
+  "telephone": "+491784685198",
+  "rating_value": "3.8",
+  "review_count": "99",
+  "vehicle_count": 30,
+  "category_breakdown": {
+    "Pkw\n(29)": 20,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "BMW M135 1 Limousine M135 i xDrive",
+      "price_raw": "26.490 €",
+      "first_registration": "02/2020",
+      "mileage_km": "89778",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M135 1 Limousine M135 i xDrive\n26.490 €\nFinanzierung ab 240 € mtl.\nEZ 02/2020 • 89.778 km • 225 kW (306 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW X2 sDrive 20 i Advantage; 1HD;AHK;LED",
+      "price_raw": "16.490 €",
+      "first_registration": "06/2018",
+      "mileage_km": "98123",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X2 sDrive 20 i Advantage; 1HD;AHK;LED\n16.490 €\nFinanzierung ab 150 € mtl.\nEZ 06/2018 • 98.123 km • 141 kW (192 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Golf VII Lim. Comfortline BMT/Start-Stopp",
+      "price_raw": "11.490 €",
+      "first_registration": "09/2017",
+      "mileage_km": "102151",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VII Lim. Comfortline BMT/Start-Stopp\n11.490 €\nFinanzierung ab 105 € mtl.\nEZ 09/2017 • 102.151 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW 118 Baureihe 1 Lim. 5-trg. Advantage, NAVI;LEDER",
+      "price_raw": "14.390 €",
+      "first_registration": "03/2019",
+      "mileage_km": "95469",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118 Baureihe 1 Lim. 5-trg. Advantage, NAVI;LEDER\n14.390 €\nFinanzierung ab 131 € mtl.\nEZ 03/2019 • 95.469 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW X1 sDrive 20 i M Sport",
+      "price_raw": "21.490 €",
+      "first_registration": "09/2020",
+      "mileage_km": "107168",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X1 sDrive 20 i M Sport\n21.490 €\nFinanzierung ab 195 € mtl.\nEZ 09/2020 • 107.168 km • 141 kW (192 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW 118 Baureihe 1 Lim. 5-trg. 118 i Edition M Sport",
+      "price_raw": "13.999 €",
+      "first_registration": "09/2018",
+      "mileage_km": "78123",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118 Baureihe 1 Lim. 5-trg. 118 i Edition M Sport\n13.999 €\nFinanzierung ab 127 € mtl.\nEZ 09/2018 • 78.123 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW 116 i Advantage;NAVI;PDC;LEDER;TÜV-NEU",
+      "price_raw": "9.890 €",
+      "first_registration": "12/2016",
+      "mileage_km": "96123",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 116 i Advantage;NAVI;PDC;LEDER;TÜV-NEU\n9.890 €\nFinanzierung ab 90 € mtl.\nEZ 12/2016 • 96.123 km • 80 kW (109 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW 118 i Advantage; NAVI;LED;ALU;SERVICE-NEU",
+      "price_raw": "11.490 €",
+      "first_registration": "01/2019",
+      "mileage_km": "107123",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118 i Advantage; NAVI;LED;ALU;SERVICE-NEU\n11.490 €\nFinanzierung ab 105 € mtl.\nEZ 01/2019 • 107.123 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW X1 sDrive 18 i Advantage; FACE-LIFT;TÜV-NEU",
+      "price_raw": "16.990 €",
+      "first_registration": "11/2018",
+      "mileage_km": "62123",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X1 sDrive 18 i Advantage; FACE-LIFT;TÜV-NEU\n16.990 €\nFinanzierung ab 154 € mtl.\nEZ 11/2018 • 62.123 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW 330d xDrive Sport Line;NAVI-PROF;LED;SERVICE NEU",
+      "price_raw": "18.490 €",
+      "first_registration": "10/2016",
+      "mileage_km": "99871",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 330d xDrive Sport Line;NAVI-PROF;LED;SERVICE NEU\n18.490 €\nFinanzierung ab 168 € mtl.\nEZ 10/2016 • 99.871 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Audi A4 Avant basis ultra",
+      "price_raw": "13.999 €",
+      "first_registration": "03/2017",
+      "mileage_km": "119968",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A4 Avant basis ultra\n13.999 €\nFinanzierung ab 127 € mtl.\nEZ 03/2017 • 119.968 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW 318 3 Touring 318 i Advantage",
+      "price_raw": "10.790 €",
+      "first_registration": "04/2016",
+      "mileage_km": "133125",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 318 3 Touring 318 i Advantage\n10.790 €\nFinanzierung ab 98 € mtl.\nEZ 04/2016 • 133.125 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW 320 3 Touring 320 d Sport Line",
+      "price_raw": "17.999 €",
+      "first_registration": "07/2018",
+      "mileage_km": "66168",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 320 3 Touring 320 d Sport Line\n17.999 €\nFinanzierung ab 164 € mtl.\nEZ 07/2018 • 66.168 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW 320 3 Touring 320 d Advantage",
+      "price_raw": "19.990 €",
+      "first_registration": "12/2019",
+      "mileage_km": "119124",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 320 3 Touring 320 d Advantage\n19.990 €\nFinanzierung ab 182 € mtl.\nEZ 12/2019 • 119.124 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW 320 d Advantage;NAVI;HIFI;LEDER;TÜV-NEU",
+      "price_raw": "15.990 €",
+      "first_registration": "04/2019",
+      "mileage_km": "119562",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 320 d Advantage;NAVI;HIFI;LEDER;TÜV-NEU\n15.990 €\nFinanzierung ab 145 € mtl.\nEZ 04/2019 • 119.562 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mercedes-Benz E 220 E Limousine; TÜV-NEU;SERVICE-NEU;1HD",
+      "price_raw": "14.990 €",
+      "first_registration": "12/2015",
+      "mileage_km": "133510",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 220 E Limousine; TÜV-NEU;SERVICE-NEU;1HD\n14.990 €\nFinanzierung ab 136 € mtl.\nEZ 12/2015 • 133.510 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW 118 d Advantage; TÜV-NEU, SERVICE NEU",
+      "price_raw": "11.990 €",
+      "first_registration": "06/2018",
+      "mileage_km": "119123",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 118 d Advantage; TÜV-NEU, SERVICE NEU\n11.990 €\nFinanzierung ab 109 € mtl.\nEZ 06/2018 • 119.123 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW X1 xDrive 20 d xLine; NAVI;LED;AHK;TÜV-NEU",
+      "price_raw": "16.490 €",
+      "first_registration": "08/2017",
+      "mileage_km": "129123",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X1 xDrive 20 d xLine; NAVI;LED;AHK;TÜV-NEU\n16.490 €\nFinanzierung ab 150 € mtl.\nEZ 08/2017 • 129.123 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW 116 1 Limousine 5-trg. 116 d",
+      "price_raw": "11.490 €",
+      "first_registration": "02/2019",
+      "mileage_km": "67123",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 116 1 Limousine 5-trg. 116 d\n11.490 €\nFinanzierung ab 105 € mtl.\nEZ 02/2019 • 67.123 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW 320 3 Touring 320 d xDrive Advantage",
+      "price_raw": "14.250 €",
+      "first_registration": "09/2016",
+      "mileage_km": "129871",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 320 3 Touring 320 d xDrive Advantage\n14.250 €\nFinanzierung ab 130 € mtl.\nEZ 09/2016 • 129.871 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Fiat Ducato Thermo King V500 TÜV 06/26",
+      "price_raw": "6.990 €",
+      "first_registration": "04/2013",
+      "mileage_km": "229344",
+      "power_kw": "109",
+      "power_hp": "148",
+      "fuel_type": "Diesel",
+      "raw_text": "Fiat Ducato Thermo King V500 TÜV 06/26\n6.990 €\nFinanzierung ab 75 € mtl.\nKühlkoffer • EZ 04/2013 • 229.344 km • 109 kW (148 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)203 7090212707",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)203 7090212707"
+    ],
+    "raw_modal_text": "Autoarena Meiderich GbR\n3.8 Sterne\n(99)\nAutoarena Meiderich\nÖffungszeiten Mo - Fr 09:00 - 18:00 Sa 09:00 - 16:00\nÖffungszeiten Mo - Fr 09:00 - 18:00 Sa 09:00 - 16:00\nAdresse\nEmilstr 17\nDE-47138 Duisburg\nKontakt\nTel.: +49 (0)203 7090212707\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n12 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

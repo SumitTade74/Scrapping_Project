@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0003224",
+  "slug": "DerFahrradspezialistWanning",
+  "url": "https://home.mobile.de/DerFahrradspezialistWanning",
+  "deep_scraped": true,
+  "telephone": "+4905976948450",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 21,
+  "category_breakdown": {
+    "E-Bike\n(21)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Victoria Trekking 11.5",
+      "price_raw": "2.699 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Unsere Empfehlung\nVictoria Trekking 11.5\n2.699 €¹\nNeufahrzeug • Citybike • 54 cm • 27,5 Zoll • 500 Wh • 23 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Gazelle Avignon",
+      "price_raw": "4.799 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Gazelle Avignon\n4.799 €\nNeufahrzeug • Citybike • 53 cm • 24 Zoll • 500 Wh • 22 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "QiO QIO EINS AP-5R LTD Gates",
+      "price_raw": "2.899 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "QiO QIO EINS AP-5R LTD Gates\n2.899 €\nNeufahrzeug • Citybike • 47 cm • 24 Zoll • 500 Wh • 18 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Batavus Finez E-GO Power Plus",
+      "price_raw": "4.199 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Batavus Finez E-GO Power Plus\n4.199 €¹\nNeufahrzeug • Citybike • 53 cm • 28 Zoll • 750 Wh • 24 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Corratec E POWER TREKKING",
+      "price_raw": "3.799 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Corratec E POWER TREKKING\n3.799 €\nNeufahrzeug • Citybike • 53 cm • 27,5 Zoll • 500 Wh • 24 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Corratec Life CX7 Belt",
+      "price_raw": "5.499 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Corratec Life CX7 Belt\n5.499 €\nNeufahrzeug • Citybike • 57 cm • 27,5 Zoll • 750 Wh • 24 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Ghost ETERU EQ",
+      "price_raw": "3.333 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Ghost ETERU EQ\n3.333 €\nNeufahrzeug • Citybike • 53 cm • 27,5 Zoll • 625 Wh • 23 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Batavus Altura E GO Power Damen",
+      "price_raw": "2.999 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Batavus Altura E GO Power Damen\n2.999 €¹\nNeufahrzeug • Citybike • 52 cm • 28 Zoll • 500 Wh • 24 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Advanced RECO",
+      "price_raw": "4.999 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Advanced RECO\n4.999 €¹\nNeufahrzeug • Citybike • 53 cm • 27,5 Zoll • 625 Wh • 25 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Advanced OFF ROAD PRO X MTB",
+      "price_raw": "3.999 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Advanced OFF ROAD PRO X MTB\n3.999 €¹\nNeufahrzeug • Mountainbike • 50 cm • 29 Zoll • 750 Wh • 22 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Winora iRide PUR X 10-MID",
+      "price_raw": "3.399 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Winora iRide PUR X 10-MID\n3.399 €¹\nNeufahrzeug • Citybike • 42 cm • 27,5 Zoll • 400 Wh • 24 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Winora YAKUN R 5 PRO",
+      "price_raw": "4.799 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Winora YAKUN R 5 PRO\n4.799 €¹\nNeufahrzeug • Citybike • 54 cm • 27,5 Zoll • 800 Wh • 26 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Winora Yukatan x 12 Pro/ Low",
+      "price_raw": "3.999 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Winora Yukatan x 12 Pro/ Low\n3.999 €¹\nNeufahrzeug • Citybike • 53 cm • 27,5 Zoll • 720 Wh • 25 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Victoria Trekking 11.5",
+      "price_raw": "2.699 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Victoria Trekking 11.5\n2.699 €¹\nNeufahrzeug • Citybike • 54 cm • 27,5 Zoll • 500 Wh • 23 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Victoria E Trekking 6.5",
+      "price_raw": "2.799 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Victoria E Trekking 6.5\n2.799 €¹\nNeufahrzeug • Citybike • 51 cm • 27,5 Zoll • 500 Wh • 24 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Kreidler Vitality ECO",
+      "price_raw": "4.599 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kreidler Vitality ECO\n4.599 €¹\nNeufahrzeug • Citybike • 60 cm • 27,5 Zoll • 625 Wh • 25 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Kreidler VITALITY",
+      "price_raw": "3.999 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kreidler VITALITY\n3.999 €¹\nNeufahrzeug • Trekkingrad • 62 cm • 27,5 Zoll • 625 Wh • 24 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Kreidler ECO 8",
+      "price_raw": "3.399 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kreidler ECO 8\n3.399 €¹\nNeufahrzeug • Trekkingrad • 55 cm • 28 Zoll • 500 Wh • 25 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Green's Bromley ER 625 N",
+      "price_raw": "3.799 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Green's Bromley ER 625 N\n3.799 €¹\nNeufahrzeug • Citybike • 54 cm • 27,5 Zoll • 625 Wh • 25 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Green's Green´s Carlton",
+      "price_raw": "4.233 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Green's Green´s Carlton\n4.233 €¹\nNeufahrzeug • Citybike • 52 cm • 28 Zoll • 750 Wh • 25 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    },
+    {
+      "title": "Haibike Trekking 4",
+      "price_raw": "2.499 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Haibike Trekking 4\n2.499 €¹\nNeufahrzeug • Trekkingrad • 47 cm • 27,5 Zoll • 500 Wh • 25 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(21)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5976 948450",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5976 948450"
+    ],
+    "raw_modal_text": "Der Fahrradspezialist Wanning\nDer Fahrradspezialist Wanning\nAdresse\nBahnhofstraße 2A\nDE-48499 Niedersachsen - Salzbergen\nKontakt\nTel.: +49 (0)5976 948450\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,27 @@
+{
+  "haendler_id": "C0000302",
+  "slug": "AdamAutomobilekoeln1",
+  "url": "https://home.mobile.de/AdamAutomobilekoeln1",
+  "deep_scraped": true,
+  "telephone": "+491723110940",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 172 3110940",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 172 3110940"
+    ],
+    "raw_modal_text": "Adam Automobile\nAdam Automobile\nIM GEWERBEGEBIET PESCH 39 / 50767 KÖLN PESCH\n\nIM GEWERBEGEBIET PESCH 39\n\n50767 KÖLN PESCH\n\nAdresse\nIm Gewerbegebiet Pesch 39\nDE-50767 köln\nKontakt\nTel.: +49 172 3110940\nWir sprechen\nDeutsch, Français\nBei mobile.de seit\n7 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

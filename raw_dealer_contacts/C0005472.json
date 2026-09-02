@@ -1,0 +1,51 @@
+{
+  "haendler_id": "C0005472",
+  "slug": "NPTRUCKSUG",
+  "url": "https://home.mobile.de/NPTRUCKSUG",
+  "deep_scraped": true,
+  "telephone": "+4917621678693",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Stapler\n(1)": 1,
+    "Lkw über 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Linde H40D/Vollkabine/Diesel",
+      "price_raw": "5.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Linde H40D/Vollkabine/Diesel\n5.900 € (Netto)¹\n7.021 € (Brutto)\nFrontstapler • BJ 1991 • 2.239 Betriebsstd. • Diesel\nKontakt\nParken",
+      "category_label": "Stapler\n(1)"
+    },
+    {
+      "title": "MAN TGX 18.400/Euro 5/Palfinger PK 14002.EH/Funk/AHK",
+      "price_raw": "15.900 € (Netto)¹",
+      "first_registration": "08/2011",
+      "mileage_km": "941000",
+      "power_kw": "294",
+      "power_hp": "400",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN TGX 18.400/Euro 5/Palfinger PK 14002.EH/Funk/AHK\n15.900 € (Netto)¹\n18.921 € (Brutto)\nPritsche + Plane • Bis 18.000 kg • EZ 08/2011 • 941.000 km • 294 kW (400 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2182 699408279",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2182 699408279"
+    ],
+    "raw_modal_text": "NP-TRUCKS GmbH\nNP-TRUCKS UG\nAdresse\nDieselstraße 3A\nDE-41352 Korschenbroich\nKontakt\nTel.: +49 (0)2182 699408279\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n5 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

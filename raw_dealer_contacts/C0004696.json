@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0004696",
+  "slug": "KOENIGSAUTOMOBILE",
+  "url": "https://home.mobile.de/KOENIGSAUTOMOBILE",
+  "deep_scraped": true,
+  "telephone": "+4924619160850",
+  "rating_value": "4.8",
+  "review_count": "34",
+  "vehicle_count": 63,
+  "category_breakdown": {
+    "Pkw\n(63)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf VII Lim. GTI BMT*SERVICE NEU*",
+      "price_raw": "15.390 €",
+      "first_registration": "07/2015",
+      "mileage_km": "118161",
+      "power_kw": "162",
+      "power_hp": "220",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VII Lim. GTI BMT*SERVICE NEU*\n15.390 €\nFinanzierung ab 122 € mtl.\nUnfallfrei • EZ 07/2015 • 118.161 km • 162 kW (220 PS) • Benzin\n*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Audi A5 Cabriolet 1.8 TFSI*SERVICE NEU*",
+      "price_raw": "16.490 €",
+      "first_registration": "03/2016",
+      "mileage_km": "92200",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A5 Cabriolet 1.8 TFSI*SERVICE NEU*\n16.490 €\nFinanzierung ab 130 € mtl.\nUnfallfrei • EZ 03/2016 • 92.200 km • 130 kW (177 PS) • Benzin\n*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Volkswagen Tiguan Sport & Style BMT*1 HAND*SERVICE NEU*",
+      "price_raw": "11.490 €",
+      "first_registration": "05/2012",
+      "mileage_km": "88449",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Sport & Style BMT*1 HAND*SERVICE NEU*\n11.490 €\nFinanzierung ab 91 € mtl.\nUnfallfrei • EZ 05/2012 • 88.449 km • 118 kW (160 PS) • Benzin\n*1 HAND*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Mercedes-Benz C 300 C Limousine AVANTGARDE *SERVICE NEU*",
+      "price_raw": "11.990 €",
+      "first_registration": "07/2010",
+      "mileage_km": "104639",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 300 C Limousine AVANTGARDE *SERVICE NEU*\n11.990 €\nFinanzierung ab 95 € mtl.\nUnfallfrei • EZ 07/2010 • 104.639 km • 170 kW (231 PS) • Benzin\n*TÜV NEU*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "BMW 218 2 Active Tourer 218 i*SERVICE NEU*",
+      "price_raw": "7.990 €",
+      "first_registration": "02/2015",
+      "mileage_km": "125161",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 218 2 Active Tourer 218 i*SERVICE NEU*\n7.990 €\nFinanzierung ab 63 € mtl.\nUnfallfrei • EZ 02/2015 • 125.161 km • 100 kW (136 PS) • Benzin\n*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Mercedes-Benz E 350 E Limousine CDI BlueEfficiency 4Matic",
+      "price_raw": "20.990 €",
+      "first_registration": "08/2010",
+      "mileage_km": "120000",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 350 E Limousine CDI BlueEfficiency 4Matic\n20.990 €\nFinanzierung ab 166 € mtl.\nUnfallfrei • EZ 08/2010 • 120.000 km • 170 kW (231 PS) • Diesel\n*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Ford Edge*TÜV NEU*TÜV NEU*SERVICE NEU*",
+      "price_raw": "13.990 €",
+      "first_registration": "03/2018",
+      "mileage_km": "85061",
+      "power_kw": "183",
+      "power_hp": "249",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Edge*TÜV NEU*TÜV NEU*SERVICE NEU*\n13.990 €\nFinanzierung ab 111 € mtl.\nUnfallfrei • EZ 03/2018 • 85.061 km • 183 kW (249 PS) • Benzin\n*TÜV NEU*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Volkswagen CC R-LINE 2.0 TDI BMT*SERVICE NEU*SEHR GEPFLEGT",
+      "price_raw": "15.490 €",
+      "first_registration": "05/2013",
+      "mileage_km": "120883",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen CC R-LINE 2.0 TDI BMT*SERVICE NEU*SEHR GEPFLEGT\n15.490 €\nFinanzierung ab 122 € mtl.\nUnfallfrei • EZ 05/2013 • 120.883 km • 130 kW (177 PS) • Diesel\n*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Volkswagen Golf Plus VI Style*TÜV NEU*SERVICE NEU*",
+      "price_raw": "6.990 €",
+      "first_registration": "08/2011",
+      "mileage_km": "106558",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf Plus VI Style*TÜV NEU*SERVICE NEU*\n6.990 €\nFinanzierung ab 56 € mtl.\nUnfallfrei • EZ 08/2011 • 106.558 km • 77 kW (105 PS) • Diesel\n*TÜV NEU*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Mercedes-Benz A 180 A A 180 5-türig*SERVICE NEU*",
+      "price_raw": "5.490 €",
+      "first_registration": "02/2011",
+      "mileage_km": "128700",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 180 A A 180 5-türig*SERVICE NEU*\n5.490 €\nFinanzierung ab 44 € mtl.\nUnfallfrei • EZ 02/2011 • 128.700 km • 85 kW (116 PS) • Benzin\n*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Ford Fiesta Edition *1 HAND *AUTOMATIK* BEH-GERECHT*",
+      "price_raw": "8.990 €",
+      "first_registration": "09/2014",
+      "mileage_km": "81850",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Edition *1 HAND *AUTOMATIK* BEH-GERECHT*\n8.990 €\nFinanzierung ab 71 € mtl.\nUnfallfrei • EZ 09/2014 • 81.850 km • 74 kW (101 PS) • Benzin\nBEHINDERTENGERECHT\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Volkswagen Golf V Lim. United*SERVICE NEU*TÜV NEU*",
+      "price_raw": "7.490 €",
+      "first_registration": "09/2008",
+      "mileage_km": "72101",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf V Lim. United*SERVICE NEU*TÜV NEU*\n7.490 €\nFinanzierung ab 59 € mtl.\nUnfallfrei • EZ 09/2008 • 72.101 km • 90 kW (122 PS) • Benzin\n*TÜV NEU*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Volkswagen Polo V Trendline * 2 HAND*KLIMA* SERVICE NEU*",
+      "price_raw": "5.490 €",
+      "first_registration": "11/2009",
+      "mileage_km": "73779",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo V Trendline * 2 HAND*KLIMA* SERVICE NEU*\n5.490 €\nFinanzierung ab 44 € mtl.\nUnfallfrei • EZ 11/2009 • 73.779 km • 44 kW (60 PS) • Benzin\n*TÜV NEU*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Volkswagen Touran United*SERVICE NEU*",
+      "price_raw": "7.490 €",
+      "first_registration": "08/2008",
+      "mileage_km": "91786",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran United*SERVICE NEU*\n7.490 €\nFinanzierung ab 59 € mtl.\nUnfallfrei • EZ 08/2008 • 91.786 km • 103 kW (140 PS) • Benzin\n*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Volkswagen Golf Plus VI Trendline*SERVICE NEU*",
+      "price_raw": "6.990 €",
+      "first_registration": "11/2009",
+      "mileage_km": "48034",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Plus VI Trendline*SERVICE NEU*\n6.990 €\nFinanzierung ab 56 € mtl.\nUnfallfrei • EZ 11/2009 • 48.034 km • 59 kW (80 PS) • Benzin\n*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Volkswagen Golf V Lim. Goal*TÜV NEU*SERVICE NEU*",
+      "price_raw": "5.490 €",
+      "first_registration": "09/2006",
+      "mileage_km": "92037",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf V Lim. Goal*TÜV NEU*SERVICE NEU*\n5.490 €\nFinanzierung ab 44 € mtl.\nUnfallfrei • EZ 09/2006 • 92.037 km • 59 kW (80 PS) • Benzin\n*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Ford B-Max B-MAX Sync Edition*SERVICE NEU*",
+      "price_raw": "6.390 €",
+      "first_registration": "10/2015",
+      "mileage_km": "129660",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford B-Max B-MAX Sync Edition*SERVICE NEU*\n6.390 €\nFinanzierung ab 51 € mtl.\nUnfallfrei • EZ 10/2015 • 129.660 km • 74 kW (101 PS) • Benzin\n*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Seat Alhambra 2.0 TDI DSG FR-Line *SERVICE & TÜV NEU*",
+      "price_raw": "23.990 €¹",
+      "first_registration": "08/2019",
+      "mileage_km": "131131",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Seat Alhambra 2.0 TDI DSG FR-Line *SERVICE & TÜV NEU*\n23.990 €¹\nFinanzierung ab 189 € mtl.\nUnfallfrei • EZ 08/2019 • 131.131 km • 110 kW (150 PS) • Diesel\n*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Seat Leon Reference Copa Ecomotive*SERVICE NEU*",
+      "price_raw": "6.490 €",
+      "first_registration": "08/2012",
+      "mileage_km": "120300",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Leon Reference Copa Ecomotive*SERVICE NEU*\n6.490 €\nFinanzierung ab 52 € mtl.\nUnfallfrei • EZ 08/2012 • 120.300 km • 77 kW (105 PS) • Benzin\n*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    },
+    {
+      "title": "Renault Megane III Lim. 5-trg. BOSE Edition*SERVICE NEU*",
+      "price_raw": "6.490 €",
+      "first_registration": "01/2013",
+      "mileage_km": "123513",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Megane III Lim. 5-trg. BOSE Edition*SERVICE NEU*\n6.490 €\nFinanzierung ab 52 € mtl.\nUnfallfrei • EZ 01/2013 • 123.513 km • 85 kW (116 PS) • Benzin\n*TÜV NEU*SERVICE NEU*\nKontakt\nParken",
+      "category_label": "Pkw\n(63)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2461 916061923",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2461 916061923"
+    ],
+    "raw_modal_text": "Königs Automobile\n4.8 Sterne\n(34)\nKönigs Automobile\nAdresse\nHelmholtzstraße 28\nDE-52428 Jülich\nKontakt\nTel.: +49 (0)2461 916061923\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

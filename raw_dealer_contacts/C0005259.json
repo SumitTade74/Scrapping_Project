@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0005259",
+  "slug": "MOTORRAD-FASSBENDER",
+  "url": "https://home.mobile.de/MOTORRAD-FASSBENDER",
+  "deep_scraped": true,
+  "telephone": "+4921511598711",
+  "rating_value": "4.8",
+  "review_count": "108",
+  "vehicle_count": 51,
+  "category_breakdown": {
+    "Motorrad\n(51)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "BMW R 1200 GS Adventure sehr gepflegt, Ak",
+      "price_raw": "13.789 €",
+      "first_registration": "05/2017",
+      "mileage_km": "43560",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1200 GS Adventure sehr gepflegt, Ak\n13.789 €\nFinanzierung ab 147 € mtl.\nEnduro/Reiseenduro • EZ 05/2017 • 43.560 km • 92 kW (125 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW K 1600 GT MÜ 2x Pakete, Z-Scheinw., Radio,",
+      "price_raw": "15.489 €",
+      "first_registration": "05/2018",
+      "mileage_km": "28220",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW K 1600 GT MÜ 2x Pakete, Z-Scheinw., Radio,\n15.489 €\nFinanzierung ab 165 € mtl.\nTourer • EZ 05/2018 • 28.220 km • 118 kW (160 PS) • 1.649 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R 1250 GS Adventure 5 Pakete, inkl. Service",
+      "price_raw": "18.389 €",
+      "first_registration": "05/2022",
+      "mileage_km": "29967",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 GS Adventure 5 Pakete, inkl. Service\n18.389 €\nFinanzierung ab 195 € mtl.\nEnduro/Reiseenduro • EZ 05/2022 • 29.967 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R nine T Pure Vorb. Horst Lichter",
+      "price_raw": "15.989 €",
+      "first_registration": "09/2019",
+      "mileage_km": "13289",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R nine T Pure Vorb. Horst Lichter\n15.989 €\nFinanzierung ab 170 € mtl.\nMotorrad • EZ 09/2019 • 13.289 km • 81 kW (110 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R 1200 RS 3xPaket, sehr gepflegt",
+      "price_raw": "11.589 €",
+      "first_registration": "03/2019",
+      "mileage_km": "14312",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1200 RS 3xPaket, sehr gepflegt\n11.589 €\nFinanzierung ab 123 € mtl.\nTourer • EZ 03/2019 • 14.312 km • 92 kW (125 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R 1200 GS 17\" Speichenradsatz",
+      "price_raw": "5.989 €",
+      "first_registration": "03/2006",
+      "mileage_km": "71805",
+      "power_kw": "72",
+      "power_hp": "98",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1200 GS 17\" Speichenradsatz\n5.989 €\nFinanzierung ab 64 € mtl.\nEnduro/Reiseenduro • EZ 03/2006 • 71.805 km • 72 kW (98 PS) • 1.200 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R 1250 R 3 x Pakete",
+      "price_raw": "14.489 €",
+      "first_registration": "02/2022",
+      "mileage_km": "13212",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 R 3 x Pakete\n14.489 €\nFinanzierung ab 154 € mtl.\nNaked Bike • EZ 02/2022 • 13.212 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "NEUBMW S 1000 XR 2 Pakete, Schmiederäder, Z-Scheinw.",
+      "price_raw": "16.989 €",
+      "first_registration": "10/2024",
+      "mileage_km": "25653",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW S 1000 XR 2 Pakete, Schmiederäder, Z-Scheinw.\n16.989 €\nFinanzierung ab 181 € mtl.\nTourer • EZ 10/2024 • 25.653 km • 125 kW (170 PS) • 999 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R 1200 R Sehr attraktive R1200R",
+      "price_raw": "10.989 €",
+      "first_registration": "07/2019",
+      "mileage_km": "5512",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1200 R Sehr attraktive R1200R\n10.989 €\nFinanzierung ab 117 € mtl.\nEnduro/Reiseenduro • EZ 07/2019 • 5.512 km • 92 kW (125 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R nine T Urban GS Öhlins Fahrwerk",
+      "price_raw": "12.489 €",
+      "first_registration": "09/2023",
+      "mileage_km": "22150",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R nine T Urban GS Öhlins Fahrwerk\n12.489 €\nFinanzierung ab 133 € mtl.\nEnduro/Reiseenduro • EZ 09/2023 • 22.150 km • 80 kW (109 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R nine T Pure Sehr edles Bike!",
+      "price_raw": "15.989 €",
+      "first_registration": "01/2020",
+      "mileage_km": "1178",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R nine T Pure Sehr edles Bike!\n15.989 €\nFinanzierung ab 167 € mtl.\nMotorrad • EZ 01/2020 • 1.178 km • 81 kW (110 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R 1300 GS 3x Pakete, adapt Höherl.,Schmiederäder",
+      "price_raw": "20.789 €",
+      "first_registration": "01/2024",
+      "mileage_km": "15455",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1300 GS 3x Pakete, adapt Höherl.,Schmiederäder\n20.789 €\nFinanzierung ab 221 € mtl.\nEnduro/Reiseenduro • EZ 01/2024 • 15.455 km • 107 kW (145 PS) • 1.300 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R 1300 GS sehr gepflegt!",
+      "price_raw": "19.889 €",
+      "first_registration": "03/2024",
+      "mileage_km": "14296",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1300 GS sehr gepflegt!\n19.889 €\nFinanzierung ab 207 € mtl.\nEnduro/Reiseenduro • EZ 03/2024 • 14.296 km • 107 kW (145 PS) • 1.300 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R 1250 R 3 x Pakete, Option 719",
+      "price_raw": "13.789 €",
+      "first_registration": "08/2023",
+      "mileage_km": "15368",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 R 3 x Pakete, Option 719\n13.789 €\nFinanzierung ab 147 € mtl.\nNaked Bike • EZ 08/2023 • 15.368 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R nine T Urban GS 40 Jahre Sondermodel",
+      "price_raw": "13.889 €",
+      "first_registration": "06/2022",
+      "mileage_km": "8564",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R nine T Urban GS 40 Jahre Sondermodel\n13.889 €\nFinanzierung ab 148 € mtl.\nEnduro/Reiseenduro • EZ 06/2022 • 8.564 km • 80 kW (109 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R 1200 GS Adventure",
+      "price_raw": "15.389 €",
+      "first_registration": "04/2018",
+      "mileage_km": "26088",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": null,
+      "raw_text": "BMW R 1200 GS Adventure\n15.389 €\nFinanzierung ab 164 € mtl.\nEnduro/Reiseenduro • EZ 04/2018 • 26.088 km • 92 kW (125 PS) • 1.170 cm³\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R 1250 RT Gepflegt!",
+      "price_raw": "19.889 €",
+      "first_registration": "06/2024",
+      "mileage_km": "7782",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 RT Gepflegt!\n19.889 €\nFinanzierung ab 207 € mtl.\nTourer • EZ 06/2024 • 7.782 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW S 1000 RR 4x Pakete, Service inkl. Akrapovice ES",
+      "price_raw": "21.989 €",
+      "first_registration": "04/2024",
+      "mileage_km": "5000",
+      "power_kw": "154",
+      "power_hp": "209",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW S 1000 RR 4x Pakete, Service inkl. Akrapovice ES\n21.989 €\nFinanzierung ab 234 € mtl.\nSportler/Supersportler • EZ 04/2024 • 5.000 km • 154 kW (209 PS) • 999 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R18 Classic Schutzbügel, Rückwärtsgang, etc",
+      "price_raw": "15.989 €",
+      "first_registration": "09/2023",
+      "mileage_km": "5406",
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R18 Classic Schutzbügel, Rückwärtsgang, etc\n15.989 €\nFinanzierung ab 170 € mtl.\nChopper/Cruiser • EZ 09/2023 • 5.406 km • 67 kW (91 PS) • 1.802 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    },
+    {
+      "title": "BMW R 12 nineT Sehr gepflegt!",
+      "price_raw": "13.789 €",
+      "first_registration": "04/2024",
+      "mileage_km": "4376",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 12 nineT Sehr gepflegt!\n13.789 €\nFinanzierung ab 147 € mtl.\nMotorrad • EZ 04/2024 • 4.376 km • 80 kW (109 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(51)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2151 893610104",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2151 893610104"
+    ],
+    "raw_modal_text": "Motorrad Faßbender GmbH & Co. KG\n4.8 Sterne\n(108)\nMotorrad Fassbender GmbH & Co. KG\nBMW Motorrad Vertragshändler, EML-Importeur, GG Technik-Emotion Importeur\n\nHerzlich Willkommen bei Motorrad Faßbender\n\nHallo lieber Motorradfreund,\n\nwir sind BMW Exklusiv Vertragshändler für BMW Motorrädern.\n\nZusätzlich sind wir Importeur für EML Gespanne und GG Technik-Emotion.\n\nDie räumliche Vergrößerung durch die Neueröffnung 1999 auf der Hafelsstraße in Krefeld Oppum lässt jetzt jeden Zweiradfreund fündig werden, egal ob er einen dicken Cruiser sucht oder einen flotten Sportler.\n\nEbenso bieten wir ein komplettes Zubehörprogramm, so z.B. von BMW, Touratech, Wunderlich und vielen anderen Markenherstellern. Damit Sie mit der Maschine bei jedem Wind und Wetter sicher unterwegs sind, finden Sie bei uns die komplette BMW Fahrerausstattung, Stadler Bekleidung und Schuberth Helme.\n\nMotorradbekleidung\n\nBMW Fahrerausstattung Ride & Style\n\nStadler Bekleidung\n\nSchuberth Helme\n\nTeile- und Motorradservice\n\nBMW Motorradausstattung\n\nTouratech\n\nWunderlich\n\nNavigation\n\nInspektionen\n\nReparaturen\n\nMotorüberholung\n\nBleifreiumbau\n\nGetriebeüberholung\n\nRestauration\n\nSonderumbauten\n\nLackierungen\n\nLinieren\n\nBeschichtungen\n\nEloxierungen\n\nPolieren\n\nFolieren\n\nFahrwerksoptimierungen\n\nWerkstattersatzfahrzeuge\n\nTÜV-HU und Eintragungen\n\nWintereinlagerung\n\nAufbereitung\n\nAusbildung\n\nAdresse\nHafelsstrasse 246\nDE-47809 Krefeld\nKontakt\nTel.: +49 (0)2151 893610104\nWir sprechen\nDeutsch\nBei mobile.de seit\n25 Jahren\nInternet\nhttps://www.motorrad-fassbender.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

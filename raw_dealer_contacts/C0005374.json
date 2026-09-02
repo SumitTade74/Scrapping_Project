@@ -1,0 +1,96 @@
+{
+  "haendler_id": "C0005374",
+  "slug": "MzAutomobilebocholt",
+  "url": "https://home.mobile.de/MzAutomobilebocholt",
+  "deep_scraped": true,
+  "telephone": "+4915772436853",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 4,
+  "category_breakdown": {
+    "Pkw\n(2)": 2,
+    "Bus\n(1)": 2,
+    "Baumaschine\n(1)": 2
+  },
+  "vehicle_count_found": 6,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz S 63 AMG S S 63 AMG 4Matic+ LONG BODY",
+      "price_raw": "13.200 €",
+      "first_registration": "02/2018",
+      "mileage_km": "150000",
+      "power_kw": "450",
+      "power_hp": "612",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz S 63 AMG S S 63 AMG 4Matic+ LONG BODY\n13.200 €\nFinanzierung ab 140 € mtl.\nBeschädigt • Unfallfahrzeug • Nicht fahrtauglich • EZ 02/2018 • 150.000 km • 450 kW (612 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Citroën C3 Picasso Limited Edition LPG TV back",
+      "price_raw": "950 €",
+      "first_registration": "01/2010",
+      "mileage_km": "210000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "LPG",
+      "raw_text": "Citroën C3 Picasso Limited Edition LPG TV back\n950 €\nFinanzierung ab 18 € mtl.\nBeschädigt • EZ 01/2010 • 210.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Mercedes-Benz S 63 AMG S S 63 AMG 4Matic+ LONG BODY",
+      "price_raw": "13.200 €",
+      "first_registration": "02/2018",
+      "mileage_km": "150000",
+      "power_kw": "450",
+      "power_hp": "612",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz S 63 AMG S S 63 AMG 4Matic+ LONG BODY\n13.200 €\nFinanzierung ab 140 € mtl.\nBeschädigt • Unfallfahrzeug • Nicht fahrtauglich • EZ 02/2018 • 150.000 km • 450 kW (612 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Bus\n(1)"
+    },
+    {
+      "title": "Citroën C3 Picasso Limited Edition LPG TV back",
+      "price_raw": "950 €",
+      "first_registration": "01/2010",
+      "mileage_km": "210000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "LPG",
+      "raw_text": "Citroën C3 Picasso Limited Edition LPG TV back\n950 €\nFinanzierung ab 18 € mtl.\nBeschädigt • EZ 01/2010 • 210.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Bus\n(1)"
+    },
+    {
+      "title": "Mercedes-Benz S 63 AMG S S 63 AMG 4Matic+ LONG BODY",
+      "price_raw": "13.200 €",
+      "first_registration": "02/2018",
+      "mileage_km": "150000",
+      "power_kw": "450",
+      "power_hp": "612",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz S 63 AMG S S 63 AMG 4Matic+ LONG BODY\n13.200 €\nFinanzierung ab 140 € mtl.\nBeschädigt • Unfallfahrzeug • Nicht fahrtauglich • EZ 02/2018 • 150.000 km • 450 kW (612 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Baumaschine\n(1)"
+    },
+    {
+      "title": "Citroën C3 Picasso Limited Edition LPG TV back",
+      "price_raw": "950 €",
+      "first_registration": "01/2010",
+      "mileage_km": "210000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "LPG",
+      "raw_text": "Citroën C3 Picasso Limited Edition LPG TV back\n950 €\nFinanzierung ab 18 € mtl.\nBeschädigt • EZ 01/2010 • 210.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Baumaschine\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2871 349108929",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2871 349108929"
+    ],
+    "raw_modal_text": "Mz-Automobile\nMz-Automobile\nAdresse\nBenz Str. 2\nDE-46395 bocholt\nKontakt\nTel.: +49 (0)2871 349108929\nWir sprechen\nDeutsch\nBei mobile.de seit\n3 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

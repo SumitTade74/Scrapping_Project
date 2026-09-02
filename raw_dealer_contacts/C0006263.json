@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0006263",
+  "slug": "SpiesAutomobileGmbH",
+  "url": "https://home.mobile.de/SpiesAutomobileGmbH",
+  "deep_scraped": true,
+  "telephone": "+49223668560",
+  "rating_value": "5",
+  "review_count": "1",
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Porsche 911 Urmodell 911 E Coupé Oldtimer Wertgutachten",
+      "price_raw": "76.500 €",
+      "first_registration": "07/1970",
+      "mileage_km": "12756",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 911 Urmodell 911 E Coupé Oldtimer Wertgutachten\n76.500 €\nFinanzierung ab 812 € mtl.\nEZ 07/1970 • 12.756 km • 125 kW (170 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "MINI Cooper",
+      "price_raw": "10.500 €",
+      "first_registration": "01/1984",
+      "mileage_km": "999999",
+      "power_kw": "26",
+      "power_hp": "35",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI Cooper\n10.500 €\nFinanzierung ab 112 € mtl.\nUnfallfrei • Nicht fahrtauglich • Oldtimer • EZ 01/1984 • 999.999 km • 26 kW (35 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2236 480894807",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2236 480894807"
+    ],
+    "raw_modal_text": "Spies-Automobile GmbH\n5 Sterne\n(1)\nSpies-Automobile GmbH\nAdresse\nIndustriestraße 161\nDE-50999 Köln\nKontakt\nTel.: +49 (0)2236 480894807\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

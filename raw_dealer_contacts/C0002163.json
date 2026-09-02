@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0002163",
+  "slug": "AUTONAGELGMBHCOKG",
+  "url": "https://home.mobile.de/AUTONAGELGMBHCOKG",
+  "deep_scraped": true,
+  "telephone": "+49251608020",
+  "rating_value": "4.9",
+  "review_count": "62",
+  "vehicle_count": 84,
+  "category_breakdown": {
+    "Pkw\n(84)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz G 350 d COMAND APS|Autom.|Klima|Xenon|Sitzhzg.",
+      "price_raw": "63.500 €¹",
+      "first_registration": "02/2018",
+      "mileage_km": "111725",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz G 350 d COMAND APS|Autom.|Klima|Xenon|Sitzhzg.\n63.500 €¹\nFinanzierung ab 608 € mtl.\nUnfallfrei • EZ 02/2018 • 111.725 km • 180 kW (245 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC40 D3 Momentum Navi/SHD/Keyless-Start/Autom.",
+      "price_raw": "19.900 €",
+      "first_registration": "09/2019",
+      "mileage_km": "111104",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo XC40 D3 Momentum Navi/SHD/Keyless-Start/Autom.\n19.900 €\nFinanzierung ab 191 € mtl.\nUnfallfrei • EZ 09/2019 • 111.104 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC40 B3 Core Keyless-Start/Autom./Klima/Sitzhzg.",
+      "price_raw": "26.700 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "53296",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Volvo XC40 B3 Core Keyless-Start/Autom./Klima/Sitzhzg.\n26.700 €¹\nFinanzierung ab 256 € mtl.\nUnfallfrei • EZ 07/2022 • 53.296 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC60 B4 Autom. Core | AHK | LED | CAM | LEDER |",
+      "price_raw": "30.400 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "94079",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo XC60 B4 Autom. Core | AHK | LED | CAM | LEDER |\n30.400 €¹\nFinanzierung ab 291 € mtl.\nUnfallfrei • EZ 03/2023 • 94.079 km • 145 kW (197 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC90 B5 Ultimate Dark |B&W|LUFT|PANO|22\"|STANDH|",
+      "price_raw": "47.400 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "75922",
+      "power_kw": "173",
+      "power_hp": "235",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo XC90 B5 Ultimate Dark |B&W|LUFT|PANO|22\"|STANDH|\n47.400 €¹\nFinanzierung ab 454 € mtl.\nUnfallfrei • EZ 05/2023 • 75.922 km • 173 kW (235 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC60 B4 Autom. Core LED|el.SITZ MEMORY|LEDER|CAM",
+      "price_raw": "33.400 €",
+      "first_registration": "03/2023",
+      "mileage_km": "49298",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo XC60 B4 Autom. Core LED|el.SITZ MEMORY|LEDER|CAM\n33.400 €\nFinanzierung ab 320 € mtl.\nUnfallfrei • EZ 03/2023 • 49.298 km • 145 kW (197 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC60 Recharge T8 R-Design |PANO|STANDH|CAM|LED|",
+      "price_raw": "39.400 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "85067",
+      "power_kw": "335",
+      "power_hp": "455",
+      "fuel_type": "Hybrid",
+      "raw_text": "Volvo XC60 Recharge T8 R-Design |PANO|STANDH|CAM|LED|\n39.400 €¹\nFinanzierung ab 378 € mtl.\nUnfallfrei • EZ 02/2023 • 85.067 km • 335 kW (455 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC90 T8 AWD Core AHK|el.SITZE|FLED|20\" ALU|",
+      "price_raw": "45.800 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "77883",
+      "power_kw": "335",
+      "power_hp": "455",
+      "fuel_type": "Hybrid",
+      "raw_text": "Volvo XC90 T8 AWD Core AHK|el.SITZE|FLED|20\" ALU|\n45.800 €¹\nFinanzierung ab 439 € mtl.\nUnfallfrei • EZ 02/2023 • 77.883 km • 335 kW (455 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo C40 Recharge Twin Plus PANO|",
+      "price_raw": "29.400 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "59000",
+      "power_kw": "300",
+      "power_hp": "408",
+      "fuel_type": "Elektro",
+      "raw_text": "Volvo C40 Recharge Twin Plus PANO|\n29.400 €¹\nFinanzierung ab 282 € mtl.\nUnfallfrei • EZ 12/2022 • 59.000 km • 300 kW (408 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC40 Recharge Ultimate SD/Standheizung/Klima/LED",
+      "price_raw": "31.400 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "62142",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Elektro",
+      "raw_text": "Volvo XC40 Recharge Ultimate SD/Standheizung/Klima/LED\n31.400 €¹\nFinanzierung ab 301 € mtl.\nUnfallfrei • EZ 05/2023 • 62.142 km • 170 kW (231 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Skoda Kodiaq 1.5 TSI ACT Style OPF 7 SITZER|LED|NAVI|",
+      "price_raw": "31.800 €",
+      "first_registration": "06/2023",
+      "mileage_km": "20584",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Kodiaq 1.5 TSI ACT Style OPF 7 SITZER|LED|NAVI|\n31.800 €\nFinanzierung ab 305 € mtl.\nUnfallfrei • EZ 06/2023 • 20.584 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC60 T6 Inscription Expr Long Range AHK|PANO|CAM",
+      "price_raw": "38.400 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "49499",
+      "power_kw": "257",
+      "power_hp": "349",
+      "fuel_type": "Hybrid",
+      "raw_text": "Volvo XC60 T6 Inscription Expr Long Range AHK|PANO|CAM\n38.400 €¹\nFinanzierung ab 368 € mtl.\nReparierter Unfallschaden • EZ 12/2022 • 49.499 km • 257 kW (349 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC40 B3 Plus Black Edition |el.SITZ|20\"|360CAM|",
+      "price_raw": "35.700 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "23767",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Volvo XC40 B3 Plus Black Edition |el.SITZ|20\"|360CAM|\n35.700 €¹\nFinanzierung ab 342 € mtl.\nUnfallfrei • EZ 03/2025 • 23.767 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC40 Recharge Single Plus 20\"||CONNECT||LED||CAM",
+      "price_raw": "32.500 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "44000",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Elektro",
+      "raw_text": "Volvo XC40 Recharge Single Plus 20\"||CONNECT||LED||CAM\n32.500 €¹\nFinanzierung ab 311 € mtl.\nVerfügbarkeit: Ab 01.09.2026\nUnfallfrei • EZ 06/2023 • 44.000 km • 170 kW (231 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC40 Recharge Plus |STANDH|",
+      "price_raw": "31.400 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "43256",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Elektro",
+      "raw_text": "Volvo XC40 Recharge Plus |STANDH|\n31.400 €¹\nFinanzierung ab 301 € mtl.\nUnfallfrei • EZ 05/2023 • 43.256 km • 170 kW (231 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC40 Recharge Single Plus Standheizung/Klima/LED",
+      "price_raw": "31.400 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "41811",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Elektro",
+      "raw_text": "Volvo XC40 Recharge Single Plus Standheizung/Klima/LED\n31.400 €¹\nFinanzierung ab 301 € mtl.\nReparierter Unfallschaden • EZ 04/2023 • 41.811 km • 170 kW (231 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo C40 Recharge Ultimate Pano-Dach/Standheizung/LED",
+      "price_raw": "29.800 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "39587",
+      "power_kw": "175",
+      "power_hp": "238",
+      "fuel_type": "Elektro",
+      "raw_text": "Volvo C40 Recharge Ultimate Pano-Dach/Standheizung/LED\n29.800 €¹\nFinanzierung ab 286 € mtl.\nReparierter Unfallschaden • EZ 12/2022 • 39.587 km • 175 kW (238 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC60 Recharge T6 R-Design PANO|",
+      "price_raw": "43.800 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "37655",
+      "power_kw": "257",
+      "power_hp": "349",
+      "fuel_type": "Hybrid",
+      "raw_text": "Volvo XC60 Recharge T6 R-Design PANO|\n43.800 €¹\nFinanzierung ab 420 € mtl.\nUnfallfrei • EZ 07/2023 • 37.655 km • 257 kW (349 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC40 Recharge Single Plus |CONNECT|20\"|SCHEIBEN",
+      "price_raw": "34.900 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "32167",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Elektro",
+      "raw_text": "Volvo XC40 Recharge Single Plus |CONNECT|20\"|SCHEIBEN\n34.900 €¹\nFinanzierung ab 334 € mtl.\nUnfallfrei • EZ 06/2023 • 32.167 km • 170 kW (231 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    },
+    {
+      "title": "Volvo XC60 T6 AWD Inscription Plug-In SD/Keyless-Start",
+      "price_raw": "50.500 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "35997",
+      "power_kw": "186",
+      "power_hp": "253",
+      "fuel_type": "Hybrid",
+      "raw_text": "Volvo XC60 T6 AWD Inscription Plug-In SD/Keyless-Start\n50.500 €¹\nFinanzierung ab 484 € mtl.\nUnfallfrei • EZ 03/2023 • 35.997 km • 186 kW (253 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(84)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)251 9321039025",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)251 9321039025"
+    ],
+    "raw_modal_text": "Auto Nagel Westfalen GmbH & Co. KG\n4.9 Sterne\n(62)\nAuto Nagel Westfalen\nAutorisierter Volvo PKW Verkauf und Service.\n\nHerzlich willkommen bei Auto Nagel!\n\n\n\n\n**Offizieller Vertragspartner von Volvo.\n\n**\n\nSeit Mitte 2018 ist Auto Nagel Volvo-Händler in Münster, Hamm und Steinfurt. Die Marke Volvo steht für Sicherheit und Innovation. Bei uns erhalten Sie Neuwagen und Gebrauchtwagen, sowie Volvo Selekt zertifizierte Jahreswagen. Auch unser Werkstatt-Team freut sich auf Sie!\n\nOb Neuwagen oder Gebrauchtwagen, ob Autoteile, Zubehör oder Werkstatt - Auto Nagel bietet einen Rundum-Service zu den beliebten Automarken. Nutzen Sie unsere bequeme Online-Fahrzeugsuche oder buchen Sie einen Servicetermin direkt online!\n\nDienstleistungen & Services\nWir haben den Anspruch, in allen Belangen rund um die Mobilität, Ihr kompetenter Ansprechpartner zu sein. Es ist uns ein Anliegen, dass Sie sich in unserem Autohaus wohl fühlen und wir Ihnen einen Rundum-Service bieten können.\nVerkauf\n\nÖffnungszeiten:\n\nMontag:       08:00 - 18:00 Uhr\n\nDienstag:     08:00 - 18:00 Uhr\n\nMittwoch:      08:00 - 18:00 Uhr\n\nDonnerstag:  08:00 - 18:00 Uhr\n\nFreitag:        08:00 - 18:00 Uhr\n\nSamstag:      09:00 - 13:00 Uhr\n\nService\n\nÖffnungszeiten:\n\nMontag: 08:00 - 17:00 Uhr\n\nDienstag: 08:00 - 17:00 Uhr\n\nMittwoch: 08:00 - 17:00 Uhr\n\nDonnerstag: 08:00 - 17:00 Uhr\n\nFreitag: 08:00 - 17:00 Uhr\n\nSamstag: 10:00 - 12:00 Uhr\n\nTeile / Zubehör\n\nÖffnungszeiten:\n\nMontag: 08:00 - 17:00 Uhr\n\nDienstag: 08:00 - 17:00 Uhr\n\nMittwoch: 08:00 - 17:00 Uhr\n\nDonnerstag: 08:00 - 17:00 Uhr\n\nFreitag: 08:00 - 17:00 Uhr\n\nSamstag: 10:00 - 12:00 Uhr\n\nAdresse\nAlbersloher Weg 277\nDE-48155 Münster\nKontakt\nTel.: +49 (0)251 9321039025\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n8 Jahren\nInternet\nhttps://www.auto-nagel.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

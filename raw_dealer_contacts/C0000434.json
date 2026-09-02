@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0000434",
+  "slug": "AH-PAULI",
+  "url": "https://home.mobile.de/AH-PAULI",
+  "deep_scraped": true,
+  "telephone": "+4921916963018",
+  "rating_value": "4.7",
+  "review_count": "46",
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(65)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Knaus Van i 650 MEG Platinum Selection Vollausstattung",
+      "price_raw": "69.999 €",
+      "first_registration": "01/2020",
+      "mileage_km": "54417",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Knaus Van i 650 MEG Platinum Selection Vollausstattung\n69.999 €\nFinanzierung ab 620 € mtl.\nIntegrierter • 7.000 mm • Bis 3.500 kg • EZ 01/2020 • 54.417 km • 103 kW (140 PS) • Diesel\nSAT/TV automatisch\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Dethleffs Globetrail Classic 540 DR Ab November 26",
+      "price_raw": "47.998 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "50000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Dethleffs Globetrail Classic 540 DR Ab November 26\n47.998 €¹\nFinanzierung ab 426 € mtl.\nKastenwagen • 5.410 mm • Bis 3.499 kg • EZ 02/2025 • 50.000 km • 103 kW (140 PS) • Diesel\nAHK\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Sunlight A 60 Navigation + Rückfahrkamera",
+      "price_raw": "55.999 €¹",
+      "first_registration": "02/2024",
+      "mileage_km": "40715",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Sunlight A 60 Navigation + Rückfahrkamera\n55.999 €¹\nFinanzierung ab 496 € mtl.\nAlkoven • 5.950 mm • Bis 3.500 kg • EZ 02/2024 • 40.715 km • 103 kW (140 PS) • Diesel\n4 Sitz-/Schlafplätze\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Dethleffs Globetrail Classic 540 DR Fiat Ab November 2026",
+      "price_raw": "54.998 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "45000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Dethleffs Globetrail Classic 540 DR Fiat Ab November 2026\n54.998 €¹\nFinanzierung ab 488 € mtl.\nKastenwagen • 5.410 mm • Bis 3.499 kg • EZ 05/2025 • 45.000 km • 103 kW (140 PS) • Diesel\nRadio, Navi & Kamera\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Dethleffs Globevan Camp Two Ab November 2026",
+      "price_raw": "39.998 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "30000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Dethleffs Globevan Camp Two Ab November 2026\n39.998 €¹\nFinanzierung ab 355 € mtl.\nKastenwagen • 4.970 mm • Bis 3.240 kg • EZ 02/2025 • 30.000 km • 110 kW (150 PS) • Diesel\n150 PS AUTOMATIK\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Dethleffs Globetrail Classic 640 EK Fiat Ab November 2026",
+      "price_raw": "57.998 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "45000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Dethleffs Globetrail Classic 640 EK Fiat Ab November 2026\n57.998 €¹\nFinanzierung ab 514 € mtl.\nKastenwagen • 6.360 mm • Bis 3.500 kg • EZ 02/2025 • 45.000 km • 103 kW (140 PS) • Diesel\nMarkise\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Dethleffs Just Camp T 7052 EB Ab November 2026",
+      "price_raw": "58.999 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "45000",
+      "power_kw": "102",
+      "power_hp": "139",
+      "fuel_type": "Diesel",
+      "raw_text": "Dethleffs Just Camp T 7052 EB Ab November 2026\n58.999 €¹\nFinanzierung ab 523 € mtl.\nTeilintegrierter • 7.410 mm • Bis 3.499 kg • EZ 02/2025 • 45.000 km • 102 kW (139 PS) • Diesel\nFamily Paket\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "NEUDethleffs Trend T 7057 EB Vollausstattung",
+      "price_raw": "67.999 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "45555",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUDethleffs Trend T 7057 EB Vollausstattung\n67.999 €¹\nFinanzierung ab 603 € mtl.\nTeilintegrierter • 7.410 mm • Bis 3.499 kg • EZ 03/2024 • 45.555 km • 103 kW (140 PS) • Diesel\nEinzelbetten & Hubbett\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Pössl Roadcamp R Fiat 140 PS Ab November 2026",
+      "price_raw": "57.998 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "35000",
+      "power_kw": "102",
+      "power_hp": "139",
+      "fuel_type": "Diesel",
+      "raw_text": "Pössl Roadcamp R Fiat 140 PS Ab November 2026\n57.998 €¹\nFinanzierung ab 514 € mtl.\nKastenwagen • 5.410 mm • Bis 3.300 kg • EZ 02/2025 • 35.000 km • 102 kW (139 PS) • Diesel\nStoßfänger lackiert\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Sunlight Adventure Cliff 600 Ab November 2026",
+      "price_raw": "54.998 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "25000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Sunlight Adventure Cliff 600 Ab November 2026\n54.998 €¹\nFinanzierung ab 488 € mtl.\nKastenwagen • 5.990 mm • Bis 3.500 kg • EZ 02/2026 • 25.000 km • 103 kW (140 PS) • Diesel\nSafety Paket\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Dethleffs Globevan CAMP TWO Top Ausstattung",
+      "price_raw": "54.999 €¹",
+      "first_registration": "02/2024",
+      "mileage_km": "12000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Dethleffs Globevan CAMP TWO Top Ausstattung\n54.999 €¹\nFinanzierung ab 488 € mtl.\nKastenwagen • 4.970 mm • Bis 3.190 kg • EZ 02/2024 • 12.000 km • 96 kW (131 PS) • Diesel\nAllterrain Reifen\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Sunlight Adventure T 680",
+      "price_raw": "61.998 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "25000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Sunlight Adventure T 680\n61.998 €¹\nFinanzierung ab 550 € mtl.\nTeilintegrierter • 7.360 mm • Bis 3.500 kg • EZ 02/2025 • 25.000 km • 96 kW (131 PS) • Diesel\nRahmenfenster\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Dethleffs Globetrail 590 DK Ab November 2026",
+      "price_raw": "57.998 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "25000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Dethleffs Globetrail 590 DK Ab November 2026\n57.998 €¹\nFinanzierung ab 514 € mtl.\nKastenwagen • 5.980 mm • Bis 3.500 kg • EZ 02/2026 • 25.000 km • 125 kW (170 PS) • Diesel\nRadio, Navi & Kamera\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Pössl Summit Shine 600 Q Ab November 2026",
+      "price_raw": "58.998 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "25000",
+      "power_kw": "102",
+      "power_hp": "139",
+      "fuel_type": "Diesel",
+      "raw_text": "Pössl Summit Shine 600 Q Ab November 2026\n58.998 €¹\nFinanzierung ab 523 € mtl.\nKastenwagen • 5.990 mm • Bis 3.500 kg • EZ 02/2026 • 25.000 km • 102 kW (139 PS) • Diesel\nAll-In Paket\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Sunlight A 60 Citroen Ab November 2026",
+      "price_raw": "58.999 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "25000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Sunlight A 60 Citroen Ab November 2026\n58.999 €¹\nFinanzierung ab 523 € mtl.\nAlkoven • 5.940 mm • Bis 3.500 kg • EZ 02/2026 • 25.000 km • 103 kW (140 PS) • Diesel\nMarkise/Fahrradträger\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Dethleffs Globetrail Classic 640 ER Citroen Ab November 26",
+      "price_raw": "59.998 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "25000",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Dethleffs Globetrail Classic 640 ER Citroen Ab November 26\n59.998 €¹\nFinanzierung ab 532 € mtl.\nKastenwagen • 6.360 mm • Bis 3.499 kg • EZ 01/2026 • 25.000 km • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Pössl Summit Shine 600 Q Ab November 2026",
+      "price_raw": "59.998 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "25000",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Pössl Summit Shine 600 Q Ab November 2026\n59.998 €¹\nFinanzierung ab 532 € mtl.\nKastenwagen • 5.990 mm • Bis 3.500 kg • EZ 01/2026 • 25.000 km • 121 kW (165 PS) • Diesel\nDuo Control\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Dethleffs Globebus I 6 Ab November 2026",
+      "price_raw": "78.599 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": "50000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Dethleffs Globebus I 6 Ab November 2026\n78.599 €¹\nFinanzierung ab 697 € mtl.\nIntegrierter • 6.950 mm • Bis 3.499 kg • EZ 04/2025 • 50.000 km • 103 kW (140 PS) • Diesel\n4 Sitz-/Schlafplätze\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Sunlight A 70 Ab November 2026",
+      "price_raw": "59.998 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "25000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Sunlight A 70 Ab November 2026\n59.998 €¹\nFinanzierung ab 532 € mtl.\nAlkoven • 7.240 mm • Bis 3.500 kg • EZ 02/2026 • 25.000 km • 103 kW (140 PS) • Diesel\n16 Zoll Alufelgen\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    },
+    {
+      "title": "Sunlight A 68 Ab November 2026",
+      "price_raw": "59.998 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "25000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Sunlight A 68 Ab November 2026\n59.998 €¹\nFinanzierung ab 532 € mtl.\nAlkoven • 6.610 mm • Bis 3.500 kg • EZ 03/2026 • 25.000 km • 103 kW (140 PS) • Diesel\n6 Personen Zulassung\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(65)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2191 374627471",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2191 374627471"
+    ],
+    "raw_modal_text": "Autohaus Pauli GmbH\n4.7 Sterne\n(46)\nBesuchen Sie unsere Homepage und erfahren Sie mehr über uns und unsere Leistungen!\n\nWillkommen in unserem Autohaus, bei uns finden Sie Fahrzeuge in vielen verschiedenen Größen und Ausstattungsvarianten.\n\nWir nehmen Ihr Fahrzeug in Zahlung. Service rund um Ihr Fahrzeug ist unser Motto und was können wir für Sie tun?\n\nUnser kompetentes und freundliches Personal, sowie die langjährige Erfahrung mit Reisemobilen sind der Grund für optimale Betreuung unserer Kunden in den Bereichen Vermietung, Verkauf und Service\nAdresse\nLenneper Strasse 152\nDE-42855 Remscheid\nKontakt\nTel.: +49 (0)2191 374627471\nWir sprechen\nDeutsch, English, Русский, Română, Polski\nBei mobile.de seit\n23 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

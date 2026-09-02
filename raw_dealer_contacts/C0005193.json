@@ -1,0 +1,128 @@
+{
+  "haendler_id": "C0005193",
+  "slug": "MOBILITY4ALLGMBH",
+  "url": "https://home.mobile.de/MOBILITY4ALLGMBH",
+  "deep_scraped": true,
+  "telephone": "+4905948900189",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 9,
+  "category_breakdown": {
+    "Pkw\n(9)": 9
+  },
+  "vehicle_count_found": 9,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz NEU ! Rollstuhltransporter FIT5 System",
+      "price_raw": "77.231 €¹",
+      "first_registration": "01/2024",
+      "mileage_km": "16",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz NEU ! Rollstuhltransporter FIT5 System\n77.231 €¹\nFinanzierung ab 819 € mtl.\nUnfallfrei • EZ 01/2024 • 16 km • 110 kW (150 PS) • Diesel\n7,0 l/100km (komb.) • 189 g CO₂/km (komb.) • CO₂-Klasse B (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz Rollstuhltransporter / 3.5t",
+      "price_raw": "63.724 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Rollstuhltransporter / 3.5t\n63.724 €¹\nFinanzierung ab 676 € mtl.\nNeuwagen • 110 kW (150 PS) • Diesel\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse B (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz Rollstuhltransporter 8-sitze / e-lift / e-Stufe",
+      "price_raw": "70.746 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Rollstuhltransporter 8-sitze / e-lift / e-Stufe\n70.746 €¹\nFinanzierung ab 751 € mtl.\nNeuwagen • 110 kW (150 PS) • Diesel\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse B (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz LAGER ! Rollstuhltransporter FIT5-Boden",
+      "price_raw": "77.290 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz LAGER ! Rollstuhltransporter FIT5-Boden\n77.290 €¹\nFinanzierung ab 820 € mtl.\nNeuwagen • 110 kW (150 PS) • Diesel\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse B (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen Rollstuhltransporter NEU Auf LAGER",
+      "price_raw": "46.291 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Rollstuhltransporter NEU Auf LAGER\n46.291 €¹\nFinanzierung ab 491 € mtl.\nNeuwagen • 90 kW (122 PS) • Diesel\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen Rollstuhltransporter L2",
+      "price_raw": "46.356 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Rollstuhltransporter L2\n46.356 €¹\nFinanzierung ab 492 € mtl.\nNeuwagen • 90 kW (122 PS) • Diesel\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz Rollstuhltransporter LAGER / e-stufe/ NEU",
+      "price_raw": "66.580 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Rollstuhltransporter LAGER / e-stufe/ NEU\n66.580 €¹\nFinanzierung ab 706 € mtl.\nNeuwagen • 110 kW (150 PS) • Diesel\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse B (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz Rollstuhltransporter e-lift / e-stufe/ NEU",
+      "price_raw": "68.830 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Rollstuhltransporter e-lift / e-stufe/ NEU\n68.830 €¹\nFinanzierung ab 730 € mtl.\nNeuwagen • 110 kW (150 PS) • Diesel\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse B (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz NEU ! Rollstuhltransport mit Drehsitzen",
+      "price_raw": "71.340 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz NEU ! Rollstuhltransport mit Drehsitzen\n71.340 €¹\nFinanzierung ab 757 € mtl.\nNeuwagen • 110 kW (150 PS) • Diesel\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse B (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "05948 900",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "05948 900",
+      "+49 (0)211 5426615317"
+    ],
+    "raw_modal_text": "Mobility4all GmbH\nMobility4All GmbH\nWillkommen bei Mobility4all.\n\nMobility4all ist ihr engagierter und professioneller Partner, der in seiner eigenen Werkstatt hoch qualitative multifunktionale Minibusse baut und schnell ab Lager liefern kann. Wir bauen vorrangig Transporter der Marken Mercedes-Benz, Ford, Fiat und Volkswagen um,  und liefert die Nutzfahrzeuge in ganz Europa aus.\n\n\n\n\n\n\n\n**Mobility4All wurde im Jahre 1959 gegründet. Wir sind ein spezialisiertes Unternehmen im Bereich der behindertengerechten Minibus – Umbauten. In unserer eigenen Werkstatt entwickeln wir Lösungen um Sie mobil zu machen.\n\n**\n\nWillkommen bei Mobility4all. Ab 1959 Ihre zuverlässige partner.\nSie sparen Zeit und Geld beim Kauf eines Lagerfahrzeugs mit Ihrer Wunschausstattung.\nBesucheradresse:\n\nMobility4All GmbH\n\nHauptstraße 30\n\nD-49847 Itterbeck\n\nT. 05948 900 189\n\nUst-Ident.-Nr: DE292850887\n\nWir sind nur nach Terminbestätigung für Sie da, und kommen auch gerne zu Ihnen.\n\n\n\n\nMobility4all BV\n\nDe Kron 4D\n\n7615PZ Harbrinkhoek\n\nNiederlande\n\n+3185 7730 337\n\nAdresse\nOttweiler Strasse 31\nDE-40476 Dusseldorf\nKontakt\nTel.: +49 (0)211 5426615317\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n12 Jahren\nInternet\nhttps://www.mobility4all.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

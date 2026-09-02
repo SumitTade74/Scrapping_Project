@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0005266",
+  "slug": "MOTORRAD-SCHAEFERS",
+  "url": "https://home.mobile.de/MOTORRAD-SCHAEFERS",
+  "deep_scraped": true,
+  "telephone": "+490284316697",
+  "rating_value": "4.9",
+  "review_count": "25",
+  "vehicle_count": 20,
+  "category_breakdown": {
+    "Motorrad\n(20)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Kawasaki ZX 6R Performance 2025 neuer Motor 0 Km",
+      "price_raw": "11.389 €",
+      "first_registration": "04/2025",
+      "mileage_km": "20600",
+      "power_kw": "95",
+      "power_hp": "129",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki ZX 6R Performance 2025 neuer Motor 0 Km\n11.389 €\nFinanzierung ab 121 € mtl.\nSportler/Supersportler • EZ 04/2025 • 20.600 km • 95 kW (129 PS) • 636 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki Z 7 Hybrid ABS 2024 4.J Garantie",
+      "price_raw": "6.989 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "99",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Hybrid",
+      "raw_text": "Kawasaki Z 7 Hybrid ABS 2024 4.J Garantie\n6.989 €¹\nFinanzierung ab 75 € mtl.\nNaked Bike • EZ 05/2024 • 99 km • 44 kW (60 PS) • 451 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki Versys 1100 SE 2026 4.J Garantie",
+      "price_raw": "16.898 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "99",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki Versys 1100 SE 2026 4.J Garantie\n16.898 €¹\nFinanzierung ab 180 € mtl.\nEnduro/Reiseenduro • EZ 03/2026 • 99 km • 100 kW (136 PS) • 1.099 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki ZX 6R 2026",
+      "price_raw": "12.199 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "650",
+      "power_kw": "95",
+      "power_hp": "129",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki ZX 6R 2026\n12.199 €¹\nFinanzierung ab 130 € mtl.\nSportler/Supersportler • EZ 03/2026 • 650 km • 95 kW (129 PS) • 636 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki Vulcan S 650 Modell 2026 35 KW Drossel",
+      "price_raw": "7.998 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "399",
+      "power_kw": "35",
+      "power_hp": "48",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki Vulcan S 650 Modell 2026 35 KW Drossel\n7.998 €¹\nFinanzierung ab 85 € mtl.\nChopper/Cruiser • EZ 03/2026 • 399 km • 35 kW (48 PS) • 649 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki Z 900 RS / SE 2026 4. J. Garantie",
+      "price_raw": "15.070 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki Z 900 RS / SE 2026 4. J. Garantie\n15.070 €¹\nFinanzierung ab 160 € mtl.\nNeufahrzeug • Naked Bike • 85 kW (116 PS) • 948 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki Z 900 SE Modell 2026 4. J. Garantie",
+      "price_raw": "12.230 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "91",
+      "power_hp": "124",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki Z 900 SE Modell 2026 4. J. Garantie\n12.230 €¹\nFinanzierung ab 130 € mtl.\nNeufahrzeug • Naked Bike • 91 kW (124 PS) • 948 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki ZX 4 RR Modell 2026",
+      "price_raw": "10.170 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "57",
+      "power_hp": "77",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki ZX 4 RR Modell 2026\n10.170 €¹\nFinanzierung ab 108 € mtl.\nNeufahrzeug • Sportler/Supersportler • 57 kW (77 PS) • 399 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki Z 900 Modell 2026 4. J. Garantie",
+      "price_raw": "10.170 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "91",
+      "power_hp": "124",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki Z 900 Modell 2026 4. J. Garantie\n10.170 €¹\nFinanzierung ab 108 € mtl.\nNeufahrzeug • Naked Bike • 91 kW (124 PS) • 948 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki Z 900 2026 4. J. Garantie 70KW 35KW",
+      "price_raw": "9.870 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki Z 900 2026 4. J. Garantie 70KW 35KW\n9.870 €¹\nFinanzierung ab 105 € mtl.\nNeufahrzeug • Naked Bike • 70 kW (95 PS) • 948 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki Vulcan S 650 2026",
+      "price_raw": "8.870 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "45",
+      "power_hp": "61",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki Vulcan S 650 2026\n8.870 €¹\nFinanzierung ab 95 € mtl.\nNeufahrzeug • Chopper/Cruiser • 45 kW (61 PS) • 649 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki Ninja 650 ABS Modell 2026",
+      "price_raw": "8.620 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki Ninja 650 ABS Modell 2026\n8.620 €¹\nFinanzierung ab 92 € mtl.\nNeufahrzeug • Sportler/Supersportler • 50 kW (68 PS) • 649 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki Z 650 S ABS Modell 2026 in Schwarz",
+      "price_raw": "7.970 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki Z 650 S ABS Modell 2026 in Schwarz\n7.970 €¹\nFinanzierung ab 85 € mtl.\nNeufahrzeug • Naked Bike • 50 kW (68 PS) • 649 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki Z 650 S ABS Modell 2026 in Grau",
+      "price_raw": "7.970 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki Z 650 S ABS Modell 2026 in Grau\n7.970 €¹\nFinanzierung ab 85 € mtl.\nNeufahrzeug • Naked Bike • 50 kW (68 PS) • 649 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki Z 650 ABS Modell 2026 in Weiß",
+      "price_raw": "7.870 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki Z 650 ABS Modell 2026 in Weiß\n7.870 €¹\nFinanzierung ab 84 € mtl.\nNeufahrzeug • Naked Bike • 50 kW (68 PS) • 649 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki KLE 500 SE 2026 4.J Garantie",
+      "price_raw": "7.695 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "33",
+      "power_hp": "45",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki KLE 500 SE 2026 4.J Garantie\n7.695 €¹\nFinanzierung ab 82 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 33 kW (45 PS) • 451 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki Eliminator 500 ABS",
+      "price_raw": "6.895 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "33",
+      "power_hp": "45",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki Eliminator 500 ABS\n6.895 €¹\nFinanzierung ab 74 € mtl.\nNeufahrzeug • Chopper/Cruiser • 33 kW (45 PS) • 451 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki KLE 500 2026 4.J Garantie",
+      "price_raw": "6.895 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "33",
+      "power_hp": "45",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki KLE 500 2026 4.J Garantie\n6.895 €¹\nFinanzierung ab 74 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 33 kW (45 PS) • 451 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki Ninja 125 ABS Modell 2026",
+      "price_raw": "5.695 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "11",
+      "power_hp": "15",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki Ninja 125 ABS Modell 2026\n5.695 €¹\nFinanzierung ab 61 € mtl.\nNeufahrzeug • Sportler/Supersportler • 11 kW (15 PS) • 125 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    },
+    {
+      "title": "Kawasaki W 230 Meguro S1 ABS 4. J Werksgarantie",
+      "price_raw": "5.399 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "13",
+      "power_hp": "18",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki W 230 Meguro S1 ABS 4. J Werksgarantie\n5.399 €¹\nFinanzierung ab 58 € mtl.\nNeufahrzeug • Naked Bike • 13 kW (18 PS) • 233 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(20)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2843 175983605",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2843 175983605"
+    ],
+    "raw_modal_text": "Motorrad Schäfers\n4.9 Sterne\n(25)\nMotorrad Schäfers\nHerzlich Willkommen bei Motorrad Schäfers. Ihr Vertragshändler für Kawasaki am linken Niederrhein\n\nSchön,daß Sie uns gefunden haben. Wir bieten Ihnen: Inzahlungnahme oder Ankauf Ihrer aktuellen Maschine. Neu oder Gebrauchfahrzeug Finanzierung zu Top Konditionen. Sprechen Sie mit uns, wir helfen Ihnen gern.\n\nNutzen Sie unsere über 25 Jährige Erfahrung im Zweiradmarkt. In unserer Fachwerkstatt werden alle gängigen Marken instandgesetzt und gewartet. Unsere Werkstatt - Meister freuen sich auf Sie.\n\nWir über uns.\n\nSeit 1994 gibt es uns, die Firma Motorrad Schäfers.\n\n1998 bauten wir ein Motorradhaus genau nach unseren Vorstellungen.\n\nSeitdem präsentieren wir Ihnen Kawasaki Motor-\n\nräder und Kawasaki Zubehör.\n\nAlso, reinschauen lohnt sich.\n\nWir würden uns freuen, Sie bei uns begrüßen zu dürfen.\n\nAdresse\nNordring 36\nDE-47495 Rheinberg\nKontakt\nTel.: +49 (0)2843 175983605\nWir sprechen\nDeutsch\nBei mobile.de seit\n22 Jahren\nInternet\nhttps://www.motorrad-schaefers.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

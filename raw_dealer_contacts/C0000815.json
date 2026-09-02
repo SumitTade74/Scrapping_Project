@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0000815",
+  "slug": "AUTO-FORUM-BIELEFELD",
+  "url": "https://home.mobile.de/AUTO-FORUM-BIELEFELD",
+  "deep_scraped": true,
+  "telephone": "+4952140082990",
+  "rating_value": "3.6",
+  "review_count": "145",
+  "vehicle_count": 20,
+  "category_breakdown": {
+    "Pkw\n(20)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz E 400 Cabrio AMG|Memory|Sitzklima|LED|LM18",
+      "price_raw": "25.890 €¹",
+      "first_registration": "08/2015",
+      "mileage_km": "95347",
+      "power_kw": "245",
+      "power_hp": "333",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 400 Cabrio AMG|Memory|Sitzklima|LED|LM18\n25.890 €¹\nFinanzierung ab 235 € mtl.\nUnfallfrei • EZ 08/2015 • 95.347 km • 245 kW (333 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 200 Coupe 4M AMG|StHz|Airmatic|ACC|360°|20",
+      "price_raw": "37.490 €",
+      "first_registration": "10/2019",
+      "mileage_km": "95340",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 200 Coupe 4M AMG|StHz|Airmatic|ACC|360°|20\n37.490 €\nFinanzierung ab 340 € mtl.\nUnfallfrei • EZ 10/2019 • 95.340 km • 145 kW (197 PS) • Benzin\nSchiebedach|Totwinkel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 63 AMG 4M|Pano|Fond|Sitzklima|Airmatic|LM21",
+      "price_raw": "43.890 €¹",
+      "first_registration": "01/2017",
+      "mileage_km": "125617",
+      "power_kw": "410",
+      "power_hp": "557",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLE 63 AMG 4M|Pano|Fond|Sitzklima|Airmatic|LM21\n43.890 €¹\nFinanzierung ab 398 € mtl.\nUnfallfrei • EZ 01/2017 • 125.617 km • 410 kW (557 PS) • Benzin\nHarman/Kardon|Memory\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 250 4M AMG|Pano|Carplay|Navi|Kamera|LM18",
+      "price_raw": "22.890 €¹",
+      "first_registration": "01/2015",
+      "mileage_km": "61398",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLA 250 4M AMG|Pano|Carplay|Navi|Kamera|LM18\n22.890 €¹\nFinanzierung ab 208 € mtl.\nUnfallfrei • EZ 01/2015 • 61.398 km • 155 kW (211 PS) • Benzin\nHarman/Kardon|Memory\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz CLS 400 AMG|Pano|Sitzklima|Memory|Airmatic|LM19",
+      "price_raw": "25.890 €¹",
+      "first_registration": "01/2015",
+      "mileage_km": "132354",
+      "power_kw": "245",
+      "power_hp": "333",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLS 400 AMG|Pano|Sitzklima|Memory|Airmatic|LM19\n25.890 €¹\nFinanzierung ab 235 € mtl.\nUnfallfrei • EZ 01/2015 • 132.354 km • 245 kW (333 PS) • Benzin\nTotwinkel|LED|360°\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz GLA 250 4M AMG|Sthzg.|Pano|Memory|Navi|LED|LM19",
+      "price_raw": "22.490 €",
+      "first_registration": "07/2017",
+      "mileage_km": "53222",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLA 250 4M AMG|Sthzg.|Pano|Memory|Navi|LED|LM19\n22.490 €\nFinanzierung ab 204 € mtl.\nUnfallfrei • EZ 07/2017 • 53.222 km • 155 kW (211 PS) • Benzin\nOff-Road Paket|Kamera\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen Passat 2.0TDI Highline|LED|Navi|Massage|Cam|LM17",
+      "price_raw": "16.490 €",
+      "first_registration": "06/2016",
+      "mileage_km": "94604",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Passat 2.0TDI Highline|LED|Navi|Massage|Cam|LM17\n16.490 €\nFinanzierung ab 150 € mtl.\nUnfallfrei • EZ 06/2016 • 94.604 km • 140 kW (190 PS) • Diesel\nChrome|Alcantara\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz E 220 d Amg|Night|Burmester|Memory|LED|360°|LM19",
+      "price_raw": "36.890 €",
+      "first_registration": "06/2022",
+      "mileage_km": "82536",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 220 d Amg|Night|Burmester|Memory|LED|360°|LM19\n36.890 €\nFinanzierung ab 335 € mtl.\nEZ 06/2022 • 82.536 km • 147 kW (200 PS) • Diesel\nWidescreen|Totwinkel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen T-Roc 2.0 TDI Sport|LED|ACC|Navi|RFK|Klima|LM18",
+      "price_raw": "17.890 €",
+      "first_registration": "06/2019",
+      "mileage_km": "89783",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T-Roc 2.0 TDI Sport|LED|ACC|Navi|RFK|Klima|LM18\n17.890 €\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 06/2019 • 89.783 km • 110 kW (150 PS) • Diesel\nSitzheizung|Ambiente\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen Tiguan 2,0 TDI R-Line 4M|Pano|AHK|LED|ACC|LM20",
+      "price_raw": "31.490 €¹",
+      "first_registration": "07/2021",
+      "mileage_km": "88870",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan 2,0 TDI R-Line 4M|Pano|AHK|LED|ACC|LM20\n31.490 €¹\nFinanzierung ab 286 € mtl.\nUnfallfrei • EZ 07/2021 • 88.870 km • 147 kW (200 PS) • Diesel\nIQ.Light|Harman-Kardon\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz T 180 d PROGRESSIVE Edition|Navi|Kamera|SHZ|MBUX",
+      "price_raw": "20.890 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "68703",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz T 180 d PROGRESSIVE Edition|Navi|Kamera|SHZ|MBUX\n20.890 €¹\nFinanzierung ab 190 € mtl.\nUnfallfrei • EZ 06/2022 • 68.703 km • 85 kW (116 PS) • Diesel\nTotwinkel-Assistent\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 350 d 4Matic AMG|Pano|LED|RFK|Sitzklima|LM20",
+      "price_raw": "29.890 €¹",
+      "first_registration": "04/2016",
+      "mileage_km": "158362",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLE 350 d 4Matic AMG|Pano|LED|RFK|Sitzklima|LM20\n29.890 €¹\nFinanzierung ab 271 € mtl.\nUnfallfrei • EZ 04/2016 • 158.362 km • 190 kW (258 PS) • Diesel\nAmbiente|Totwinkel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 250 d 4Matic|Schiebedach|Memory|RFK|Navi|19",
+      "price_raw": "24.890 €¹",
+      "first_registration": "02/2016",
+      "mileage_km": "164617",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLE 250 d 4Matic|Schiebedach|Memory|RFK|Navi|19\n24.890 €¹\nFinanzierung ab 226 € mtl.\nEZ 02/2016 • 164.617 km • 150 kW (204 PS) • Diesel\nAmbiente|Totwinkel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Land Rover Discovery Sport TD4 HSE|Pano|AHK|Kamera|LM19",
+      "price_raw": "12.900 €",
+      "first_registration": "10/2016",
+      "mileage_km": "139800",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Discovery Sport TD4 HSE|Pano|AHK|Kamera|LM19\n12.900 €\nFinanzierung ab 117 € mtl.\nUnfallfrei • EZ 10/2016 • 139.800 km • 132 kW (179 PS) • Diesel\nKeyless-GO|El.Sitze\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz C 300 Coupe AMG|Night|Burmester|LED|Navi",
+      "price_raw": "19.490 €",
+      "first_registration": "09/2016",
+      "mileage_km": "192500",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 300 Coupe AMG|Night|Burmester|LED|Navi\n19.490 €\nFinanzierung ab 177 € mtl.\nUnfallfrei • EZ 09/2016 • 192.500 km • 180 kW (245 PS) • Benzin\nC43 AMG Umbau\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Toyota Aygo X Pulse|Rückfahrkamera|LED|LM17",
+      "price_raw": "13.890 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "38076",
+      "power_kw": "53",
+      "power_hp": "72",
+      "fuel_type": "Benzin",
+      "raw_text": "Toyota Aygo X Pulse|Rückfahrkamera|LED|LM17\n13.890 €¹\nFinanzierung ab 126 € mtl.\nUnfallfrei • EZ 07/2022 • 38.076 km • 53 kW (72 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz A 160 d|MBUX|Navi|PDC|Sitzheizung|Tempomat",
+      "price_raw": "12.890 €¹",
+      "first_registration": "11/2019",
+      "mileage_km": "183159",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz A 160 d|MBUX|Navi|PDC|Sitzheizung|Tempomat\n12.890 €¹\nFinanzierung ab 117 € mtl.\nUnfallfrei • EZ 11/2019 • 183.159 km • 70 kW (95 PS) • Diesel\nSpurhalteassistent\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen Touran 2.0 TDI DSG|7-Sitzer|Navi|LED|Kamera",
+      "price_raw": "19.490 €¹",
+      "first_registration": "01/2024",
+      "mileage_km": "181695",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Touran 2.0 TDI DSG|7-Sitzer|Navi|LED|Kamera\n19.490 €¹\nFinanzierung ab 177 € mtl.\nUnfallfrei • EZ 01/2024 • 181.695 km • 110 kW (150 PS) • Diesel\nApp-Connect|Totwinkel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen Golf lll Cabrio Karmann",
+      "price_raw": "4.500 €",
+      "first_registration": "05/1994",
+      "mileage_km": "87950",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf lll Cabrio Karmann\n4.500 €\nFinanzierung ab 48 € mtl.\nEZ 05/1994 • 87.950 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 350 de 4M Coupe AMG Premium+|Night|Pano|LM22",
+      "price_raw": "88.490 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "19500",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz GLE 350 de 4M Coupe AMG Premium+|Night|Pano|LM22\n88.490 €¹\nFinanzierung ab 802 € mtl.\nUnfallfrei • EZ 12/2024 • 19.500 km • 145 kW (197 PS) • Hybrid (Diesel/Elektro)\nAirmatic|AHK|Memory\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)521 8006919607",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)521 8006919607"
+    ],
+    "raw_modal_text": "Auto-Forum Bielefeld GmbH & Co. KG\n3.6 Sterne\n(145)\nAdresse\nGütersloher Str. 4\nDE-33647 Bielefeld\nKontakt\nTel.: +49 (0)521 8006919607\nWir sprechen\nDeutsch, Türkçe, العربية, English\nBei mobile.de seit\n19 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

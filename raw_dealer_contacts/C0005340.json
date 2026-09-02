@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0005340",
+  "slug": "MTWAutomobileVertriebsGmbH",
+  "url": "https://home.mobile.de/MTWAutomobileVertriebsGmbH",
+  "deep_scraped": true,
+  "telephone": "+4902018485840",
+  "rating_value": "5",
+  "review_count": "25",
+  "vehicle_count": 128,
+  "category_breakdown": {
+    "Pkw\n(128)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Mitsubishi Colt 1.0Turbo Plus LED bis 8 Jahre Garantie",
+      "price_raw": "18.970 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "10",
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nMitsubishi Colt 1.0Turbo Plus LED bis 8 Jahre Garantie\n18.970 €¹\nFinanzierung ab 202 € mtl.\nTageszulassung • EZ 12/2025 • 10 km • 67 kW (91 PS) • Benzin\n5,3 l/100km (komb.) • 119 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Mercedes-Benz GLA 180 BUSINESS-PAKET LED HIGH PERFORMANCE",
+      "price_raw": "21.570 €",
+      "first_registration": "03/2020",
+      "mileage_km": "43750",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLA 180 BUSINESS-PAKET LED HIGH PERFORMANCE\n21.570 €\nFinanzierung ab 229 € mtl.\nEZ 03/2020 • 43.750 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Volkswagen up! move BMT KLIMA * SITZHEIZUNG* BLUETOOTH",
+      "price_raw": "7.370 €",
+      "first_registration": "12/2019",
+      "mileage_km": "71174",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen up! move BMT KLIMA * SITZHEIZUNG* BLUETOOTH\n7.370 €\nFinanzierung ab 79 € mtl.\nEZ 12/2019 • 71.174 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Mitsubishi ASX Edition 100+ KAMERA XENON STARTKNOPF NAVI",
+      "price_raw": "12.970 €¹",
+      "first_registration": "09/2017",
+      "mileage_km": "81145",
+      "power_kw": "86",
+      "power_hp": "117",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi ASX Edition 100+ KAMERA XENON STARTKNOPF NAVI\n12.970 €¹\nFinanzierung ab 138 € mtl.\nEZ 09/2017 • 81.145 km • 86 kW (117 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "NEUMitsubishi Space Star Intro Edition+ LEDERLENKRAD SITZHEIZU",
+      "price_raw": "8.370 €¹",
+      "first_registration": "04/2016",
+      "mileage_km": "52470",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUMitsubishi Space Star Intro Edition+ LEDERLENKRAD SITZHEIZU\n8.370 €¹\nFinanzierung ab 89 € mtl.\nEZ 04/2016 • 52.470 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Mazda CX-3 Selection NAVI EINPARKHILFE Automatik LED S",
+      "price_raw": "18.370 €",
+      "first_registration": "02/2022",
+      "mileage_km": "54247",
+      "power_kw": "89",
+      "power_hp": "121",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-3 Selection NAVI EINPARKHILFE Automatik LED S\n18.370 €\nFinanzierung ab 195 € mtl.\nEZ 02/2022 • 54.247 km • 89 kW (121 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Mitsubishi Space Star Diamant Edition 1.0 KLIMA ZV",
+      "price_raw": "8.370 €",
+      "first_registration": "01/2017",
+      "mileage_km": "37340",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Space Star Diamant Edition 1.0 KLIMA ZV\n8.370 €\nFinanzierung ab 89 € mtl.\nEZ 01/2017 • 37.340 km • 52 kW (71 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Hyundai i10 Select AUTOMATIK * KLIMA * USB * ALU",
+      "price_raw": "10.470 €",
+      "first_registration": "10/2018",
+      "mileage_km": "36880",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 Select AUTOMATIK * KLIMA * USB * ALU\n10.470 €\nFinanzierung ab 111 € mtl.\nEZ 10/2018 • 36.880 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Mitsubishi L200 Intro Edition Doppelkabine 4WD 3.1T ANHÄNGE",
+      "price_raw": "19.470 €",
+      "first_registration": "06/2020",
+      "mileage_km": "142100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mitsubishi L200 Intro Edition Doppelkabine 4WD 3.1T ANHÄNGE\n19.470 €\nFinanzierung ab 207 € mtl.\nEZ 06/2020 • 142.100 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Hyundai Tucson N Line ALLRAD PANORAMA AHK NAVI LED PDC",
+      "price_raw": "25.970 €",
+      "first_registration": "04/2022",
+      "mileage_km": "30847",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai Tucson N Line ALLRAD PANORAMA AHK NAVI LED PDC\n25.970 €\nFinanzierung ab 276 € mtl.\nEZ 04/2022 • 30.847 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Mitsubishi Space Star Spirit+ Black NAVI SITZHEIZUNG TEMPOM",
+      "price_raw": "13.570 €",
+      "first_registration": "09/2021",
+      "mileage_km": "20840",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Space Star Spirit+ Black NAVI SITZHEIZUNG TEMPOM\n13.570 €\nFinanzierung ab 144 € mtl.\nEZ 09/2021 • 20.840 km • 52 kW (71 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Mitsubishi Eclipse Cross Plus Select Black Hybrid 4WD",
+      "price_raw": "21.670 €",
+      "first_registration": "09/2022",
+      "mileage_km": "53500",
+      "power_kw": "138",
+      "power_hp": "188",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mitsubishi Eclipse Cross Plus Select Black Hybrid 4WD\n21.670 €\nFinanzierung ab 230 € mtl.\nEZ 09/2022 • 53.500 km • 138 kW (188 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Mitsubishi Space Star Select KLIMA * FREISPRECHEINRICHTUNG",
+      "price_raw": "11.990 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "16150",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Space Star Select KLIMA * FREISPRECHEINRICHTUNG\n11.990 €¹\nFinanzierung ab 128 € mtl.\nEZ 06/2024 • 16.150 km • 52 kW (71 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "GWM Wey 05 PHEV 350 kW AWD Luxury PANORAMADACH",
+      "price_raw": "45.770 €",
+      "first_registration": "04/2024",
+      "mileage_km": "34370",
+      "power_kw": "350",
+      "power_hp": null,
+      "fuel_type": "Hybrid",
+      "raw_text": "GWM Wey 05 PHEV 350 kW AWD Luxury PANORAMADACH\n45.770 €\nFinanzierung ab 486 € mtl.\nEZ 04/2024 • 34.370 km • 350 kW (476 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Mitsubishi ASX INTRO EDITION 1.3 Mild-Hybrid 3D 360° KAMER",
+      "price_raw": "28.670 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "1790",
+      "power_kw": "116",
+      "power_hp": "158",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mitsubishi ASX INTRO EDITION 1.3 Mild-Hybrid 3D 360° KAMER\n28.670 €¹\nFinanzierung ab 304 € mtl.\nVorführfahrzeug • EZ 10/2025 • 1.790 km • 116 kW (158 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Mitsubishi ASX 1.3T*PLUS*140PS*SHZ*KAMERA*LED* PDC",
+      "price_raw": "23.670 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "1790",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi ASX 1.3T*PLUS*140PS*SHZ*KAMERA*LED* PDC\n23.670 €¹\nFinanzierung ab 251 € mtl.\nVerfügbarkeit: In 2 Monaten ab Bestellung verfügbar\nVorführfahrzeug • EZ 10/2025 • 1.790 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Mitsubishi ASX 1.3T*PLUS*140PS*Mildhybrid*Kamera*Carplay",
+      "price_raw": "23.670 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "690",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "hybrid",
+      "raw_text": "Mitsubishi ASX 1.3T*PLUS*140PS*Mildhybrid*Kamera*Carplay\n23.670 €¹\nFinanzierung ab 247 € mtl.\nVorführfahrzeug • EZ 10/2025 • 690 km • 103 kW (140 PS) • Benzin\n6,0 l/100km (komb.) • 135 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Mitsubishi Colt SELECT EDITION KAMERA 3D-NAVI 17 ZOLL ALU",
+      "price_raw": "19.470 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "780",
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Colt SELECT EDITION KAMERA 3D-NAVI 17 ZOLL ALU\n19.470 €¹\nFinanzierung ab 207 € mtl.\nTageszulassung • EZ 10/2025 • 780 km • 67 kW (91 PS) • Benzin\n5,3 l/100km (komb.) • 119 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Mitsubishi Grandis 1.3 AUTOM. DIAMANT PLUS KAMERA PDC KLIMA",
+      "price_raw": "28.970 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "117",
+      "power_kw": "104",
+      "power_hp": "141",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Grandis 1.3 AUTOM. DIAMANT PLUS KAMERA PDC KLIMA\n28.970 €¹\nFinanzierung ab 302 € mtl.\nTageszulassung • EZ 06/2026 • 117 km • 104 kW (141 PS) • Benzin\n6,0 l/100km (komb.) • 136 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Mitsubishi Colt 1.0 T SELECT EDITION BIS 8 JAHRE GARANTIE",
+      "price_raw": "20.770 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "10",
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Colt 1.0 T SELECT EDITION BIS 8 JAHRE GARANTIE\n20.770 €¹\nFinanzierung ab 221 € mtl.\nTageszulassung • EZ 12/2025 • 10 km • 67 kW (91 PS) • Benzin\n5,3 l/100km (komb.) • 119 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 53 AMG Coupe 4Matic+HUD Display Night Paket",
+      "price_raw": "104.990 €",
+      "first_registration": "01/2024",
+      "mileage_km": "39621",
+      "power_kw": "320",
+      "power_hp": "435",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLE 53 AMG Coupe 4Matic+HUD Display Night Paket\n104.990 €\nFinanzierung ab 1.114 € mtl.\nEZ 01/2024 • 39.621 km • 320 kW (435 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(128)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)201 8907419068",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)201 8907419068"
+    ],
+    "raw_modal_text": "MTW Automobile GmbH\n5 Sterne\n(25)\nMTW Automobile GmbH\n\nWir bieten Ihnen mit unserem Partner mehr als 800 Fahrzeuge aus den Bereichen: Gebraucht-, Jahres-, Tageszulassung-, und Neuwagenvermittlung.Wir sind spezialisiert auf die Marken KIA + Daihatsu + Mitsubishi und geprüfte Gebrauchtwagen\n\n**Unser Service: Auf Wunsch übernehmen wir Zulassungsformalitäten, Versicherungsvergleich, sowie die Beschaffung von Überführungs-, Ausfuhrkennzeichen oder eine Transportvermittlung. Mehr Informationen finden Sie auf unserer Homepage**\n\nAdresse\nSchederhofstraße 2\nDE-45145 Essen\nKontakt\nTel.: +49 (0)201 8907419068\nWir sprechen\nDeutsch, Español, Türkçe, Français, English, Русский, Čeština, Slovenčina, Nederlands\nBei mobile.de seit\n17 Jahren\nInternet\nhttp://www.mtw-brueggemann.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

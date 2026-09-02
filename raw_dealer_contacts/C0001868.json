@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0001868",
+  "slug": "AUTOLAND-ROMMERSKIRCHEN",
+  "url": "https://home.mobile.de/AUTOLAND-ROMMERSKIRCHEN",
+  "deep_scraped": true,
+  "telephone": "+4915208376727",
+  "rating_value": "5",
+  "review_count": "8",
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Citroën Jumper 9 - Sitzer ORIGINAL 51000 KM 1. HD",
+      "price_raw": "19.900 €¹",
+      "first_registration": "11/2017",
+      "mileage_km": "51000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nCitroën Jumper 9 - Sitzer ORIGINAL 51000 KM 1. HD\n19.900 €¹\nFinanzierung ab 211 € mtl.\nEZ 11/2017 • 51.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    },
+    {
+      "title": "Citroën Jumper 9 - Sitzer ORIGINAL 51000 KM 1. HD",
+      "price_raw": "19.900 €¹",
+      "first_registration": "11/2017",
+      "mileage_km": "51000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën Jumper 9 - Sitzer ORIGINAL 51000 KM 1. HD\n19.900 €¹\nFinanzierung ab 211 € mtl.\nEZ 11/2017 • 51.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2183 398955306",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2183 398955306"
+    ],
+    "raw_modal_text": "Autoland, Inh. Ralf Schneider\n5 Sterne\n(8)\nAutoland, Inh. Ralf Schneider\nAdresse\nVenloer Strasse 95\nDE-41569 Rommerskirchen\nKontakt\nTel.: +49 (0)2183 398955306\nWir sprechen\nDeutsch\nBei mobile.de seit\n21 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

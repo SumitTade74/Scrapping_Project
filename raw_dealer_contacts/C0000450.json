@@ -1,0 +1,171 @@
+{
+  "haendler_id": "C0000450",
+  "slug": "AH-SCHLAGHECK",
+  "url": "https://home.mobile.de/AH-SCHLAGHECK",
+  "deep_scraped": true,
+  "telephone": "+4902534974023",
+  "rating_value": "5",
+  "review_count": "25",
+  "vehicle_count": 12,
+  "category_breakdown": {
+    "Pkw\n(12)": 13
+  },
+  "vehicle_count_found": 13,
+  "vehicles": [
+    {
+      "title": "Volkswagen Polo Life 1.0 MPI Klima Einparkhilfe",
+      "price_raw": "19.990 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "3480",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nVolkswagen Polo Life 1.0 MPI Klima Einparkhilfe\n19.990 €¹\nFinanzierung ab 182 € mtl.\nUnfallfrei • Tageszulassung • EZ 01/2026 • 3.480 km • 59 kW (80 PS) • Benzin\n5,4 l/100km (komb.) • 123 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volkswagen Tiguan Trendline 1,4 TSI BMT Klima Navi",
+      "price_raw": "19.990 €",
+      "first_registration": "02/2018",
+      "mileage_km": "50550",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Trendline 1,4 TSI BMT Klima Navi\n19.990 €\nFinanzierung ab 182 € mtl.\nUnfallfrei • EZ 02/2018 • 50.550 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Audi A3 Limousine Ambiente Ambiente 1.6 TDI clean die",
+      "price_raw": "13.990 €",
+      "first_registration": "02/2016",
+      "mileage_km": "86617",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A3 Limousine Ambiente Ambiente 1.6 TDI clean die\n13.990 €\nFinanzierung ab 127 € mtl.\nUnfallfrei • EZ 02/2016 • 86.617 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Audi Q4 e-tron 40 e-tron 150 kW Klima Navi",
+      "price_raw": "31.480 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "73511",
+      "power_kw": "150",
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "Audi Q4 e-tron 40 e-tron 150 kW Klima Navi\n31.480 €¹\nFinanzierung ab 286 € mtl.\nUnfallfrei • EZ 03/2023 • 73.511 km • 150 kW (204 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Audi Q5 Sportback S-Line Business 35 TDI Klima Navi",
+      "price_raw": "43.980 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "53313",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q5 Sportback S-Line Business 35 TDI Klima Navi\n43.980 €¹\nFinanzierung ab 399 € mtl.\nEZ 12/2024 • 53.313 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Audi A5 Avant TFSI 110 kW S tronic Klima Navi",
+      "price_raw": "37.590 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "24990",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A5 Avant TFSI 110 kW S tronic Klima Navi\n37.590 €¹\nFinanzierung ab 341 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 06/2025 • 24.990 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Audi A3 Sportback 35 TFSI Klima Rückfahrkamera",
+      "price_raw": "31.970 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "13990",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 Sportback 35 TFSI Klima Rückfahrkamera\n31.970 €¹\nFinanzierung ab 290 € mtl.\nUnfallfrei • EZ 05/2025 • 13.990 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volkswagen T-ROC Life T-Roc Life 1.0 TSI Limited Edition",
+      "price_raw": "26.480 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "14990",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-ROC Life T-Roc Life 1.0 TSI Limited Edition\n26.480 €¹\nFinanzierung ab 240 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 06/2025 • 14.990 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volkswagen Tiguan Life Tiguan 1,5 TSI DSG LIFE Klima",
+      "price_raw": "38.990 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "4990",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Life Tiguan 1,5 TSI DSG LIFE Klima\n38.990 €¹\nFinanzierung ab 354 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 03/2026 • 4.990 km • 110 kW (150 PS) • Benzin\n5,9 l/100km (komb.) • 135 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volkswagen Polo Life 1.0 MPI Klima Einparkhilfe",
+      "price_raw": "19.990 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "3480",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo Life 1.0 MPI Klima Einparkhilfe\n19.990 €¹\nFinanzierung ab 182 € mtl.\nUnfallfrei • Tageszulassung • EZ 01/2026 • 3.480 km • 59 kW (80 PS) • Benzin\n5,4 l/100km (komb.) • 123 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volkswagen Tiguan Life Edition 1.5 TSI DSG DSG Panorama",
+      "price_raw": "41.980 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "15",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Life Edition 1.5 TSI DSG DSG Panorama\n41.980 €¹\nFinanzierung ab 381 € mtl.\nUnfallfrei • Tageszulassung • EZ 03/2026 • 15 km • 110 kW (150 PS) • Benzin\n6,2 l/100km (komb.) • 141 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volkswagen T-Cross Life Limited Edition 1.0 TSI Klima",
+      "price_raw": "24.980 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "999",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross Life Limited Edition 1.0 TSI Klima\n24.980 €¹\nFinanzierung ab 227 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 05/2026 • 999 km • 70 kW (95 PS) • Benzin\n5,6 l/100km (komb.) • 127 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volkswagen Polo Life Klima Einparkhilfe Sitzheizung",
+      "price_raw": "20.490 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "15",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo Life Klima Einparkhilfe Sitzheizung\n20.490 €¹\nFinanzierung ab 186 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2026 • 15 km • 70 kW (95 PS) • Benzin\n5,3 l/100km (komb.) • 120 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2534 415001034",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2534 415001034"
+    ],
+    "raw_modal_text": "Autohaus Schlagheck GmbH & Co.KG\n5 Sterne\n(25)\nAutohaus Schlagheck GmbH & Co.KG\nUnsere besonderen Öffnungszeiten für Sie: Guten Morgen ab 7:30 Uhr, Guten Abend bis 18:00 Uhr. Mehr auf unserer Homepage !\n\nAUDI & VOLKSWAGEN Vertragsservicepartner\n\nAdresse\nIm Derdel 4\nDE-48161 Münster-Roxel\nKontakt\nTel.: +49 (0)2534 415001034\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n24 Jahren\nInternet\nhttps://www.autohaus-schlagheck.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

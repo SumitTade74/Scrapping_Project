@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0006839",
+  "slug": "ZABKAAUTOMOBILEGMBH",
+  "url": "https://home.mobile.de/ZABKAAUTOMOBILEGMBH",
+  "deep_scraped": true,
+  "telephone": "+492404550870",
+  "rating_value": "4.6",
+  "review_count": "165",
+  "vehicle_count": 414,
+  "category_breakdown": {
+    "Pkw\n(414)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf VIII Variant 1.5 eTSI R-Line \"Black Style\"",
+      "price_raw": "34.960 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "23920",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nVolkswagen Golf VIII Variant 1.5 eTSI R-Line \"Black Style\"\n34.960 €¹\nFinanzierung ab 317 € mtl.\nUnfallfrei • Jahreswagen • EZ 11/2025 • 23.920 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Mercedes-Benz C 300 d Limousine AMG Line LED,Navi,SHZ,RFK",
+      "price_raw": "27.460 €",
+      "first_registration": "05/2020",
+      "mileage_km": "91302",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C 300 d Limousine AMG Line LED,Navi,SHZ,RFK\n27.460 €\nFinanzierung ab 249 € mtl.\nUnfallfrei • EZ 05/2020 • 91.302 km • 180 kW (245 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen T-Roc 1.5 TSI R-Line DSG,Navi,LED,PDC",
+      "price_raw": "20.990 €",
+      "first_registration": "11/2019",
+      "mileage_km": "64131",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc 1.5 TSI R-Line DSG,Navi,LED,PDC\n20.990 €\nFinanzierung ab 191 € mtl.\nUnfallfrei • EZ 11/2019 • 64.131 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen T-Roc 2.0 TSI 4M R-Line DSG,LED,PDC,SHZ",
+      "price_raw": "21.870 €",
+      "first_registration": "03/2019",
+      "mileage_km": "38070",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc 2.0 TSI 4M R-Line DSG,LED,PDC,SHZ\n21.870 €\nFinanzierung ab 199 € mtl.\nUnfallfrei • EZ 03/2019 • 38.070 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen ID.3 Pro Navi,LED,Klima,PDC",
+      "price_raw": "17.680 €¹",
+      "first_registration": "08/2021",
+      "mileage_km": "90004",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen ID.3 Pro Navi,LED,Klima,PDC\n17.680 €¹\nFinanzierung ab 161 € mtl.\nUnfallfrei • EZ 08/2021 • 90.004 km • 107 kW (145 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "NEUAudi Q3 Sportback 35 TDI S line S tronic,Navi,LED,RFK",
+      "price_raw": "32.880 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "50243",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUAudi Q3 Sportback 35 TDI S line S tronic,Navi,LED,RFK\n32.880 €¹\nFinanzierung ab 298 € mtl.\nUnfallfrei • EZ 02/2023 • 50.243 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Audi Q7 55 TFSI e quattro Navi,Matrix,SD,B&O",
+      "price_raw": "41.440 €",
+      "first_registration": "12/2021",
+      "mileage_km": "65288",
+      "power_kw": "280",
+      "power_hp": "381",
+      "fuel_type": "Hybrid",
+      "raw_text": "Audi Q7 55 TFSI e quattro Navi,Matrix,SD,B&O\n41.440 €\nFinanzierung ab 376 € mtl.\nUnfallfrei • EZ 12/2021 • 65.288 km • 280 kW (381 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen Polo VI 2.0 TSI GTI Edition 25 DSG,Navi,Matrix,R",
+      "price_raw": "29.790 €¹",
+      "first_registration": "07/2024",
+      "mileage_km": "31236",
+      "power_kw": "152",
+      "power_hp": "207",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo VI 2.0 TSI GTI Edition 25 DSG,Navi,Matrix,R\n29.790 €¹\nFinanzierung ab 270 € mtl.\nUnfallfrei • EZ 07/2024 • 31.236 km • 152 kW (207 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen Golf VIII 2.0 TSI GTI \"Black Style\" DSG,Navi,Mat",
+      "price_raw": "38.780 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "29223",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII 2.0 TSI GTI \"Black Style\" DSG,Navi,Mat\n38.780 €¹\nFinanzierung ab 352 € mtl.\nUnfallfrei • Jahreswagen • EZ 10/2025 • 29.223 km • 195 kW (265 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen Golf VIII 2.0 TSI GTI DSG,Navi,Matrix,RFK",
+      "price_raw": "39.980 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "30559",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII 2.0 TSI GTI DSG,Navi,Matrix,RFK\n39.980 €¹\nFinanzierung ab 363 € mtl.\nUnfallfrei • Jahreswagen • EZ 12/2025 • 30.559 km • 195 kW (265 PS) • Benzin\n7,7 l/100km (komb.) • 166 g CO₂/km (komb.) • CO₂-Klasse F (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen Golf VIII 2.0 TSI GTI \"Black Style\" DSG,DCC,Matr",
+      "price_raw": "40.870 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "30197",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII 2.0 TSI GTI \"Black Style\" DSG,DCC,Matr\n40.870 €¹\nFinanzierung ab 371 € mtl.\nVerfügbarkeit: Ab 21.08.2026\nUnfallfrei • Jahreswagen • EZ 12/2025 • 30.197 km • 195 kW (265 PS) • Benzin\n7,7 l/100km (komb.) • 166 g CO₂/km (komb.) • CO₂-Klasse F (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen Golf VIII 2.0 TSI GTI Clubsport \"Black Style\" DS",
+      "price_raw": "38.560 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "17571",
+      "power_kw": "221",
+      "power_hp": "300",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII 2.0 TSI GTI Clubsport \"Black Style\" DS\n38.560 €¹\nFinanzierung ab 350 € mtl.\nUnfallfrei • EZ 03/2024 • 17.571 km • 221 kW (300 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen Passat Variant 1.5 eTSI Business DSG,Navi,Matrix",
+      "price_raw": "29.660 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "28146",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Passat Variant 1.5 eTSI Business DSG,Navi,Matrix\n29.660 €¹\nFinanzierung ab 269 € mtl.\nUnfallfrei • EZ 11/2024 • 28.146 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Variant 1.5 eTSI R-Line \"Black Style\"",
+      "price_raw": "34.950 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "25276",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Variant 1.5 eTSI R-Line \"Black Style\"\n34.950 €¹\nFinanzierung ab 317 € mtl.\nUnfallfrei • Jahreswagen • EZ 11/2025 • 25.276 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Variant 1.5 eTSI R-Line \"Black Style\"",
+      "price_raw": "36.940 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "25674",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Variant 1.5 eTSI R-Line \"Black Style\"\n36.940 €¹\nFinanzierung ab 335 € mtl.\nUnfallfrei • Jahreswagen • EZ 12/2025 • 25.674 km • 110 kW (150 PS) • Benzin\n5,8 l/100km (komb.) • 132 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Variant 1.5 eTSI R-Line \" Black Style",
+      "price_raw": "34.440 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "24893",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Variant 1.5 eTSI R-Line \" Black Style\n34.440 €¹\nFinanzierung ab 312 € mtl.\nUnfallfrei • Jahreswagen • EZ 11/2025 • 24.893 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Variant 1.5 eTSI R-Line \"Black Style\"",
+      "price_raw": "35.440 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "24862",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Variant 1.5 eTSI R-Line \"Black Style\"\n35.440 €¹\nFinanzierung ab 321 € mtl.\nUnfallfrei • Jahreswagen • EZ 11/2025 • 24.862 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Variant 1.5 eTSI R-Line \"Black Style\"",
+      "price_raw": "32.970 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "24745",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Variant 1.5 eTSI R-Line \"Black Style\"\n32.970 €¹\nFinanzierung ab 299 € mtl.\nUnfallfrei • Jahreswagen • EZ 11/2025 • 24.745 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen T-Cross 1.0 TSI Life LED,SHZ,RFK",
+      "price_raw": "20.760 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "28014",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross 1.0 TSI Life LED,SHZ,RFK\n20.760 €¹\nFinanzierung ab 189 € mtl.\nEZ 06/2024 • 28.014 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen Golf VIII 2.0 TSI GTI \"Black Style\" DSG,Navi,Mat",
+      "price_raw": "38.970 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "24827",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII 2.0 TSI GTI \"Black Style\" DSG,Navi,Mat\n38.970 €¹\nFinanzierung ab 353 € mtl.\nUnfallfrei • Jahreswagen • EZ 11/2025 • 24.827 km • 195 kW (265 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Variant 1.5 eTSI R-Line \"Black Style\"",
+      "price_raw": "34.960 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "23920",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Variant 1.5 eTSI R-Line \"Black Style\"\n34.960 €¹\nFinanzierung ab 317 € mtl.\nUnfallfrei • Jahreswagen • EZ 11/2025 • 23.920 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(414)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2404 595987137",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2404 595987137"
+    ],
+    "raw_modal_text": "Jacobs automobile Alsdorf GmbH\n4.6 Sterne\n(165)\nJacobs Automobile Alsdorf GmbH\nUnseren Verkauf erreichen sie unter 02404 / 5508-0\n\nIhr Audi und Volkswagen Partner im Raum Aachen. Besuchen Sie auch unsere Gebrauchtwagenausstellung, hier werden Sie garantiert Ihren neuen Gebrauchten finden...\n\nAdresse\nMax-Planck-Strasse 17-21\nDE-52477 Alsdorf\nKontakt\nTel.: +49 (0)2404 595987137\nWir sprechen\nDeutsch, English, Français, Türkçe, Русский\nBei mobile.de seit\n25 Jahren\nInternet\nhttp://www.jacobs-gruppe.de/pkw/gebrauchtwagen/?city=Alsdorf\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

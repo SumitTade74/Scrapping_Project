@@ -1,0 +1,27 @@
+{
+  "haendler_id": "C0005160",
+  "slug": "MKFAHRZEUGHANDEL",
+  "url": "https://home.mobile.de/MKFAHRZEUGHANDEL",
+  "deep_scraped": true,
+  "telephone": "+4901704909825",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 0170 4909825",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 0170 4909825"
+    ],
+    "raw_modal_text": "MK Fahrzeughandel\nMK Fahrzeughandel\nAdresse\nMünsterlandstr. 351\nDE-33334 Gütersloh\nKontakt\nTel.: +49 0170 4909825\nMobil: +49 0170 4909825\nWir sprechen\nDeutsch\nBei mobile.de seit\n19 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

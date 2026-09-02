@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0004909",
+  "slug": "LYNNAUTO",
+  "url": "https://home.mobile.de/LYNNAUTO",
+  "deep_scraped": true,
+  "telephone": "+4915774860038",
+  "rating_value": "4.9",
+  "review_count": "163",
+  "vehicle_count": 29,
+  "category_breakdown": {
+    "Pkw\n(29)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Volkswagen Caddy Nfz Kasten EcoProfi BMT",
+      "price_raw": "8.500 €",
+      "first_registration": "06/2017",
+      "mileage_km": "119000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Caddy Nfz Kasten EcoProfi BMT\n8.500 €\nFinanzierung ab 91 € mtl.\nEZ 06/2017 • 119.000 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Opel Mokka Innovation Automatik Navi AHK PDC Tempoma",
+      "price_raw": "10.700 €",
+      "first_registration": "11/2014",
+      "mileage_km": "100000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka Innovation Automatik Navi AHK PDC Tempoma\n10.700 €\nFinanzierung ab 112 € mtl.\nEZ 11/2014 • 100.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Citroën C5 Aircross Feel Pano Navi Tempomat Camera",
+      "price_raw": "11.999 €",
+      "first_registration": "01/2020",
+      "mileage_km": "100000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C5 Aircross Feel Pano Navi Tempomat Camera\n11.999 €\nFinanzierung ab 128 € mtl.\nEZ 01/2020 • 100.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Citroën C1 Shine Klima Alu Sitzheizung Zentral E Fenste",
+      "price_raw": "5.900 €",
+      "first_registration": "10/2016",
+      "mileage_km": "96000",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C1 Shine Klima Alu Sitzheizung Zentral E Fenste\n5.900 €\nFinanzierung ab 63 € mtl.\nEZ 10/2016 • 96.000 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mazda CX-3 Exclusive-Line",
+      "price_raw": "8.999 €",
+      "first_registration": "05/2016",
+      "mileage_km": "65000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-3 Exclusive-Line\n8.999 €\nFinanzierung ab 96 € mtl.\nBeschädigt • Unfallfahrzeug • Nicht fahrtauglich • EZ 05/2016 • 65.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Seat Mii 4You White Klima Navi E-Fenster Alu Tüv neu",
+      "price_raw": "5.699 €",
+      "first_registration": "03/2014",
+      "mileage_km": "83000",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Mii 4You White Klima Navi E-Fenster Alu Tüv neu\n5.699 €\nFinanzierung ab 61 € mtl.\nEZ 03/2014 • 83.000 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Opel Corsa E Color Edition ecoFlex Navi Xenon",
+      "price_raw": "8.999 €",
+      "first_registration": "09/2019",
+      "mileage_km": "114000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa E Color Edition ecoFlex Navi Xenon\n8.999 €\nFinanzierung ab 96 € mtl.\nEZ 09/2019 • 114.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Golf VII Lim. Comfortline BMT Klima Navi Pdc",
+      "price_raw": "7.200 €",
+      "first_registration": "08/2013",
+      "mileage_km": "156000",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VII Lim. Comfortline BMT Klima Navi Pdc\n7.200 €\nFinanzierung ab 77 € mtl.\nEZ 08/2013 • 156.000 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Nissan Juke Tekna Leder Navi Kamera Sitzheizung",
+      "price_raw": "8.999 €",
+      "first_registration": "09/2012",
+      "mileage_km": "64000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Juke Tekna Leder Navi Kamera Sitzheizung\n8.999 €\nFinanzierung ab 96 € mtl.\nEZ 09/2012 • 64.000 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Caddy Nfz Kasten BMT Klima",
+      "price_raw": "7.999 €",
+      "first_registration": "07/2016",
+      "mileage_km": "149000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Caddy Nfz Kasten BMT Klima\n7.999 €\nFinanzierung ab 85 € mtl.\nEZ 07/2016 • 149.000 km • 55 kW (75 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Ford Fiesta Celebration",
+      "price_raw": "5.000 €¹",
+      "first_registration": "08/2017",
+      "mileage_km": "140000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Celebration\n5.000 €¹\nFinanzierung ab 54 € mtl.\nEZ 08/2017 • 140.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Nissan Qashqai N-Connecta Navi Kamera Sitzheizung PDC",
+      "price_raw": "13.950 €",
+      "first_registration": "01/2018",
+      "mileage_km": "34000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Qashqai N-Connecta Navi Kamera Sitzheizung PDC\n13.950 €\nFinanzierung ab 148 € mtl.\nEZ 01/2018 • 34.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Audi A4 Avant 40 TDI quattro advanced Automatik Navi",
+      "price_raw": "17.999 €¹",
+      "first_registration": "02/2022",
+      "mileage_km": "157000",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A4 Avant 40 TDI quattro advanced Automatik Navi\n17.999 €¹\nFinanzierung ab 191 € mtl.\nEZ 02/2022 • 157.000 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Audi A3 Sportback Automatik Alu Pdc Sitzheizung",
+      "price_raw": "12.590 €",
+      "first_registration": "11/2016",
+      "mileage_km": "169000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A3 Sportback Automatik Alu Pdc Sitzheizung\n12.590 €\nFinanzierung ab 134 € mtl.\nEZ 11/2016 • 169.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Opel Mokka X Automatik Navi Sitz&Lenkradheizung Alu",
+      "price_raw": "8.800 €",
+      "first_registration": "06/2017",
+      "mileage_km": "142000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Mokka X Automatik Navi Sitz&Lenkradheizung Alu\n8.800 €\nFinanzierung ab 94 € mtl.\nEZ 06/2017 • 142.000 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Peugeot Partner Tepee Allure",
+      "price_raw": "5.500 €",
+      "first_registration": "05/2013",
+      "mileage_km": "157000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot Partner Tepee Allure\n5.500 €\nFinanzierung ab 58 € mtl.\nEZ 05/2013 • 157.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Automatik Navi PDC Kamera Panorama Sitzhei AHK",
+      "price_raw": "8.900 €",
+      "first_registration": "11/2014",
+      "mileage_km": "181000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Automatik Navi PDC Kamera Panorama Sitzhei AHK\n8.900 €\nFinanzierung ab 95 € mtl.\nEZ 11/2014 • 181.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Ford Titanium Navi pano Getriebesteuergerät defeckt",
+      "price_raw": "10.900 €",
+      "first_registration": "06/2019",
+      "mileage_km": "159000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Titanium Navi pano Getriebesteuergerät defeckt\n10.900 €\nFinanzierung ab 114 € mtl.\nEZ 06/2019 • 159.000 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Polo V Lounge BMT/Start-Stopp",
+      "price_raw": "5.999 €",
+      "first_registration": "11/2015",
+      "mileage_km": "183000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Polo V Lounge BMT/Start-Stopp\n5.999 €\nFinanzierung ab 63 € mtl.\nEZ 11/2015 • 183.000 km • 66 kW (90 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Ford T Custom Kasten 270 L1 Trend Klima Zahnrimen neu",
+      "price_raw": "8.900 €",
+      "first_registration": "02/2017",
+      "mileage_km": "167000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford T Custom Kasten 270 L1 Trend Klima Zahnrimen neu\n8.900 €\nFinanzierung ab 95 € mtl.\nEZ 02/2017 • 167.000 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)221 7179978308",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)221 7179978308"
+    ],
+    "raw_modal_text": "LYNN Automobile\n4.9 Sterne\n(163)\nLYNN Automobile\nAdresse\nPoll-Vingster str. 117\nDE-51105 Köln\nKontakt\nTel.: +49 (0)221 7179978308\nWir sprechen\nDeutsch, Français, العربية, English\nBei mobile.de seit\n14 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

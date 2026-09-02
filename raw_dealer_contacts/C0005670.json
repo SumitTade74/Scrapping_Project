@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0005670",
+  "slug": "PORSCHE-ZENTRUM-MUENSTER",
+  "url": "https://home.mobile.de/PORSCHE-ZENTRUM-MUENSTER",
+  "deep_scraped": true,
+  "telephone": "+4925198283051",
+  "rating_value": "5",
+  "review_count": "26",
+  "vehicle_count": 35,
+  "category_breakdown": {
+    "Pkw\n(35)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Porsche Cayenne S E-Hybrid InnoDrive Head-Up Soft-Close",
+      "price_raw": "97.800 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "35810",
+      "power_kw": "382",
+      "power_hp": "519",
+      "fuel_type": "Hybrid",
+      "raw_text": "Unsere Empfehlung\nPorsche Cayenne S E-Hybrid InnoDrive Head-Up Soft-Close\n97.800 €¹\nFinanzierung ab 1.037 € mtl.\nEZ 05/2024 • 35.810 km • 382 kW (519 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "NEUPorsche Panamera GTS Sport Turismo Head-Up Display BOSE",
+      "price_raw": "71.800 €",
+      "first_registration": "02/2020",
+      "mileage_km": "73850",
+      "power_kw": "338",
+      "power_hp": "460",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUPorsche Panamera GTS Sport Turismo Head-Up Display BOSE\n71.800 €\nFinanzierung ab 762 € mtl.\nEZ 02/2020 • 73.850 km • 338 kW (460 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche Macan S Rückfahrkamera BOSE 1. Hand Unfallfrei",
+      "price_raw": "62.800 €¹",
+      "first_registration": "01/2022",
+      "mileage_km": "92690",
+      "power_kw": "280",
+      "power_hp": "381",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Macan S Rückfahrkamera BOSE 1. Hand Unfallfrei\n62.800 €¹\nFinanzierung ab 666 € mtl.\nEZ 01/2022 • 92.690 km • 280 kW (381 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche Macan GTS Standheizung Surround-View BOSE PASM",
+      "price_raw": "64.800 €¹",
+      "first_registration": "10/2021",
+      "mileage_km": "85250",
+      "power_kw": "324",
+      "power_hp": "441",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Macan GTS Standheizung Surround-View BOSE PASM\n64.800 €¹\nFinanzierung ab 687 € mtl.\nReparierter Unfallschaden • EZ 10/2021 • 85.250 km • 324 kW (441 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche Cayman 718 20-Zoll Sitzheizung PDLS Sport Chrono",
+      "price_raw": "62.800 €",
+      "first_registration": "11/2021",
+      "mileage_km": "36200",
+      "power_kw": "220",
+      "power_hp": "299",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Cayman 718 20-Zoll Sitzheizung PDLS Sport Chrono\n62.800 €\nFinanzierung ab 666 € mtl.\nReparierter Unfallschaden • EZ 11/2021 • 36.200 km • 220 kW (299 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche Cayenne E-Hybrid Sportabgas BOSE Luftfederung",
+      "price_raw": "62.800 €",
+      "first_registration": "10/2021",
+      "mileage_km": "79015",
+      "power_kw": "340",
+      "power_hp": "462",
+      "fuel_type": "Hybrid",
+      "raw_text": "Porsche Cayenne E-Hybrid Sportabgas BOSE Luftfederung\n62.800 €\nFinanzierung ab 666 € mtl.\nReparierter Unfallschaden • EZ 10/2021 • 79.015 km • 340 kW (462 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "NEUPorsche Panamera Turbo S E-Hybrid Sport Turismo Burmeste",
+      "price_raw": "127.800 €",
+      "first_registration": "11/2023",
+      "mileage_km": "51770",
+      "power_kw": "515",
+      "power_hp": "700",
+      "fuel_type": "Hybrid",
+      "raw_text": "NEUPorsche Panamera Turbo S E-Hybrid Sport Turismo Burmeste\n127.800 €\nFinanzierung ab 1.329 € mtl.\nEZ 11/2023 • 51.770 km • 515 kW (700 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche Macan 4S InnoDrive Head-Up Surround View BOSE",
+      "price_raw": "86.800 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "21990",
+      "power_kw": "380",
+      "power_hp": "517",
+      "fuel_type": "Elektro",
+      "raw_text": "Porsche Macan 4S InnoDrive Head-Up Surround View BOSE\n86.800 €¹\nFinanzierung ab 921 € mtl.\nEZ 03/2025 • 21.990 km • 380 kW (517 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche Cayenne S E-Hybrid InnoDrive Head-Up Soft-Close",
+      "price_raw": "97.800 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "35810",
+      "power_kw": "382",
+      "power_hp": "519",
+      "fuel_type": "Hybrid",
+      "raw_text": "Porsche Cayenne S E-Hybrid InnoDrive Head-Up Soft-Close\n97.800 €¹\nFinanzierung ab 1.037 € mtl.\nEZ 05/2024 • 35.810 km • 382 kW (519 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche Macan 4S InnoDrive Surround View Luftfederung BO",
+      "price_raw": "84.750 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "15540",
+      "power_kw": "380",
+      "power_hp": "517",
+      "fuel_type": "Elektro",
+      "raw_text": "Porsche Macan 4S InnoDrive Surround View Luftfederung BO\n84.750 €¹\nFinanzierung ab 899 € mtl.\nEZ 12/2024 • 15.540 km • 380 kW (517 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche Taycan Surround-View BOSE Performancebatterie+",
+      "price_raw": "86.800 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": "18310",
+      "power_kw": "320",
+      "power_hp": "435",
+      "fuel_type": "Elektro",
+      "raw_text": "Porsche Taycan Surround-View BOSE Performancebatterie+\n86.800 €¹\nFinanzierung ab 921 € mtl.\nEZ 04/2025 • 18.310 km • 320 kW (435 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche Taycan Sport Turismo Black Edition Clubleder",
+      "price_raw": "102.800 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "10900",
+      "power_kw": "320",
+      "power_hp": "435",
+      "fuel_type": "Elektro",
+      "raw_text": "Porsche Taycan Sport Turismo Black Edition Clubleder\n102.800 €¹\nFinanzierung ab 1.090 € mtl.\nVorführfahrzeug • EZ 02/2026 • 10.900 km • 320 kW (435 PS) • Elektro\n18,5 kWh/100km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "NEUPorsche Cayenne Black Edition Sportabgasanlage 21-Zoll",
+      "price_raw": "103.800 €¹",
+      "first_registration": "04/2026",
+      "mileage_km": "6500",
+      "power_kw": "260",
+      "power_hp": "354",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUPorsche Cayenne Black Edition Sportabgasanlage 21-Zoll\n103.800 €¹\nFinanzierung ab 1.101 € mtl.\nEZ 04/2026 • 6.500 km • 260 kW (354 PS) • Benzin\n10,9 l/100km (komb.) • 248 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "NEUPorsche Cayenne E-Hybrid InnoDrive Head-Up BOSE PASM",
+      "price_raw": "96.500 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "13655",
+      "power_kw": "346",
+      "power_hp": "470",
+      "fuel_type": "Hybrid",
+      "raw_text": "NEUPorsche Cayenne E-Hybrid InnoDrive Head-Up BOSE PASM\n96.500 €¹\nFinanzierung ab 1.024 € mtl.\nEZ 02/2025 • 13.655 km • 346 kW (470 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche 992 911 Carrera Cabrio Sportabgas Surround-View",
+      "price_raw": "137.750 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "21915",
+      "power_kw": "290",
+      "power_hp": "394",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 992 911 Carrera Cabrio Sportabgas Surround-View\n137.750 €¹\nFinanzierung ab 1.461 € mtl.\nEZ 12/2024 • 21.915 km • 290 kW (394 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche Cayenne S E-Hybrid InnoDrive HA-Lenkung Head-Up",
+      "price_raw": "99.800 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "9998",
+      "power_kw": "382",
+      "power_hp": "519",
+      "fuel_type": "Hybrid",
+      "raw_text": "Porsche Cayenne S E-Hybrid InnoDrive HA-Lenkung Head-Up\n99.800 €¹\nFinanzierung ab 1.059 € mtl.\nEZ 06/2025 • 9.998 km • 382 kW (519 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche 992 911 Carrera 4 GTS Cabriolet InnoDrive BOSE",
+      "price_raw": "164.800 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "30450",
+      "power_kw": "353",
+      "power_hp": "480",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 992 911 Carrera 4 GTS Cabriolet InnoDrive BOSE\n164.800 €¹\nFinanzierung ab 1.748 € mtl.\nEZ 04/2024 • 30.450 km • 353 kW (480 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "NEUPorsche Cayenne E-Hybrid Coupe InnoDrive Head-Up BOSE",
+      "price_raw": "106.800 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "15850",
+      "power_kw": "346",
+      "power_hp": "470",
+      "fuel_type": "Hybrid",
+      "raw_text": "NEUPorsche Cayenne E-Hybrid Coupe InnoDrive Head-Up BOSE\n106.800 €¹\nFinanzierung ab 1.133 € mtl.\nEZ 06/2025 • 15.850 km • 346 kW (470 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche Cayenne E-Hybrid Coupe InnoDrive Sportabgas HUD",
+      "price_raw": "102.800 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": "8370",
+      "power_kw": "346",
+      "power_hp": "470",
+      "fuel_type": "Hybrid",
+      "raw_text": "Porsche Cayenne E-Hybrid Coupe InnoDrive Sportabgas HUD\n102.800 €¹\nFinanzierung ab 1.090 € mtl.\nEZ 04/2025 • 8.370 km • 346 kW (470 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche Cayenne E-Hybrid Coupe Sportabgas Head-Up BOSE",
+      "price_raw": "114.800 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "16900",
+      "power_kw": "346",
+      "power_hp": "470",
+      "fuel_type": "Hybrid",
+      "raw_text": "Porsche Cayenne E-Hybrid Coupe Sportabgas Head-Up BOSE\n114.800 €¹\nFinanzierung ab 1.218 € mtl.\nEZ 11/2025 • 16.900 km • 346 kW (470 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "NEUPorsche Panamera 4S E-Hybrid Luftfederung Sportabgas BOS",
+      "price_raw": "124.800 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "20310",
+      "power_kw": "400",
+      "power_hp": "544",
+      "fuel_type": "Hybrid",
+      "raw_text": "NEUPorsche Panamera 4S E-Hybrid Luftfederung Sportabgas BOS\n124.800 €¹\nFinanzierung ab 1.324 € mtl.\nEZ 02/2025 • 20.310 km • 400 kW (544 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)251 2979595139",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)251 2979595139"
+    ],
+    "raw_modal_text": "PZ Münster Knubel GmbH & Co. KG\n5 Sterne\n(26)\nPorsche Zentrum Münster; PZ Münster Knubel GmbH & Co. KG,\nVersprochen ist versprochen!\n\n\"Knubel - Versprochen ist versprochen\" - und das seit über 130 Jahren.\n\n\n\n\nWir sind Ihr vertrauenswürdiger und kompetenter Partner für Volkswagen, Volkswagen Nutzfahrzeuge, Audi, Škoda, SEAT, CUPRA und Porsche mit 13 Standorten in Ahaus, Beckum, Coesfeld, Greven, Münster, Sendenhorst, Stadtlohn, Steinfurt und Telgte. Zur Zeit beschäftigt die Unternehmensgruppe rund 420 Mitarbeiter inkl. ca. 70 technischen und kaufmännischen Auszubildenden.\n\nPorsche Vertragshändler\n\nAdresse\nWeseler Strasse 693\nDE-48163 Münster\nKontakt\nTel.: +49 (0)251 2979595139\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n24 Jahren\nInternet\nhttps://www.porsche-muenster.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

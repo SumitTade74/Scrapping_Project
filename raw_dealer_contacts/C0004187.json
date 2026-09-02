@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0004187",
+  "slug": "hsfahrzeughandel",
+  "url": "https://home.mobile.de/hsfahrzeughandel",
+  "deep_scraped": true,
+  "telephone": "+4925929196893",
+  "rating_value": "4.8",
+  "review_count": "28",
+  "vehicle_count": 68,
+  "category_breakdown": {
+    "Pkw\n(68)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Volkswagen up! move up!",
+      "price_raw": "5.499 €",
+      "first_registration": "08/2016",
+      "mileage_km": "79564",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen up! move up!\n5.499 €\nFinanzierung ab 59 € mtl.\nUnfallfrei • EZ 08/2016 • 79.564 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Volkswagen Golf VI Cabriolet BMT",
+      "price_raw": "7.499 €",
+      "first_registration": "10/2012",
+      "mileage_km": "69857",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VI Cabriolet BMT\n7.499 €\nFinanzierung ab 78 € mtl.\nUnfallfrei • EZ 10/2012 • 69.857 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Mercedes-Benz B 200 B B 200 CDI",
+      "price_raw": "6.499 €",
+      "first_registration": "09/2011",
+      "mileage_km": "99963",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz B 200 B B 200 CDI\n6.499 €\nFinanzierung ab 69 € mtl.\nUnfallfrei • EZ 09/2011 • 99.963 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Citroën Berlingo Kombi Selection",
+      "price_raw": "9.499 €",
+      "first_registration": "12/2017",
+      "mileage_km": "92345",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën Berlingo Kombi Selection\n9.499 €\nFinanzierung ab 101 € mtl.\nUnfallfrei • EZ 12/2017 • 92.345 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Mercedes-Benz E 500 AMG - Line",
+      "price_raw": "22.500 €",
+      "first_registration": "03/2010",
+      "mileage_km": "148657",
+      "power_kw": "285",
+      "power_hp": "387",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 500 AMG - Line\n22.500 €\nFinanzierung ab 239 € mtl.\nUnfallfrei • EZ 03/2010 • 148.657 km • 285 kW (387 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Mercedes-Benz A 180 A A 180 CDI 5-türig",
+      "price_raw": "4.999 €",
+      "first_registration": "02/2009",
+      "mileage_km": "99988",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz A 180 A A 180 CDI 5-türig\n4.999 €\nFinanzierung ab 52 € mtl.\nUnfallfrei • EZ 02/2009 • 99.988 km • 80 kW (109 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Citroën C3 Selection",
+      "price_raw": "3.999 €",
+      "first_registration": "08/2014",
+      "mileage_km": "119852",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 Selection\n3.999 €\nFinanzierung ab 43 € mtl.\nUnfallfrei • EZ 08/2014 • 119.852 km • 50 kW (68 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Renault Scenic III BOSE Edition",
+      "price_raw": "5.999 €",
+      "first_registration": "10/2013",
+      "mileage_km": "94582",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Scenic III BOSE Edition\n5.999 €\nFinanzierung ab 64 € mtl.\nUnfallfrei • EZ 10/2013 • 94.582 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Opel Astra K Lim. 5-trg. Elegance Start/Stop",
+      "price_raw": "8.999 €",
+      "first_registration": "09/2020",
+      "mileage_km": "105632",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Astra K Lim. 5-trg. Elegance Start/Stop\n8.999 €\nFinanzierung ab 96 € mtl.\nUnfallfrei • EZ 09/2020 • 105.632 km • 77 kW (105 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "NEUOpel Insignia A Lim. Cosmo",
+      "price_raw": "4.999 €",
+      "first_registration": "11/2009",
+      "mileage_km": "88546",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUOpel Insignia A Lim. Cosmo\n4.999 €\nFinanzierung ab 54 € mtl.\nUnfallfrei • EZ 11/2009 • 88.546 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Ford Fiesta Sync Edition Motor Klackert !!!",
+      "price_raw": "1.999 €",
+      "first_registration": "09/2014",
+      "mileage_km": "139852",
+      "power_kw": "48",
+      "power_hp": "65",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Sync Edition Motor Klackert !!!\n1.999 €\nFinanzierung ab 38 € mtl.\nBeschädigt • Unfallfrei • EZ 09/2014 • 139.852 km • 48 kW (65 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Volkswagen up! cup up! BMT",
+      "price_raw": "4.499 €",
+      "first_registration": "10/2014",
+      "mileage_km": "179521",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen up! cup up! BMT\n4.499 €\nFinanzierung ab 48 € mtl.\nUnfallfrei • EZ 10/2014 • 179.521 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Opel Corsa D Edition",
+      "price_raw": "2.499 €",
+      "first_registration": "09/2010",
+      "mileage_km": "137582",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa D Edition\n2.499 €\nFinanzierung ab 47 € mtl.\nUnfallfrei • EZ 09/2010 • 137.582 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Mitsubishi Outlander Motion 2WD",
+      "price_raw": "7.999 €",
+      "first_registration": "10/2012",
+      "mileage_km": "159852",
+      "power_kw": "108",
+      "power_hp": "147",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Outlander Motion 2WD\n7.999 €\nFinanzierung ab 84 € mtl.\nUnfallfrei • EZ 10/2012 • 159.852 km • 108 kW (147 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Toyota Yaris Basis",
+      "price_raw": "9.999 €",
+      "first_registration": "11/2016",
+      "mileage_km": "15123",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Toyota Yaris Basis\n9.999 €\nFinanzierung ab 107 € mtl.\nUnfallfrei • EZ 11/2016 • 15.123 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Mercedes-Benz B 200 B B 200",
+      "price_raw": "4.999 €",
+      "first_registration": "02/2006",
+      "mileage_km": "149852",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 200 B B 200\n4.999 €\nFinanzierung ab 54 € mtl.\nUnfallfrei • EZ 02/2006 • 149.852 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Skoda Octavia Combi Ambiente",
+      "price_raw": "6.499 €",
+      "first_registration": "02/2006",
+      "mileage_km": "101220",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Octavia Combi Ambiente\n6.499 €\nFinanzierung ab 69 € mtl.\nUnfallfrei • EZ 02/2006 • 101.220 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "BMW 116 1 Limousine 116 i",
+      "price_raw": "3.499 €",
+      "first_registration": "11/2009",
+      "mileage_km": "169852",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 116 1 Limousine 116 i\n3.499 €\nFinanzierung ab 38 € mtl.\nUnfallfrei • EZ 11/2009 • 169.852 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Opel Astra H Caravan Edition",
+      "price_raw": "3.050 €",
+      "first_registration": "10/2006",
+      "mileage_km": "139856",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra H Caravan Edition\n3.050 €\nFinanzierung ab 33 € mtl.\nUnfallfrei • EZ 10/2006 • 139.856 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    },
+    {
+      "title": "Mercedes-Benz E 350 E Coupe E 350 CDI BlueEfficiency",
+      "price_raw": "9.999 €",
+      "first_registration": "01/2010",
+      "mileage_km": "189547",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 350 E Coupe E 350 CDI BlueEfficiency\n9.999 €\nFinanzierung ab 107 € mtl.\nUnfallfrei • EZ 01/2010 • 189.547 km • 170 kW (231 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(68)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2592 989014887",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2592 989014887"
+    ],
+    "raw_modal_text": "HS Fahrzeug Handel\n4.8 Sterne\n(28)\nhs fahrzeug handel\n\nHALLOLieferung bis zu 150 km möglich\n\nAdresse\nKottendik 8\nDE-59379 Selm\nKontakt\nTel.: +49 (0)2592 989014887\nWir sprechen\nDeutsch\nBei mobile.de seit\n7 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0006741",
+  "slug": "WIDUKIND",
+  "url": "https://home.mobile.de/WIDUKIND",
+  "deep_scraped": true,
+  "telephone": "+4952246873100",
+  "rating_value": "5",
+  "review_count": "15",
+  "vehicle_count": 31,
+  "category_breakdown": {
+    "Pkw\n(31)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Volkswagen T-Cross 110 kW 1.5 TSI R-Line Sportpaket AHK-abn",
+      "price_raw": "27.250 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": "26930",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nVolkswagen T-Cross 110 kW 1.5 TSI R-Line Sportpaket AHK-abn\n27.250 €¹\nFinanzierung ab 289 € mtl.\nUnfallfrei • EZ 04/2025 • 26.930 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Golf VII 1.4 TSI Allstar BMT Navi Dyn. Kurvenlic",
+      "price_raw": "11.990 €",
+      "first_registration": "09/2016",
+      "mileage_km": "106525",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VII 1.4 TSI Allstar BMT Navi Dyn. Kurvenlic\n11.990 €\nFinanzierung ab 128 € mtl.\nUnfallfrei • EZ 09/2016 • 106.525 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Mercedes-Benz A 250 -Klasse EU6d-T (177.046) Navi Digitales Co",
+      "price_raw": "19.450 €",
+      "first_registration": "10/2018",
+      "mileage_km": "53758",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 250 -Klasse EU6d-T (177.046) Navi Digitales Co\n19.450 €\nFinanzierung ab 207 € mtl.\nUnfallfrei • EZ 10/2018 • 53.758 km • 165 kW (224 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Audi A4 Avant 2.0 40 TDI quattro advanced Navi Leder",
+      "price_raw": "23.900 €",
+      "first_registration": "01/2020",
+      "mileage_km": "79211",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A4 Avant 2.0 40 TDI quattro advanced Navi Leder\n23.900 €\nFinanzierung ab 254 € mtl.\nUnfallfrei • EZ 01/2020 • 79.211 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Ford Kuga 1.5 EcoBoost ST-Line AHK-klappbar Panorama",
+      "price_raw": "13.490 €",
+      "first_registration": "05/2017",
+      "mileage_km": "90323",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Kuga 1.5 EcoBoost ST-Line AHK-klappbar Panorama\n13.490 €\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 05/2017 • 90.323 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Golf VIII 2.0 TSI GTI Navi Digitales Cockpit Sou",
+      "price_raw": "29.900 €",
+      "first_registration": "02/2024",
+      "mileage_km": "37341",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII 2.0 TSI GTI Navi Digitales Cockpit Sou\n29.900 €\nFinanzierung ab 317 € mtl.\nUnfallfrei • EZ 02/2024 • 37.341 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Passat 2.0 TDI 110 kW R-line Sportpaket Navi Dig",
+      "price_raw": "32.250 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "63848",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Passat 2.0 TDI 110 kW R-line Sportpaket Navi Dig\n32.250 €¹\nFinanzierung ab 342 € mtl.\nUnfallfrei • EZ 02/2025 • 63.848 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Seat Ateca 1.5 TSI Xperience Navi Leder Digitales Coc",
+      "price_raw": "22.900 €¹",
+      "first_registration": "09/2024",
+      "mileage_km": "74127",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Ateca 1.5 TSI Xperience Navi Leder Digitales Coc\n22.900 €¹\nFinanzierung ab 243 € mtl.\nUnfallfrei • EZ 09/2024 • 74.127 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Polo VI 1.0 TSI Goal Navi Digitales Cockpit LED",
+      "price_raw": "19.950 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "42281",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo VI 1.0 TSI Goal Navi Digitales Cockpit LED\n19.950 €¹\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 05/2025 • 42.281 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Audi Q5 40 TDI QUATTRO+SLINE+LED+LUFT+AHK+SHZ+NAVI",
+      "price_raw": "39.490 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "33141",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q5 40 TDI QUATTRO+SLINE+LED+LUFT+AHK+SHZ+NAVI\n39.490 €¹\nFinanzierung ab 419 € mtl.\nUnfallfrei • EZ 04/2023 • 33.141 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Golf 8 2.0 TDI Life Navi Rückfahrkamera",
+      "price_raw": "23.550 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "30131",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf 8 2.0 TDI Life Navi Rückfahrkamera\n23.550 €¹\nFinanzierung ab 245 € mtl.\nUnfallfrei • EZ 05/2024 • 30.131 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen T-Cross 110 kW 1.5 TSI R-Line Sportpaket AHK-abn",
+      "price_raw": "27.250 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": "26930",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross 110 kW 1.5 TSI R-Line Sportpaket AHK-abn\n27.250 €¹\nFinanzierung ab 289 € mtl.\nUnfallfrei • EZ 04/2025 • 26.930 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen T-Cross 1.5 TSI R-Line Rear View AHK Clima",
+      "price_raw": "27.750 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "26138",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross 1.5 TSI R-Line Rear View AHK Clima\n27.750 €¹\nFinanzierung ab 295 € mtl.\nUnfallfrei • EZ 03/2025 • 26.138 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Taigo 1.0 TSI Style Navi Digitales Cockpit LED B",
+      "price_raw": "22.650 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "16496",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo 1.0 TSI Style Navi Digitales Cockpit LED B\n22.650 €¹\nFinanzierung ab 241 € mtl.\nUnfallfrei • EZ 04/2023 • 16.496 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Taigo R-Line 1.5 TSI Rear View IQ.DRIVE Navi",
+      "price_raw": "28.250 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "27248",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo R-Line 1.5 TSI Rear View IQ.DRIVE Navi\n28.250 €¹\nFinanzierung ab 300 € mtl.\nUnfallfrei • EZ 06/2025 • 27.248 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Taigo 1.0 TSI Move Navi Digitales Cockpit LED Ap",
+      "price_raw": "18.450 €",
+      "first_registration": "06/2024",
+      "mileage_km": "22376",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo 1.0 TSI Move Navi Digitales Cockpit LED Ap\n18.450 €\nFinanzierung ab 196 € mtl.\nUnfallfrei • EZ 06/2024 • 22.376 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Fiat 500 EU6d 1.0 Mild Hybrid Dolcevita Navi Soundsys",
+      "price_raw": "14.490 €",
+      "first_registration": "03/2023",
+      "mileage_km": "41517",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Hybrid",
+      "raw_text": "Fiat 500 EU6d 1.0 Mild Hybrid Dolcevita Navi Soundsys\n14.490 €\nFinanzierung ab 154 € mtl.\nUnfallfrei • EZ 03/2023 • 41.517 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Polo VI 1.0 TSI Life Navi Digitales Cockpit LED",
+      "price_raw": "17.250 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "8552",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo VI 1.0 TSI Life Navi Digitales Cockpit LED\n17.250 €¹\nFinanzierung ab 183 € mtl.\nUnfallfrei • EZ 04/2022 • 8.552 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Golf 8 2.0 TDI Life Rear View Business Premium",
+      "price_raw": "26.450 €¹",
+      "first_registration": "08/2024",
+      "mileage_km": "21483",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf 8 2.0 TDI Life Rear View Business Premium\n26.450 €¹\nFinanzierung ab 281 € mtl.\nUnfallfrei • EZ 08/2024 • 21.483 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Taigo R-Line 1,5 l TSI DSG PANO MATRIX RKAMERA",
+      "price_raw": "27.850 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "20105",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo R-Line 1,5 l TSI DSG PANO MATRIX RKAMERA\n27.850 €¹\nFinanzierung ab 296 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 06/2025 • 20.105 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Golf Mildhybrid EU6e VIII 1.5 eTSI 85 kW Goal AH",
+      "price_raw": "27.590 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": "10908",
+      "power_kw": "85",
+      "power_hp": null,
+      "fuel_type": "hybrid",
+      "raw_text": "Volkswagen Golf Mildhybrid EU6e VIII 1.5 eTSI 85 kW Goal AH\n27.590 €¹\nFinanzierung ab 287 € mtl.\nUnfallfrei • EZ 04/2025 • 10.908 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5224 687994471",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5224 687994471"
+    ],
+    "raw_modal_text": "Autohaus Widukind GmbH\n5 Sterne\n(15)\nAutohaus Widukind GmbH\nHerzlich willkommen im Autohaus Widukind in Enger. Wir sind Ihr zuverlässiger Service-Partner für Volkswagen, Volkswagen Nutzfahrzeuge, SEAT und Audi.\n\nService-Partner für Volkswagen, Volkswagen Nutzfahrzeuge, SEAT und Audi.\n\n\n\n\nAdresse\nLambernweg 47\nDE-32130 Enger\nKontakt\nTel.: +49 (0)5224 687994471\nWir sprechen\nDeutsch\nBei mobile.de seit\n26 Jahren\nInternet\nhttps://www.schnieder.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

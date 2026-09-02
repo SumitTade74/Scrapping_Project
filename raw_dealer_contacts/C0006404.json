@@ -1,0 +1,339 @@
+{
+  "haendler_id": "C0006404",
+  "slug": "TBWNutzfahrzeugeGmbH",
+  "url": "https://home.mobile.de/TBWNutzfahrzeugeGmbH",
+  "deep_scraped": true,
+  "telephone": "+491607606189",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 10,
+  "category_breakdown": {
+    "Baumaschine\n(7)": 7,
+    "Agrarfahrzeug\n(1)": 7,
+    "Pkw\n(1)": 7,
+    "Stapler\n(1)": 7
+  },
+  "vehicle_count_found": 28,
+  "vehicles": [
+    {
+      "title": "Komatsu WA 80 Vorführmaschine 59.900€ netto",
+      "price_raw": "59.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Komatsu WA 80 Vorführmaschine 59.900€ netto\n59.900 € (Netto)¹\n71.281 € (Brutto)\nRadlader • BJ 2024 • 15 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(7)"
+    },
+    {
+      "title": "Wacker WL 20e Schaufel Gabel",
+      "price_raw": "24.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Wacker WL 20e Schaufel Gabel\n24.900 € (Netto)¹\n29.631 € (Brutto)\nRadlader • BJ 2022 • 642 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(7)"
+    },
+    {
+      "title": "Wacker WL 25 Advanced Schaufel Gabel Bereifung neu!!!",
+      "price_raw": "34.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Wacker WL 25 Advanced Schaufel Gabel Bereifung neu!!!\n34.900 € (Netto)¹\n41.531 € (Brutto)\nRadlader • BJ 2024 • 330 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(7)"
+    },
+    {
+      "title": "Kramer 5095 hydr.Wechsler 33.900€ netto",
+      "price_raw": "33.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kramer 5095 hydr.Wechsler 33.900€ netto\n33.900 € (Netto)¹\n40.341 € (Brutto)\nRadlader • BJ 2019 • 1.971 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(7)"
+    },
+    {
+      "title": "Kramer 5075 hydr. Wechsler 29.900€ netto",
+      "price_raw": "29.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kramer 5075 hydr. Wechsler 29.900€ netto\n29.900 € (Netto)¹\n35.581 € (Brutto)\nRadlader • BJ 2019 • 1.656 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(7)"
+    },
+    {
+      "title": "Bobcat E10z Powertilt SWE 20.900€ netto",
+      "price_raw": "20.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Bobcat E10z Powertilt SWE 20.900€ netto\n20.900 € (Netto)¹\n24.871 € (Brutto)\nMini-/Kompaktbagger • BJ 2023 • 8 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(7)"
+    },
+    {
+      "title": "Case CX 26 C SWE MS03 2 Zusatzsteuerkreise 27.900€",
+      "price_raw": "27.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Case CX 26 C SWE MS03 2 Zusatzsteuerkreise 27.900€\n27.900 € (Netto)¹\n33.201 € (Brutto)\nMini-/Kompaktbagger • BJ 2021 • 335 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(7)"
+    },
+    {
+      "title": "Komatsu WA 80 Vorführmaschine 59.900€ netto",
+      "price_raw": "59.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Komatsu WA 80 Vorführmaschine 59.900€ netto\n59.900 € (Netto)¹\n71.281 € (Brutto)\nRadlader • BJ 2024 • 15 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Agrarfahrzeug\n(1)"
+    },
+    {
+      "title": "Wacker WL 20e Schaufel Gabel",
+      "price_raw": "24.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Wacker WL 20e Schaufel Gabel\n24.900 € (Netto)¹\n29.631 € (Brutto)\nRadlader • BJ 2022 • 642 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Agrarfahrzeug\n(1)"
+    },
+    {
+      "title": "Wacker WL 25 Advanced Schaufel Gabel Bereifung neu!!!",
+      "price_raw": "34.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Wacker WL 25 Advanced Schaufel Gabel Bereifung neu!!!\n34.900 € (Netto)¹\n41.531 € (Brutto)\nRadlader • BJ 2024 • 330 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Agrarfahrzeug\n(1)"
+    },
+    {
+      "title": "Kramer 5095 hydr.Wechsler 33.900€ netto",
+      "price_raw": "33.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kramer 5095 hydr.Wechsler 33.900€ netto\n33.900 € (Netto)¹\n40.341 € (Brutto)\nRadlader • BJ 2019 • 1.971 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Agrarfahrzeug\n(1)"
+    },
+    {
+      "title": "Kramer 5075 hydr. Wechsler 29.900€ netto",
+      "price_raw": "29.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kramer 5075 hydr. Wechsler 29.900€ netto\n29.900 € (Netto)¹\n35.581 € (Brutto)\nRadlader • BJ 2019 • 1.656 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Agrarfahrzeug\n(1)"
+    },
+    {
+      "title": "Bobcat E10z Powertilt SWE 20.900€ netto",
+      "price_raw": "20.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Bobcat E10z Powertilt SWE 20.900€ netto\n20.900 € (Netto)¹\n24.871 € (Brutto)\nMini-/Kompaktbagger • BJ 2023 • 8 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Agrarfahrzeug\n(1)"
+    },
+    {
+      "title": "Case CX 26 C SWE MS03 2 Zusatzsteuerkreise 27.900€",
+      "price_raw": "27.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Case CX 26 C SWE MS03 2 Zusatzsteuerkreise 27.900€\n27.900 € (Netto)¹\n33.201 € (Brutto)\nMini-/Kompaktbagger • BJ 2021 • 335 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Agrarfahrzeug\n(1)"
+    },
+    {
+      "title": "Komatsu WA 80 Vorführmaschine 59.900€ netto",
+      "price_raw": "59.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Komatsu WA 80 Vorführmaschine 59.900€ netto\n59.900 € (Netto)¹\n71.281 € (Brutto)\nRadlader • BJ 2024 • 15 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    },
+    {
+      "title": "Wacker WL 20e Schaufel Gabel",
+      "price_raw": "24.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Wacker WL 20e Schaufel Gabel\n24.900 € (Netto)¹\n29.631 € (Brutto)\nRadlader • BJ 2022 • 642 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    },
+    {
+      "title": "Wacker WL 25 Advanced Schaufel Gabel Bereifung neu!!!",
+      "price_raw": "34.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Wacker WL 25 Advanced Schaufel Gabel Bereifung neu!!!\n34.900 € (Netto)¹\n41.531 € (Brutto)\nRadlader • BJ 2024 • 330 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    },
+    {
+      "title": "Kramer 5095 hydr.Wechsler 33.900€ netto",
+      "price_raw": "33.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kramer 5095 hydr.Wechsler 33.900€ netto\n33.900 € (Netto)¹\n40.341 € (Brutto)\nRadlader • BJ 2019 • 1.971 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    },
+    {
+      "title": "Kramer 5075 hydr. Wechsler 29.900€ netto",
+      "price_raw": "29.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kramer 5075 hydr. Wechsler 29.900€ netto\n29.900 € (Netto)¹\n35.581 € (Brutto)\nRadlader • BJ 2019 • 1.656 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    },
+    {
+      "title": "Bobcat E10z Powertilt SWE 20.900€ netto",
+      "price_raw": "20.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Bobcat E10z Powertilt SWE 20.900€ netto\n20.900 € (Netto)¹\n24.871 € (Brutto)\nMini-/Kompaktbagger • BJ 2023 • 8 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    },
+    {
+      "title": "Case CX 26 C SWE MS03 2 Zusatzsteuerkreise 27.900€",
+      "price_raw": "27.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Case CX 26 C SWE MS03 2 Zusatzsteuerkreise 27.900€\n27.900 € (Netto)¹\n33.201 € (Brutto)\nMini-/Kompaktbagger • BJ 2021 • 335 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    },
+    {
+      "title": "Komatsu WA 80 Vorführmaschine 59.900€ netto",
+      "price_raw": "59.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Komatsu WA 80 Vorführmaschine 59.900€ netto\n59.900 € (Netto)¹\n71.281 € (Brutto)\nRadlader • BJ 2024 • 15 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Stapler\n(1)"
+    },
+    {
+      "title": "Wacker WL 20e Schaufel Gabel",
+      "price_raw": "24.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Wacker WL 20e Schaufel Gabel\n24.900 € (Netto)¹\n29.631 € (Brutto)\nRadlader • BJ 2022 • 642 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Stapler\n(1)"
+    },
+    {
+      "title": "Wacker WL 25 Advanced Schaufel Gabel Bereifung neu!!!",
+      "price_raw": "34.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Wacker WL 25 Advanced Schaufel Gabel Bereifung neu!!!\n34.900 € (Netto)¹\n41.531 € (Brutto)\nRadlader • BJ 2024 • 330 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Stapler\n(1)"
+    },
+    {
+      "title": "Kramer 5095 hydr.Wechsler 33.900€ netto",
+      "price_raw": "33.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kramer 5095 hydr.Wechsler 33.900€ netto\n33.900 € (Netto)¹\n40.341 € (Brutto)\nRadlader • BJ 2019 • 1.971 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Stapler\n(1)"
+    },
+    {
+      "title": "Kramer 5075 hydr. Wechsler 29.900€ netto",
+      "price_raw": "29.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kramer 5075 hydr. Wechsler 29.900€ netto\n29.900 € (Netto)¹\n35.581 € (Brutto)\nRadlader • BJ 2019 • 1.656 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Stapler\n(1)"
+    },
+    {
+      "title": "Bobcat E10z Powertilt SWE 20.900€ netto",
+      "price_raw": "20.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Bobcat E10z Powertilt SWE 20.900€ netto\n20.900 € (Netto)¹\n24.871 € (Brutto)\nMini-/Kompaktbagger • BJ 2023 • 8 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Stapler\n(1)"
+    },
+    {
+      "title": "Case CX 26 C SWE MS03 2 Zusatzsteuerkreise 27.900€",
+      "price_raw": "27.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Case CX 26 C SWE MS03 2 Zusatzsteuerkreise 27.900€\n27.900 € (Netto)¹\n33.201 € (Brutto)\nMini-/Kompaktbagger • BJ 2021 • 335 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Stapler\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)160 7606189",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)160 7606189"
+    ],
+    "raw_modal_text": "TBW Nutzfahrzeuge GmbH\nTBW Nutzfahrzeuge GmbH\nTel.: +49 (0)160 7606189 WhatsApp*Support\nAdresse\nStauverbrink 10\nDE-48308 Senden\nKontakt\nTel.:\n+49 (0)... ...\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n6 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

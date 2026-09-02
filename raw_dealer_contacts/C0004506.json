@@ -1,0 +1,107 @@
+{
+  "haendler_id": "C0004506",
+  "slug": "KFZ-HANDEL-ABDEL-AZIZ",
+  "url": "https://home.mobile.de/KFZ-HANDEL-ABDEL-AZIZ",
+  "deep_scraped": true,
+  "telephone": "+491716530064",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 4,
+  "category_breakdown": {
+    "Sattelzugmaschine (SZM)\n(2)": 3,
+    "Auflieger\n(1)": 2,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 2
+  },
+  "vehicle_count_found": 7,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz 1848 Bigspace New Engine!! Only 60.000 Km",
+      "price_raw": "22.000 € (Netto)¹",
+      "first_registration": "11/2016",
+      "mileage_km": "754300",
+      "power_kw": "353",
+      "power_hp": "480",
+      "fuel_type": null,
+      "raw_text": "Unsere Empfehlung\nMercedes-Benz 1848 Bigspace New Engine!! Only 60.000 Km\n22.000 € (Netto)¹\n26.180 € (Brutto)\nStandard-SZM • EZ 11/2016 • 754.300 km • 353 kW (480 PS)\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(2)"
+    },
+    {
+      "title": "Mercedes-Benz Actros SZM 1842 4x2 LS",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": "05/2021",
+      "mileage_km": "336185",
+      "power_kw": "310",
+      "power_hp": "421",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Actros SZM 1842 4x2 LS\nPreis auf Anfrage\nStandard-SZM • Bis 18.000 kg • EZ 05/2021 • 336.185 km • 310 kW (421 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(2)"
+    },
+    {
+      "title": "Mercedes-Benz 1848 Bigspace New Engine!! Only 60.000 Km",
+      "price_raw": "22.000 € (Netto)¹",
+      "first_registration": "11/2016",
+      "mileage_km": "754300",
+      "power_kw": "353",
+      "power_hp": "480",
+      "fuel_type": null,
+      "raw_text": "Mercedes-Benz 1848 Bigspace New Engine!! Only 60.000 Km\n22.000 € (Netto)¹\n26.180 € (Brutto)\nStandard-SZM • EZ 11/2016 • 754.300 km • 353 kW (480 PS)\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(2)"
+    },
+    {
+      "title": "Mercedes-Benz 1848 Bigspace New Engine!! Only 60.000 Km",
+      "price_raw": "22.000 € (Netto)¹",
+      "first_registration": "11/2016",
+      "mileage_km": "754300",
+      "power_kw": "353",
+      "power_hp": "480",
+      "fuel_type": null,
+      "raw_text": "Unsere Empfehlung\nMercedes-Benz 1848 Bigspace New Engine!! Only 60.000 Km\n22.000 € (Netto)¹\n26.180 € (Brutto)\nStandard-SZM • EZ 11/2016 • 754.300 km • 353 kW (480 PS)\nKontakt\nParken",
+      "category_label": "Auflieger\n(1)"
+    },
+    {
+      "title": "Andere Socari Getreidekipper 60qubik",
+      "price_raw": "17.000 € (Netto)¹",
+      "first_registration": "08/2007",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere Socari Getreidekipper 60qubik\n17.000 € (Netto)¹\n20.230 € (Brutto)\nKipper • EZ 08/2007\nKontakt\nParken",
+      "category_label": "Auflieger\n(1)"
+    },
+    {
+      "title": "Mercedes-Benz 1848 Bigspace New Engine!! Only 60.000 Km",
+      "price_raw": "22.000 € (Netto)¹",
+      "first_registration": "11/2016",
+      "mileage_km": "754300",
+      "power_kw": "353",
+      "power_hp": "480",
+      "fuel_type": null,
+      "raw_text": "Unsere Empfehlung\nMercedes-Benz 1848 Bigspace New Engine!! Only 60.000 Km\n22.000 € (Netto)¹\n26.180 € (Brutto)\nStandard-SZM • EZ 11/2016 • 754.300 km • 353 kW (480 PS)\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Ford Transit Custom L2H1",
+      "price_raw": "8.900 € (Netto)¹",
+      "first_registration": "04/2018",
+      "mileage_km": "138325",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Custom L2H1\n8.900 € (Netto)¹\n10.591 € (Brutto)\nFinanzierung ab 113 € mtl.\nKastenwagen • EZ 04/2018 • 138.325 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2173 999369413",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2173 999369413"
+    ],
+    "raw_modal_text": "Omega Nutzfahrzeuge GmbH\nOmega Nutzfahrzeuge GmbH\nWillkommen bei OMEGA Nutzfahrzeuge GmbH I\n\nNutzfahrzeughändler. Ankauf und Verkauf von Nutzfahrzeugen.\n\nWir sind seit über 30 Jahren und in 2.Generation in diesem Geschäftsbereich tätig. Zuverlässigkeit, Verbindlichkeit und Diskretion sind für uns selbstverständlich. Stimmen Sie gerne einen Termin mit uns ab. Wir freuen uns auf Ihren Anruf. Ihr OMEGA Team.\n\nFragen Sie auch gerne Fahrzeuge explizit an.\n\nAdresse\nKronprinzstr.2\nDE-40764 Langenfeld\nKontakt\nTel.: +49 (0)2173 999369413\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n25 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

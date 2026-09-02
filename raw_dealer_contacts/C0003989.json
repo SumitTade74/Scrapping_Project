@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0003989",
+  "slug": "HAIDARAUTOMOBILEPADERBORN",
+  "url": "https://home.mobile.de/HAIDARAUTOMOBILEPADERBORN",
+  "deep_scraped": true,
+  "telephone": "+491718368395",
+  "rating_value": "3.3",
+  "review_count": "74",
+  "vehicle_count": 81,
+  "category_breakdown": {
+    "Pkw\n(81)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Volkswagen Touran Comfortline BMT/Start-Stopp",
+      "price_raw": "16.490 €",
+      "first_registration": "11/2018",
+      "mileage_km": "97000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran Comfortline BMT/Start-Stopp\n16.490 €\nFinanzierung ab 175 € mtl.\nEZ 11/2018 • 97.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Volkswagen Passat Alltrack BMT/Start-Stopp 4Motion",
+      "price_raw": "18.999 €",
+      "first_registration": "10/2018",
+      "mileage_km": "114000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Passat Alltrack BMT/Start-Stopp 4Motion\n18.999 €\nFinanzierung ab 202 € mtl.\nUnfallfrei • EZ 10/2018 • 114.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Volkswagen Golf VI Variant Highline",
+      "price_raw": "6.299 €",
+      "first_registration": "01/2011",
+      "mileage_km": "113000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VI Variant Highline\n6.299 €\nFinanzierung ab 67 € mtl.\nEZ 01/2011 • 113.000 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Nissan Juke Acenta",
+      "price_raw": "8.999 €",
+      "first_registration": "03/2017",
+      "mileage_km": "93000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Juke Acenta\n8.999 €\nFinanzierung ab 96 € mtl.\nEZ 03/2017 • 93.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Kia Rio Dream Team",
+      "price_raw": "8.999 €",
+      "first_registration": "07/2018",
+      "mileage_km": "72000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Rio Dream Team\n8.999 €\nFinanzierung ab 94 € mtl.\nEZ 07/2018 • 72.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Ford Tourneo Courier Trend",
+      "price_raw": "6.499 €",
+      "first_registration": "05/2018",
+      "mileage_km": "109000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Tourneo Courier Trend\n6.499 €\nFinanzierung ab 68 € mtl.\nEZ 05/2018 • 109.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Opel Karl Edition",
+      "price_raw": "4.499 €",
+      "first_registration": "03/2016",
+      "mileage_km": "104000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Karl Edition\n4.499 €\nFinanzierung ab 48 € mtl.\nEZ 03/2016 • 104.000 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Nissan Juke N-Connecta",
+      "price_raw": "7.499 €",
+      "first_registration": "03/2020",
+      "mileage_km": "83000",
+      "power_kw": "86",
+      "power_hp": "117",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Juke N-Connecta\n7.499 €\nFinanzierung ab 80 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 03/2020 • 83.000 km • 86 kW (117 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Ford Focus Turnier Titanium",
+      "price_raw": "6.999 €",
+      "first_registration": "04/2018",
+      "mileage_km": "117000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Titanium\n6.999 €\nFinanzierung ab 75 € mtl.\nEZ 04/2018 • 117.000 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Skoda Yeti Basis",
+      "price_raw": "6.990 €",
+      "first_registration": "09/2011",
+      "mileage_km": "89000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Yeti Basis\n6.990 €\nFinanzierung ab 73 € mtl.\nEZ 09/2011 • 89.000 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Peugeot 3008 Allure *Erste Hand*Erst 119000 Km*Gepflegt*",
+      "price_raw": "12.999 €",
+      "first_registration": "09/2018",
+      "mileage_km": "119000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot 3008 Allure *Erste Hand*Erst 119000 Km*Gepflegt*\n12.999 €\nFinanzierung ab 138 € mtl.\nUnfallfrei • EZ 09/2018 • 119.000 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Volkswagen Golf V Lim. Trendline* Tüv Neu*Erst 79000 Km *",
+      "price_raw": "4.990 €",
+      "first_registration": "09/2006",
+      "mileage_km": "79000",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf V Lim. Trendline* Tüv Neu*Erst 79000 Km *\n4.990 €\nFinanzierung ab 53 € mtl.\nEZ 09/2006 • 79.000 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Kia Sportage GT-Line 4WD",
+      "price_raw": "16.999 €",
+      "first_registration": "09/2018",
+      "mileage_km": "127000",
+      "power_kw": "136",
+      "power_hp": "185",
+      "fuel_type": "Diesel",
+      "raw_text": "Kia Sportage GT-Line 4WD\n16.999 €\nFinanzierung ab 177 € mtl.\nEZ 09/2018 • 127.000 km • 136 kW (185 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Opel Mokka X Innovation *Gepflegt * Erst 111000 Km*",
+      "price_raw": "9.999 €",
+      "first_registration": "08/2019",
+      "mileage_km": "111000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Mokka X Innovation *Gepflegt * Erst 111000 Km*\n9.999 €\nFinanzierung ab 107 € mtl.\nEZ 08/2019 • 111.000 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "BMW 116 1 Limousine 5-trg. 116 i Automatikgetriebe",
+      "price_raw": "6.990 €",
+      "first_registration": "03/2013",
+      "mileage_km": "162000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 116 1 Limousine 5-trg. 116 i Automatikgetriebe\n6.990 €\nFinanzierung ab 75 € mtl.\nEZ 03/2013 • 162.000 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Opel Zafira C Active Start/Stop",
+      "price_raw": "9.399 €",
+      "first_registration": "08/2018",
+      "mileage_km": "121000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Zafira C Active Start/Stop\n9.399 €\nFinanzierung ab 100 € mtl.\nEZ 08/2018 • 121.000 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Hyundai i30 cw blue Classic",
+      "price_raw": "4.590 €¹",
+      "first_registration": "06/2016",
+      "mileage_km": "113000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Hyundai i30 cw blue Classic\n4.590 €¹\nFinanzierung ab 49 € mtl.\nBeschädigt • Unfallfahrzeug • Nicht fahrtauglich • EZ 06/2016 • 113.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Audi A1 ambition",
+      "price_raw": "5.950 €",
+      "first_registration": "07/2012",
+      "mileage_km": "153000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A1 ambition\n5.950 €\nFinanzierung ab 64 € mtl.\nEZ 07/2012 • 153.000 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Volkswagen Golf VII Variant Comfortline BMT",
+      "price_raw": "7.999 €",
+      "first_registration": "02/2014",
+      "mileage_km": "160000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VII Variant Comfortline BMT\n7.999 €\nFinanzierung ab 85 € mtl.\nEZ 02/2014 • 160.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    },
+    {
+      "title": "Suzuki Splash Club*Erst 85000 Km* Gepflegt*",
+      "price_raw": "3.899 €",
+      "first_registration": "04/2010",
+      "mileage_km": "85000",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Suzuki Splash Club*Erst 85000 Km* Gepflegt*\n3.899 €\nFinanzierung ab 42 € mtl.\nUnfallfrei • EZ 04/2010 • 85.000 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(81)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5251 545215740",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5251 545215740"
+    ],
+    "raw_modal_text": "Haidar Automobile\n3.3 Sterne\n(74)\nHaidar Automobile\nAdresse\nDetmolder Str.50\nDE-33100 Paderborn\nKontakt\nTel.: +49 (0)5251 545215740\nWir sprechen\nDeutsch\nBei mobile.de seit\n19 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

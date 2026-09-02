@@ -1,0 +1,182 @@
+{
+  "haendler_id": "C0005209",
+  "slug": "MOICARSGmbH",
+  "url": "https://home.mobile.de/MOICARSGmbH",
+  "deep_scraped": true,
+  "telephone": "+4921516471591",
+  "rating_value": "5",
+  "review_count": "7",
+  "vehicle_count": 13,
+  "category_breakdown": {
+    "Pkw\n(13)": 14
+  },
+  "vehicle_count_found": 14,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf Sportsvan VII Allstar NAVI*PDC*SHZ*BT*2.Hd*",
+      "price_raw": "11.990 €",
+      "first_registration": "02/2017",
+      "mileage_km": "116196",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nVolkswagen Golf Sportsvan VII Allstar NAVI*PDC*SHZ*BT*2.Hd*\n11.990 €\nFinanzierung ab 125 € mtl.\nEZ 02/2017 • 116.196 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan VII Allstar NAVI*PDC*SHZ*BT*2.Hd*",
+      "price_raw": "11.990 €",
+      "first_registration": "02/2017",
+      "mileage_km": "116196",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf Sportsvan VII Allstar NAVI*PDC*SHZ*BT*2.Hd*\n11.990 €\nFinanzierung ab 125 € mtl.\nEZ 02/2017 • 116.196 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen Golf VI Highline DSG*NAVI*LEDER*SHZ*SHD*PDC*4SEA",
+      "price_raw": "9.990 €",
+      "first_registration": "03/2010",
+      "mileage_km": "138335",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VI Highline DSG*NAVI*LEDER*SHZ*SHD*PDC*4SEA\n9.990 €\nFinanzierung ab 104 € mtl.\nUnfallfrei • EZ 03/2010 • 138.335 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Hyundai i10 Select 1.Hd*Klima*Perfekt für Anfänger*",
+      "price_raw": "7.490 €",
+      "first_registration": "08/2019",
+      "mileage_km": "83984",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 Select 1.Hd*Klima*Perfekt für Anfänger*\n7.490 €\nFinanzierung ab 78 € mtl.\nEZ 08/2019 • 83.984 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen Sharan 2.0 TSI DSG*PANO*NAVI*SHZ*KAM*PDC*ACC*AHK",
+      "price_raw": "16.890 €",
+      "first_registration": "07/2016",
+      "mileage_km": "162424",
+      "power_kw": "162",
+      "power_hp": "220",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Sharan 2.0 TSI DSG*PANO*NAVI*SHZ*KAM*PDC*ACC*AHK\n16.890 €\nFinanzierung ab 176 € mtl.\nUnfallfrei • EZ 07/2016 • 162.424 km • 162 kW (220 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Kia Picanto Business Line inkl. 1 Jahr Garantie*",
+      "price_raw": "4.490 €",
+      "first_registration": "05/2013",
+      "mileage_km": "107510",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Picanto Business Line inkl. 1 Jahr Garantie*\n4.490 €\nFinanzierung ab 47 € mtl.\nEZ 05/2013 • 107.510 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Skoda Rapid Spaceback Cool Edition KLIMA*PDC*Garantie*",
+      "price_raw": "6.490 €",
+      "first_registration": "01/2015",
+      "mileage_km": "133337",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Rapid Spaceback Cool Edition KLIMA*PDC*Garantie*\n6.490 €\nFinanzierung ab 68 € mtl.\nUnfallfrei • EZ 01/2015 • 133.337 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volvo XC 90 Momentum AUT*LEDER*360°*Apple CarPlay*",
+      "price_raw": "34.990 €",
+      "first_registration": "03/2020",
+      "mileage_km": "142796",
+      "power_kw": "173",
+      "power_hp": "235",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo XC 90 Momentum AUT*LEDER*360°*Apple CarPlay*\n34.990 €\nFinanzierung ab 364 € mtl.\nEZ 03/2020 • 142.796 km • 173 kW (235 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Mercedes-Benz Vito Extralang LUXUS VIP umbau*6 SITZER*LEDER*TV",
+      "price_raw": "69.990 €",
+      "first_registration": "04/2023",
+      "mileage_km": "59604",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito Extralang LUXUS VIP umbau*6 SITZER*LEDER*TV\n69.990 €\nFinanzierung ab 728 € mtl.\nUnfallfrei • EZ 04/2023 • 59.604 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen Golf VII Lim. GTD DSG*NAVI*CAM*PDC*Scheckh. gepf",
+      "price_raw": "13.990 €",
+      "first_registration": "02/2016",
+      "mileage_km": "179532",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VII Lim. GTD DSG*NAVI*CAM*PDC*Scheckh. gepf\n13.990 €\nFinanzierung ab 146 € mtl.\nUnfallfrei • EZ 02/2016 • 179.532 km • 135 kW (184 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Mercedes-Benz E 350 T 4MATIC AUT*tLEDER*PANO*NAVI*SHZ*PDC*360°",
+      "price_raw": "15.890 €",
+      "first_registration": "08/2014",
+      "mileage_km": "184291",
+      "power_kw": "185",
+      "power_hp": "252",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 350 T 4MATIC AUT*tLEDER*PANO*NAVI*SHZ*PDC*360°\n15.890 €\nFinanzierung ab 166 € mtl.\nUnfallfrei • EZ 08/2014 • 184.291 km • 185 kW (252 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen Passat Variant R-Line Highline 4Motion DSG*4xSHZ",
+      "price_raw": "13.990 €",
+      "first_registration": "11/2014",
+      "mileage_km": "181079",
+      "power_kw": "176",
+      "power_hp": "239",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Passat Variant R-Line Highline 4Motion DSG*4xSHZ\n13.990 €\nFinanzierung ab 146 € mtl.\nUnfallfrei • EZ 11/2014 • 181.079 km • 176 kW (239 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Seat Leon ST FR 2.0 TDI AUT.*tLEDER*SHZ*PDC*Garantie*",
+      "price_raw": "11.890 €",
+      "first_registration": "02/2020",
+      "mileage_km": "182438",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Seat Leon ST FR 2.0 TDI AUT.*tLEDER*SHZ*PDC*Garantie*\n11.890 €\nFinanzierung ab 124 € mtl.\nEZ 02/2020 • 182.438 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volvo S80 Lim. 2.4 D Garantie*LEDER*MEMORY*SHZ*KAM*AHK",
+      "price_raw": "6.990 €",
+      "first_registration": "11/2006",
+      "mileage_km": "184579",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo S80 Lim. 2.4 D Garantie*LEDER*MEMORY*SHZ*KAM*AHK\n6.990 €\nFinanzierung ab 73 € mtl.\nEZ 11/2006 • 184.579 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2151 893913037",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2151 893913037"
+    ],
+    "raw_modal_text": "MOI-CARS GmbH\n5 Sterne\n(7)\nMOI-CARS GmbH\nHerzlich Willkommen bei MOI-CARS GmbH\nAdresse\nOberdießemerstr. 188\nDE-47805 Krefeld\nKontakt\nTel.: +49 (0)2151 893913037\nWir sprechen\nDeutsch, Türkçe\nBei mobile.de seit\n5 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0002048",
+  "slug": "AutoMobileKallenhardt",
+  "url": "https://home.mobile.de/AutoMobileKallenhardt",
+  "deep_scraped": true,
+  "telephone": "+491749523389",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Kia XCeed Vision",
+      "price_raw": "15.490 €",
+      "first_registration": "09/2020",
+      "mileage_km": "97000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia XCeed Vision\n15.490 €\nFinanzierung ab 161 € mtl.\nEZ 09/2020 • 97.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Peugeot 107 Urban Style",
+      "price_raw": "3.390 €",
+      "first_registration": "10/2010",
+      "mileage_km": "174900",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 107 Urban Style\n3.390 €\nFinanzierung ab 36 € mtl.\nEZ 10/2010 • 174.900 km • 50 kW (68 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Audi A3 Sportback 2.0 TDI Ambition Sport S3",
+      "price_raw": "7.490 €",
+      "first_registration": "02/2008",
+      "mileage_km": "206000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A3 Sportback 2.0 TDI Ambition Sport S3\n7.490 €\nFinanzierung ab 78 € mtl.\nUnfallfrei • EZ 02/2008 • 206.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2902 605309312",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2902 605309312"
+    ],
+    "raw_modal_text": "Automobile Kallenhardt\nAutomobile Kallenhardt\nAdresse\nSchmiedeweg 10\nDE-59602 Rüthen-Kallenhardt\nKontakt\nTel.: +49 (0)2902 605309312\nWir sprechen\nDeutsch\nBei mobile.de seit\n6 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

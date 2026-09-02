@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0001261",
+  "slug": "AUTOHAUS-JEHRKE",
+  "url": "https://home.mobile.de/AUTOHAUS-JEHRKE",
+  "deep_scraped": true,
+  "telephone": "+4902307962630",
+  "rating_value": "5",
+  "review_count": "47",
+  "vehicle_count": 186,
+  "category_breakdown": {
+    "Pkw\n(186)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf Life 1.5 TSI NAVI PANO IQ-LIGHT KAMERA ALU",
+      "price_raw": "17.900 €¹",
+      "first_registration": "08/2020",
+      "mileage_km": "81000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Life 1.5 TSI NAVI PANO IQ-LIGHT KAMERA ALU\n17.900 €¹\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 08/2020 • 81.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen Golf Style 1.5 TSI NAVI PANO AHK IQ LIGHT ALU be",
+      "price_raw": "20.988 €¹",
+      "first_registration": "12/2020",
+      "mileage_km": "73250",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Style 1.5 TSI NAVI PANO AHK IQ LIGHT ALU be\n20.988 €¹\nFinanzierung ab 191 € mtl.\nUnfallfrei • EZ 12/2020 • 73.250 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen Golf Active 1.0 eTSI DSG NAVI LED ALU APS ACC SI",
+      "price_raw": "18.988 €¹",
+      "first_registration": "09/2021",
+      "mileage_km": "92750",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Active 1.0 eTSI DSG NAVI LED ALU APS ACC SI\n18.988 €¹\nFinanzierung ab 172 € mtl.\nUnfallfrei • EZ 09/2021 • 92.750 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Audi Q3 SUV S line 1.4 TFSI NAVI PANORAMA AHK LED KAM",
+      "price_raw": "19.988 €",
+      "first_registration": "02/2018",
+      "mileage_km": "81109",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi Q3 SUV S line 1.4 TFSI NAVI PANORAMA AHK LED KAM\n19.988 €\nFinanzierung ab 182 € mtl.\nUnfallfrei • EZ 02/2018 • 81.109 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen Passat Variant Alltrack 2.0 TSI DSG 4MOTION NAVI",
+      "price_raw": "28.488 €¹",
+      "first_registration": "03/2021",
+      "mileage_km": "95650",
+      "power_kw": "206",
+      "power_hp": "280",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Passat Variant Alltrack 2.0 TSI DSG 4MOTION NAVI\n28.488 €¹\nFinanzierung ab 259 € mtl.\nUnfallfrei • EZ 03/2021 • 95.650 km • 206 kW (280 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen Golf Life 1.0 TSI NAVI ALU APS SITZHEIZUNG ACC L",
+      "price_raw": "17.488 €¹",
+      "first_registration": "07/2021",
+      "mileage_km": "81250",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Life 1.0 TSI NAVI ALU APS SITZHEIZUNG ACC L\n17.488 €¹\nFinanzierung ab 159 € mtl.\nUnfallfrei • EZ 07/2021 • 81.250 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen Golf Life 1.5 TSI NAVI PANORAMA IQ LIGHT ALU APS",
+      "price_raw": "19.488 €¹",
+      "first_registration": "12/2021",
+      "mileage_km": "79250",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Life 1.5 TSI NAVI PANORAMA IQ LIGHT ALU APS\n19.488 €¹\nFinanzierung ab 177 € mtl.\nUnfallfrei • EZ 12/2021 • 79.250 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen Golf Life 1.5 TSI NAVI PANO LED ACC GJR ALU APS",
+      "price_raw": "19.988 €",
+      "first_registration": "07/2020",
+      "mileage_km": "59400",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Life 1.5 TSI NAVI PANO LED ACC GJR ALU APS\n19.988 €\nFinanzierung ab 182 € mtl.\nUnfallfrei • EZ 07/2020 • 59.400 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen Golf Life 1.0 eTSI DSG NAVI LED ACC ALU APS SITZ",
+      "price_raw": "18.400 €¹",
+      "first_registration": "01/2022",
+      "mileage_km": "72000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Life 1.0 eTSI DSG NAVI LED ACC ALU APS SITZ\n18.400 €¹\nFinanzierung ab 167 € mtl.\nUnfallfrei • EZ 01/2022 • 72.000 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen Golf Comfortline 1.0 TSI DSG KLIMA AHK ALU APS S",
+      "price_raw": "16.788 €¹",
+      "first_registration": "06/2019",
+      "mileage_km": "54000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Comfortline 1.0 TSI DSG KLIMA AHK ALU APS S\n16.788 €¹\nFinanzierung ab 153 € mtl.\nUnfallfrei • EZ 06/2019 • 54.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen Tiguan Active 1.5 TSI DSG NAVI KAMERA ACC ALU 18",
+      "price_raw": "26.988 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "79000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Active 1.5 TSI DSG NAVI KAMERA ACC ALU 18\n26.988 €¹\nFinanzierung ab 245 € mtl.\nUnfallfrei • EZ 03/2022 • 79.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen Golf Active 1.5 TSI DSG NAVI AHK KAMERA ACC ALU",
+      "price_raw": "20.788 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "76183",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Active 1.5 TSI DSG NAVI AHK KAMERA ACC ALU\n20.788 €¹\nFinanzierung ab 189 € mtl.\nUnfallfrei • EZ 12/2022 • 76.183 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen Golf Life 1.0 eTSI DSG NAVI AHK ACC ALU APS LED",
+      "price_raw": "20.988 €¹",
+      "first_registration": "01/2022",
+      "mileage_km": "62980",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Life 1.0 eTSI DSG NAVI AHK ACC ALU APS LED\n20.988 €¹\nFinanzierung ab 191 € mtl.\nUnfallfrei • EZ 01/2022 • 62.980 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen T-Roc R-Line 2.0 TSI 4MOTION DSG LED KAMERA ALU",
+      "price_raw": "22.988 €",
+      "first_registration": "02/2022",
+      "mileage_km": "80200",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc R-Line 2.0 TSI 4MOTION DSG LED KAMERA ALU\n22.988 €\nFinanzierung ab 209 € mtl.\nUnfallfrei • EZ 02/2022 • 80.200 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen Golf Life 1.0 eTSI DSG NAVI ACC ALU APS SITZHIZU",
+      "price_raw": "17.988 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "77181",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Life 1.0 eTSI DSG NAVI ACC ALU APS SITZHIZU\n17.988 €¹\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 11/2022 • 77.181 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen T-Roc Cabriolet R-Line 1.5 TSI DSG NAVI BLACK ST",
+      "price_raw": "26.788 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "74000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc Cabriolet R-Line 1.5 TSI DSG NAVI BLACK ST\n26.788 €¹\nFinanzierung ab 243 € mtl.\nUnfallfrei • EZ 06/2022 • 74.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen Golf Style 1.5 TSI DSG NAVI PANORAMA KAMERA IQ L",
+      "price_raw": "21.488 €¹",
+      "first_registration": "05/2022",
+      "mileage_km": "61425",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Style 1.5 TSI DSG NAVI PANORAMA KAMERA IQ L\n21.488 €¹\nFinanzierung ab 195 € mtl.\nUnfallfrei • EZ 05/2022 • 61.425 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen T-Roc Style 1.0 TSI NAVI AHK PANORAMA KAMERA BEA",
+      "price_raw": "19.988 €¹",
+      "first_registration": "06/2021",
+      "mileage_km": "69660",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc Style 1.0 TSI NAVI AHK PANORAMA KAMERA BEA\n19.988 €¹\nFinanzierung ab 182 € mtl.\nUnfallfrei • EZ 06/2021 • 69.660 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen Golf Life 1.5 TSI NAVI PANO IQ LIGHT ACC GJR SPO",
+      "price_raw": "19.988 €¹",
+      "first_registration": "07/2020",
+      "mileage_km": "50000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Life 1.5 TSI NAVI PANO IQ LIGHT ACC GJR SPO\n19.988 €¹\nFinanzierung ab 182 € mtl.\nUnfallfrei • EZ 07/2020 • 50.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    },
+    {
+      "title": "Volkswagen Golf Variant Comfortline 2.0 TDI DSG NAVI ALU AC",
+      "price_raw": "15.788 €",
+      "first_registration": "07/2020",
+      "mileage_km": "99800",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf Variant Comfortline 2.0 TDI DSG NAVI ALU AC\n15.788 €\nFinanzierung ab 143 € mtl.\nUnfallfrei • EZ 07/2020 • 99.800 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(186)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 2307 96263",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 2307 96263"
+    ],
+    "raw_modal_text": "Autohaus Jehrke GmbH\n5 Sterne\n(47)\nAutohaus Jehrke GmbH\nAudi-und Volkswagen Service Partner\n\nAudi und Volkswagen - Servicepartner\n\nIhr Ansprechpartner: Herr Günther: Tel. +49 2307 96263-11\n\nAdresse\nBambergstr. 116\nDE-59192 Bergkamen\nKontakt\nTel.:\n+49 (0)... ...\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n26 Jahren\nInternet\nhttps://www.jehrke.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

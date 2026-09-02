@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0006777",
+  "slug": "WohnmobilWeltWiehlGmbH",
+  "url": "https://home.mobile.de/WohnmobilWeltWiehlGmbH",
+  "deep_scraped": true,
+  "telephone": "+4922969990090",
+  "rating_value": "4.9",
+  "review_count": "17",
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Bürstner Lyseo TD 727 G",
+      "price_raw": "74.999 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "5200",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Bürstner Lyseo TD 727 G\n74.999 €¹\nFinanzierung ab 796 € mtl.\nTeilintegrierter • 7.490 mm • Bis 4.090 kg • EZ 12/2025 • 5.200 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2296 979402619",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2296 979402619"
+    ],
+    "raw_modal_text": "Wohnmobil Welt Wiehl GmbH\n4.9 Sterne\n(17)\nWohnmobil Welt Wiehl GmbH\n\nWir freuen uns Sie auf unseren Internetseiten begrüßen zu dürfen.\n\nSie suchen nach einer schönen Alternative für Ihren nächsten Urlaub? Dann sind Sie bei uns genau richtig!\n\n\n\n\nOb zu zweit oder gleich mit der ganzen Familie, erfüllen Sie sich Ihren Traum von einem unabhängigen Urlaub und erkunden Sie Europa.\n\n\n\n\nUnser Ziel ist es, Ihnen den nächsten Urlaub so leicht wie möglich zu gestalten!\n\n\n\n\nWohnmobil An/Verkauf, Reparatur, Wartung\nHerzlich Willkommen bei der Wohnmobil Welt Wiehl GmbH\nAdresse\nCarl-Hans-Straße 4\nDE-51674 Wiehl\nKontakt\nTel.: +49 (0)2296 979402619\nWir sprechen\nDeutsch\nBei mobile.de seit\n6 Jahren\nInternet\nhttps://www.wohnmobil-wiehl.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

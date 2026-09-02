@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0006146",
+  "slug": "SEILER-AACHEN",
+  "url": "https://home.mobile.de/SEILER-AACHEN",
+  "deep_scraped": true,
+  "telephone": "+4915777294547",
+  "rating_value": "4.7",
+  "review_count": "334",
+  "vehicle_count": 37,
+  "category_breakdown": {
+    "Pkw\n(37)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Peugeot 5008 1,2i*Allure*7-Sitzer*Vollleder*Sitzheizung*",
+      "price_raw": "12.900 €",
+      "first_registration": "01/2019",
+      "mileage_km": "99014",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 5008 1,2i*Allure*7-Sitzer*Vollleder*Sitzheizung*\n12.900 €\nFinanzierung ab 137 € mtl.\nUnfallfrei • EZ 01/2019 • 99.014 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Volvo V40 1,5i*Auto.*Vollleder*Navi*Klima*",
+      "price_raw": "11.900 €",
+      "first_registration": "03/2018",
+      "mileage_km": "77495",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Volvo V40 1,5i*Auto.*Vollleder*Navi*Klima*\n11.900 €\nFinanzierung ab 127 € mtl.\nUnfallfrei • EZ 03/2018 • 77.495 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Citroën C4 Cactus 1,2i*Panorama*Klima*Navigation*Kamera*",
+      "price_raw": "7.400 €",
+      "first_registration": "03/2018",
+      "mileage_km": "92348",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C4 Cactus 1,2i*Panorama*Klima*Navigation*Kamera*\n7.400 €\nFinanzierung ab 77 € mtl.\nEZ 03/2018 • 92.348 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Peugeot 2008 1,2i*GT-Line*Ambiente*Schiebedach*Sitzheiz.",
+      "price_raw": "15.900 €",
+      "first_registration": "07/2021",
+      "mileage_km": "85298",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 2008 1,2i*GT-Line*Ambiente*Schiebedach*Sitzheiz.\n15.900 €\nFinanzierung ab 169 € mtl.\nUnfallfrei • EZ 07/2021 • 85.298 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Opel Cascada Edition",
+      "price_raw": "7.000 €",
+      "first_registration": "07/2015",
+      "mileage_km": "108749",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Cascada Edition\n7.000 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 07/2015 • 108.749 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Peugeot 308 1,2i*Navi*Klima*",
+      "price_raw": "6.500 €",
+      "first_registration": "09/2015",
+      "mileage_km": "76212",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 308 1,2i*Navi*Klima*\n6.500 €\nFinanzierung ab 69 € mtl.\nUnfallfrei • EZ 09/2015 • 76.212 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Citroën C3 1,2i*Klima*Scheckheft*",
+      "price_raw": "5.900 €",
+      "first_registration": "07/2017",
+      "mileage_km": "108569",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 1,2i*Klima*Scheckheft*\n5.900 €\nFinanzierung ab 63 € mtl.\nUnfallfrei • EZ 07/2017 • 108.569 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Renault Clio 1,2i*Klima*Start-Stop*",
+      "price_raw": "6.500 €",
+      "first_registration": "04/2016",
+      "mileage_km": "113991",
+      "power_kw": "54",
+      "power_hp": "73",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio 1,2i*Klima*Start-Stop*\n6.500 €\nFinanzierung ab 69 € mtl.\nEZ 04/2016 • 113.991 km • 54 kW (73 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "NEUPeugeot 208 1,2i*Klima*1.Hand*Scheckheft*",
+      "price_raw": "6.500 €",
+      "first_registration": "05/2018",
+      "mileage_km": "110651",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUPeugeot 208 1,2i*Klima*1.Hand*Scheckheft*\n6.500 €\nFinanzierung ab 69 € mtl.\nEZ 05/2018 • 110.651 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Peugeot 2008 1,2i*Teilleder*Kamera*Navi*Apple Carplay*",
+      "price_raw": "7.900 €",
+      "first_registration": "08/2017",
+      "mileage_km": "67785",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 2008 1,2i*Teilleder*Kamera*Navi*Apple Carplay*\n7.900 €\nFinanzierung ab 84 € mtl.\nUnfallfrei • EZ 08/2017 • 67.785 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Citroën DS3 1,2i*Klima*",
+      "price_raw": "5.000 €",
+      "first_registration": "01/2015",
+      "mileage_km": "73596",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën DS3 1,2i*Klima*\n5.000 €\nFinanzierung ab 54 € mtl.\nEZ 01/2015 • 73.596 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Land Rover Discovery Sport 2,2d*Vollleder*Navi*Klima*Kamera",
+      "price_raw": "13.900 €",
+      "first_registration": "04/2015",
+      "mileage_km": "82226",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Discovery Sport 2,2d*Vollleder*Navi*Klima*Kamera\n13.900 €\nFinanzierung ab 148 € mtl.\nEZ 04/2015 • 82.226 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Peugeot 308 1,2i*GT*Alcantara*Sitzheizung*Schiebedach*",
+      "price_raw": "16.900 €",
+      "first_registration": "01/2023",
+      "mileage_km": "99135",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 308 1,2i*GT*Alcantara*Sitzheizung*Schiebedach*\n16.900 €\nFinanzierung ab 180 € mtl.\nUnfallfrei • EZ 01/2023 • 99.135 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "BMW 318 2,0d*Navi*Schiebedach*Klima*",
+      "price_raw": "17.900 €",
+      "first_registration": "06/2020",
+      "mileage_km": "150497",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 318 2,0d*Navi*Schiebedach*Klima*\n17.900 €\nFinanzierung ab 190 € mtl.\nUnfallfrei • EZ 06/2020 • 150.497 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Peugeot 208 1,2i*Klima*Navi*Panorama*",
+      "price_raw": "7.900 €",
+      "first_registration": "07/2016",
+      "mileage_km": "50803",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 208 1,2i*Klima*Navi*Panorama*\n7.900 €\nFinanzierung ab 84 € mtl.\nUnfallfrei • EZ 07/2016 • 50.803 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Nissan Juke 1,2i*Kamera*Navi*Klima*",
+      "price_raw": "8.500 €",
+      "first_registration": "05/2018",
+      "mileage_km": "51429",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Juke 1,2i*Kamera*Navi*Klima*\n8.500 €\nFinanzierung ab 89 € mtl.\nEZ 05/2018 • 51.429 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Peugeot 2008 1,5d*Teilleder*Schiebedach*GT-Line*Ambiente",
+      "price_raw": "14.250 €",
+      "first_registration": "01/2021",
+      "mileage_km": "82940",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot 2008 1,5d*Teilleder*Schiebedach*GT-Line*Ambiente\n14.250 €\nFinanzierung ab 152 € mtl.\nUnfallfrei • EZ 01/2021 • 82.940 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Citroën C4 Cactus Shine",
+      "price_raw": "7.250 €",
+      "first_registration": "05/2019",
+      "mileage_km": "129729",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C4 Cactus Shine\n7.250 €\nFinanzierung ab 76 € mtl.\nUnfallfrei • EZ 05/2019 • 129.729 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Peugeot Partner Tepee 1,2i*Navi*Klima",
+      "price_raw": "7.900 €",
+      "first_registration": "09/2017",
+      "mileage_km": "138030",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot Partner Tepee 1,2i*Navi*Klima\n7.900 €\nFinanzierung ab 84 € mtl.\nUnfallfrei • EZ 09/2017 • 138.030 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Citroën C3 Shine 1,2i*Klima*Navi*Apple Carplay*",
+      "price_raw": "5.000 €",
+      "first_registration": "01/2018",
+      "mileage_km": "138207",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 Shine 1,2i*Klima*Navi*Apple Carplay*\n5.000 €\nFinanzierung ab 52 € mtl.\nUnfallfrei • EZ 01/2018 • 138.207 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2405 603969137",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2405 603969137"
+    ],
+    "raw_modal_text": "E. Seiler Automobile\n4.7 Sterne\n(334)\nHerzlich Willkommen bei Automobile E. Seiler.\nHerzlich Willkommen bei Automobile E. Seiler in Aachen. Bitte vereinbaren Sie einen Termin zur Besichtigung da es passieren kann das wir unterwegs sind und der Platz geschloßen ist.\n\nWir möchten mit dieser Homepage unseren Kunden einen erweiterten Service anbieten, so haben Sie jetzt die Möglichkeit, Ihre Suche nach einem neuen Auto direkt von zu Hause zu starten.\n\nBei weiteren Fragen , stehen unsere netten Verkäufer gerne zur Verfügung.\n\nBegrüßung\nWir freuen uns, Sie auf unserer Website begrüßen zu können. In aller Ruhe können Sie sich hier über unsere Angebot informieren. Sehr gern beraten wir Sie in unserem Haus über die umfangreichen Nutzfahrzeuge und entsprechende Serviceangebote aller Marken. Selbstverständlich stehen wir Ihnen auch telefonisch wie persönlich jederzeit für weitere Fragen zur Verfügung. Ihre Zufriedenheit - Unser Erfolg\nÜber uns\n\nWir sind ein junges dynamisches eingespieltes Team was versucht auf alle Kunden wünsche einzugehen.Ihr Zufriedenheit ist unser Erfolg.\n\nSehr gute und freundlichen betreung\n\nWir bemühen uns um Kunden Zufriedenheit\n\nAdresse\nHauptstraße 239\nDE-52146 Würselen\nKontakt\nTel.: +49 (0)2405 603969137\nWir sprechen\nDeutsch, English, Русский, Polski\nBei mobile.de seit\n18 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

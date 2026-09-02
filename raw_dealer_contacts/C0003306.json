@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0003306",
+  "slug": "DrivePoint",
+  "url": "https://home.mobile.de/DrivePoint",
+  "deep_scraped": true,
+  "telephone": "+491785770772",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Opel Corsa 1.4 Active",
+      "price_raw": "6.150 €",
+      "first_registration": "02/2017",
+      "mileage_km": "102490",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa 1.4 Active\n6.150 €\nFinanzierung ab 66 € mtl.\nEZ 02/2017 • 102.490 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2304 979967622",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2304 979967622"
+    ],
+    "raw_modal_text": "DrivePoint\nDrivePoint\nAdresse\nErnst-Gremler-Straße 9\nDE-58239 Schwerte\nKontakt\nTel.: +49 (0)2304 979967622\nWir sprechen\nDeutsch, English, Русский\nBei mobile.de seit\n9 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

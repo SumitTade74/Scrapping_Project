@@ -1,0 +1,260 @@
+{
+  "haendler_id": "C0001179",
+  "slug": "AUTOHANDELMAYGMBH",
+  "url": "https://home.mobile.de/AUTOHANDELMAYGMBH",
+  "deep_scraped": true,
+  "telephone": "+4915259205914",
+  "rating_value": "4.7",
+  "review_count": "101",
+  "vehicle_count": 59,
+  "category_breakdown": {
+    "Pkw\n(58)": 20,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz B 220 4Matic Automatik 1.Hand MB-Scheckheft",
+      "price_raw": "16.950 €",
+      "first_registration": "03/2015",
+      "mileage_km": "63950",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 220 4Matic Automatik 1.Hand MB-Scheckheft\n16.950 €\nFinanzierung ab 154 € mtl.\nUnfallfrei • EZ 03/2015 • 63.950 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "NEUBMW X6 xDrive 40 d M-Paket",
+      "price_raw": "36.500 €",
+      "first_registration": "02/2018",
+      "mileage_km": "99950",
+      "power_kw": "230",
+      "power_hp": "313",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUBMW X6 xDrive 40 d M-Paket\n36.500 €\nFinanzierung ab 331 € mtl.\nUnfallfrei • EZ 02/2018 • 99.950 km • 230 kW (313 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "BMW 740 d xDrive Harman Kardon",
+      "price_raw": "34.950 €",
+      "first_registration": "07/2016",
+      "mileage_km": "77950",
+      "power_kw": "235",
+      "power_hp": "320",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 740 d xDrive Harman Kardon\n34.950 €\nFinanzierung ab 317 € mtl.\nEZ 07/2016 • 77.950 km • 235 kW (320 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Porsche Cayenne V8 Turbo 1. Hand Burmester Luftfahrwerk",
+      "price_raw": "36.950 €",
+      "first_registration": "06/2015",
+      "mileage_km": "77950",
+      "power_kw": "382",
+      "power_hp": "519",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Cayenne V8 Turbo 1. Hand Burmester Luftfahrwerk\n36.950 €\nFinanzierung ab 335 € mtl.\nUnfallfrei • EZ 06/2015 • 77.950 km • 382 kW (519 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Mercedes-Benz R 280 CDI Automatik AMG Paket 1.Hand 7 Sitzer",
+      "price_raw": "14.950 €",
+      "first_registration": "12/2018",
+      "mileage_km": "108950",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz R 280 CDI Automatik AMG Paket 1.Hand 7 Sitzer\n14.950 €\nFinanzierung ab 136 € mtl.\nUnfallfrei • EZ 12/2018 • 108.950 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Volkswagen T6 Multivan Generation Six 4Motion",
+      "price_raw": "46.950 €",
+      "first_registration": "03/2019",
+      "mileage_km": "94616",
+      "power_kw": "146",
+      "power_hp": "199",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6 Multivan Generation Six 4Motion\n46.950 €\nFinanzierung ab 426 € mtl.\nUnfallfrei • EZ 03/2019 • 94.616 km • 146 kW (199 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 350 d 4Matic Amg Line Panorama",
+      "price_raw": "51.950 €",
+      "first_registration": "04/2021",
+      "mileage_km": "103950",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLE 350 d 4Matic Amg Line Panorama\n51.950 €\nFinanzierung ab 471 € mtl.\nUnfallfrei • EZ 04/2021 • 103.950 km • 200 kW (272 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Porsche Panamera 4.8 V8 GTS Sport Design Burmester",
+      "price_raw": "36.950 €",
+      "first_registration": "07/2012",
+      "mileage_km": "116950",
+      "power_kw": "316",
+      "power_hp": "430",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Panamera 4.8 V8 GTS Sport Design Burmester\n36.950 €\nFinanzierung ab 335 € mtl.\nUnfallfrei • EZ 07/2012 • 116.950 km • 316 kW (430 PS) • Benzin\nBurmester Sound System\nRear Seat Entertain\nInzahlungnahme möglich\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Smart ForTwo Cabrio Automatik Brabus Tailor Made",
+      "price_raw": "16.950 €",
+      "first_registration": "08/2017",
+      "mileage_km": "85616",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Smart ForTwo Cabrio Automatik Brabus Tailor Made\n16.950 €\nFinanzierung ab 154 € mtl.\nUnfallfrei • EZ 08/2017 • 85.616 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Bentley Continental 6.0 W12 Bi-Turbo Flying Spur",
+      "price_raw": "48.950 €",
+      "first_registration": "01/2014",
+      "mileage_km": "101616",
+      "power_kw": "460",
+      "power_hp": "625",
+      "fuel_type": "Benzin",
+      "raw_text": "Bentley Continental 6.0 W12 Bi-Turbo Flying Spur\n48.950 €\nFinanzierung ab 444 € mtl.\nEZ 01/2014 • 101.616 km • 460 kW (625 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Mercedes-Benz Cabrio CLK 350 Amg Paket 1.Hand Comand",
+      "price_raw": "16.950 €",
+      "first_registration": "06/2007",
+      "mileage_km": "76616",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz Cabrio CLK 350 Amg Paket 1.Hand Comand\n16.950 €\nFinanzierung ab 208 € mtl.\nUnfallfrei • EZ 06/2007 • 76.616 km • 200 kW (272 PS) • Benzin\nHarman Kardon Log7\nSport Fahrwerk\nInzahlungnahme möglich\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "BMW Limousine 118 i",
+      "price_raw": "12.500 €",
+      "first_registration": "11/2017",
+      "mileage_km": "32950",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW Limousine 118 i\n12.500 €\nFinanzierung ab 114 € mtl.\nUnfallfrei • EZ 11/2017 • 32.950 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Ford Kuga Titanium",
+      "price_raw": "11.950 €",
+      "first_registration": "02/2018",
+      "mileage_km": "72616",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Kuga Titanium\n11.950 €\nFinanzierung ab 109 € mtl.\nUnfallfrei • EZ 02/2018 • 72.616 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Smart ForTwo coupe Prime Automatik Panorama",
+      "price_raw": "10.500 €",
+      "first_registration": "11/2015",
+      "mileage_km": "72950",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Smart ForTwo coupe Prime Automatik Panorama\n10.500 €\nFinanzierung ab 96 € mtl.\nUnfallfrei • EZ 11/2015 • 72.950 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Porsche Panamera GTS V8 Sport Design Panorama Burmester",
+      "price_raw": "61.950 €",
+      "first_registration": "08/2019",
+      "mileage_km": "110950",
+      "power_kw": "338",
+      "power_hp": "460",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Panamera GTS V8 Sport Design Panorama Burmester\n61.950 €\nFinanzierung ab 562 € mtl.\nUnfallfrei • EZ 08/2019 • 110.950 km • 338 kW (460 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Mercedes-Benz V 250 AVANTGARDE 4MATIC lang",
+      "price_raw": "33.950 €",
+      "first_registration": "06/2018",
+      "mileage_km": "157216",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz V 250 AVANTGARDE 4MATIC lang\n33.950 €\nFinanzierung ab 308 € mtl.\nUnfallfrei • EZ 06/2018 • 157.216 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Smart ForFour Passion Panoramadach",
+      "price_raw": "8.500 €",
+      "first_registration": "03/2019",
+      "mileage_km": "80000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Smart ForFour Passion Panoramadach\n8.500 €\nFinanzierung ab 77 € mtl.\nUnfallfrei • EZ 03/2019 • 80.000 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Nissan Pulsar 1.2 Acenta",
+      "price_raw": "7.500 €",
+      "first_registration": "02/2016",
+      "mileage_km": "69950",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Pulsar 1.2 Acenta\n7.500 €\nFinanzierung ab 68 € mtl.\nUnfallfrei • EZ 02/2016 • 69.950 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "NEUBMW 316i Limousine",
+      "price_raw": "15.950 €",
+      "first_registration": "02/2013",
+      "mileage_km": "27616",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 316i Limousine\n15.950 €\nFinanzierung ab 145 € mtl.\nUnfallfrei • EZ 02/2013 • 27.616 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Land Rover Range Rover Sport 4.4 Autobiography Dynamic Pano",
+      "price_raw": "39.950 €",
+      "first_registration": "04/2017",
+      "mileage_km": "49950",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover Sport 4.4 Autobiography Dynamic Pano\n39.950 €\nFinanzierung ab 362 € mtl.\nUnfallfrei • EZ 04/2017 • 49.950 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(58)"
+    },
+    {
+      "title": "Mercedes-Benz T1 Transporter LF409",
+      "price_raw": "9.500 €",
+      "first_registration": "05/1980",
+      "mileage_km": "47316",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz T1 Transporter LF409\n9.500 €\nFinanzierung ab 101 € mtl.\nRettungswagen • EZ 05/1980 • 47.316 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)221 2920580317",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)221 2920580317"
+    ],
+    "raw_modal_text": "Autohandel May GmbH\n4.7 Sterne\n(101)\nAutohandel May GmbH\nHerzlich willkommen bei Autohandel May GmbH\nAdresse\nTrierer Straße 53\nDE-50674 Köln\nKontakt\nTel.: +49 (0)221 2920580317\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n5 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0005288",
+  "slug": "MotorradZentrumNiederrhein",
+  "url": "https://home.mobile.de/MotorradZentrumNiederrhein",
+  "deep_scraped": true,
+  "telephone": "+49028019884140",
+  "rating_value": "5",
+  "review_count": "201",
+  "vehicle_count": 55,
+  "category_breakdown": {
+    "Motorrad\n(55)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Honda DAX ST 125 MY25 6 Jahre Garantie TZ 10/25",
+      "price_raw": "4.290 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "5",
+      "power_kw": "7",
+      "power_hp": "10",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nHonda DAX ST 125 MY25 6 Jahre Garantie TZ 10/25\n4.290 €¹\nFinanzierung ab 48 € mtl.\nKlein/Leichtkraftrad • EZ 10/2025 • 5 km • 7 kW (10 PS) • 124 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "BMW R nineT Pure Speiche, Wilbers ,Garantie",
+      "price_raw": "8.995 €",
+      "first_registration": "04/2017",
+      "mileage_km": "18995",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R nineT Pure Speiche, Wilbers ,Garantie\n8.995 €\nFinanzierung ab 142 € mtl.\nNaked Bike • EZ 04/2017 • 18.995 km • 81 kW (110 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Indian Scout Bobber 240er Heckumbau Miller Rick Felgen",
+      "price_raw": "15.990 €",
+      "first_registration": "03/2019",
+      "mileage_km": "25768",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Indian Scout Bobber 240er Heckumbau Miller Rick Felgen\n15.990 €\nFinanzierung ab 251 € mtl.\nChopper/Cruiser • EZ 03/2019 • 25.768 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Triumph Tiger 900 GT Tief Viel Zubehör+Garantie",
+      "price_raw": "9.990 €",
+      "first_registration": "02/2021",
+      "mileage_km": "9800",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Triumph Tiger 900 GT Tief Viel Zubehör+Garantie\n9.990 €\nFinanzierung ab 119 € mtl.\nEnduro/Reiseenduro • EZ 02/2021 • 9.800 km • 70 kW (95 PS) • 888 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Indian Scout Sixty Airbrush 180er Umbau Miller",
+      "price_raw": "13.990 €",
+      "first_registration": "08/2020",
+      "mileage_km": "2155",
+      "power_kw": "57",
+      "power_hp": "77",
+      "fuel_type": "Benzin",
+      "raw_text": "Indian Scout Sixty Airbrush 180er Umbau Miller\n13.990 €\nFinanzierung ab 167 € mtl.\nChopper/Cruiser • EZ 08/2020 • 2.155 km • 57 kW (77 PS) • 1.000 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Honda XL 750 Trans Alp mit Topausstattung und Garantie",
+      "price_raw": "8.495 €",
+      "first_registration": "06/2023",
+      "mileage_km": "8300",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda XL 750 Trans Alp mit Topausstattung und Garantie\n8.495 €\nFinanzierung ab 102 € mtl.\nEnduro/Reiseenduro • EZ 06/2023 • 8.300 km • 68 kW (92 PS) • 755 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Indian Sport Chief RT Black Smoke Angebot!!",
+      "price_raw": "20.495 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "1300",
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Benzin",
+      "raw_text": "Indian Sport Chief RT Black Smoke Angebot!!\n20.495 €¹\nFinanzierung ab 244 € mtl.\nChopper/Cruiser • EZ 03/2025 • 1.300 km • 62 kW (84 PS) • 1.890 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Indian Chief Bobber Dark Horse MY 25",
+      "price_raw": "18.590 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "850",
+      "power_kw": "65",
+      "power_hp": "88",
+      "fuel_type": "Benzin",
+      "raw_text": "Indian Chief Bobber Dark Horse MY 25\n18.590 €¹\nFinanzierung ab 222 € mtl.\nChopper/Cruiser • EZ 05/2025 • 850 km • 65 kW (88 PS) • 1.890 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Indian Chief Dark Horse Jekill & Hyde Ape L. Rasten",
+      "price_raw": "20.490 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "950",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Indian Chief Dark Horse Jekill & Hyde Ape L. Rasten\n20.490 €¹\nFinanzierung ab 229 € mtl.\nChopper/Cruiser • EZ 03/2026 • 950 km • 66 kW (90 PS) • 1.890 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Honda CRF 1100 Africa Twin ADV Sports DCT & ES Koffer",
+      "price_raw": "20.590 €¹",
+      "first_registration": "04/2026",
+      "mileage_km": "200",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CRF 1100 Africa Twin ADV Sports DCT & ES Koffer\n20.590 €¹\nFinanzierung ab 230 € mtl.\nEnduro/Reiseenduro • EZ 04/2026 • 200 km • 75 kW (102 PS) • 1.084 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Indian Sport Scout RT Modell 2026 A2 fähig",
+      "price_raw": "16.690 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "1500",
+      "power_kw": "69",
+      "power_hp": "94",
+      "fuel_type": "Benzin",
+      "raw_text": "Indian Sport Scout RT Modell 2026 A2 fähig\n16.690 €¹\nFinanzierung ab 187 € mtl.\nChopper/Cruiser • EZ 03/2026 • 1.500 km • 69 kW (94 PS) • 1.250 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Indian Scout Bobber Li & Tec Motorschutzbügel",
+      "price_raw": "16.495 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "1000",
+      "power_kw": "69",
+      "power_hp": "94",
+      "fuel_type": "Benzin",
+      "raw_text": "Indian Scout Bobber Li & Tec Motorschutzbügel\n16.495 €¹\nFinanzierung ab 185 € mtl.\nChopper/Cruiser • EZ 03/2026 • 1.000 km • 69 kW (94 PS) • 1.250 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Honda CRF 1100 Africa Twin MY26 Wenig KM",
+      "price_raw": "14.990 €¹",
+      "first_registration": "04/2026",
+      "mileage_km": "990",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CRF 1100 Africa Twin MY26 Wenig KM\n14.990 €¹\nFinanzierung ab 168 € mtl.\nEnduro/Reiseenduro • EZ 04/2026 • 990 km • 75 kW (102 PS) • 1.084 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Indian Scout Sixty Classic Black",
+      "price_raw": "12.880 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "352",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Indian Scout Sixty Classic Black\n12.880 €¹\nFinanzierung ab 144 € mtl.\nChopper/Cruiser • EZ 12/2025 • 352 km • 63 kW (86 PS) • 999 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Honda CB 1000 Hornet Sofort Verfügbar",
+      "price_raw": "9.490 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "1100",
+      "power_kw": "112",
+      "power_hp": "152",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CB 1000 Hornet Sofort Verfügbar\n9.490 €¹\nFinanzierung ab 113 € mtl.\nNaked Bike • EZ 07/2025 • 1.100 km • 112 kW (152 PS) • 1.000 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Indian Sport Scout Base mit 107 PS Zul 05/2026",
+      "price_raw": "13.690 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "0",
+      "power_kw": "79",
+      "power_hp": "107",
+      "fuel_type": "Benzin",
+      "raw_text": "Indian Sport Scout Base mit 107 PS Zul 05/2026\n13.690 €¹\nFinanzierung ab 153 € mtl.\nChopper/Cruiser • EZ 05/2026 • 0 km • 79 kW (107 PS) • 1.250 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Honda CB 500 Hornet A2 6 Jahre Garantie",
+      "price_raw": "6.666 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "0",
+      "power_kw": "35",
+      "power_hp": "48",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CB 500 Hornet A2 6 Jahre Garantie\n6.666 €¹\nFinanzierung ab 80 € mtl.\nMotorrad • EZ 06/2025 • 0 km • 35 kW (48 PS) • 471 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Honda XL 750 Transalp MY26 TZ m. Koffer E Clutch",
+      "price_raw": "11.990 €¹",
+      "first_registration": "07/2026",
+      "mileage_km": "0",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda XL 750 Transalp MY26 TZ m. Koffer E Clutch\n11.990 €¹\nFinanzierung ab 134 € mtl.\nEnduro/Reiseenduro • EZ 07/2026 • 0 km • 68 kW (92 PS) • 755 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Honda XL 750 Transalp MY26 TZ 6 J GA E Clutch",
+      "price_raw": "10.950 €¹",
+      "first_registration": "07/2026",
+      "mileage_km": "0",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda XL 750 Transalp MY26 TZ 6 J GA E Clutch\n10.950 €¹\nFinanzierung ab 123 € mtl.\nEnduro/Reiseenduro • EZ 07/2026 • 0 km • 68 kW (92 PS) • 755 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Honda CB 750 Hornet E Clutch Sturzpads MY 26",
+      "price_raw": "8.590 €¹",
+      "first_registration": "04/2026",
+      "mileage_km": "750",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CB 750 Hornet E Clutch Sturzpads MY 26\n8.590 €¹\nFinanzierung ab 96 € mtl.\nNaked Bike • EZ 04/2026 • 750 km • 68 kW (92 PS) • 755 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    },
+    {
+      "title": "Honda Forza 350 Special Edition TZ 04/26",
+      "price_raw": "7.290 €¹",
+      "first_registration": "04/2026",
+      "mileage_km": "0",
+      "power_kw": "22",
+      "power_hp": "30",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda Forza 350 Special Edition TZ 04/26\n7.290 €¹\nFinanzierung ab 82 € mtl.\nRoller/Scooter • EZ 04/2026 • 0 km • 22 kW (30 PS) • 330 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(55)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2801 700491035",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2801 700491035"
+    ],
+    "raw_modal_text": "Motorrad Zentrum Niederrhein GmbH & Co. KG\n5 Sterne\n(201)\nMotorrad Zentrum Niederrhein GmbH & Co. KG\nHerzlich Willkommen bei deinem Honda- und Indian Vertragspartner\n- Honda Motorrad Neufahrzeuge - Indian Motorrad Neufahrzeuge - Gebrauchtfahrzeuge aller Marken\nAdresse\nBruchweg 12\nDE-46509 Xanten\nKontakt\nTel.: +49 (0)2801 700491035\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n16 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

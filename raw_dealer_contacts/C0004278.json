@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0004278",
+  "slug": "IvecoWestNutzfahrzeugeGmbH",
+  "url": "https://home.mobile.de/IvecoWestNutzfahrzeugeGmbH",
+  "deep_scraped": true,
+  "telephone": "+4922195640716",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Iveco eMoovy 35F16E",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "160",
+      "power_hp": "218",
+      "fuel_type": "Elektro",
+      "raw_text": "Iveco eMoovy 35F16E\nPreis auf Anfrage\nNeufahrzeug • Andere Transporter/Lkw bis 7,5 t • 160 kW (218 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)251 2979304803",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)251 2979304803"
+    ],
+    "raw_modal_text": "Iveco West Nutzfahrzeuge GmbH\nIveco West Nutzfahrzeuge GmbH\nAdresse\nDornierweg 11\nDE-48155 Münster\nKontakt\nTel.: +49 (0)251 2979304803\nWir sprechen\nDeutsch, English, Italiano, Polski\nBei mobile.de seit\n8 Monaten\nInternet\nhttps://iveco-west.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

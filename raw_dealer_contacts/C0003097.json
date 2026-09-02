@@ -1,0 +1,28 @@
+{
+  "haendler_id": "C0003097",
+  "slug": "CRAutoforumDuesseldorfGmbH",
+  "url": "https://home.mobile.de/CRAutoforumDuesseldorfGmbH",
+  "deep_scraped": true,
+  "telephone": "+491622509810",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 211 87539566",
+    "mobile_phone": "+49 162 2509810",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 162 2509810",
+      "+49 211 87539566"
+    ],
+    "raw_modal_text": "CR Autoforum Düsseldorf GmbH\nCR Autoforum Düsseldorf GmbH\nAdresse\nPinienstraße 14\nDE-40233 Düsseldorf\nKontakt\nTel.: +49 162 2509810\nTel. 2: +49 211 87539566\nMobil: +49 162 2509810\nWir sprechen\nDeutsch, English, Italiano, Nederlands\nBei mobile.de seit\n3 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

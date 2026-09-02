@@ -1,0 +1,138 @@
+{
+  "haendler_id": "C0002490",
+  "slug": "AYDINLI",
+  "url": "https://home.mobile.de/AYDINLI",
+  "deep_scraped": true,
+  "telephone": "+4901722632641",
+  "rating_value": "4",
+  "review_count": "13",
+  "vehicle_count": 10,
+  "category_breakdown": {
+    "Pkw\n(10)": 10
+  },
+  "vehicle_count_found": 10,
+  "vehicles": [
+    {
+      "title": "Audi Q3 design2.0 TDI Navi 1 Hand Xenon kamera GO",
+      "price_raw": "13.590 €",
+      "first_registration": "02/2016",
+      "mileage_km": "121000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q3 design2.0 TDI Navi 1 Hand Xenon kamera GO\n13.590 €\nFinanzierung ab 110 € mtl.\nUnfallfrei • EZ 02/2016 • 121.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Opel Mokka Innov ecoFlex 4x4 LEDER KAMERA NAVI XENON",
+      "price_raw": "7.999 €",
+      "first_registration": "01/2013",
+      "mileage_km": "91550",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka Innov ecoFlex 4x4 LEDER KAMERA NAVI XENON\n7.999 €\nFinanzierung ab 65 € mtl.\nUnfallfrei • EZ 01/2013 • 91.550 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Dacia Sandero Stepway Klima HU 04/28",
+      "price_raw": "2.999 €",
+      "first_registration": "12/2011",
+      "mileage_km": "113878",
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Sandero Stepway Klima HU 04/28\n2.999 €\nFinanzierung ab 26 € mtl.\nUnfallfrei • EZ 12/2011 • 113.878 km • 62 kW (84 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Audi A4 Avant 40 TDI quattro basis Navi Shz Xenon PDC",
+      "price_raw": "18.199 €",
+      "first_registration": "11/2022",
+      "mileage_km": "149800",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A4 Avant 40 TDI quattro basis Navi Shz Xenon PDC\n18.199 €\nFinanzierung ab 147 € mtl.\nUnfallfrei • EZ 11/2022 • 149.800 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Mazda 2 Lim. 1.3 Kenko Navi PDC Bluetooth Klima",
+      "price_raw": "3.900 €",
+      "first_registration": "12/2013",
+      "mileage_km": "140666",
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 2 Lim. 1.3 Kenko Navi PDC Bluetooth Klima\n3.900 €\nFinanzierung ab 32 € mtl.\nUnfallfrei • EZ 12/2013 • 140.666 km • 62 kW (84 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Opel Astra K Lim. 5-trg. Innovation Start/Stop Kilma",
+      "price_raw": "4.900 €",
+      "first_registration": "12/2015",
+      "mileage_km": "156000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra K Lim. 5-trg. Innovation Start/Stop Kilma\n4.900 €\nFinanzierung ab 40 € mtl.\nUnfallfrei • EZ 12/2015 • 156.000 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Audi A3 Cabriolet ambient 1.4 ULTRA NAV XEN LEDER PDC",
+      "price_raw": "11.500 €",
+      "first_registration": "03/2016",
+      "mileage_km": "204000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 Cabriolet ambient 1.4 ULTRA NAV XEN LEDER PDC\n11.500 €\nFinanzierung ab 93 € mtl.\nUnfallfrei • EZ 03/2016 • 204.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Opel Crossland Innovation Auto. Shz Klim Teilled Nav",
+      "price_raw": "7.999 €",
+      "first_registration": "02/2020",
+      "mileage_km": "185714",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Crossland Innovation Auto. Shz Klim Teilled Nav\n7.999 €\nFinanzierung ab 65 € mtl.\nUnfallfrei • EZ 02/2020 • 185.714 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Kia Sportage Vision 4WD",
+      "price_raw": "7.500 €",
+      "first_registration": "01/2012",
+      "mileage_km": "187440",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Kia Sportage Vision 4WD\n7.500 €\nFinanzierung ab 61 € mtl.\nUnfallfrei • EZ 01/2012 • 187.440 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Opel Mokka Innovation ecoFlex Teilleder Kam. PDC Klim",
+      "price_raw": "4.990 €",
+      "first_registration": "10/2014",
+      "mileage_km": "219476",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Mokka Innovation ecoFlex Teilleder Kam. PDC Klim\n4.990 €\nFinanzierung ab 41 € mtl.\nUnfallfrei • EZ 10/2014 • 219.476 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)211 5422304822",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)211 5422304822"
+    ],
+    "raw_modal_text": "Z&K Automobile\n4 Sterne\n(13)\nAdresse\n­­­Höherweg 349\nDE-40231 ­­­Düsseldorf\nKontakt\nTel.: +49 (0)211 5422304822\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n23 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

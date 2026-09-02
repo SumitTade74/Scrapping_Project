@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0005604",
+  "slug": "PerformanceAutomobileAlexisGkatzinis",
+  "url": "https://home.mobile.de/PerformanceAutomobileAlexisGkatzinis",
+  "deep_scraped": true,
+  "telephone": "+4917642709847",
+  "rating_value": "4.8",
+  "review_count": "22",
+  "vehicle_count": 29,
+  "category_breakdown": {
+    "Pkw\n(29)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz GLE 400/AMG /PANO /H-K /360Kam/SHZ /Airmatic",
+      "price_raw": "29.200 €",
+      "first_registration": "06/2018",
+      "mileage_km": "59000",
+      "power_kw": "245",
+      "power_hp": "333",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLE 400/AMG /PANO /H-K /360Kam/SHZ /Airmatic\n29.200 €\nFinanzierung ab 310 € mtl.\nEZ 06/2018 • 59.000 km • 245 kW (333 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW 430i Gran Coupe/CarPlay/ LED/ Navi/",
+      "price_raw": "23.300 €¹",
+      "first_registration": "01/2020",
+      "mileage_km": "123500",
+      "power_kw": "185",
+      "power_hp": "252",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 430i Gran Coupe/CarPlay/ LED/ Navi/\n23.300 €¹\nFinanzierung ab 248 € mtl.\nEZ 01/2020 • 123.500 km • 185 kW (252 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Porsche Macan S / LED/ PANO/ SHZ/ SBL/ 21 ZOLL",
+      "price_raw": "40.800 €",
+      "first_registration": "01/2020",
+      "mileage_km": "86500",
+      "power_kw": "260",
+      "power_hp": "354",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Macan S / LED/ PANO/ SHZ/ SBL/ 21 ZOLL\n40.800 €\nFinanzierung ab 433 € mtl.\nEZ 01/2020 • 86.500 km • 260 kW (354 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Audi S5 Cabriolet 3.0 TFSI quattro/VIRTUAL/HUD/ACC",
+      "price_raw": "35.900 €",
+      "first_registration": "02/2023",
+      "mileage_km": "85000",
+      "power_kw": "260",
+      "power_hp": "354",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi S5 Cabriolet 3.0 TFSI quattro/VIRTUAL/HUD/ACC\n35.900 €\nFinanzierung ab 381 € mtl.\nEZ 02/2023 • 85.000 km • 260 kW (354 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Ford F 150XL/4x4/SuperCrew/SHZ/SBL/CarPlay",
+      "price_raw": "36.200 €¹",
+      "first_registration": "12/2019",
+      "mileage_km": "93000",
+      "power_kw": "242",
+      "power_hp": "329",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford F 150XL/4x4/SuperCrew/SHZ/SBL/CarPlay\n36.200 €¹\nFinanzierung ab 384 € mtl.\nEZ 12/2019 • 93.000 km • 242 kW (329 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Chevrolet Camaro 6.2 V8/Cabrio//HUD/BOSE//SHZ/SBL",
+      "price_raw": "33.900 €",
+      "first_registration": "12/2018",
+      "mileage_km": "73800",
+      "power_kw": "333",
+      "power_hp": "453",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Camaro 6.2 V8/Cabrio//HUD/BOSE//SHZ/SBL\n33.900 €\nFinanzierung ab 360 € mtl.\nEZ 12/2018 • 73.800 km • 333 kW (453 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Porsche Macan 2.0/BOSE/PANO/SHZ/SBL/CarPlay/",
+      "price_raw": "34.950 €",
+      "first_registration": "09/2020",
+      "mileage_km": "128000",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Macan 2.0/BOSE/PANO/SHZ/SBL/CarPlay/\n34.950 €\nFinanzierung ab 371 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nEZ 09/2020 • 128.000 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Chevrolet Coupe 3.6/Carplay/Led/SHZ/SBL/BOSE",
+      "price_raw": "26.500 €",
+      "first_registration": "03/2020",
+      "mileage_km": "69300",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Coupe 3.6/Carplay/Led/SHZ/SBL/BOSE\n26.500 €\nFinanzierung ab 281 € mtl.\nEZ 03/2020 • 69.300 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Chevrolet Coupe 3.6/ Carplay/ Led / 20 Zoll / ZL1 //",
+      "price_raw": "27.550 €",
+      "first_registration": "05/2019",
+      "mileage_km": "55000",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Coupe 3.6/ Carplay/ Led / 20 Zoll / ZL1 //\n27.550 €\nFinanzierung ab 293 € mtl.\nEZ 05/2019 • 55.000 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Chevrolet Camaro Cabrio 3.6 V6//LED/BOSE/SHZ/SBL/20Zoll",
+      "price_raw": "30.700 €¹",
+      "first_registration": "10/2022",
+      "mileage_km": "81900",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Camaro Cabrio 3.6 V6//LED/BOSE/SHZ/SBL/20Zoll\n30.700 €¹\nFinanzierung ab 326 € mtl.\nEZ 10/2022 • 81.900 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mercedes-Benz S 63 AMG S//Designo/360Kam/21Zoll/Voll",
+      "price_raw": "76.700 €",
+      "first_registration": "07/2016",
+      "mileage_km": "58000",
+      "power_kw": "430",
+      "power_hp": "585",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz S 63 AMG S//Designo/360Kam/21Zoll/Voll\n76.700 €\nFinanzierung ab 814 € mtl.\nEZ 07/2016 • 58.000 km • 430 kW (585 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Chevrolet Camaro Coupé 2.0 / CABRIO /CarPlay/ 20Zoll",
+      "price_raw": "29.600 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "85000",
+      "power_kw": "202",
+      "power_hp": "275",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Camaro Coupé 2.0 / CABRIO /CarPlay/ 20Zoll\n29.600 €¹\nFinanzierung ab 314 € mtl.\nEZ 07/2023 • 85.000 km • 202 kW (275 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Chevrolet Camaro Coupé 2.0 / LED/CarPlay",
+      "price_raw": "28.550 €¹",
+      "first_registration": "09/2023",
+      "mileage_km": "86009",
+      "power_kw": "202",
+      "power_hp": "275",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Camaro Coupé 2.0 / LED/CarPlay\n28.550 €¹\nFinanzierung ab 303 € mtl.\nEZ 09/2023 • 86.009 km • 202 kW (275 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Chevrolet Camaro Coupé 2.0 / LED/CarPlay/ 20Zoll",
+      "price_raw": "28.700 €¹",
+      "first_registration": "09/2023",
+      "mileage_km": "73800",
+      "power_kw": "202",
+      "power_hp": "275",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Camaro Coupé 2.0 / LED/CarPlay/ 20Zoll\n28.700 €¹\nFinanzierung ab 299 € mtl.\nEZ 09/2023 • 73.800 km • 202 kW (275 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Chevrolet Camaro 6.2 V8/BOSE/SHZ/SBL/HUD/PDC/",
+      "price_raw": "43.900 €¹",
+      "first_registration": "12/2023",
+      "mileage_km": "59600",
+      "power_kw": "339",
+      "power_hp": "461",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Camaro 6.2 V8/BOSE/SHZ/SBL/HUD/PDC/\n43.900 €¹\nFinanzierung ab 466 € mtl.\nEZ 12/2023 • 59.600 km • 339 kW (461 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Chevrolet Camaro Coupé 2.0 / LED/CarPlay/20ZOLL/SHZ",
+      "price_raw": "29.500 €",
+      "first_registration": "05/2022",
+      "mileage_km": "35000",
+      "power_kw": "202",
+      "power_hp": "275",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Camaro Coupé 2.0 / LED/CarPlay/20ZOLL/SHZ\n29.500 €\nFinanzierung ab 313 € mtl.\nEZ 05/2022 • 35.000 km • 202 kW (275 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "BMW X5 xDrive 45 e M Sport/Shadow-Line/",
+      "price_raw": "48.900 €",
+      "first_registration": "08/2022",
+      "mileage_km": "135393",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW X5 xDrive 45 e M Sport/Shadow-Line/\n48.900 €\nFinanzierung ab 519 € mtl.\nUnfallfrei • EZ 08/2022 • 135.393 km • 210 kW (286 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Chevrolet Camaro 3.6 V6//LED/BOSE/SHZ/SBL/20Zoll",
+      "price_raw": "31.200 €¹",
+      "first_registration": "09/2023",
+      "mileage_km": "41200",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Camaro 3.6 V6//LED/BOSE/SHZ/SBL/20Zoll\n31.200 €¹\nFinanzierung ab 331 € mtl.\nEZ 09/2023 • 41.200 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Chevrolet Camaro 6.2 V8/BOSE/SHZ/SBL",
+      "price_raw": "42.900 €¹",
+      "first_registration": "01/2024",
+      "mileage_km": "36500",
+      "power_kw": "339",
+      "power_hp": "461",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Camaro 6.2 V8/BOSE/SHZ/SBL\n42.900 €¹\nFinanzierung ab 455 € mtl.\nEZ 01/2024 • 36.500 km • 339 kW (461 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Chevrolet Camaro Coupé 2.0 / LED/CarPlay/20ZOLL/SHZ",
+      "price_raw": "29.350 €",
+      "first_registration": "05/2022",
+      "mileage_km": "24700",
+      "power_kw": "202",
+      "power_hp": "275",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Camaro Coupé 2.0 / LED/CarPlay/20ZOLL/SHZ\n29.350 €\nFinanzierung ab 312 € mtl.\nEZ 05/2022 • 24.700 km • 202 kW (275 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2161 847027582",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2161 847027582"
+    ],
+    "raw_modal_text": "Performance Automobile\n4.8 Sterne\n(22)\nPerformance Automobile Alexis Gkatzinis\nAdresse\nHerrenshoffer Str. 55\nDE-41352 Korschenbroich\nKontakt\nTel.: +49 (0)2161 847027582\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

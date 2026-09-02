@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0005949",
+  "slug": "ROYALAUTOMOBILEWEGBERG",
+  "url": "https://home.mobile.de/ROYALAUTOMOBILEWEGBERG",
+  "deep_scraped": true,
+  "telephone": "+49052017355888",
+  "rating_value": "4.5",
+  "review_count": "26",
+  "vehicle_count": 30,
+  "category_breakdown": {
+    "Pkw\n(30)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz E 400 E T-Modell E 400 4Matic*GEPFLEGT*",
+      "price_raw": "22.490 €",
+      "first_registration": "03/2016",
+      "mileage_km": "144773",
+      "power_kw": "245",
+      "power_hp": "333",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 400 E T-Modell E 400 4Matic*GEPFLEGT*\n22.490 €\nFinanzierung ab 234 € mtl.\nUnfallfrei • EZ 03/2016 • 144.773 km • 245 kW (333 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Audi A3 Cabriolet Ambition*LEDER*XENON*NAVI*SHZ*GARAN",
+      "price_raw": "13.490 €",
+      "first_registration": "02/2011",
+      "mileage_km": "83303",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 Cabriolet Ambition*LEDER*XENON*NAVI*SHZ*GARAN\n13.490 €\nFinanzierung ab 141 € mtl.\nEZ 02/2011 • 83.303 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Mercedes-Benz SLK 200 SLK Roadster Kompressor*GEPFLEGT*",
+      "price_raw": "13.489 €",
+      "first_registration": "08/2010",
+      "mileage_km": "141749",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SLK 200 SLK Roadster Kompressor*GEPFLEGT*\n13.489 €\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 08/2010 • 141.749 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Mercedes-Benz CLS 400 4Matic*LED*DEUTSCHE AUSFÜHRUNG MwSt ausw",
+      "price_raw": "24.490 €¹",
+      "first_registration": "09/2016",
+      "mileage_km": "174594",
+      "power_kw": "245",
+      "power_hp": "333",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLS 400 4Matic*LED*DEUTSCHE AUSFÜHRUNG MwSt ausw\n24.490 €¹\nFinanzierung ab 255 € mtl.\nEZ 09/2016 • 174.594 km • 245 kW (333 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "BMW 650i Gran Coupé xDrive* VOLL AUSSTATTUNG*",
+      "price_raw": "21.490 €",
+      "first_registration": "08/2012",
+      "mileage_km": "164400",
+      "power_kw": "330",
+      "power_hp": "449",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 650i Gran Coupé xDrive* VOLL AUSSTATTUNG*\n21.490 €\nFinanzierung ab 224 € mtl.\nUnfallfrei • EZ 08/2012 • 164.400 km • 330 kW (449 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Mazda 6 Kombi Sports-LineAWD* TOP AUSSTATTUNG*GARANTIE",
+      "price_raw": "16.690 €",
+      "first_registration": "07/2019",
+      "mileage_km": "133892",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "Mazda 6 Kombi Sports-LineAWD* TOP AUSSTATTUNG*GARANTIE\n16.690 €\nFinanzierung ab 177 € mtl.\nUnfallfrei • EZ 07/2019 • 133.892 km • 135 kW (184 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Nissan Micra C+C Premium* KLIMAAUT.*TEILLEDER*ALU*SHZ*",
+      "price_raw": "4.500 €",
+      "first_registration": "01/2006",
+      "mileage_km": "99075",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Micra C+C Premium* KLIMAAUT.*TEILLEDER*ALU*SHZ*\n4.500 €\nFinanzierung ab 48 € mtl.\nEZ 01/2006 • 99.075 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "BMW 335i Cabrio*XENON*LEDER*S.HEFT*DE AUSFÜHRUNG*",
+      "price_raw": "17.990 €",
+      "first_registration": "09/2013",
+      "mileage_km": "208896",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 335i Cabrio*XENON*LEDER*S.HEFT*DE AUSFÜHRUNG*\n17.990 €\nFinanzierung ab 191 € mtl.\nEZ 09/2013 • 208.896 km • 225 kW (306 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Saab 9-3 Cabriolet 1.9 TiD Vector*LEDER*SHZ*GEPFLEGT*",
+      "price_raw": "7.490 €",
+      "first_registration": "07/2007",
+      "mileage_km": "119266",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Saab 9-3 Cabriolet 1.9 TiD Vector*LEDER*SHZ*GEPFLEGT*\n7.490 €\nFinanzierung ab 80 € mtl.\nEZ 07/2007 • 119.266 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Renault Megane II Lim. 3-trg. Avantage*KLIMA*ALLWETTER*",
+      "price_raw": "2.800 €",
+      "first_registration": "05/2008",
+      "mileage_km": "148377",
+      "power_kw": "82",
+      "power_hp": "111",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Megane II Lim. 3-trg. Avantage*KLIMA*ALLWETTER*\n2.800 €\nFinanzierung ab 53 € mtl.\nUnfallfrei • EZ 05/2008 • 148.377 km • 82 kW (111 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Mazda 6 Kombi Kizoku Intense*LED*SHZ*LEDER*RKF*S.-DACH",
+      "price_raw": "11.490 €",
+      "first_registration": "12/2017",
+      "mileage_km": "176536",
+      "power_kw": "129",
+      "power_hp": "175",
+      "fuel_type": "Diesel",
+      "raw_text": "Mazda 6 Kombi Kizoku Intense*LED*SHZ*LEDER*RKF*S.-DACH\n11.490 €\nFinanzierung ab 120 € mtl.\nUnfallfrei • EZ 12/2017 • 176.536 km • 129 kW (175 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Jaguar X-Type 2.2 D*KLIMAAUT.*SHZ*AHK*GEPFLEGT*GARANTIE",
+      "price_raw": "5.490 €",
+      "first_registration": "11/2006",
+      "mileage_km": "128024",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Diesel",
+      "raw_text": "Jaguar X-Type 2.2 D*KLIMAAUT.*SHZ*AHK*GEPFLEGT*GARANTIE\n5.490 €\nFinanzierung ab 59 € mtl.\nUnfallfrei • EZ 11/2006 • 128.024 km • 107 kW (145 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Subaru Outback/Legacy*TOP AUSSTATTUNG*GEPFLEGT*S.HEFT",
+      "price_raw": "7.490 €",
+      "first_registration": "09/2012",
+      "mileage_km": "171330",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Subaru Outback/Legacy*TOP AUSSTATTUNG*GEPFLEGT*S.HEFT\n7.490 €\nFinanzierung ab 78 € mtl.\nUnfallfrei • EZ 09/2012 • 171.330 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Astra Cabrio 1.8 Linea Rossa* GEPFLEGT*GARANTIE*",
+      "price_raw": "5.800 €",
+      "first_registration": "06/2003",
+      "mileage_km": "117993",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra Cabrio 1.8 Linea Rossa* GEPFLEGT*GARANTIE*\n5.800 €\nFinanzierung ab 62 € mtl.\nUnfallfrei • EZ 06/2003 • 117.993 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Toyota Verso Executive*XENON*SHZ*RKF*AHK* 7-SITZER*",
+      "price_raw": "7.690 €",
+      "first_registration": "05/2010",
+      "mileage_km": "169297",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Toyota Verso Executive*XENON*SHZ*RKF*AHK* 7-SITZER*\n7.690 €\nFinanzierung ab 82 € mtl.\nUnfallfrei • EZ 05/2010 • 169.297 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "BMW X1 18 d xDrive*BI-XENON*SHZ*PDC*S.HEFT*GEPFLEGT*",
+      "price_raw": "8.490 €",
+      "first_registration": "10/2014",
+      "mileage_km": "215616",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X1 18 d xDrive*BI-XENON*SHZ*PDC*S.HEFT*GEPFLEGT*\n8.490 €\nFinanzierung ab 91 € mtl.\nUnfallfrei • EZ 10/2014 • 215.616 km • 105 kW (143 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Audi A1 Sportback Sport*XENON*SHZ*PDC*S.HEFT*NAVI*",
+      "price_raw": "9.490 €",
+      "first_registration": "01/2017",
+      "mileage_km": "218038",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A1 Sportback Sport*XENON*SHZ*PDC*S.HEFT*NAVI*\n9.490 €\nFinanzierung ab 101 € mtl.\nEZ 01/2017 • 218.038 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Nissan Qashqai Tekna*XENON*LEDER*NAVI*RKF* PANO-DACH*",
+      "price_raw": "6.500 €",
+      "first_registration": "10/2009",
+      "mileage_km": "185157",
+      "power_kw": "104",
+      "power_hp": "141",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Qashqai Tekna*XENON*LEDER*NAVI*RKF* PANO-DACH*\n6.500 €\nFinanzierung ab 69 € mtl.\nEZ 10/2009 • 185.157 km • 104 kW (141 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Mitsubishi Pajero 3.2 DI-D Top*XENON*LEDER*AHK*7-SITZER*",
+      "price_raw": "19.490 €",
+      "first_registration": "08/2015",
+      "mileage_km": "206690",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Mitsubishi Pajero 3.2 DI-D Top*XENON*LEDER*AHK*7-SITZER*\n19.490 €\nFinanzierung ab 207 € mtl.\nEZ 08/2015 • 206.690 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Volvo V70 Kombi Black Edition*TOP AUSSTATTUNG*AHK*",
+      "price_raw": "13.990 €",
+      "first_registration": "05/2015",
+      "mileage_km": "209530",
+      "power_kw": "158",
+      "power_hp": "215",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo V70 Kombi Black Edition*TOP AUSSTATTUNG*AHK*\n13.990 €\nFinanzierung ab 149 € mtl.\nEZ 05/2015 • 209.530 km • 158 kW (215 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5201 180481939",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5201 180481939"
+    ],
+    "raw_modal_text": "Autozentrum Halle (Westfalen)\n4.5 Sterne\n(26)\nAutozentrum Halle (Westfalen)\nAdresse\nBrackweder Str. 57\nDE-33790 Halle (Westfalen)\nKontakt\nTel.: +49 (0)5201 180481939\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n4 Jahren\nInternet\nhttps://autozentrum-halle.com/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

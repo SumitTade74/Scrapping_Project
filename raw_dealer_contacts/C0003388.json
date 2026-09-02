@@ -1,0 +1,249 @@
+{
+  "haendler_id": "C0003388",
+  "slug": "EIAutomobile",
+  "url": "https://home.mobile.de/EIAutomobile",
+  "deep_scraped": true,
+  "telephone": "+49015734365140",
+  "rating_value": "4",
+  "review_count": "17",
+  "vehicle_count": 11,
+  "category_breakdown": {
+    "Pkw\n(10)": 10,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 10
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Audi S6 Avant 3.0 TDI quattro Standhzg Matrix 360°",
+      "price_raw": "21.000 €¹",
+      "first_registration": "01/2020",
+      "mileage_km": "84533",
+      "power_kw": "257",
+      "power_hp": "349",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi S6 Avant 3.0 TDI quattro Standhzg Matrix 360°\n21.000 €¹\nFinanzierung ab 223 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 01/2020 • 84.533 km • 257 kW (349 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Volkswagen Crafter Automatik 35 mittellang Hochdach FWD",
+      "price_raw": "7.750 €¹",
+      "first_registration": "03/2019",
+      "mileage_km": "126716",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter Automatik 35 mittellang Hochdach FWD\n7.750 €¹\nFinanzierung ab 83 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 03/2019 • 126.716 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "BMW 540 5 Touring 540 d xDrive",
+      "price_raw": "17.650 €¹",
+      "first_registration": "01/2024",
+      "mileage_km": "119811",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 540 5 Touring 540 d xDrive\n17.650 €¹\nFinanzierung ab 188 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 01/2024 • 119.811 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Mitsubishi Pajero 3.2 DI-D",
+      "price_raw": "11.750 €¹",
+      "first_registration": "05/2018",
+      "mileage_km": "97161",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mitsubishi Pajero 3.2 DI-D\n11.750 €¹\nFinanzierung ab 125 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 05/2018 • 97.161 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Audi e-tron 50 quattro advanced",
+      "price_raw": "17.250 €",
+      "first_registration": "07/2020",
+      "mileage_km": "73703",
+      "power_kw": "230",
+      "power_hp": "313",
+      "fuel_type": "Elektro",
+      "raw_text": "Audi e-tron 50 quattro advanced\n17.250 €\nFinanzierung ab 183 € mtl.\nBeschädigt • Unfallfrei • EZ 07/2020 • 73.703 km • 230 kW (313 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "NEUDacia Duster II Comfort 4WD",
+      "price_raw": "6.750 €",
+      "first_registration": "07/2021",
+      "mileage_km": "76025",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUDacia Duster II Comfort 4WD\n6.750 €\nFinanzierung ab 72 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 07/2021 • 76.025 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Hyundai i20 Intro Edition Mild-Hybrid Automatik",
+      "price_raw": "4.500 €",
+      "first_registration": "01/2021",
+      "mileage_km": "61378",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Hybrid",
+      "raw_text": "Hyundai i20 Intro Edition Mild-Hybrid Automatik\n4.500 €\nFinanzierung ab 48 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 01/2021 • 61.378 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "NEUJaguar E-Pace E-PACE R-Dynamic S",
+      "price_raw": "6.500 €¹",
+      "first_registration": "06/2019",
+      "mileage_km": "129382",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUJaguar E-Pace E-PACE R-Dynamic S\n6.500 €¹\nFinanzierung ab 69 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 06/2019 • 129.382 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Skoda Scala Monte Carlo",
+      "price_raw": "6.450 €",
+      "first_registration": "10/2023",
+      "mileage_km": "36900",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Scala Monte Carlo\n6.450 €\nFinanzierung ab 69 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 10/2023 • 36.900 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Maxus eDeliver 3 Kasten L2H1 50 KWH Klima",
+      "price_raw": "13.350 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "15063",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Elektro",
+      "raw_text": "Maxus eDeliver 3 Kasten L2H1 50 KWH Klima\n13.350 €¹\nFinanzierung ab 142 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 05/2023 • 15.063 km • 90 kW (122 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Audi S6 Avant 3.0 TDI quattro Standhzg Matrix 360°",
+      "price_raw": "21.000 €¹",
+      "first_registration": "01/2020",
+      "mileage_km": "84533",
+      "power_kw": "257",
+      "power_hp": "349",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi S6 Avant 3.0 TDI quattro Standhzg Matrix 360°\n21.000 €¹\nFinanzierung ab 223 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 01/2020 • 84.533 km • 257 kW (349 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Volkswagen Crafter Automatik 35 mittellang Hochdach FWD",
+      "price_raw": "7.750 €¹",
+      "first_registration": "03/2019",
+      "mileage_km": "126716",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter Automatik 35 mittellang Hochdach FWD\n7.750 €¹\nFinanzierung ab 83 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 03/2019 • 126.716 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "BMW 540 5 Touring 540 d xDrive",
+      "price_raw": "17.650 €¹",
+      "first_registration": "01/2024",
+      "mileage_km": "119811",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 540 5 Touring 540 d xDrive\n17.650 €¹\nFinanzierung ab 188 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 01/2024 • 119.811 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Mitsubishi Pajero 3.2 DI-D",
+      "price_raw": "11.750 €¹",
+      "first_registration": "05/2018",
+      "mileage_km": "97161",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mitsubishi Pajero 3.2 DI-D\n11.750 €¹\nFinanzierung ab 125 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 05/2018 • 97.161 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Audi e-tron 50 quattro advanced",
+      "price_raw": "17.250 €",
+      "first_registration": "07/2020",
+      "mileage_km": "73703",
+      "power_kw": "230",
+      "power_hp": "313",
+      "fuel_type": "Elektro",
+      "raw_text": "Audi e-tron 50 quattro advanced\n17.250 €\nFinanzierung ab 183 € mtl.\nBeschädigt • Unfallfrei • EZ 07/2020 • 73.703 km • 230 kW (313 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "NEUDacia Duster II Comfort 4WD",
+      "price_raw": "6.750 €",
+      "first_registration": "07/2021",
+      "mileage_km": "76025",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUDacia Duster II Comfort 4WD\n6.750 €\nFinanzierung ab 72 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 07/2021 • 76.025 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Hyundai i20 Intro Edition Mild-Hybrid Automatik",
+      "price_raw": "4.500 €",
+      "first_registration": "01/2021",
+      "mileage_km": "61378",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Hybrid",
+      "raw_text": "Hyundai i20 Intro Edition Mild-Hybrid Automatik\n4.500 €\nFinanzierung ab 48 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 01/2021 • 61.378 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "NEUJaguar E-Pace E-PACE R-Dynamic S",
+      "price_raw": "6.500 €¹",
+      "first_registration": "06/2019",
+      "mileage_km": "129382",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUJaguar E-Pace E-PACE R-Dynamic S\n6.500 €¹\nFinanzierung ab 69 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 06/2019 • 129.382 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Skoda Scala Monte Carlo",
+      "price_raw": "6.450 €",
+      "first_registration": "10/2023",
+      "mileage_km": "36900",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Scala Monte Carlo\n6.450 €\nFinanzierung ab 69 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 10/2023 • 36.900 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Maxus eDeliver 3 Kasten L2H1 50 KWH Klima",
+      "price_raw": "13.350 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "15063",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Elektro",
+      "raw_text": "Maxus eDeliver 3 Kasten L2H1 50 KWH Klima\n13.350 €¹\nFinanzierung ab 142 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 05/2023 • 15.063 km • 90 kW (122 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2206 905458205",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2206 905458205"
+    ],
+    "raw_modal_text": "E.I.Automobile\n4 Sterne\n(17)\nE.I.Automobile\nAdresse\nWeberstr. 12\nDE-51491 Overath\nKontakt\nTel.: +49 (0)2206 905458205\nWir sprechen\nDeutsch\nBei mobile.de seit\n15 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

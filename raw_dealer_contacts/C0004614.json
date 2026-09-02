@@ -1,0 +1,28 @@
+{
+  "haendler_id": "C0004614",
+  "slug": "KfzWerkstattTaxiGarage",
+  "url": "https://home.mobile.de/KfzWerkstattTaxiGarage",
+  "deep_scraped": true,
+  "telephone": null,
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 221 3403564",
+    "mobile_phone": "+49 173 1696503",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 221 3403564",
+      "+49 173 1696503"
+    ],
+    "raw_modal_text": "Kfz Werkstatt - Taxi Garage\nKfz Werkstatt - Taxi Garage\nAdresse\nBonner Wall 37 C\nDE-50677 Köln\nKontakt\nTel. 2: +49 221 3403564\nMobil: +49 173 1696503\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

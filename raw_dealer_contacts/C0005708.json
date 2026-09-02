@@ -1,0 +1,105 @@
+{
+  "haendler_id": "C0005708",
+  "slug": "ProCampIhrReisemobilprofi",
+  "url": "https://home.mobile.de/ProCampIhrReisemobilprofi",
+  "deep_scraped": true,
+  "telephone": "+490282112162",
+  "rating_value": "4.7",
+  "review_count": "114",
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(7)": 7
+  },
+  "vehicle_count_found": 7,
+  "vehicles": [
+    {
+      "title": "Laika Ecovip 309 -Einzelbetten-AUTOMATIK",
+      "price_raw": "44.890 €",
+      "first_registration": "02/2014",
+      "mileage_km": "111780",
+      "power_kw": "109",
+      "power_hp": "148",
+      "fuel_type": "Diesel",
+      "raw_text": "Laika Ecovip 309 -Einzelbetten-AUTOMATIK\n44.890 €\nFinanzierung ab 476 € mtl.\nTeilintegrierter • 6.990 mm • Bis 4.000 kg • EZ 02/2014 • 111.780 km • 109 kW (148 PS) • Diesel\n2x Klima - Sat+2xTV\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(7)"
+    },
+    {
+      "title": "Bürstner Lyseo Time I 734 G -- UNIKAT ---",
+      "price_raw": "58.890 €¹",
+      "first_registration": "03/2018",
+      "mileage_km": "121200",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Bürstner Lyseo Time I 734 G -- UNIKAT ---\n58.890 €¹\nFinanzierung ab 625 € mtl.\nIntegrierter • 7.430 mm • Bis 4.090 kg • EZ 03/2018 • 121.200 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(7)"
+    },
+    {
+      "title": "Carthago Chic C-line T 4.9 -AUTOMATIK-Einzelbetten",
+      "price_raw": "55.555 €",
+      "first_registration": "03/2011",
+      "mileage_km": "87890",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Diesel",
+      "raw_text": "Carthago Chic C-line T 4.9 -AUTOMATIK-Einzelbetten\n55.555 €\nFinanzierung ab 589 € mtl.\nTeilintegrierter • 7.350 mm • Bis 4.250 kg • EZ 03/2011 • 87.890 km • 115 kW (156 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(7)"
+    },
+    {
+      "title": "HYMER / ERIBA / HYMERCAR B-Klasse SL 674 1. Hand - 3.0l 156PS",
+      "price_raw": "49.999 €",
+      "first_registration": "04/2010",
+      "mileage_km": "129200",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Diesel",
+      "raw_text": "HYMER / ERIBA / HYMERCAR B-Klasse SL 674 1. Hand - 3.0l 156PS\n49.999 €\nFinanzierung ab 531 € mtl.\nIntegrierter • 7.300 mm • Bis 4.000 kg • EZ 04/2010 • 129.200 km • 115 kW (156 PS) • Diesel\nKeramik-Zerhacker-Toi\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(7)"
+    },
+    {
+      "title": "Laika Rexosline 800L Iveco 5.4to - hydr.Hubstützen-",
+      "price_raw": "59.999 €",
+      "first_registration": "07/2009",
+      "mileage_km": "78990",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Laika Rexosline 800L Iveco 5.4to - hydr.Hubstützen-\n59.999 €\nFinanzierung ab 637 € mtl.\nIntegrierter • 8.300 mm • Bis 5.400 kg • EZ 07/2009 • 78.990 km • 130 kW (177 PS) • Diesel\nALDE-Lithium-Solar\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(7)"
+    },
+    {
+      "title": "Eura Mobil Integra Line 725 QB 1.Hand - nur 15.000km",
+      "price_raw": "75.890 €",
+      "first_registration": "08/2018",
+      "mileage_km": "15000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Eura Mobil Integra Line 725 QB 1.Hand - nur 15.000km\n75.890 €\nFinanzierung ab 805 € mtl.\nIntegrierter • 7.410 mm • Bis 3.850 kg • EZ 08/2018 • 14.850 km • 96 kW (131 PS) • Diesel\nALDE + Lihtium\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(7)"
+    },
+    {
+      "title": "Eura Mobil Integra 890 QB SONDERMODELL \"S-P-S\"",
+      "price_raw": "115.000 €",
+      "first_registration": "06/2018",
+      "mileage_km": "68200",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Eura Mobil Integra 890 QB SONDERMODELL \"S-P-S\"\n115.000 €\nFinanzierung ab 1.220 € mtl.\nIntegrierter • 8.990 mm • Bis 5.500 kg • EZ 06/2018 • 68.200 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(7)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2821 736441911",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2821 736441911"
+    ],
+    "raw_modal_text": "ProCamp - Ihr Reisemobilprofi\n4.7 Sterne\n(114)\nProCamp - Ihr Reisemobilprofi\nAdresse\nBedburger Weide 37\nDE-47551 Bedburg-Hau\nKontakt\nTel.: +49 (0)2821 736441911\nWir sprechen\nDeutsch, English, Italiano, Nederlands\nBei mobile.de seit\n11 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

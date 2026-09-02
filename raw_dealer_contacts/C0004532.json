@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0004532",
+  "slug": "KFZHaendlerMostaphaElAdnaniWINNERSLUXURYDUESSELDORF",
+  "url": "https://home.mobile.de/KFZHaendlerMostaphaElAdnaniWINNERSLUXURYDUESSELDORF",
+  "deep_scraped": true,
+  "telephone": "+4915569396044",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Volkswagen Tiguan R-Line 4Motion PANO",
+      "price_raw": "29.000 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "138000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan R-Line 4Motion PANO\n29.000 €¹\nFinanzierung ab 308 € mtl.\nUnfallfrei • EZ 12/2022 • 138.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)211 8220400622",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)211 8220400622"
+    ],
+    "raw_modal_text": "winners Luxury\nKFZ Händler Mostapha El Adnani WINNERS LUXURY DÜSSELDORF\nAdresse\nLothringerstr 107\nDE-46045 Oberhausen\nKontakt\nTel.: +49 (0)211 8220400622\nWir sprechen\nDeutsch\nBei mobile.de seit\n10 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

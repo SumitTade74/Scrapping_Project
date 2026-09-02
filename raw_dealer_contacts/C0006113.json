@@ -1,0 +1,257 @@
+{
+  "haendler_id": "C0006113",
+  "slug": "SCHULTZ-PREMIUM",
+  "url": "https://home.mobile.de/SCHULTZ-PREMIUM",
+  "deep_scraped": true,
+  "telephone": "+492117377740",
+  "rating_value": "5",
+  "review_count": "145",
+  "vehicle_count": 24,
+  "category_breakdown": {
+    "Pkw\n(24)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Bentley Bentayga S V8 // BENTLEY DÜSSELDORF",
+      "price_raw": "254.900 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "7900",
+      "power_kw": "404",
+      "power_hp": "549",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nBentley Bentayga S V8 // BENTLEY DÜSSELDORF\n254.900 €¹\nUnfallfrei • EZ 05/2025 • 7.900 km • 404 kW (549 PS) • Benzin\nTouring Specification\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Flying Spur W12 // BENTLEY DÜSSELDORF",
+      "price_raw": "89.900 €",
+      "first_registration": "04/2017",
+      "mileage_km": "56830",
+      "power_kw": "460",
+      "power_hp": "625",
+      "fuel_type": "Benzin",
+      "raw_text": "Bentley Flying Spur W12 // BENTLEY DÜSSELDORF\n89.900 €\nFinanzierung ab 954 € mtl.\nUnfallfrei • EZ 04/2017 • 56.830 km • 460 kW (625 PS) • Benzin\nMulliner Driving Spec\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Bentayga W12 // BENTLEY DÜSSELDORF",
+      "price_raw": "99.900 €",
+      "first_registration": "01/2017",
+      "mileage_km": "61150",
+      "power_kw": "447",
+      "power_hp": "608",
+      "fuel_type": "Benzin",
+      "raw_text": "Bentley Bentayga W12 // BENTLEY DÜSSELDORF\n99.900 €\nFinanzierung ab 1.060 € mtl.\nEZ 01/2017 • 61.150 km • 447 kW (608 PS) • Benzin\nTouring Spec\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Bentayga V8 First Edition // BENTLEY DÜSSELDORF",
+      "price_raw": "179.900 €¹",
+      "first_registration": "01/2021",
+      "mileage_km": "11200",
+      "power_kw": "404",
+      "power_hp": "549",
+      "fuel_type": "Benzin",
+      "raw_text": "Bentley Bentayga V8 First Edition // BENTLEY DÜSSELDORF\n179.900 €¹\nFinanzierung ab 1.908 € mtl.\nUnfallfrei • EZ 01/2021 • 11.200 km • 404 kW (549 PS) • Benzin\nBlack Specification\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Porsche 992 GT3RS Weissach*PPF*Lift*Carbkäfig*Sonderwun.",
+      "price_raw": "319.900 €",
+      "first_registration": "05/2025",
+      "mileage_km": "6620",
+      "power_kw": "386",
+      "power_hp": "525",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 992 GT3RS Weissach*PPF*Lift*Carbkäfig*Sonderwun.\n319.900 €\nUnfallfrei • EZ 05/2025 • 6.620 km • 386 kW (525 PS) • Benzin\nWeissach Paket\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Lamborghini Huracán STO+Ducati Streetfighter V4 (One of 63)",
+      "price_raw": "514.900 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "710",
+      "power_kw": "471",
+      "power_hp": "640",
+      "fuel_type": "Benzin",
+      "raw_text": "Lamborghini Huracán STO+Ducati Streetfighter V4 (One of 63)\n514.900 €¹\nUnfallfrei • EZ 07/2023 • 710 km • 471 kW (640 PS) • Benzin\n-- l/100km (komb.) • 331 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Bentayga S V8 // BENTLEY DÜSSELDORF",
+      "price_raw": "254.900 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "7900",
+      "power_kw": "404",
+      "power_hp": "549",
+      "fuel_type": "Benzin",
+      "raw_text": "Bentley Bentayga S V8 // BENTLEY DÜSSELDORF\n254.900 €¹\nUnfallfrei • EZ 05/2025 • 7.900 km • 404 kW (549 PS) • Benzin\nTouring Specification\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Bentayga Speed // BENTLEY DÜSSELDORF",
+      "price_raw": "324.900 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "5500",
+      "power_kw": "478",
+      "power_hp": "650",
+      "fuel_type": "Benzin",
+      "raw_text": "Bentley Bentayga Speed // BENTLEY DÜSSELDORF\n324.900 €¹\nUnfallfrei • Vorführfahrzeug • EZ 12/2025 • 5.500 km • 478 kW (650 PS) • Benzin\n13,1 l/100km (komb.) • 298 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nTitan Sportabgas\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Continental GTC Speed MY25 // BENTLEY DÜSSELDORF",
+      "price_raw": "339.900 €¹",
+      "first_registration": "01/2025",
+      "mileage_km": "4950",
+      "power_kw": "575",
+      "power_hp": "782",
+      "fuel_type": "Hybrid",
+      "raw_text": "Bentley Continental GTC Speed MY25 // BENTLEY DÜSSELDORF\n339.900 €¹\nUnfallfrei • Jahreswagen • EZ 01/2025 • 4.950 km • 575 kW (782 PS) • Hybrid (Benzin/Elektro)\nFirst Edition Spec.\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Flying Spur Speed // BENTLEY DÜSSELDORF",
+      "price_raw": "289.900 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "5100",
+      "power_kw": "575",
+      "power_hp": "782",
+      "fuel_type": "Hybrid",
+      "raw_text": "Bentley Flying Spur Speed // BENTLEY DÜSSELDORF\n289.900 €¹\nUnfallfrei • Vorführfahrzeug • EZ 06/2025 • 5.100 km • 575 kW (782 PS) • Hybrid (Benzin/Elektro)\nFirst Edition Spec.\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Continental GT Azure // BENTLEY DÜSSELDORF",
+      "price_raw": "269.900 €",
+      "first_registration": "08/2025",
+      "mileage_km": "4750",
+      "power_kw": "500",
+      "power_hp": "680",
+      "fuel_type": "Hybrid",
+      "raw_text": "Bentley Continental GT Azure // BENTLEY DÜSSELDORF\n269.900 €\nUnfallfrei • EZ 08/2025 • 4.750 km • 500 kW (680 PS) • Hybrid (Benzin/Elektro)\nAkrapovic Abgasanlage\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Continental GT Azure // BENTLEY DÜSSELDORF",
+      "price_raw": "284.900 €¹",
+      "first_registration": "09/2025",
+      "mileage_km": "4500",
+      "power_kw": "500",
+      "power_hp": "680",
+      "fuel_type": "Hybrid",
+      "raw_text": "Bentley Continental GT Azure // BENTLEY DÜSSELDORF\n284.900 €¹\nEZ 09/2025 • 4.500 km • 500 kW (680 PS) • Hybrid (Benzin/Elektro)\n\"Naim for Bentley\"\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Flying Spur Speed // BENTLEY DÜSSELDORF",
+      "price_raw": "324.900 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "1800",
+      "power_kw": "575",
+      "power_hp": "782",
+      "fuel_type": "Hybrid",
+      "raw_text": "Bentley Flying Spur Speed // BENTLEY DÜSSELDORF\n324.900 €¹\nUnfallfrei • Vorführfahrzeug • EZ 03/2026 • 1.800 km • 575 kW (782 PS) • Hybrid (Benzin/Elektro)\n19,4 kWh/100km + 4,4 l/100km (gew. komb.), 10,7 l/100km (entladen, komb.) • 100 g CO₂/km (gew. komb.) • CO₂-Klasse B (gew. komb.), G (entladen, komb.)\nBlackline Spec\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Continental GT Speed // BENTLEY DÜSSELDORF",
+      "price_raw": "339.900 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "2750",
+      "power_kw": "575",
+      "power_hp": "782",
+      "fuel_type": "Hybrid",
+      "raw_text": "Bentley Continental GT Speed // BENTLEY DÜSSELDORF\n339.900 €¹\nUnfallfrei • Vorführfahrzeug • EZ 05/2026 • 2.750 km • 575 kW (782 PS) • Hybrid (Benzin/Elektro)\n28,3 kWh/100km + 10,3 l/100km (gew. komb.), 10,3 l/100km (entladen, komb.) • 93 g CO₂/km (gew. komb.) • CO₂-Klasse B (gew. komb.), G (entladen, komb.)\nBlackline Spec\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Continental GTC S // BENTLEY DÜSSELDORF",
+      "price_raw": "359.900 €¹",
+      "first_registration": "04/2026",
+      "mileage_km": "1800",
+      "power_kw": "500",
+      "power_hp": "680",
+      "fuel_type": "Hybrid",
+      "raw_text": "Bentley Continental GTC S // BENTLEY DÜSSELDORF\n359.900 €¹\nUnfallfrei • Vorführfahrzeug • EZ 04/2026 • 1.800 km • 500 kW (680 PS) • Hybrid (Benzin/Elektro)\n19,9 kWh/100km + 4,3 l/100km (gew. komb.), 10,6 l/100km (entladen, komb.) • 98 g CO₂/km (gew. komb.) • CO₂-Klasse C (gew. komb.), G (entladen, komb.)\nTitan Sportabgas\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Bentayga V8 // BENTLEY DÜSSELDORF",
+      "price_raw": "255.417 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "404",
+      "power_hp": "549",
+      "fuel_type": "Benzin",
+      "raw_text": "Bentley Bentayga V8 // BENTLEY DÜSSELDORF\n255.417 €¹\nNeuwagen • 404 kW (549 PS) • Benzin\n13,0 l/100km (komb.) • 296 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nTouring Specification\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Bentayga V8 Azure // BENTLEY DÜSSELDORF",
+      "price_raw": "299.235 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "404",
+      "power_hp": "549",
+      "fuel_type": "Benzin",
+      "raw_text": "Bentley Bentayga V8 Azure // BENTLEY DÜSSELDORF\n299.235 €¹\nNeuwagen • 404 kW (549 PS) • Benzin\n12,8 l/100km (komb.) • 296 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nNaim Audio\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Continental GTC // BENTLEY DÜSSELDORF",
+      "price_raw": "327.460 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "500",
+      "power_hp": "680",
+      "fuel_type": "Hybrid",
+      "raw_text": "Bentley Continental GTC // BENTLEY DÜSSELDORF\n327.460 €¹\nNeuwagen • 500 kW (680 PS) • Hybrid (Benzin/Elektro)\n19,9 kWh/100km + 4,3 l/100km (gew. komb.), 10,6 l/100km (entladen, komb.) • 98 g CO₂/km (gew. komb.) • CO₂-Klasse C (gew. komb.), G (entladen, komb.)\nTouring Spec\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Continental GTC Speed // BENTLEY DÜSSELDORF",
+      "price_raw": "413.384 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "575",
+      "power_hp": "782",
+      "fuel_type": "Hybrid",
+      "raw_text": "Bentley Continental GTC Speed // BENTLEY DÜSSELDORF\n413.384 €¹\nNeuwagen • 575 kW (782 PS) • Hybrid (Benzin/Elektro)\n28,8 kWh/100km + 10,6 l/100km (gew. komb.), 10,6 l/100km (entladen, komb.) • 98 g CO₂/km (gew. komb.) • CO₂-Klasse C (gew. komb.), G (entladen, komb.)\nBlackline Spec\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Continental GTC Azure // BENTLEY DÜSSELDORF",
+      "price_raw": "381.598 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "500",
+      "power_hp": "680",
+      "fuel_type": "Hybrid",
+      "raw_text": "Bentley Continental GTC Azure // BENTLEY DÜSSELDORF\n381.598 €¹\nNeuwagen • 500 kW (680 PS) • Hybrid (Benzin/Elektro)\n28,9 kWh/100km + 10,6 l/100km (gew. komb.), 10,6 l/100km (entladen, komb.) • 98 g CO₂/km (gew. komb.) • CO₂-Klasse C (gew. komb.), G (entladen, komb.)\nCarbon-Keramik Bremsen\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Bentley Continental GT Mulliner // BENTLEY DÜSSELDORF",
+      "price_raw": "373.650 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "575",
+      "power_hp": "782",
+      "fuel_type": "Hybrid",
+      "raw_text": "Bentley Continental GT Mulliner // BENTLEY DÜSSELDORF\n373.650 €¹\nNeuwagen • 575 kW (782 PS) • Hybrid (Benzin/Elektro)\n28,3 kWh/100km + 10,3 l/100km (gew. komb.), 10,3 l/100km (entladen, komb.) • 93 g CO₂/km (gew. komb.) • CO₂-Klasse B (gew. komb.), G (entladen, komb.)\nMulliner Blackline\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [],
+    "raw_modal_text": "Bentley Düsseldorf - Gottfried Schultz Premium GmbH\n5 Sterne\n(145)\nBENTLEY DÜSSELDORF Gottfried Schultz Premium GmbH\nBentley Düsseldorf\nService, Reparatur & Ersatzteile\n\nUm die Leistung und den einwandfreien Zustand Ihres Bentley zu erhalten, ist eine regelmäßige Wartung unerlässlich.\n\nDie in unserem Werk ausgebildeten Techniker zeichnen sich durch außergewöhnliche Fachkenntnis aus, berücksichtigen jedes Detail und montieren nur Originalersatzteile.\n\nDank dieses Kundendienstes, haben Sie die Gewissheit, dass Ihr Fahrzeug immer optimal in Form gehalten wird.\n\nUnsere Servicezeiten\n\nMontag 07.30 - 16.45 h\n\nDienstag 07.30 - 16.45 h\n\nMittwoch 07.30 - 16.45 h\n\nDonnerstag 07.30 - 16.45 h\n\nFreitag 07.30 - 15.45 h\n\n\n\n\nTel. +49 (0)211 - 73 77 74-73\n\nFax. +49 (0)211 - 73 77 74-63\n\n\n\n\nIhre Ansprechpartner:\n\nStephan Kallweit\n\nAnja Kamp\n\nRolls-Royce - built in Crewe\n\nAuch Ihr in Crewe gebauter Rolls-Royce (alle Modelle bis 2002) erfährt bei uns genau die Wertschätzung und Pflege, die er benötigt und die ihm zusteht. Selbstverständlich werden auch hier ausschließlich Originalersatzteile verwendet.\n\nBugatti Service\n\nAls zertifizierte Bugatti-Servicestation werden bei uns Inspektionen, Wartungen und Reparaturen durchgeführt, sowie Originalersatzteile geliefert.\n\nUnser Hol- und Bringservice. Für Sie.\n\nEin Besuch in Düsseldorf lohnt sich immer.\n\nSollten Sie doch einmal keine Zeit dafür haben, holen wir Ihren Bentley einfach ab. Egal ob zu Hause, in der Firma oder vom Flughafen.\n\nIhr Fahrzeug wird auf einem geschlossenen LKW zu uns transportiert und, nach erfolgtem Service, wieder zu Ihnen gebracht. Sauber, trocken und ohne Spritverbrauch.\n\nAdresse\nHöherweg 95\nDE-40233 Düsseldorf\nKontakt\nTel.:\n+49 (0)... ...\nWir sprechen\nDeutsch, Français, English\nBei mobile.de seit\n21 Jahren\nInternet\nhttps://www.bentley-duesseldorf.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,94 @@
+{
+  "haendler_id": "C0005850",
+  "slug": "RHEINCARAUTOMOBILE",
+  "url": "https://home.mobile.de/RHEINCARAUTOMOBILE",
+  "deep_scraped": true,
+  "telephone": "+4915207029187",
+  "rating_value": "4.3",
+  "review_count": "24",
+  "vehicle_count": 6,
+  "category_breakdown": {
+    "Pkw\n(6)": 6
+  },
+  "vehicle_count_found": 6,
+  "vehicles": [
+    {
+      "title": "NEUMercedes-Benz CLA 200 CLA Diesel d 7G-DCT **Scheckheftgepflegt",
+      "price_raw": "15.500 €",
+      "first_registration": "11/2016",
+      "mileage_km": "156500",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMercedes-Benz CLA 200 CLA Diesel d 7G-DCT **Scheckheftgepflegt\n15.500 €\nFinanzierung ab 165 € mtl.\nUnfallfrei • EZ 11/2016 • 156.500 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "NEUMercedes-Benz CLA 200 CLA Diesel d 7G-DCT **Scheckheftgepflegt",
+      "price_raw": "15.500 €",
+      "first_registration": "11/2016",
+      "mileage_km": "156500",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMercedes-Benz CLA 200 CLA Diesel d 7G-DCT **Scheckheftgepflegt\n15.500 €\nFinanzierung ab 165 € mtl.\nUnfallfrei • EZ 11/2016 • 156.500 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Mercedes-Benz S 350 S-Klasse Diesel d 9G-TRONIC *Scheckheftgep",
+      "price_raw": "31.499 €¹",
+      "first_registration": "01/2018",
+      "mileage_km": "193000",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz S 350 S-Klasse Diesel d 9G-TRONIC *Scheckheftgep\n31.499 €¹\nFinanzierung ab 334 € mtl.\nUnfallfrei • EZ 01/2018 • 193.000 km • 210 kW (286 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Mercedes-Benz C 220 C-Klasse T-Modell Diesel d T 9G-TRONIC *Fe",
+      "price_raw": "13.499 €¹",
+      "first_registration": "04/2020",
+      "mileage_km": "180800",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C 220 C-Klasse T-Modell Diesel d T 9G-TRONIC *Fe\n13.499 €¹\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 04/2020 • 180.800 km • 143 kW (194 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Audi A4 A4 Diesel 3.0 TDI DPF quattro Automatik",
+      "price_raw": "9.000 €",
+      "first_registration": "05/2013",
+      "mileage_km": "189500",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A4 A4 Diesel 3.0 TDI DPF quattro Automatik\n9.000 €\nFinanzierung ab 96 € mtl.\nUnfallfrei • EZ 05/2013 • 189.500 km • 180 kW (245 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "NEUMercedes-Benz GLC 350 GLC Diesel d 4Matic 9G-TRONIC AMG Line",
+      "price_raw": "19.950 €",
+      "first_registration": "06/2017",
+      "mileage_km": "225000",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMercedes-Benz GLC 350 GLC Diesel d 4Matic 9G-TRONIC AMG Line\n19.950 €\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 06/2017 • 225.000 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)221 2923322817",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)221 2923322817"
+    ],
+    "raw_modal_text": "RHEIN-CAR Automobile\n4.3 Sterne\n(24)\nRHEIN-CAR Automobile\nAdresse\nBaumbergerstr.24\nDE-50737 Köln\nKontakt\nTel.: +49 (0)221 2923322817\nWir sprechen\nDeutsch\nBei mobile.de seit\n16 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,329 @@
+{
+  "haendler_id": "C0003208",
+  "slug": "DELTACOMPETENTGMBH",
+  "url": "https://home.mobile.de/DELTACOMPETENTGMBH",
+  "deep_scraped": true,
+  "telephone": "+492291907010",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 41,
+  "category_breakdown": {
+    "Baumaschine\n(34)": 20,
+    "Transporter oder Lkw bis 7,5 t\n(4)": 4,
+    "Agrarfahrzeug\n(1)": 1,
+    "Pkw\n(1)": 1,
+    "Stapler\n(1)": 1
+  },
+  "vehicle_count_found": 27,
+  "vehicles": [
+    {
+      "title": "Andere INFRONT Minibagger Diesel",
+      "price_raw": "4.201 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Andere INFRONT Minibagger Diesel\n4.201 € (Netto)¹\n4.999 € (Brutto)\nMini-/Kompaktbagger • BJ 2026\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Andere Minibagger 3 Zylinder Diesel 1280 kg Joystickst.",
+      "price_raw": "10.000 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Andere Minibagger 3 Zylinder Diesel 1280 kg Joystickst.\n10.000 € (Netto)¹\n11.900 € (Brutto)\nNeufahrzeug • Mini-/Kompaktbagger • BJ 2026\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Andere Minibagger Kubota Diesel",
+      "price_raw": "11.500 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Andere Minibagger Kubota Diesel\n11.500 € (Netto)¹\n13.685 € (Brutto)\nNeufahrzeug • Mini-/Kompaktbagger • BJ 2026\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Andere LONKING Minibagger CDM6020E Elektrobagger",
+      "price_raw": "26.890 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "Andere LONKING Minibagger CDM6020E Elektrobagger\n26.890 € (Netto)¹\n31.999 € (Brutto)\nMini-/Kompaktbagger • BJ 2025\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Andere Kubota Diesel Radlader 4x4 LONKING 908A Hoflader",
+      "price_raw": "19.327 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Andere Kubota Diesel Radlader 4x4 LONKING 908A Hoflader\n19.327 € (Netto)¹\n22.999 € (Brutto)\nRadlader • BJ 2025 • 1 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Sany SY20C",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Sany SY20C\nPreis auf Anfrage\nNeufahrzeug • Mini-/Kompaktbagger • BJ 2026\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Sany SY18C 1980 kg - TILT SYMLOCK - YANMAR DIESEL",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "DIESEL",
+      "raw_text": "Sany SY18C 1980 kg - TILT SYMLOCK - YANMAR DIESEL\nPreis auf Anfrage\nNeufahrzeug • Mini-/Kompaktbagger • BJ 2025\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Bobcat L75 mit Schaufel & Palettengabel",
+      "price_raw": "34.000 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Bobcat L75 mit Schaufel & Palettengabel\n34.000 € (Netto)¹\n40.460 € (Brutto)\nRadlader • BJ 2023 • 712 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Andere Minibagger LONKING CDM6016 mit KUBOTA Diesel",
+      "price_raw": "13.445 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Andere Minibagger LONKING CDM6016 mit KUBOTA Diesel\n13.445 € (Netto)¹\n15.999 € (Brutto)\nNeufahrzeug • Mini-/Kompaktbagger • BJ 2025\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Andere Minibagger 3,8T LONKING CDM6035 KUBOTA Diesel",
+      "price_raw": "25.209 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Andere Minibagger 3,8T LONKING CDM6035 KUBOTA Diesel\n25.209 € (Netto)¹\n29.999 € (Brutto)\nNeufahrzeug • Mini-/Kompaktbagger • BJ 2025\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Andere Kettendumper Schubkarre Radlader Muldenkipper",
+      "price_raw": "3.781 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere Kettendumper Schubkarre Radlader Muldenkipper\n3.781 € (Netto)¹\n4.499 € (Brutto)\nRadlader • BJ 2021\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Andere LONKING Minibagger CDM6020 mit Yanmar Diesel",
+      "price_raw": "16.806 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Andere LONKING Minibagger CDM6020 mit Yanmar Diesel\n16.806 € (Netto)¹\n19.999 € (Brutto)\nNeufahrzeug • Mini-/Kompaktbagger • BJ 2025\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Sany SY18C 1980 kg - SOFORT - YANMAR inkl Anhänger",
+      "price_raw": "25.209 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Sany SY18C 1980 kg - SOFORT - YANMAR inkl Anhänger\n25.209 € (Netto)¹\n29.999 € (Brutto)\nNeufahrzeug • Mini-/Kompaktbagger • BJ 2025\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Andere Minibagger Microbagger W10",
+      "price_raw": "4.453 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere Minibagger Microbagger W10\n4.453 € (Netto)¹\n5.299 € (Brutto)\nNeufahrzeug • Mini-/Kompaktbagger • BJ 2025\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Andere Minibagger 2,6T LONKING CDM6025 YANMAR Diesel",
+      "price_raw": "24.369 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Andere Minibagger 2,6T LONKING CDM6025 YANMAR Diesel\n24.369 € (Netto)¹\n28.999 € (Brutto)\nNeufahrzeug • Mini-/Kompaktbagger\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Andere Delta Pro 1060 mit Kubota Diesel & Euro-Aufnahme",
+      "price_raw": "13.445 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Andere Delta Pro 1060 mit Kubota Diesel & Euro-Aufnahme\n13.445 € (Netto)¹\n15.999 € (Brutto)\nRadlader • BJ 2024 • 2 Betriebsstd.\nKubota Diesel D1105\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Yanmar C30R",
+      "price_raw": "9.999 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Yanmar C30R\n9.999 €\nAndere Baumaschinen • 1.547 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Andere Radlader Hoflader mit Kubota Diesel",
+      "price_raw": "19.747 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Andere Radlader Hoflader mit Kubota Diesel\n19.747 € (Netto)¹\n23.499 € (Brutto)\nVerfügbarkeit: In 4 Monaten ab Bestellung verfügbar\nNeufahrzeug • Radlader • BJ 2025\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Andere Minibagger LONKING CDM6010 mit YANMAR Diesel",
+      "price_raw": "11.512 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Andere Minibagger LONKING CDM6010 mit YANMAR Diesel\n11.512 € (Netto)¹\n13.699 € (Brutto)\nNeufahrzeug • Mini-/Kompaktbagger • BJ 2025\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "Andere Microbagger 1000 kg Joysticksteuerung MS01",
+      "price_raw": "5.882 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere Microbagger 1000 kg Joysticksteuerung MS01\n5.882 € (Netto)¹\n6.999 € (Brutto)\nMini-/Kompaktbagger • BJ 2026\nKontakt\nParken",
+      "category_label": "Baumaschine\n(34)"
+    },
+    {
+      "title": "MAN L2000 mit Ruthmann T145",
+      "price_raw": "3.529 € (Netto)¹",
+      "first_registration": "07/1995",
+      "mileage_km": "273439",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": null,
+      "raw_text": "MAN L2000 mit Ruthmann T145\n3.529 € (Netto)¹\n4.199 € (Brutto)\nFinanzierung ab 44 € mtl.\nHubarbeitsbühne • EZ 07/1995 • 273.439 km • 118 kW (160 PS)\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(4)"
+    },
+    {
+      "title": "Magirus Deutz 150 D 10 Feuerwehr",
+      "price_raw": "5.500 €",
+      "first_registration": "07/1968",
+      "mileage_km": "31036",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Magirus Deutz 150 D 10 Feuerwehr\n5.500 €\nFinanzierung ab 58 € mtl.\nAndere Transporter/Lkw bis 7,5 t • EZ 07/1968 • 31.036 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(4)"
+    },
+    {
+      "title": "Unimog 427/12 1600 1200",
+      "price_raw": "31.932 € (Netto)¹",
+      "first_registration": "11/1998",
+      "mileage_km": "142101",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Unimog 427/12 1600 1200\n31.932 € (Netto)¹\n37.999 € (Brutto)\nFinanzierung ab 403 € mtl.\nDreiseitenkipper • EZ 11/1998 • 142.101 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(4)"
+    },
+    {
+      "title": "Unimog 405/10",
+      "price_raw": "25.000 € (Netto)¹",
+      "first_registration": "05/2001",
+      "mileage_km": "109968",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Unimog 405/10\n25.000 € (Netto)¹\n29.750 € (Brutto)\nFinanzierung ab 316 € mtl.\nDreiseitenkipper • EZ 05/2001 • 109.968 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(4)"
+    },
+    {
+      "title": "Kramer 401L Winterdienst",
+      "price_raw": "6.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "34",
+      "power_hp": "46",
+      "fuel_type": null,
+      "raw_text": "Kramer 401L Winterdienst\n6.900 € (Netto)¹\n8.211 € (Brutto)\nAndere Agrarfahrzeuge • BJ 1995 • 3.672 Betriebsstd. • 34 kW (46 PS)\nKontakt\nParken",
+      "category_label": "Agrarfahrzeug\n(1)"
+    },
+    {
+      "title": "Ford Tourneo Connect Trend kurz - MOTORSCHADEN",
+      "price_raw": "2.200 €",
+      "first_registration": "02/2011",
+      "mileage_km": "110880",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Tourneo Connect Trend kurz - MOTORSCHADEN\n2.200 €\nFinanzierung ab 42 € mtl.\nBeschädigt • Unfallfrei • Nicht fahrtauglich • EZ 02/2011 • 110.880 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    },
+    {
+      "title": "Andere Allrad 4x4 Geländestapler LONKING CPCD35",
+      "price_raw": "20.167 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere Allrad 4x4 Geländestapler LONKING CPCD35\n20.167 € (Netto)¹\n23.999 € (Brutto)\nGeländestapler • Hubhöhe 3.000 mm • Tragkraft 3.500 kg • BJ 2025 • 10 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Stapler\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2291 928993918",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2291 928993918"
+    ],
+    "raw_modal_text": "Delta-Competent GmbH\nDelta-Competent GmbH\nHerzlichen Willkommen auf unserer mobile.de Händlerhomepage\n\nIhr Spezialist für den Import hochwertiger BaumaschinenWillkommen bei der Delta Competent GmbHWir importieren hochwertige Baumaschinen - dabei umfasst unsere Produktpalette Minibagger, Minidumper, Holzhäcksler, Teleskoplader, Geländestapler, Hubarbeitsbühnen und Gummiketten. Durch das angebundene Zentrallager vor Ort, sind für alle angebotenen Produkte Ersatz- und Anbauteile in ausreichender Stückzahl vorhanden.\n\n\n\n\nAufgrund der Direktvermarktung profitieren Sie als Kunde durch günstige Konditionen und einem hervorragenden Preis-Leistungsverhältnis bei dem Import von hochwertigen Baumaschinen.\n\nDarüber hinaus haben wir immer eine große Auswahl an überholten Gebrauchtmaschinen aller Art vorrätig.\n\nGerne nehmen wir auch Ihre Gebrauchtmaschinen in Zahlung.\n\nAdresse\nIndustriestraße 25\nDE-51545 Waldbröl\nKontakt\nTel.: +49 (0)2291 928993918\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n17 Jahren\nInternet\nhttps://www.delta-competent.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

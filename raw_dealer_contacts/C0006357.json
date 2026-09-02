@@ -1,0 +1,127 @@
+{
+  "haendler_id": "C0006357",
+  "slug": "SUEHLING-AUTOMOBILE",
+  "url": "https://home.mobile.de/SUEHLING-AUTOMOBILE",
+  "deep_scraped": true,
+  "telephone": "+491722515805",
+  "rating_value": "4.8",
+  "review_count": "47",
+  "vehicle_count": 9,
+  "category_breakdown": {
+    "Pkw\n(9)": 9
+  },
+  "vehicle_count_found": 9,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz A 170 A Tel.01722515805",
+      "price_raw": "950 €",
+      "first_registration": "10/2005",
+      "mileage_km": "150000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 170 A Tel.01722515805\n950 €\nFinanzierung ab 18 € mtl.\nUnfallfrei • EZ 10/2005 • 150.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Audi A1 attraction Tel.01722515805",
+      "price_raw": "3.950 €",
+      "first_registration": "02/2011",
+      "mileage_km": "190000",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A1 attraction Tel.01722515805\n3.950 €\nFinanzierung ab 42 € mtl.\nUnfallfrei • EZ 02/2011 • 190.000 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 Kompressor Steuerkette neu Tel.01722515805",
+      "price_raw": "3.850 €",
+      "first_registration": "12/2006",
+      "mileage_km": "200000",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 Kompressor Steuerkette neu Tel.01722515805\n3.850 €\nFinanzierung ab 41 € mtl.\nUnfallfrei • EZ 12/2006 • 200.000 km • 105 kW (143 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Dacia Sandero Eco Zahnriemen neu Tel.01722515805",
+      "price_raw": "1.950 €",
+      "first_registration": "11/2009",
+      "mileage_km": "199000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Sandero Eco Zahnriemen neu Tel.01722515805\n1.950 €\nFinanzierung ab 37 € mtl.\nUnfallfrei • EZ 11/2009 • 199.000 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz B 150 B Tel.01722515805",
+      "price_raw": "1.950 €",
+      "first_registration": "01/2009",
+      "mileage_km": "300000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 150 B Tel.01722515805\n1.950 €\nFinanzierung ab 37 € mtl.\nUnfallfrei • EZ 01/2009 • 300.000 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz E 350 E T BlueEfficiency 4Matic Tel.01722515805",
+      "price_raw": "5.850 €",
+      "first_registration": "05/2010",
+      "mileage_km": "335000",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 350 E T BlueEfficiency 4Matic Tel.01722515805\n5.850 €\nFinanzierung ab 63 € mtl.\nUnfallfrei • EZ 05/2010 • 335.000 km • 170 kW (231 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "NEUPorsche Cayenne S",
+      "price_raw": "4.900 €",
+      "first_registration": "12/2006",
+      "mileage_km": "300000",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUPorsche Cayenne S\n4.900 €\nFinanzierung ab 52 € mtl.\nUnfallfrei • EZ 12/2006 • 300.000 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mitsubishi Colt CZ3 Lim. 5trg. 1.5 Instyle Tel.01722515805",
+      "price_raw": "950 €",
+      "first_registration": "07/2004",
+      "mileage_km": "250000",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Colt CZ3 Lim. 5trg. 1.5 Instyle Tel.01722515805\n950 €\nFinanzierung ab 18 € mtl.\nUnfallfrei • EZ 07/2004 • 250.000 km • 80 kW (109 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volvo S80 Automatik Leder, Tüv neuTel.01722515805",
+      "price_raw": "2.250 €",
+      "first_registration": "09/1999",
+      "mileage_km": "240000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Volvo S80 Automatik Leder, Tüv neuTel.01722515805\n2.250 €\nFinanzierung ab 43 € mtl.\nUnfallfrei • EZ 09/1999 • 240.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)228 7638364608",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)228 7638364608"
+    ],
+    "raw_modal_text": "Helmut Sühling Auto\n4.8 Sterne\n(47)\nHelmut Sühling Automobile\n\nHelmut Sühling Automobile begrüßt Sie seit über 25 Jahren freundlich und kompetent in Bonn.\n\nAdresse\nIppendorfer Allee 3 B\nDE-53127 Bonn\nKontakt\nTel.: +49 (0)228 7638364608\nWir sprechen\nDeutsch\nBei mobile.de seit\n26 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

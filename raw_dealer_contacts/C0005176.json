@@ -1,0 +1,127 @@
+{
+  "haendler_id": "C0005176",
+  "slug": "MMCarsGmbH",
+  "url": "https://home.mobile.de/MMCarsGmbH",
+  "deep_scraped": true,
+  "telephone": "+4921124956755",
+  "rating_value": "5",
+  "review_count": "135",
+  "vehicle_count": 8,
+  "category_breakdown": {
+    "Pkw\n(8)": 9
+  },
+  "vehicle_count_found": 9,
+  "vehicles": [
+    {
+      "title": "BMW 540d xDrive Touring M Sport Pro ACC|AHK|HK|HUD|",
+      "price_raw": "43.400 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "80800",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nBMW 540d xDrive Touring M Sport Pro ACC|AHK|HK|HUD|\n43.400 €¹\nFinanzierung ab 376 € mtl.\nEZ 07/2023 • 80.800 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "BMW X1 xDrive23d M Sport 360°|ACC|AHK|H&K|Massage",
+      "price_raw": "37.900 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "78700",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X1 xDrive23d M Sport 360°|ACC|AHK|H&K|Massage\n37.900 €¹\nFinanzierung ab 328 € mtl.\nEZ 07/2023 • 78.700 km • 155 kW (211 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "BMW X3 M40i 360°|ACC|AHK|HK|HUD|Laser|PANO|StHzg",
+      "price_raw": "42.500 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "134300",
+      "power_kw": "265",
+      "power_hp": "360",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X3 M40i 360°|ACC|AHK|HK|HUD|Laser|PANO|StHzg\n42.500 €¹\nFinanzierung ab 368 € mtl.\nEZ 04/2023 • 134.300 km • 265 kW (360 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "BMW 540d xDrive Touring M Sport Pro ACC|AHK|HK|HUD|",
+      "price_raw": "43.400 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "80800",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 540d xDrive Touring M Sport Pro ACC|AHK|HK|HUD|\n43.400 €¹\nFinanzierung ab 376 € mtl.\nEZ 07/2023 • 80.800 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "BMW 320d Touring ACC|CAM|DriveProf|Garantie|H&K|HUD|",
+      "price_raw": "24.950 €",
+      "first_registration": "10/2023",
+      "mileage_km": "90100",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 320d Touring ACC|CAM|DriveProf|Garantie|H&K|HUD|\n24.950 €\nFinanzierung ab 216 € mtl.\nReparierter Unfallschaden • EZ 10/2023 • 90.100 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "BMW X3 xDrive20d ACC|AHK|HUD|Laser|PANO|Sport|",
+      "price_raw": "37.990 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "85900",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X3 xDrive20d ACC|AHK|HUD|Laser|PANO|Sport|\n37.990 €¹\nFinanzierung ab 329 € mtl.\nEZ 04/2024 • 85.900 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "BMW X3 xDrive20d M Sport 360°|ACC|HK|HUD|PANO|StHzg",
+      "price_raw": "47.490 €¹",
+      "first_registration": "12/2023",
+      "mileage_km": "37700",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X3 xDrive20d M Sport 360°|ACC|HK|HUD|PANO|StHzg\n47.490 €¹\nFinanzierung ab 411 € mtl.\nEZ 12/2023 • 37.700 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "BMW 120 M Sport 360°|ACC|DrivingAssistantPlus|HK|HUD",
+      "price_raw": "30.490 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": "12040",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 120 M Sport 360°|ACC|DrivingAssistantPlus|HK|HUD\n30.490 €¹\nFinanzierung ab 264 € mtl.\nEZ 04/2025 • 12.040 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "MINI Cooper S Cabrio Classic Trim CAM|CarPlay|PDC|SHZ",
+      "price_raw": "29.350 €¹",
+      "first_registration": "11/2023",
+      "mileage_km": "17700",
+      "power_kw": "131",
+      "power_hp": "178",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI Cooper S Cabrio Classic Trim CAM|CarPlay|PDC|SHZ\n29.350 €¹\nFinanzierung ab 254 € mtl.\nEZ 11/2023 • 17.700 km • 131 kW (178 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)211 5422449571",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)211 5422449571"
+    ],
+    "raw_modal_text": "MM Cars GmbH\n5 Sterne\n(135)\nMM Cars GmbH\nWillkommen bei MM Cars GmbH. Ihr Partner für Gebrauchtfahrzeuge.\nAn- und Verkauf von Gebrauchtfahrzeugen\nAdresse\nWeststraße 6\nDE-40721 Hilden (bei Düsseldorf)\nKontakt\nTel.: +49 (0)211 5422449571\nWir sprechen\nDeutsch, Français, English\nBei mobile.de seit\n9 Jahren\nInternet\nhttps://www.mmcars.gmbh/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

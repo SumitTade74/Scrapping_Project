@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0006472",
+  "slug": "TOKACAUTOMOBILEGUMMERSBACH",
+  "url": "https://home.mobile.de/TOKACAUTOMOBILEGUMMERSBACH",
+  "deep_scraped": true,
+  "telephone": "+491739015423",
+  "rating_value": "5",
+  "review_count": "46",
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Fiat Scudo L1H1 130 Multijet *9 SITZER*1.HAND*TEMP*",
+      "price_raw": "9.450 €¹",
+      "first_registration": "01/2015",
+      "mileage_km": "155225",
+      "power_kw": "94",
+      "power_hp": "128",
+      "fuel_type": "Diesel",
+      "raw_text": "Fiat Scudo L1H1 130 Multijet *9 SITZER*1.HAND*TEMP*\n9.450 €¹\nFinanzierung ab 91 € mtl.\nEZ 01/2015 • 155.225 km • 94 kW (128 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Volkswagen Caddy 1.9 Tdi Kombi*ROLLSTUHLLIFT*AUTOMATIK*",
+      "price_raw": "8.990 €",
+      "first_registration": "02/2010",
+      "mileage_km": "195908",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Caddy 1.9 Tdi Kombi*ROLLSTUHLLIFT*AUTOMATIK*\n8.990 €\nFinanzierung ab 87 € mtl.\nEZ 02/2010 • 195.908 km • 77 kW (105 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Mercedes-Benz E 220 E Limousine E 220 d*LED*RFK*NAVI*LEDER*PDC",
+      "price_raw": "15.950 €",
+      "first_registration": "03/2018",
+      "mileage_km": "282252",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 220 E Limousine E 220 d*LED*RFK*NAVI*LEDER*PDC\n15.950 €\nFinanzierung ab 153 € mtl.\nEZ 03/2018 • 282.252 km • 143 kW (194 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2261 925807200",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2261 925807200"
+    ],
+    "raw_modal_text": "Tokac Automobile\n5 Sterne\n(46)\nHerzlich Willkommen bei Tokac Automobile Gummersbach\nAn- und Verkauf von Gebrauchtwagen\nInzahlungnahme Ihres Gebrauchten Pkw-Garantie-Finanzierung-Geprüfte Gebrauchtwagen-\nAdresse\nGummersbacher Str. 26\nDE-51645 Gummersbach OT Niederseßmar\nKontakt\nTel.: +49 (0)2261 925807200\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n11 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

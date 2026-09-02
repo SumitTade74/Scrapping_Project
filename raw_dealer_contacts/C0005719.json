@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0005719",
+  "slug": "PROMOTORAHBECKMANN",
+  "url": "https://home.mobile.de/PROMOTORAHBECKMANN",
+  "deep_scraped": true,
+  "telephone": "+49023313777700",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 61,
+  "category_breakdown": {
+    "Pkw\n(61)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Ssangyong Korando 1.5T \"Blackline\" AT 2WD",
+      "price_raw": "23.990 €¹",
+      "first_registration": "01/2025",
+      "mileage_km": "34850",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nSsangyong Korando 1.5T \"Blackline\" AT 2WD\n23.990 €¹\nFinanzierung ab 255 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 01/2025 • 34.850 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Mitsubishi Eclipse Cross 1.5T ClearTec 2WD Top mit AHK",
+      "price_raw": "15.555 €",
+      "first_registration": "09/2019",
+      "mileage_km": "82400",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Eclipse Cross 1.5T ClearTec 2WD Top mit AHK\n15.555 €\nFinanzierung ab 165 € mtl.\nReparierter Unfallschaden • EZ 09/2019 • 82.400 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Skoda Karoq 1.5 TSI DRIVE 125 AT",
+      "price_raw": "17.777 €",
+      "first_registration": "01/2020",
+      "mileage_km": "111200",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Karoq 1.5 TSI DRIVE 125 AT\n17.777 €\nFinanzierung ab 189 € mtl.\nUnfallfrei • EZ 01/2020 • 111.200 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Mitsubishi ASX 1.6 MIVEC 2WD ClearTec Edition 100",
+      "price_raw": "11.850 €",
+      "first_registration": "12/2017",
+      "mileage_km": "76100",
+      "power_kw": "86",
+      "power_hp": "117",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi ASX 1.6 MIVEC 2WD ClearTec Edition 100\n11.850 €\nFinanzierung ab 126 € mtl.\nReparierter Unfallschaden • EZ 12/2017 • 76.100 km • 86 kW (117 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Ssangyong Tivoli 1.5 T-GDi \"FIZZ\" AT 2WD",
+      "price_raw": "12.990 €",
+      "first_registration": "06/2021",
+      "mileage_km": "99000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Ssangyong Tivoli 1.5 T-GDi \"FIZZ\" AT 2WD\n12.990 €\nFinanzierung ab 138 € mtl.\nUnfallfrei • EZ 06/2021 • 99.000 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Ssangyong Tivoli 1.5 T-GDi \"FIZZ\" AT 2WD",
+      "price_raw": "15.555 €",
+      "first_registration": "06/2021",
+      "mileage_km": "65600",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Ssangyong Tivoli 1.5 T-GDi \"FIZZ\" AT 2WD\n15.555 €\nFinanzierung ab 165 € mtl.\nUnfallfrei • EZ 06/2021 • 65.600 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Mitsubishi Space Star 1.2 MIVEC AS&G \"Spirit+ Black\"",
+      "price_raw": "9.450 €",
+      "first_registration": "08/2021",
+      "mileage_km": "83600",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Space Star 1.2 MIVEC AS&G \"Spirit+ Black\"\n9.450 €\nFinanzierung ab 99 € mtl.\nReparierter Unfallschaden • EZ 08/2021 • 83.600 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Mitsubishi Outlander Plug-in Hybrid 2.4 PHEV TOP Navi 4WD",
+      "price_raw": "21.111 €¹",
+      "first_registration": "08/2019",
+      "mileage_km": "104900",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mitsubishi Outlander Plug-in Hybrid 2.4 PHEV TOP Navi 4WD\n21.111 €¹\nFinanzierung ab 224 € mtl.\nReparierter Unfallschaden • EZ 08/2019 • 104.900 km • 165 kW (224 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Ssangyong REXTON 2.2 e-XDi Sapphire 4WD AT mit AHK",
+      "price_raw": "34.850 €",
+      "first_registration": "01/2024",
+      "mileage_km": "64700",
+      "power_kw": "149",
+      "power_hp": "203",
+      "fuel_type": "Diesel",
+      "raw_text": "Ssangyong REXTON 2.2 e-XDi Sapphire 4WD AT mit AHK\n34.850 €\nFinanzierung ab 370 € mtl.\nReparierter Unfallschaden • EZ 01/2024 • 64.700 km • 149 kW (203 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Mitsubishi Space Star 1.2 MIVEC AS&G \"Select+\"",
+      "price_raw": "11.111 €",
+      "first_registration": "03/2022",
+      "mileage_km": "41200",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Space Star 1.2 MIVEC AS&G \"Select+\"\n11.111 €\nFinanzierung ab 118 € mtl.\nReparierter Unfallschaden • EZ 03/2022 • 41.200 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Ssangyong Korando 1.5 T-GDI Benzin Ruby AT 2WD",
+      "price_raw": "19.990 €",
+      "first_registration": "02/2023",
+      "mileage_km": "37200",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Ssangyong Korando 1.5 T-GDI Benzin Ruby AT 2WD\n19.990 €\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 02/2023 • 37.200 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Mitsubishi Space Star 1.2 MIVEC AS&G \"Select+\"",
+      "price_raw": "11.111 €",
+      "first_registration": "04/2022",
+      "mileage_km": "37300",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Space Star 1.2 MIVEC AS&G \"Select+\"\n11.111 €\nFinanzierung ab 118 € mtl.\nReparierter Unfallschaden • EZ 04/2022 • 37.300 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Ssangyong Tivoli 1.5 T-GDi Fizz 2WD",
+      "price_raw": "14.850 €",
+      "first_registration": "04/2022",
+      "mileage_km": "26300",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Ssangyong Tivoli 1.5 T-GDi Fizz 2WD\n14.850 €\nFinanzierung ab 158 € mtl.\nReparierter Unfallschaden • EZ 04/2022 • 26.300 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Ssangyong Korando 1.5T \"Blackline\" AT 2WD",
+      "price_raw": "23.990 €¹",
+      "first_registration": "01/2025",
+      "mileage_km": "34850",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Ssangyong Korando 1.5T \"Blackline\" AT 2WD\n23.990 €¹\nFinanzierung ab 255 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 01/2025 • 34.850 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "KGM Korando 1.5T \"Blackline\" AT 2WD",
+      "price_raw": "23.990 €¹",
+      "first_registration": "01/2025",
+      "mileage_km": "34850",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "KGM Korando 1.5T \"Blackline\" AT 2WD\n23.990 €¹\nFinanzierung ab 250 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 01/2025 • 34.850 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "KGM Torres 1.5 T-GDI Sapphire Automatik 4WD",
+      "price_raw": "29.990 €",
+      "first_registration": "04/2024",
+      "mileage_km": "21100",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "KGM Torres 1.5 T-GDI Sapphire Automatik 4WD\n29.990 €\nFinanzierung ab 318 € mtl.\nUnfallfrei • EZ 04/2024 • 21.100 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Ssangyong Torres 1.5 T-GDI Sapphire Automatik 4WD",
+      "price_raw": "29.990 €",
+      "first_registration": "04/2024",
+      "mileage_km": "21100",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Ssangyong Torres 1.5 T-GDI Sapphire Automatik 4WD\n29.990 €\nFinanzierung ab 318 € mtl.\nUnfallfrei • EZ 04/2024 • 21.100 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Peugeot 308 PureTech 130 Active Pack SW",
+      "price_raw": "18.450 €",
+      "first_registration": "10/2022",
+      "mileage_km": "15600",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 308 PureTech 130 Active Pack SW\n18.450 €\nFinanzierung ab 196 € mtl.\nUnfallfrei • EZ 10/2022 • 15.600 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Mitsubishi Eclipse Cross 2.4 PLUG-IN HYBRID 4WD TOP GSD",
+      "price_raw": "24.444 €",
+      "first_registration": "08/2021",
+      "mileage_km": "35400",
+      "power_kw": "138",
+      "power_hp": "188",
+      "fuel_type": "HYBRID",
+      "raw_text": "Mitsubishi Eclipse Cross 2.4 PLUG-IN HYBRID 4WD TOP GSD\n24.444 €\nFinanzierung ab 260 € mtl.\nUnfallfrei • EZ 08/2021 • 35.400 km • 138 kW (188 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Mitsubishi Eclipse Cross 2.4 PLUG-IN HYBRID 4WD PLUS",
+      "price_raw": "21.111 €",
+      "first_registration": "05/2022",
+      "mileage_km": "40600",
+      "power_kw": "138",
+      "power_hp": "188",
+      "fuel_type": "HYBRID",
+      "raw_text": "Mitsubishi Eclipse Cross 2.4 PLUG-IN HYBRID 4WD PLUS\n21.111 €\nFinanzierung ab 224 € mtl.\nUnfallfrei • EZ 05/2022 • 40.600 km • 138 kW (188 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    },
+    {
+      "title": "Mitsubishi ASX 1.3 T-Benziner Plus mit Sportpaket",
+      "price_raw": "22.990 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "14850",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi ASX 1.3 T-Benziner Plus mit Sportpaket\n22.990 €¹\nFinanzierung ab 244 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 05/2025 • 14.850 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(61)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2331 384061367",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2331 384061367"
+    ],
+    "raw_modal_text": "proMOTOR Autohaus Jörg Beckmann\nproMOTOR Autohaus Jörg Beckmann\n\nWerkstatt und Service\n\n• Unserer Werkstatt bietet Pkw-Service für alle Fabrikate.\n\n• Beseitigung von Unfallschäden aller Fabrikate mit elektronischer  Schadenkalkulation.\n\n• Hauptuntersuchung (HU / \"TÜV\").\n\nSehr geehrte Kundin, sehr geehrter Kunde\nIn unserem Autohaus stehen Sie immer im Mittelpunkt, nicht nur beim Autokauf. Freuen Sie sich in allen Bereichen auf die Kompetenz und Zuverlässigkeit unserer Mitarbeiter. Durch eine Vielzahl an Serviceleistungen garantieren wir Ihnen eine optimale Mobilität und Betreuung. Besuchen Sie uns. Unser proMOTOR-Team heißt Sie herzlich willkommen.\nAdresse\nHochofenstr. 1\nDE-58135 Hagen\nKontakt\nTel.: +49 (0)2331 384061367\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n19 Jahren\nInternet\nhttps://www.pro-motor.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

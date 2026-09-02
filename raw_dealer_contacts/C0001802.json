@@ -1,0 +1,138 @@
+{
+  "haendler_id": "C0001802",
+  "slug": "AutohausWilliBreuer",
+  "url": "https://home.mobile.de/AutohausWilliBreuer",
+  "deep_scraped": true,
+  "telephone": "+4921562261",
+  "rating_value": "4.7",
+  "review_count": "1",
+  "vehicle_count": 10,
+  "category_breakdown": {
+    "Pkw\n(10)": 10
+  },
+  "vehicle_count_found": 10,
+  "vehicles": [
+    {
+      "title": "Ford EcoSport Titanium B&O",
+      "price_raw": "13.250 €",
+      "first_registration": "08/2022",
+      "mileage_km": "80800",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford EcoSport Titanium B&O\n13.250 €\nFinanzierung ab 141 € mtl.\nUnfallfrei • EZ 08/2022 • 80.800 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Ford Focus Lim. AHK Navi B&O Soundsystem",
+      "price_raw": "13.590 €",
+      "first_registration": "03/2020",
+      "mileage_km": "56500",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Lim. AHK Navi B&O Soundsystem\n13.590 €\nFinanzierung ab 145 € mtl.\nEZ 03/2020 • 56.500 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Ford Transit Courier Kombi Trend, AHK",
+      "price_raw": "10.190 €",
+      "first_registration": "09/2018",
+      "mileage_km": "53000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Transit Courier Kombi Trend, AHK\n10.190 €\nFinanzierung ab 109 € mtl.\nEZ 09/2018 • 53.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Ford Puma Titanium Massage Sitze",
+      "price_raw": "17.650 €",
+      "first_registration": "05/2022",
+      "mileage_km": "41500",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Puma Titanium Massage Sitze\n17.650 €\nFinanzierung ab 188 € mtl.\nEZ 05/2022 • 41.500 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Ford Fiesta 1,0 Hybrid Titanium X",
+      "price_raw": "14.990 €",
+      "first_registration": "04/2022",
+      "mileage_km": "32200",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Fiesta 1,0 Hybrid Titanium X\n14.990 €\nFinanzierung ab 159 € mtl.\nUnfallfrei • EZ 04/2022 • 32.200 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Ford Focus Turnier Titanium (Neues Modell) Navi",
+      "price_raw": "18.990 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "33200",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Titanium (Neues Modell) Navi\n18.990 €¹\nFinanzierung ab 202 € mtl.\nEZ 07/2023 • 33.200 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Ford Focus 1,0 EcoB. Hyb. 5-trg. ST-Line *Autom., PD*",
+      "price_raw": "25.390 €¹",
+      "first_registration": "11/2023",
+      "mileage_km": "15400",
+      "power_kw": "114",
+      "power_hp": "155",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus 1,0 EcoB. Hyb. 5-trg. ST-Line *Autom., PD*\n25.390 €¹\nFinanzierung ab 270 € mtl.\nUnfallfrei • EZ 11/2023 • 15.400 km • 114 kW (155 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Ford Puma ST-Line Panorama Dach Automatik Modell 25",
+      "price_raw": "24.990 €¹",
+      "first_registration": "10/2024",
+      "mileage_km": "12000",
+      "power_kw": "114",
+      "power_hp": "155",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Puma ST-Line Panorama Dach Automatik Modell 25\n24.990 €¹\nFinanzierung ab 265 € mtl.\nEZ 10/2024 • 12.000 km • 114 kW (155 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Ford Tourneo Custom Bus 320 L1 Tourneo Active FWD",
+      "price_raw": "45.400 €",
+      "first_registration": "09/2025",
+      "mileage_km": "20100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Tourneo Custom Bus 320 L1 Tourneo Active FWD\n45.400 €\nFinanzierung ab 482 € mtl.\nUnfallfrei • EZ 09/2025 • 20.100 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Ford Kuga Plug-In Hybrid ST-Line X AHK PANO",
+      "price_raw": "40.400 €",
+      "first_registration": "08/2025",
+      "mileage_km": "10000",
+      "power_kw": "112",
+      "power_hp": "152",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Kuga Plug-In Hybrid ST-Line X AHK PANO\n40.400 €\nFinanzierung ab 429 € mtl.\nUnfallfrei • EZ 08/2025 • 10.000 km • 112 kW (152 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2156 484994629",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2156 484994629"
+    ],
+    "raw_modal_text": "Autohaus Willi Breuer\n4.7 Sterne\n(1)\nAutohaus Willi Breuer\nAdresse\nViersener Straße 110\nDE-47877 Willich-Anrath\nKontakt\nTel.: +49 (0)2156 484994629\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,227 @@
+{
+  "haendler_id": "C0002621",
+  "slug": "BERGISCHLANDAUTOMOBILESOLINGEN",
+  "url": "https://home.mobile.de/BERGISCHLANDAUTOMOBILESOLINGEN",
+  "deep_scraped": true,
+  "telephone": "+491783291488",
+  "rating_value": "4.9",
+  "review_count": "80",
+  "vehicle_count": 18,
+  "category_breakdown": {
+    "Pkw\n(17)": 17,
+    "Wohnmobil oder -wagen\n(1)": 1
+  },
+  "vehicle_count_found": 18,
+  "vehicles": [
+    {
+      "title": "Volkswagen Touran Comfort 1.5TSI DSG, 7-Sitzer, AHK, Navi",
+      "price_raw": "21.950 €¹",
+      "first_registration": "07/2020",
+      "mileage_km": "87000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran Comfort 1.5TSI DSG, 7-Sitzer, AHK, Navi\n21.950 €¹\nFinanzierung ab 161 € mtl.\nUnfallfrei • EZ 07/2020 • 87.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "MINI John Cooper Works ALL4, Panorama, keyless",
+      "price_raw": "24.900 €¹",
+      "first_registration": "07/2020",
+      "mileage_km": "98700",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI John Cooper Works ALL4, Panorama, keyless\n24.900 €¹\nFinanzierung ab 183 € mtl.\nUnfallfrei • EZ 07/2020 • 98.700 km • 225 kW (306 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Maserati Levante Q4 Modena, Leder rot, SD",
+      "price_raw": "43.950 €¹",
+      "first_registration": "01/2019",
+      "mileage_km": "68500",
+      "power_kw": "257",
+      "power_hp": "349",
+      "fuel_type": "Benzin",
+      "raw_text": "Maserati Levante Q4 Modena, Leder rot, SD\n43.950 €¹\nFinanzierung ab 323 € mtl.\nEZ 01/2019 • 68.500 km • 257 kW (349 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Land Rover Range Rover Evoque, Allrad,Kamera, Panorama",
+      "price_raw": "18.850 €¹",
+      "first_registration": "01/2020",
+      "mileage_km": "120000",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Benzin",
+      "raw_text": "Land Rover Range Rover Evoque, Allrad,Kamera, Panorama\n18.850 €¹\nFinanzierung ab 139 € mtl.\nUnfallfrei • EZ 01/2020 • 120.000 km • 147 kW (200 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Audi Q5 2.0 TDI 125 kW quattro, 1Hd.,Leder, 19Zoll",
+      "price_raw": "13.550 €",
+      "first_registration": "10/2010",
+      "mileage_km": "118000",
+      "power_kw": "125",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q5 2.0 TDI 125 kW quattro, 1Hd.,Leder, 19Zoll\n13.550 €\nFinanzierung ab 99 € mtl.\nEZ 10/2010 • 118.000 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Kia Ceed Sportswagon Edition 7, Navi, Kamera",
+      "price_raw": "8.950 €",
+      "first_registration": "11/2018",
+      "mileage_km": "128000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Ceed Sportswagon Edition 7, Navi, Kamera\n8.950 €\nFinanzierung ab 66 € mtl.\nEZ 11/2018 • 128.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Opel Vivaro B Kasten 2,9t, Klima, PDC, Tempomat",
+      "price_raw": "11.950 €¹",
+      "first_registration": "10/2018",
+      "mileage_km": "106000",
+      "power_kw": "89",
+      "power_hp": "121",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Vivaro B Kasten 2,9t, Klima, PDC, Tempomat\n11.950 €¹\nFinanzierung ab 88 € mtl.\nUnfallfrei • EZ 10/2018 • 106.000 km • 89 kW (121 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "BMW X1 23 d xDrive xLine, AHK schwenkbar",
+      "price_raw": "38.850 €¹",
+      "first_registration": "07/2024",
+      "mileage_km": "48600",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X1 23 d xDrive xLine, AHK schwenkbar\n38.850 €¹\nFinanzierung ab 285 € mtl.\nEZ 07/2024 • 48.600 km • 145 kW (197 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Opel Vivaro B Kasten 2,9t, Klima, PDC, Tempomat",
+      "price_raw": "12.950 €¹",
+      "first_registration": "02/2020",
+      "mileage_km": "120000",
+      "power_kw": "89",
+      "power_hp": "121",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Vivaro B Kasten 2,9t, Klima, PDC, Tempomat\n12.950 €¹\nFinanzierung ab 95 € mtl.\nUnfallfrei • EZ 02/2020 • 120.000 km • 89 kW (121 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Opel Vivaro B Kasten 2,9t, Navi, Tempomat, PDC, AC",
+      "price_raw": "11.950 €¹",
+      "first_registration": "02/2018",
+      "mileage_km": "128000",
+      "power_kw": "89",
+      "power_hp": "121",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Vivaro B Kasten 2,9t, Navi, Tempomat, PDC, AC\n11.950 €¹\nFinanzierung ab 88 € mtl.\nUnfallfrei • EZ 02/2018 • 128.000 km • 89 kW (121 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Ford Ranger XLT Doppelkabine 4x4, AHK 3,5t, Klimaauto",
+      "price_raw": "29.900 €¹",
+      "first_registration": "09/2022",
+      "mileage_km": "44200",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Ranger XLT Doppelkabine 4x4, AHK 3,5t, Klimaauto\n29.900 €¹\nFinanzierung ab 220 € mtl.\nUnfallfrei • EZ 09/2022 • 44.200 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Opel Corsa F Elegance, Kamera, LED,PDC, Tempomat",
+      "price_raw": "11.850 €",
+      "first_registration": "09/2022",
+      "mileage_km": "33000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa F Elegance, Kamera, LED,PDC, Tempomat\n11.850 €\nFinanzierung ab 87 € mtl.\nUnfallfrei • EZ 09/2022 • 33.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "BMW X3 xDrive 20 d xLine, Sportsitze, LED, Navi, 1Hd",
+      "price_raw": "20.950 €¹",
+      "first_registration": "10/2019",
+      "mileage_km": "188700",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X3 xDrive 20 d xLine, Sportsitze, LED, Navi, 1Hd\n20.950 €¹\nFinanzierung ab 154 € mtl.\nUnfallfrei • EZ 10/2019 • 188.700 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "BMW X1 23 d xDrive M Sport, HuD, AHK, H/K",
+      "price_raw": "46.850 €¹",
+      "first_registration": "08/2024",
+      "mileage_km": "9000",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X1 23 d xDrive M Sport, HuD, AHK, H/K\n46.850 €¹\nFinanzierung ab 344 € mtl.\nEZ 08/2024 • 9.000 km • 155 kW (211 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Opel Grandland (X) GS Line, Automatik, LED, Navi",
+      "price_raw": "22.950 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "10000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Grandland (X) GS Line, Automatik, LED, Navi\n22.950 €¹\nFinanzierung ab 169 € mtl.\nUnfallfrei • EZ 05/2025 • 10.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Audi A4 2.0 HU/AU 01/2028, AHK, Zahnriemen erneuert",
+      "price_raw": "1.990 €",
+      "first_registration": "05/2002",
+      "mileage_km": "197000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A4 2.0 HU/AU 01/2028, AHK, Zahnriemen erneuert\n1.990 €\nFinanzierung ab 38 € mtl.\nUnfallfrei • EZ 05/2002 • 197.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Ford C-Max Titanium Automatik, HU/AU Neu!",
+      "price_raw": "4.950 €",
+      "first_registration": "05/2016",
+      "mileage_km": "242000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford C-Max Titanium Automatik, HU/AU Neu!\n4.950 €\nFinanzierung ab 37 € mtl.\nUnfallfrei • EZ 05/2016 • 242.000 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Sunlight V66 Adventure ED Automatik, Motorradbühne",
+      "price_raw": "58.850 €",
+      "first_registration": "02/2025",
+      "mileage_km": "8500",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Sunlight V66 Adventure ED Automatik, Motorradbühne\n58.850 €\nFinanzierung ab 624 € mtl.\nTeilintegrierter • 6.636 mm • Bis 3.500 kg • EZ 02/2025 • 8.500 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)212 2508518737",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)212 2508518737"
+    ],
+    "raw_modal_text": "Bergischland Automobile, Inhaber: Claas Johannes Lippe\n4.9 Sterne\n(80)\nBergischland Automobile\nWir sind Montags- Freitags von 8.00 Uhr bis 18.00 Uhr und Samstag nach vorheriger Absprache\nAdresse\nHöhscheider Strasse 63\nDE-42699 Solingen\nKontakt\nTel.: +49 (0)212 2508518737\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n17 Jahren\nInternet\nhttps://www.bergischland-automobile.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

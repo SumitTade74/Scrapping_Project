@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0006230",
+  "slug": "SlCarsSolingen",
+  "url": "https://home.mobile.de/SlCarsSolingen",
+  "deep_scraped": true,
+  "telephone": "+49015758245350",
+  "rating_value": "4.9",
+  "review_count": "62",
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Skoda Citigo Ambition Automatik- KLIMA",
+      "price_raw": "6.900 €",
+      "first_registration": "11/2016",
+      "mileage_km": "115000",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Citigo Ambition Automatik- KLIMA\n6.900 €\nFinanzierung ab 72 € mtl.\nEZ 11/2016 • 115.000 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Nissan Juke Acenta -Klimaautomatik -Navi- Kamera- Euro6",
+      "price_raw": "7.490 €",
+      "first_registration": "01/2018",
+      "mileage_km": "172000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Nissan Juke Acenta -Klimaautomatik -Navi- Kamera- Euro6\n7.490 €\nFinanzierung ab 78 € mtl.\nEZ 01/2018 • 172.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Jeep Renegade Limited 4WD- Euro6",
+      "price_raw": "7.100 €",
+      "first_registration": "01/2015",
+      "mileage_km": "217000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Jeep Renegade Limited 4WD- Euro6\n7.100 €\nFinanzierung ab 74 € mtl.\nEZ 01/2015 • 217.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)212 2508029506",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)212 2508029506"
+    ],
+    "raw_modal_text": "SL CARS\n4.9 Sterne\n(62)\nAdresse\n­­­Herzogstr. 4\nDE-42699 ­­­Solingen\nKontakt\nTel.: +49 (0)212 2508029506\nWir sprechen\nDeutsch\nBei mobile.de seit\n9 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,237 @@
+{
+  "haendler_id": "C0003536",
+  "slug": "FAHRIALTINDAL",
+  "url": "https://home.mobile.de/FAHRIALTINDAL",
+  "deep_scraped": true,
+  "telephone": "+491784593389",
+  "rating_value": "4.9",
+  "review_count": "193",
+  "vehicle_count": 19,
+  "category_breakdown": {
+    "Pkw\n(19)": 19
+  },
+  "vehicle_count_found": 19,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf VII Variant GTD*VOLL*",
+      "price_raw": "16.490 €",
+      "first_registration": "06/2015",
+      "mileage_km": "125200",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VII Variant GTD*VOLL*\n16.490 €\nFinanzierung ab 167 € mtl.\nEZ 06/2015 • 125.200 km • 135 kW (184 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Audi SQ5 3.0 TDI plus quattro*2H/SH*Voll*B&O*",
+      "price_raw": "26.490 €",
+      "first_registration": "09/2016",
+      "mileage_km": "127035",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi SQ5 3.0 TDI plus quattro*2H/SH*Voll*B&O*\n26.490 €\nFinanzierung ab 267 € mtl.\nEZ 09/2016 • 127.035 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Skoda Fabia Ambition*Apple CArP*Tempomat*Garantie*",
+      "price_raw": "9.490 €",
+      "first_registration": "01/2020",
+      "mileage_km": "73087",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia Ambition*Apple CArP*Tempomat*Garantie*\n9.490 €\nFinanzierung ab 96 € mtl.\nEZ 01/2020 • 73.087 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Hyundai i10 Intro Edition*1.Hand*SitzH*LenkradH*Garantie",
+      "price_raw": "5.990 €",
+      "first_registration": "04/2014",
+      "mileage_km": "115878",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 Intro Edition*1.Hand*SitzH*LenkradH*Garantie\n5.990 €\nFinanzierung ab 61 € mtl.\nEZ 04/2014 • 115.878 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Smart ForFour forfour Passion*Automatik*Pano*Klima*",
+      "price_raw": "10.490 €",
+      "first_registration": "04/2017",
+      "mileage_km": "130990",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Smart ForFour forfour Passion*Automatik*Pano*Klima*\n10.490 €\nFinanzierung ab 106 € mtl.\nEZ 04/2017 • 130.990 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Volkswagen Golf VII Lim. Comfortline 2,0TDI*2.Hand*DSG*",
+      "price_raw": "11.990 €",
+      "first_registration": "04/2013",
+      "mileage_km": "149175",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VII Lim. Comfortline 2,0TDI*2.Hand*DSG*\n11.990 €\nFinanzierung ab 121 € mtl.\nEZ 04/2013 • 149.175 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Hyundai i20 Passion*2H/SH*Klima*Garantie*",
+      "price_raw": "7.990 €",
+      "first_registration": "10/2016",
+      "mileage_km": "136020",
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i20 Passion*2H/SH*Klima*Garantie*\n7.990 €\nFinanzierung ab 81 € mtl.\nEZ 10/2016 • 136.020 km • 62 kW (84 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Chevrolet Spark LS+*Klima*Sitzheizung*1.Hand*",
+      "price_raw": "3.490 €",
+      "first_registration": "12/2010",
+      "mileage_km": "93459",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Spark LS+*Klima*Sitzheizung*1.Hand*\n3.490 €\nFinanzierung ab 36 € mtl.\nEZ 12/2010 • 93.459 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Renault Scenic III Dynamique*1Hand*Automatik*nur 86tkm*",
+      "price_raw": "8.490 €",
+      "first_registration": "03/2012",
+      "mileage_km": "86621",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Scenic III Dynamique*1Hand*Automatik*nur 86tkm*\n8.490 €\nFinanzierung ab 86 € mtl.\nEZ 03/2012 • 86.621 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Ford Fiesta Titanium*2H/SH*Keyless*Garantie*",
+      "price_raw": "5.490 €",
+      "first_registration": "04/2009",
+      "mileage_km": "84626",
+      "power_kw": "71",
+      "power_hp": "97",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Titanium*2H/SH*Keyless*Garantie*\n5.490 €\nFinanzierung ab 59 € mtl.\nEZ 04/2009 • 84.626 km • 71 kW (97 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Ford Fusion Plus*TÜV NEU*Klima*Garantie*",
+      "price_raw": "3.990 €",
+      "first_registration": "10/2009",
+      "mileage_km": "108570",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fusion Plus*TÜV NEU*Klima*Garantie*\n3.990 €\nFinanzierung ab 41 € mtl.\nEZ 10/2009 • 108.570 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 400 d 4Matic Coupe*2H/SH*AMG Styling*VOLL*JS",
+      "price_raw": "58.490 €",
+      "first_registration": "08/2020",
+      "mileage_km": "174500",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLE 400 d 4Matic Coupe*2H/SH*AMG Styling*VOLL*JS\n58.490 €\nFinanzierung ab 590 € mtl.\nUnfallfrei • EZ 08/2020 • 174.500 km • 243 kW (330 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Citroën C4 Cactus Feel*2H/SH*RKamera*Automatik*",
+      "price_raw": "8.490 €",
+      "first_registration": "06/2015",
+      "mileage_km": "147924",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën C4 Cactus Feel*2H/SH*RKamera*Automatik*\n8.490 €\nFinanzierung ab 86 € mtl.\nEZ 06/2015 • 147.924 km • 68 kW (92 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Hyundai i10 Edition+*Klima*Allwetterreifen*",
+      "price_raw": "3.490 €",
+      "first_registration": "11/2010",
+      "mileage_km": "153400",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 Edition+*Klima*Allwetterreifen*\n3.490 €\nFinanzierung ab 36 € mtl.\nEZ 11/2010 • 153.400 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Seat Ateca FR 2,0 TDI*1H/SH*Beats*AHK*",
+      "price_raw": "18.990 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "159999",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Seat Ateca FR 2,0 TDI*1H/SH*Beats*AHK*\n18.990 €¹\nFinanzierung ab 192 € mtl.\nEZ 03/2022 • 159.999 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Volkswagen Touareg V6 TDI*Excluisve*Steuerkette NEU*AHK",
+      "price_raw": "16.990 €",
+      "first_registration": "01/2012",
+      "mileage_km": "197160",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Touareg V6 TDI*Excluisve*Steuerkette NEU*AHK\n16.990 €\nFinanzierung ab 172 € mtl.\nEZ 01/2012 • 197.160 km • 180 kW (245 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Opel Astra L Lim. 5-trg. GS Line Plug-in-Hybrid",
+      "price_raw": "15.490 €",
+      "first_registration": "05/2022",
+      "mileage_km": "153115",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Plug-in-Hybrid",
+      "raw_text": "Opel Astra L Lim. 5-trg. GS Line Plug-in-Hybrid\n15.490 €\nFinanzierung ab 157 € mtl.\nEZ 05/2022 • 153.115 km • 110 kW (150 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Citroën C5 Aircross Max*1.Hand*LED*hybrid*",
+      "price_raw": "23.990 €",
+      "first_registration": "03/2025",
+      "mileage_km": "4500",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "hybrid",
+      "raw_text": "Citroën C5 Aircross Max*1.Hand*LED*hybrid*\n23.990 €\nFinanzierung ab 242 € mtl.\nUnfallfrei • EZ 03/2025 • 4.500 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    },
+    {
+      "title": "Opel Astra H GTC Edition*Tempomat*TÜV NEU*Scheckheft*",
+      "price_raw": "2.990 €",
+      "first_registration": "12/2005",
+      "mileage_km": "183383",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra H GTC Edition*Tempomat*TÜV NEU*Scheckheft*\n2.990 €\nFinanzierung ab 56 € mtl.\nEZ 12/2005 • 183.383 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(19)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2162 361940803",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2162 361940803"
+    ],
+    "raw_modal_text": "Automarkt Viersen\n4.9 Sterne\n(193)\nAutomarkt Viersen\nHerzlich Willkommen bei Automarkt Viersen AMV Viersen\n\nHerzlich Willkommen bei Automarkt Viersen.\n\nAutomarkt Viersen-Ihr Autohaus des Vertrauens\nHerzlich Willkommen bei Automarkt Viersen\nWir bieten an\n\nWerkstatt Service\n\nMeisterbetrieb\n\nAutoglas\n\nZulassungsservice\n\nInzahlungnahme\n\nTuning\n\nFinanzierung\n\nHol-&Bringservice (BAhnhof,Flughafen)\n\nGarantie\n\nuvm.\n\nAMV Camper\n\nWir sind Spezialisiert auf den Ausbau von Campingwagen.Wir bauen ständig VW T5,T5.2,T6 & T6.1 aus.Wir gehen auch auf Individuelle Wünsche ein.Sprechen sie uns gerne an.\n\nAdresse\n­Krefelderstrasse 241\nDE-47839 ­­Krefeld\nKontakt\nTel.: +49 (0)2162 361940803\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n12 Jahren\nInternet\nhttps://www.automarkt-viersen.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

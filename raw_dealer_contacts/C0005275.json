@@ -1,0 +1,83 @@
+{
+  "haendler_id": "C0005275",
+  "slug": "MOTORRADHANDELHOFFMANNHALLENBERG",
+  "url": "https://home.mobile.de/MOTORRADHANDELHOFFMANNHALLENBERG",
+  "deep_scraped": true,
+  "telephone": "+491729726016",
+  "rating_value": "5",
+  "review_count": "48",
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Motorrad\n(5)": 5
+  },
+  "vehicle_count_found": 5,
+  "vehicles": [
+    {
+      "title": "Yamaha XV 1900 Midnight Star",
+      "price_raw": "8.800 €",
+      "first_registration": "08/2007",
+      "mileage_km": "33950",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha XV 1900 Midnight Star\n8.800 €\nFinanzierung ab 94 € mtl.\nChopper/Cruiser • EZ 08/2007 • 33.950 km • 66 kW (90 PS) • 1.900 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(5)"
+    },
+    {
+      "title": "Yamaha XVS1300Custom",
+      "price_raw": "9.900 €",
+      "first_registration": "12/2016",
+      "mileage_km": "25200",
+      "power_kw": "53",
+      "power_hp": "72",
+      "fuel_type": null,
+      "raw_text": "Yamaha XVS1300Custom\n9.900 €\nFinanzierung ab 105 € mtl.\nChopper/Cruiser • EZ 12/2016 • 25.200 km • 53 kW (72 PS)\nKontakt\nParken",
+      "category_label": "Motorrad\n(5)"
+    },
+    {
+      "title": "Honda CB 1100",
+      "price_raw": "5.600 €",
+      "first_registration": "02/2013",
+      "mileage_km": "28330",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": null,
+      "raw_text": "Honda CB 1100\n5.600 €\nFinanzierung ab 60 € mtl.\nNaked Bike • EZ 02/2013 • 28.330 km • 66 kW (90 PS) • 1.100 cm³\nKontakt\nParken",
+      "category_label": "Motorrad\n(5)"
+    },
+    {
+      "title": "Suzuki VZ 1500 M",
+      "price_raw": "8.500 €",
+      "first_registration": "03/2010",
+      "mileage_km": "12400",
+      "power_kw": "35",
+      "power_hp": "48",
+      "fuel_type": null,
+      "raw_text": "Suzuki VZ 1500 M\n8.500 €\nFinanzierung ab 91 € mtl.\nChopper/Cruiser • EZ 03/2010 • 12.400 km • 35 kW (48 PS) • 1.500 cm³\nKontakt\nParken",
+      "category_label": "Motorrad\n(5)"
+    },
+    {
+      "title": "Honda Sevenfifty HTC",
+      "price_raw": "1.800 €",
+      "first_registration": "04/2001",
+      "mileage_km": "39000",
+      "power_kw": "54",
+      "power_hp": "73",
+      "fuel_type": null,
+      "raw_text": "Honda Sevenfifty HTC\n1.800 €\nFinanzierung ab 34 € mtl.\nNaked Bike • EZ 04/2001 • 39.000 km • 54 kW (73 PS) • 750 cm³\nKontakt\nParken",
+      "category_label": "Motorrad\n(5)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2984 918980806",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2984 918980806"
+    ],
+    "raw_modal_text": "Motorradhandel Hoffmann\n5 Sterne\n(48)\nMotorradhandel Hoffmann\nSpaß am Motorrad\nAdresse\nEderstrasse 2\nDE-59969 Hallenberg\nKontakt\nTel.: +49 (0)2984 918980806\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n14 Jahren\nInternet\nhttps://www.motorpit.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,329 @@
+{
+  "haendler_id": "C0002798",
+  "slug": "BROECKING-LKW",
+  "url": "https://home.mobile.de/BROECKING-LKW",
+  "deep_scraped": true,
+  "telephone": "+4901729529601",
+  "rating_value": "4.3",
+  "review_count": "64",
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Transporter oder Lkw bis 7,5 t\n(16)": 17,
+    "Pkw\n(2)": 3,
+    "Lkw über 7,5 t\n(2)": 3,
+    "Agrarfahrzeug\n(1)": 2,
+    "Wohnmobil oder -wagen\n(1)": 2
+  },
+  "vehicle_count_found": 27,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz 280 GE (GFG 460.2) lang Feuerwehr VRW *TÜV + H*",
+      "price_raw": "27.900 €",
+      "first_registration": "07/1981",
+      "mileage_km": "29800",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nMercedes-Benz 280 GE (GFG 460.2) lang Feuerwehr VRW *TÜV + H*\n27.900 €\nFinanzierung ab 296 € mtl.\nUnfallfrei • EZ 07/1981 • 29.800 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "NEUMercedes-Benz 119 CDI Vito lang 4matic Feuerwehr NEF Notarzt",
+      "price_raw": "27.900 €",
+      "first_registration": "06/2020",
+      "mileage_km": "191000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMercedes-Benz 119 CDI Vito lang 4matic Feuerwehr NEF Notarzt\n27.900 €\nFinanzierung ab 296 € mtl.\nRettungswagen • EZ 06/2020 • 191.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "Volkswagen LT 28 TDI Einsatzwagen / 8-Sitzer / TÜV 06-2027",
+      "price_raw": "9.850 €",
+      "first_registration": "06/2002",
+      "mileage_km": "92000",
+      "power_kw": "61",
+      "power_hp": "83",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen LT 28 TDI Einsatzwagen / 8-Sitzer / TÜV 06-2027\n9.850 €\nFinanzierung ab 105 € mtl.\nKombi, Kleinbus bis 9 Sitze • EZ 06/2002 • 92.000 km • 61 kW (83 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "Volkswagen T4 TDI syncro LR Einsatzfz. 6 Sitzer *48.000 KM*",
+      "price_raw": "24.900 €",
+      "first_registration": "06/2000",
+      "mileage_km": "48000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T4 TDI syncro LR Einsatzfz. 6 Sitzer *48.000 KM*\n24.900 €\nFinanzierung ab 264 € mtl.\nRettungswagen • EZ 06/2000 • 48.000 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "Fiat Ducato 2,0 Feuerwehr TSF / 6-Sitzer / 14.800 KM",
+      "price_raw": "12.850 €",
+      "first_registration": "03/1997",
+      "mileage_km": "14800",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat Ducato 2,0 Feuerwehr TSF / 6-Sitzer / 14.800 KM\n12.850 €\nFinanzierung ab 137 € mtl.\nRettungswagen • EZ 03/1997 • 14.800 km • 80 kW (109 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter Euro5 Hubbrille OMARS Brillenfz. *3,5t*",
+      "price_raw": "24.900 € (Netto)¹",
+      "first_registration": "07/2012",
+      "mileage_km": "306000",
+      "power_kw": "95",
+      "power_hp": "129",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter Euro5 Hubbrille OMARS Brillenfz. *3,5t*\n24.900 € (Netto)¹\n29.631 € (Brutto)\nFinanzierung ab 315 € mtl.\nAbschleppwagen • EZ 07/2012 • 306.000 km • 95 kW (129 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "Opel Movano 2,8 DTI Feuerwehr MTW MTF 9-Sitzer *AHK*",
+      "price_raw": "9.850 €",
+      "first_registration": "04/2002",
+      "mileage_km": "149000",
+      "power_kw": "84",
+      "power_hp": "114",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Movano 2,8 DTI Feuerwehr MTW MTF 9-Sitzer *AHK*\n9.850 €\nFinanzierung ab 105 € mtl.\nKombi, Kleinbus bis 9 Sitze • EZ 04/2002 • 149.000 km • 84 kW (114 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "Mercedes-Benz 317 CDI Sprinter mit 4,40m-Koffer+LBW *TÜV 2028*",
+      "price_raw": "17.900 € (Netto)¹",
+      "first_registration": "02/2022",
+      "mileage_km": "367000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 317 CDI Sprinter mit 4,40m-Koffer+LBW *TÜV 2028*\n17.900 € (Netto)¹\n21.301 € (Brutto)\nFinanzierung ab 226 € mtl.\nKoffer • EZ 02/2022 • 367.000 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "Mercedes-Benz 310 D-KA hoch/lang Feuerwehr LKW 9-Sitzer Servo",
+      "price_raw": "9.500 €",
+      "first_registration": "12/1992",
+      "mileage_km": "153000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 310 D-KA hoch/lang Feuerwehr LKW 9-Sitzer Servo\n9.500 €\nFinanzierung ab 101 € mtl.\nBeschädigt • Kastenwagen hoch + lang • EZ 12/1992 • 153.000 km • 70 kW (95 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "Iveco FF 75E14 EuroFire Feuerwehr LF 8/6 *19.000 KM*",
+      "price_raw": "15.900 €",
+      "first_registration": "05/2000",
+      "mileage_km": "19000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco FF 75E14 EuroFire Feuerwehr LF 8/6 *19.000 KM*\n15.900 €\nFinanzierung ab 169 € mtl.\nTankaufbau • EZ 05/2000 • 19.000 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "Mercedes-Benz 816 Atego Schiebeplateau Winde Euro 4 (Bluetec4)",
+      "price_raw": "24.900 € (Netto)¹",
+      "first_registration": "07/2008",
+      "mileage_km": "451000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 816 Atego Schiebeplateau Winde Euro 4 (Bluetec4)\n24.900 € (Netto)¹\n29.631 € (Brutto)\nFinanzierung ab 315 € mtl.\nAbschleppwagen • EZ 07/2008 • 451.000 km • 115 kW (156 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "Mercedes-Benz 308 D-KA Feuerwehr hoch/lang *TÜV 2028+Oldtimer*",
+      "price_raw": "17.900 €",
+      "first_registration": "11/1989",
+      "mileage_km": "21000",
+      "power_kw": "58",
+      "power_hp": "79",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 308 D-KA Feuerwehr hoch/lang *TÜV 2028+Oldtimer*\n17.900 €\nFinanzierung ab 190 € mtl.\nKastenwagen hoch + lang • EZ 11/1989 • 21.000 km • 58 kW (79 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "Mercedes-Benz LP 709 Feuerwehr LF8 Oldtimer Teilbeladung *TÜV*",
+      "price_raw": "7.900 € (Netto)¹",
+      "first_registration": "07/1979",
+      "mileage_km": "28000",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz LP 709 Feuerwehr LF8 Oldtimer Teilbeladung *TÜV*\n7.900 € (Netto)¹\n9.401 € (Brutto)\nFinanzierung ab 100 € mtl.\nRettungswagen • EZ 07/1979 • 28.000 km • 63 kW (86 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "Citroën Jumper 9-Sitzer HDI 130 Standheizung *TÜV 2027*",
+      "price_raw": "10.500 € (Netto)¹",
+      "first_registration": "04/2016",
+      "mileage_km": "206000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën Jumper 9-Sitzer HDI 130 Standheizung *TÜV 2027*\n10.500 € (Netto)¹\n12.495 € (Brutto)\nFinanzierung ab 133 € mtl.\nKombi, Kleinbus bis 9 Sitze • EZ 04/2016 • 206.000 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "MAN 8.180 TGL von Behörde / Ruthmann K130 /UVV 12-26",
+      "price_raw": "23.900 € (Netto)¹",
+      "first_registration": "08/2009",
+      "mileage_km": "133000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN 8.180 TGL von Behörde / Ruthmann K130 /UVV 12-26\n23.900 € (Netto)¹\n28.441 € (Brutto)\nFinanzierung ab 302 € mtl.\nHubarbeitsbühne • EZ 08/2009 • 133.000 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "Iveco 35S17D DoKa 3-Seitenkipper von Behörde *2998ccm*",
+      "price_raw": "13.500 €",
+      "first_registration": "01/2010",
+      "mileage_km": "141000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco 35S17D DoKa 3-Seitenkipper von Behörde *2998ccm*\n13.500 €\nFinanzierung ab 144 € mtl.\nKipper • EZ 01/2010 • 141.000 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "MAN -VW 8.150 FAE 4x4 Feuerwehr *20.000 KM* HU 12-26",
+      "price_raw": "22.900 €",
+      "first_registration": "05/1989",
+      "mileage_km": "20000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN -VW 8.150 FAE 4x4 Feuerwehr *20.000 KM* HU 12-26\n22.900 €\nFinanzierung ab 243 € mtl.\nKoffer • EZ 05/1989 • 20.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(16)"
+    },
+    {
+      "title": "Mercedes-Benz 280 GE (GFG 460.2) lang Feuerwehr VRW *TÜV + H*",
+      "price_raw": "27.900 €",
+      "first_registration": "07/1981",
+      "mileage_km": "29800",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nMercedes-Benz 280 GE (GFG 460.2) lang Feuerwehr VRW *TÜV + H*\n27.900 €\nFinanzierung ab 296 € mtl.\nUnfallfrei • EZ 07/1981 • 29.800 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Volkswagen T4 TDI syncro 4x4 lang 5-Sitzer 2003 *19.700 KM*",
+      "price_raw": "29.900 €",
+      "first_registration": "11/2003",
+      "mileage_km": "19700",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T4 TDI syncro 4x4 lang 5-Sitzer 2003 *19.700 KM*\n29.900 €\nFinanzierung ab 317 € mtl.\nUnfallfrei • EZ 11/2003 • 19.700 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Mercedes-Benz 280 GE (GFG 460.2) lang Feuerwehr VRW *TÜV + H*",
+      "price_raw": "27.900 €",
+      "first_registration": "07/1981",
+      "mileage_km": "29800",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz 280 GE (GFG 460.2) lang Feuerwehr VRW *TÜV + H*\n27.900 €\nFinanzierung ab 296 € mtl.\nUnfallfrei • EZ 07/1981 • 29.800 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Mercedes-Benz 280 GE (GFG 460.2) lang Feuerwehr VRW *TÜV + H*",
+      "price_raw": "27.900 €",
+      "first_registration": "07/1981",
+      "mileage_km": "29800",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nMercedes-Benz 280 GE (GFG 460.2) lang Feuerwehr VRW *TÜV + H*\n27.900 €\nFinanzierung ab 296 € mtl.\nUnfallfrei • EZ 07/1981 • 29.800 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(2)"
+    },
+    {
+      "title": "Mercedes-Benz 1524 L Atego Saugwagen Fettabscheider *Assmann*",
+      "price_raw": "31.900 € (Netto)¹",
+      "first_registration": "07/2006",
+      "mileage_km": "209000",
+      "power_kw": "175",
+      "power_hp": "238",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 1524 L Atego Saugwagen Fettabscheider *Assmann*\n31.900 € (Netto)¹\n37.961 € (Brutto)\nSaug- und Druckwagen • Bis 15.000 kg • EZ 07/2006 • 209.000 km • 175 kW (238 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(2)"
+    },
+    {
+      "title": "Mercedes-Benz 1223 L Atego TISCHER Schiebeplateau Kran Brille",
+      "price_raw": "33.500 € (Netto)¹",
+      "first_registration": "03/2001",
+      "mileage_km": "251000",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 1223 L Atego TISCHER Schiebeplateau Kran Brille\n33.500 € (Netto)¹\n39.865 € (Brutto)\nAbschleppwagen • Bis 11.990 kg • EZ 03/2001 • 251.000 km • 170 kW (231 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(2)"
+    },
+    {
+      "title": "Mercedes-Benz 280 GE (GFG 460.2) lang Feuerwehr VRW *TÜV + H*",
+      "price_raw": "27.900 €",
+      "first_registration": "07/1981",
+      "mileage_km": "29800",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nMercedes-Benz 280 GE (GFG 460.2) lang Feuerwehr VRW *TÜV + H*\n27.900 €\nFinanzierung ab 296 € mtl.\nUnfallfrei • EZ 07/1981 • 29.800 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Agrarfahrzeug\n(1)"
+    },
+    {
+      "title": "Case JX 1090 U Allrad Klima Druckluft 24-Gang 40Km/h",
+      "price_raw": "20.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": null,
+      "raw_text": "Case JX 1090 U Allrad Klima Druckluft 24-Gang 40Km/h\n20.900 € (Netto)¹\n24.871 € (Brutto)\nSchlepper • BJ 2005 • 9.560 Betriebsstd. • 67 kW (91 PS)\nKontakt\nParken",
+      "category_label": "Agrarfahrzeug\n(1)"
+    },
+    {
+      "title": "Volkswagen T4 TDI syncro 4x4 lang 5-Sitzer 2003 *19.700 KM*",
+      "price_raw": "29.900 €",
+      "first_registration": "11/2003",
+      "mileage_km": "19700",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nVolkswagen T4 TDI syncro 4x4 lang 5-Sitzer 2003 *19.700 KM*\n29.900 €\nFinanzierung ab 317 € mtl.\nUnfallfrei • EZ 11/2003 • 19.700 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    },
+    {
+      "title": "Mercedes-Benz 212 D Sprinter Vollautomatik Infomobil /94.000KM",
+      "price_raw": "30.821 €¹",
+      "first_registration": "08/1999",
+      "mileage_km": "94000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 212 D Sprinter Vollautomatik Infomobil /94.000KM\n30.821 €¹\nFinanzierung ab 327 € mtl.\nKastenwagen • 5.585 mm • Bis 2.950 kg • EZ 08/1999 • 94.000 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)202 9479306356",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)202 9479306356"
+    ],
+    "raw_modal_text": "Bröcking Nutzfahrzeuge\n4.3 Sterne\n(64)\nBröcking Nutzfahrzeuge\nIhr Handelspartner in Wuppertal-Cronenberg für LKW, Transporter und Baumaschinen aller Art. Herzlich Willkommen!\n\nFür Besichtigung und Probefahrt bitten wir unbedingt um vorherige Terminabsprache, da wir nur nach Vereinbarung geöffnet haben. Wir kaufen Nutzfahrzeuge aller Art. Sprechen Sie uns an, wir freuen uns auf eine angenehme Zusammenarbeit mit Ihnen!\n\nUnsere Internetpräsentation wird stets mit größter Sorgfalt gepflegt und laufend aktualisiert. Dennoch müssen wir uns Zwischenverkäufe, Eingabefehler und etwaige andere Irrtümer vorbehalten. Alle Angaben sind daher ohne Gewähr.\n\nHerzlich Willkommen bei der Fa. Marius Bröcking Nutzfahrzeughandel!\nGrundlage für die Datenverarbeitung ist Art. 6 Abs. 1 lit. f DSGVO, der die Verarbeitung von Daten zur Erfüllung eines Vertrags oder vorvertraglicher Maßnahmen gestattet.\n\nSie haben jederzeit das Recht unentgeltlich Auskunft über Herkunft, Empfänger und Zweck Ihrer gespeicherten personenbezogenen Daten zu erhalten. Sie haben außerdem ein Recht, die Berichtigung, Sperrung oder Löschung dieser Daten zu verlangen. Hierzu sowie zu weiteren Fragen zum Thema Datenschutz können Sie sich jederzeit unter der im Impressum angegebenen Adresse an uns wenden. Des Weiteren steht Ihnen ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu.\n\nAdresse\nZum Tal 53 (Einfahrt Hülsen)\nDE-42349 Wuppertal-Cronenberg\nKontakt\nTel.: +49 (0)202 9479306356\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n21 Jahren\nInternet\nhttps://www.broecking-lkw.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

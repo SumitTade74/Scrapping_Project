@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0001245",
+  "slug": "AUTOHAUS-GENC",
+  "url": "https://home.mobile.de/AUTOHAUS-GENC",
+  "deep_scraped": true,
+  "telephone": "+4952419047500",
+  "rating_value": "4.1",
+  "review_count": "139",
+  "vehicle_count": 94,
+  "category_breakdown": {
+    "Pkw\n(94)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz GLC 43 AMG 4Matic Burmester 360°Kamera Sitzklima",
+      "price_raw": "33.490 €",
+      "first_registration": "09/2017",
+      "mileage_km": "97000",
+      "power_kw": "270",
+      "power_hp": "367",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 43 AMG 4Matic Burmester 360°Kamera Sitzklima\n33.490 €\nFinanzierung ab 304 € mtl.\nUnfallfrei • EZ 09/2017 • 97.000 km • 270 kW (367 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Mercedes-Benz C 200 T 4Matic AMG Line Burmester Virtual LED",
+      "price_raw": "23.490 €",
+      "first_registration": "07/2019",
+      "mileage_km": "93000",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 200 T 4Matic AMG Line Burmester Virtual LED\n23.490 €\nFinanzierung ab 213 € mtl.\nUnfallfrei • EZ 07/2019 • 93.000 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Mercedes-Benz C 63 AMG Cabrio Burmester Carbon Multibeam",
+      "price_raw": "47.480 €",
+      "first_registration": "06/2019",
+      "mileage_km": "97000",
+      "power_kw": "350",
+      "power_hp": "476",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 63 AMG Cabrio Burmester Carbon Multibeam\n47.480 €\nFinanzierung ab 430 € mtl.\nEZ 06/2019 • 97.000 km • 350 kW (476 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Mercedes-Benz GLS 500 4Matic B&O Panorama 7. Sitze Kamera",
+      "price_raw": "37.490 €",
+      "first_registration": "08/2017",
+      "mileage_km": "124000",
+      "power_kw": "335",
+      "power_hp": "455",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLS 500 4Matic B&O Panorama 7. Sitze Kamera\n37.490 €\nFinanzierung ab 340 € mtl.\nUnfallfrei • EZ 08/2017 • 124.000 km • 335 kW (455 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "BMW 220i Gran Tourer M Sport 18\" Kamera Panorama LED",
+      "price_raw": "16.980 €",
+      "first_registration": "12/2015",
+      "mileage_km": "82000",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 220i Gran Tourer M Sport 18\" Kamera Panorama LED\n16.980 €\nFinanzierung ab 154 € mtl.\nUnfallfrei • EZ 12/2015 • 82.000 km • 141 kW (192 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "BMW 120i Lim. 5-trg. Sport Line Aut. Kamera LED Navi",
+      "price_raw": "18.990 €",
+      "first_registration": "06/2019",
+      "mileage_km": "93000",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 120i Lim. 5-trg. Sport Line Aut. Kamera LED Navi\n18.990 €\nFinanzierung ab 172 € mtl.\nUnfallfrei • EZ 06/2019 • 93.000 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "BMW 550i Lim. M Sport 1. Hand Bi-Xenon Kamera Leder",
+      "price_raw": "22.490 €",
+      "first_registration": "12/2012",
+      "mileage_km": "96000",
+      "power_kw": "300",
+      "power_hp": "408",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 550i Lim. M Sport 1. Hand Bi-Xenon Kamera Leder\n22.490 €\nFinanzierung ab 204 € mtl.\nUnfallfrei • EZ 12/2012 • 96.000 km • 300 kW (408 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Mercedes-Benz E 200 T Avantgarde Navigation Kamera LED",
+      "price_raw": "17.990 €",
+      "first_registration": "11/2016",
+      "mileage_km": "131000",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 200 T Avantgarde Navigation Kamera LED\n17.990 €\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 11/2016 • 131.000 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "BMW 118i Lim. Sport Line LED Scheinwerfer PDC",
+      "price_raw": "17.990 €",
+      "first_registration": "04/2020",
+      "mileage_km": "61000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118i Lim. Sport Line LED Scheinwerfer PDC\n17.990 €\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 04/2020 • 61.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Touareg 4Motion Kamera Winter-Paket AHK",
+      "price_raw": "35.380 €¹",
+      "first_registration": "02/2020",
+      "mileage_km": "85000",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Touareg 4Motion Kamera Winter-Paket AHK\n35.380 €¹\nFinanzierung ab 321 € mtl.\nUnfallfrei • EZ 02/2020 • 85.000 km • 170 kW (231 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 350d 4Matic AMG Sportpaket LED Kamera 20\"",
+      "price_raw": "34.480 €",
+      "first_registration": "06/2018",
+      "mileage_km": "131000",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLE 350d 4Matic AMG Sportpaket LED Kamera 20\"\n34.480 €\nFinanzierung ab 313 € mtl.\nUnfallfrei • EZ 06/2018 • 131.000 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Mercedes-Benz SL 500 AMG Sportpaket B&O Kamera Panorama",
+      "price_raw": "48.980 €¹",
+      "first_registration": "07/2012",
+      "mileage_km": "51000",
+      "power_kw": "320",
+      "power_hp": "435",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SL 500 AMG Sportpaket B&O Kamera Panorama\n48.980 €¹\nFinanzierung ab 444 € mtl.\nUnfallfrei • EZ 07/2012 • 51.000 km • 320 kW (435 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Mercedes-Benz E 220d Lim. AMG Line Night Paket Kamera Airmatic",
+      "price_raw": "34.990 €",
+      "first_registration": "05/2022",
+      "mileage_km": "105000",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 220d Lim. AMG Line Night Paket Kamera Airmatic\n34.990 €\nFinanzierung ab 317 € mtl.\nUnfallfrei • EZ 05/2022 • 105.000 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "BMW M6 Cabrio Softclose 360° Kamera Head-Up LED",
+      "price_raw": "49.480 €",
+      "first_registration": "06/2012",
+      "mileage_km": "49000",
+      "power_kw": "412",
+      "power_hp": "560",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M6 Cabrio Softclose 360° Kamera Head-Up LED\n49.480 €\nFinanzierung ab 449 € mtl.\nEZ 06/2012 • 49.000 km • 412 kW (560 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "BMW 318d Lim Advantage Schiebedach LED Navigation",
+      "price_raw": "19.990 €¹",
+      "first_registration": "01/2022",
+      "mileage_km": "95000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 318d Lim Advantage Schiebedach LED Navigation\n19.990 €¹\nFinanzierung ab 182 € mtl.\nUnfallfrei • EZ 01/2022 • 95.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "NEUAudi A5 Sportback 40 TDI quattro S line-Pano-Rotorfel",
+      "price_raw": "29.990 €",
+      "first_registration": "11/2021",
+      "mileage_km": "100000",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUAudi A5 Sportback 40 TDI quattro S line-Pano-Rotorfel\n29.990 €\nFinanzierung ab 272 € mtl.\nUnfallfrei • EZ 11/2021 • 100.000 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Jaguar F-Pace SVR AWD Panorama 360°Kamera HUD 22\"",
+      "price_raw": "38.490 €¹",
+      "first_registration": "06/2020",
+      "mileage_km": "110000",
+      "power_kw": "405",
+      "power_hp": "551",
+      "fuel_type": "Benzin",
+      "raw_text": "Jaguar F-Pace SVR AWD Panorama 360°Kamera HUD 22\"\n38.490 €¹\nFinanzierung ab 349 € mtl.\nUnfallfrei • EZ 06/2020 • 110.000 km • 405 kW (551 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "MINI Cooper Countryman Automatik Xenon PDC Bluetooth",
+      "price_raw": "12.490 €",
+      "first_registration": "04/2016",
+      "mileage_km": "102000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI Cooper Countryman Automatik Xenon PDC Bluetooth\n12.490 €\nFinanzierung ab 114 € mtl.\nUnfallfrei • EZ 04/2016 • 102.000 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Volkswagen Polo VI Highline Sitzheizung PDC \"Urano-Grau\"",
+      "price_raw": "13.499 €",
+      "first_registration": "12/2018",
+      "mileage_km": "61000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Polo VI Highline Sitzheizung PDC \"Urano-Grau\"\n13.499 €\nFinanzierung ab 123 € mtl.\nUnfallfrei • EZ 12/2018 • 61.000 km • 70 kW (95 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    },
+    {
+      "title": "Mercedes-Benz C 300 T de Virtual Cockpit AHK LED Multibeam 360",
+      "price_raw": "24.490 €",
+      "first_registration": "10/2019",
+      "mileage_km": "105000",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz C 300 T de Virtual Cockpit AHK LED Multibeam 360\n24.490 €\nFinanzierung ab 222 € mtl.\nUnfallfrei • EZ 10/2019 • 105.000 km • 225 kW (306 PS) • Hybrid (Diesel/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(94)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5241 504605761",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5241 504605761"
+    ],
+    "raw_modal_text": "Autohaus Genc\n4.1 Sterne\n(139)\nSeit 1995\nDer Gebrauchtwagenhändler in Gütersloh,wenn es um Ihren neuen Gebrauchten geht !!!!!\n\nHandel mit Gebrauchtfahrzeugen\n\nVerkauf - Vermittlung und Finanzierung\nSie möchten sich einen neuen Gebrauchten anschaffen. Wir helfen Ihnen gerne.\nAdresse\nDammstr. 41\nDE-33332 Gütersloh\nKontakt\nTel.: +49 (0)5241 504605761\nWir sprechen\nDeutsch, English, Türkçe\nBei mobile.de seit\n26 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

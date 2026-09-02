@@ -1,0 +1,83 @@
+{
+  "haendler_id": "C0002900",
+  "slug": "CARBOX-ESSEN",
+  "url": "https://home.mobile.de/CARBOX-ESSEN",
+  "deep_scraped": true,
+  "telephone": "+4915143638260",
+  "rating_value": "5",
+  "review_count": "106",
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Pkw\n(5)": 5
+  },
+  "vehicle_count_found": 5,
+  "vehicles": [
+    {
+      "title": "BMW 320 i Touring Sport line*Navi*Bi-Xenon",
+      "price_raw": "12.899 €",
+      "first_registration": "05/2014",
+      "mileage_km": "119189",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 320 i Touring Sport line*Navi*Bi-Xenon\n12.899 €\nFinanzierung ab 137 € mtl.\nEZ 05/2014 • 119.189 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Volkswagen Golf Plus VI Style",
+      "price_raw": "7.599 €",
+      "first_registration": "04/2012",
+      "mileage_km": "69209",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Plus VI Style\n7.599 €\nFinanzierung ab 81 € mtl.\nEZ 04/2012 • 69.209 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Opel Meriva B Drive",
+      "price_raw": "8.999 €",
+      "first_registration": "06/2016",
+      "mileage_km": "82900",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Meriva B Drive\n8.999 €\nFinanzierung ab 96 € mtl.\nEZ 06/2016 • 82.900 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "BMW 320 d xDrive M Sport* Shadow-Line*",
+      "price_raw": "25.999 €",
+      "first_registration": "12/2021",
+      "mileage_km": "102430",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW 320 d xDrive M Sport* Shadow-Line*\n25.999 €\nFinanzierung ab 276 € mtl.\nEZ 12/2021 • 102.430 km • 140 kW (190 PS) • Hybrid (Diesel/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "BMW 320 d Gran Turismo*Head-Up*Navi-Prof*Totenwinkel",
+      "price_raw": "9.900 €",
+      "first_registration": "08/2013",
+      "mileage_km": "351000",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 320 d Gran Turismo*Head-Up*Navi-Prof*Totenwinkel\n9.900 €\nFinanzierung ab 105 € mtl.\nEZ 08/2013 • 351.000 km • 135 kW (184 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)201 8904778228",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)201 8904778228"
+    ],
+    "raw_modal_text": "Carbox-Essen\n5 Sterne\n(106)\nHerzlich Willkommen bei Carbox-Essen\nCarbox-Essen\nAdresse\nLysegang 7-9\nDE-45139 Essen\nKontakt\nTel.: +49 (0)201 8904778228\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n11 Jahren\nInternet\nhttps://home.mobile.de/home/index.html?customerId=13083409&utm_source=google&utm_medium=cpc&utm_campaign=PS%3EDE%3ECars%3ECore%3\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

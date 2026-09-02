@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0006570",
+  "slug": "UWAKO",
+  "url": "https://home.mobile.de/UWAKO",
+  "deep_scraped": true,
+  "telephone": "+4921238030563",
+  "rating_value": "5",
+  "review_count": "42",
+  "vehicle_count": 22,
+  "category_breakdown": {
+    "Pkw\n(22)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Audi 45 TFSI QUAT/S-LINE/ACC/PANO/STANDHZ/B&O/KEYL/DA",
+      "price_raw": "36.500 €",
+      "first_registration": "08/2020",
+      "mileage_km": "64439",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi 45 TFSI QUAT/S-LINE/ACC/PANO/STANDHZ/B&O/KEYL/DA\n36.500 €\nFinanzierung ab 286 € mtl.\nUnfallfrei • EZ 08/2020 • 64.439 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "BMW xDRIVE20i/ADVANTAGE/ACC/LED/LIVECP/HUD/KEYL/360°",
+      "price_raw": "33.990 €",
+      "first_registration": "12/2019",
+      "mileage_km": "53946",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW xDRIVE20i/ADVANTAGE/ACC/LED/LIVECP/HUD/KEYL/360°\n33.990 €\nFinanzierung ab 266 € mtl.\nUnfallfrei • EZ 12/2019 • 53.946 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Audi SPORTBACK 40 TFSI QUA/ACC/AHK/RCAM/MATRIX/VIRTUA",
+      "price_raw": "21.990 €",
+      "first_registration": "05/2019",
+      "mileage_km": "124996",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi SPORTBACK 40 TFSI QUA/ACC/AHK/RCAM/MATRIX/VIRTUA\n21.990 €\nFinanzierung ab 173 € mtl.\nUnfallfrei • EZ 05/2019 • 124.996 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Mercedes-Benz X350d POWER/4MATIC/STANDHZ/LED/KEYLES/360°/AHK",
+      "price_raw": "43.990 €¹",
+      "first_registration": "05/2019",
+      "mileage_km": "64745",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz X350d POWER/4MATIC/STANDHZ/LED/KEYLES/360°/AHK\n43.990 €¹\nFinanzierung ab 345 € mtl.\nUnfallfrei • EZ 05/2019 • 64.745 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volkswagen 1.4 TSI/COMFORTLINE/SITZHZG/PDC/ALLWETTER/MASSGE",
+      "price_raw": "12.500 €",
+      "first_registration": "09/2016",
+      "mileage_km": "63842",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen 1.4 TSI/COMFORTLINE/SITZHZG/PDC/ALLWETTER/MASSGE\n12.500 €\nFinanzierung ab 98 € mtl.\nEZ 09/2016 • 63.842 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Audi 40 TDI S-LINE MATRIX/ACC/KEYL/PANO/VIRTUAL/R-CAM",
+      "price_raw": "25.900 €",
+      "first_registration": "10/2019",
+      "mileage_km": "94170",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi 40 TDI S-LINE MATRIX/ACC/KEYL/PANO/VIRTUAL/R-CAM\n25.900 €\nFinanzierung ab 203 € mtl.\nUnfallfrei • EZ 10/2019 • 94.170 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Mercedes-Benz **DE-FAHRZEUG**SAMMLERSTÜCK**",
+      "price_raw": "39.990 €",
+      "first_registration": "08/2009",
+      "mileage_km": "67233",
+      "power_kw": "232",
+      "power_hp": "315",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz **DE-FAHRZEUG**SAMMLERSTÜCK**\n39.990 €\nFinanzierung ab 604 € mtl.\nUnfallfrei • EZ 08/2009 • 67.233 km • 232 kW (315 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "NEUMercedes-Benz AMG 4MATIC/BURMES/HUD/PANO/DISTRO/3xTV/CHAUFFEUR",
+      "price_raw": "43.990 €",
+      "first_registration": "01/2018",
+      "mileage_km": "153143",
+      "power_kw": "345",
+      "power_hp": "469",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUMercedes-Benz AMG 4MATIC/BURMES/HUD/PANO/DISTRO/3xTV/CHAUFFEUR\n43.990 €\nFinanzierung ab 345 € mtl.\nUnfallfrei • EZ 01/2018 • 153.143 km • 345 kW (469 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volkswagen 1.2 TSI SCHECKHEFT/PDC/NAVI/ALUFELGEN/SITZHEIZ",
+      "price_raw": "7.900 €",
+      "first_registration": "10/2014",
+      "mileage_km": "122962",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen 1.2 TSI SCHECKHEFT/PDC/NAVI/ALUFELGEN/SITZHEIZ\n7.900 €\nFinanzierung ab 65 € mtl.\nUnfallfrei • EZ 10/2014 • 122.962 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Seat 1.4 TSI XCELLENCE/7-SITZE/2xELEK-ST/ACC/KEYL/AHK",
+      "price_raw": "28.990 €",
+      "first_registration": "07/2020",
+      "mileage_km": "88970",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat 1.4 TSI XCELLENCE/7-SITZE/2xELEK-ST/ACC/KEYL/AHK\n28.990 €\nFinanzierung ab 227 € mtl.\nUnfallfrei • EZ 07/2020 • 88.970 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volkswagen 3.0 TDI R-LINE/ALLRADLENK/DYNAUDIO/STANDHZ/AHK/M",
+      "price_raw": "46.990 €¹",
+      "first_registration": "09/2021",
+      "mileage_km": "79980",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen 3.0 TDI R-LINE/ALLRADLENK/DYNAUDIO/STANDHZ/AHK/M\n46.990 €¹\nFinanzierung ab 368 € mtl.\nUnfallfrei • EZ 09/2021 • 79.980 km • 210 kW (286 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Ford 1.5 ST-LINE/4x4/ALLRAD/DSG/KEYLESS/ACC/R-CAM/LED",
+      "price_raw": "16.500 €",
+      "first_registration": "03/2019",
+      "mileage_km": "85264",
+      "power_kw": "129",
+      "power_hp": "175",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford 1.5 ST-LINE/4x4/ALLRAD/DSG/KEYLESS/ACC/R-CAM/LED\n16.500 €\nFinanzierung ab 130 € mtl.\nUnfallfrei • EZ 03/2019 • 85.264 km • 129 kW (175 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Ford 1.5 ECOBOOST ST-LINE/SONY/R-CAM/KEYL/NAV/MEMORY",
+      "price_raw": "14.900 €",
+      "first_registration": "09/2019",
+      "mileage_km": "111524",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford 1.5 ECOBOOST ST-LINE/SONY/R-CAM/KEYL/NAV/MEMORY\n14.900 €\nFinanzierung ab 117 € mtl.\nUnfallfrei • EZ 09/2019 • 111.524 km • 121 kW (165 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Jeep 3.0 CRD SUMMIT/ACC/AHK/H&K/PANO/LUFT/RCAM/QUADRA",
+      "price_raw": "28.990 €",
+      "first_registration": "10/2019",
+      "mileage_km": "103678",
+      "power_kw": "184",
+      "power_hp": "250",
+      "fuel_type": "Diesel",
+      "raw_text": "Jeep 3.0 CRD SUMMIT/ACC/AHK/H&K/PANO/LUFT/RCAM/QUADRA\n28.990 €\nFinanzierung ab 227 € mtl.\nUnfallfrei • EZ 10/2019 • 103.678 km • 184 kW (250 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Skoda SPORTLINE 2.0 TDI/VIRTUAL/R-CAM/LED/ACC/DCC/DAB+",
+      "price_raw": "23.500 €",
+      "first_registration": "05/2019",
+      "mileage_km": "96843",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda SPORTLINE 2.0 TDI/VIRTUAL/R-CAM/LED/ACC/DCC/DAB+\n23.500 €\nFinanzierung ab 184 € mtl.\nUnfallfrei • EZ 05/2019 • 96.843 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Opel 2.0 TURBO GSI 4x4 OPC/ACC/BOSE/KEYL/HUD/MASSAGE",
+      "price_raw": "26.990 €",
+      "first_registration": "03/2021",
+      "mileage_km": "59658",
+      "power_kw": "169",
+      "power_hp": "230",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel 2.0 TURBO GSI 4x4 OPC/ACC/BOSE/KEYL/HUD/MASSAGE\n26.990 €\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 03/2021 • 59.658 km • 169 kW (230 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volvo XC90 B5PLUS 7-SITZE/AWD/PANO/H&K/ACC/360°/AHK/CA",
+      "price_raw": "43.990 €¹",
+      "first_registration": "07/2020",
+      "mileage_km": "64991",
+      "power_kw": "173",
+      "power_hp": "235",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo XC90 B5PLUS 7-SITZE/AWD/PANO/H&K/ACC/360°/AHK/CA\n43.990 €¹\nFinanzierung ab 345 € mtl.\nUnfallfrei • EZ 07/2020 • 64.991 km • 173 kW (235 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Dacia SANDERO 1.4 AMBIANCE/ALLWETTER/SCHECKHEFT/5T",
+      "price_raw": "3.500 €",
+      "first_registration": "11/2009",
+      "mileage_km": "65766",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia SANDERO 1.4 AMBIANCE/ALLWETTER/SCHECKHEFT/5T\n3.500 €\nFinanzierung ab 53 € mtl.\nUnfallfrei • EZ 11/2009 • 65.766 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "NEUSmart EQ-DRIVE60/PASSION/SHEIZ/R-CAM/PDC/NAVI/COOL&MED",
+      "price_raw": "9.500 €",
+      "first_registration": "02/2019",
+      "mileage_km": "69951",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Elektro",
+      "raw_text": "NEUSmart EQ-DRIVE60/PASSION/SHEIZ/R-CAM/PDC/NAVI/COOL&MED\n9.500 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 02/2019 • 69.951 km • 60 kW (82 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volkswagen 3.0 TDI R-LINE/4MOTION/STANDHZ/LUFT/KEY/AHK/360°",
+      "price_raw": "17.500 €",
+      "first_registration": "02/2015",
+      "mileage_km": "204561",
+      "power_kw": "193",
+      "power_hp": "262",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen 3.0 TDI R-LINE/4MOTION/STANDHZ/LUFT/KEY/AHK/360°\n17.500 €\nFinanzierung ab 143 € mtl.\nUnfallfrei • EZ 02/2015 • 204.561 km • 193 kW (262 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)212 1491229305",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)212 1491229305"
+    ],
+    "raw_modal_text": "UWAKO Automotive GmbH\n5 Sterne\n(42)\nUWAKO Automotive GmbH\nHerzlich willkommen bei UWAKO – Unikat Wagen für echte Enthusiasten.\n#exklusiveautomobile für individuelle Ansprüche\nIn Solingen verwurzelt, auf Qualität fokussiert:\n\nUWAKO steht für ausgewählte Fahrzeuge, kompetente Beratung und Service auf Augenhöhe.\n\nWir bieten Ihnen mehr als nur einen Autokauf – wir schaffen ein Kauferlebnis, das von Vertrauen, Stil und Substanz geprägt ist.\n\nOb exklusiver Gebrauchtwagen oder individueller Fahrzeugimport – wir nehmen uns Zeit für Ihre Wünsche. Persönlich. Engagiert.\n\nAdresse\nSchorberger Str. 7\nDE-42699 Solingen\nKontakt\nTel.: +49 (0)212 1491229305\nWir sprechen\nDeutsch, English, Polski\nBei mobile.de seit\n5 Jahren\nInternet\nhttps://www.uwako.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

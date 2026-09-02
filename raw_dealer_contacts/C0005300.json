@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0005300",
+  "slug": "MPmylifeGmbHCoKG",
+  "url": "https://home.mobile.de/MPmylifeGmbHCoKG",
+  "deep_scraped": true,
+  "telephone": "+4925429548999",
+  "rating_value": "5",
+  "review_count": "1",
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz Sprinter 319cdi Innova Roadtrip 595L Yachtausbau",
+      "price_raw": "139.950 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "1001",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter 319cdi Innova Roadtrip 595L Yachtausbau\n139.950 €¹\nFinanzierung ab 1.484 € mtl.\nKastenwagen • 5.950 mm • Bis 3.500 kg • EZ 01/2026 • 1.001 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(2)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter 319cdi Innova Roadtrip Yacht Beach NEU",
+      "price_raw": "149.875 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "1001",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter 319cdi Innova Roadtrip Yacht Beach NEU\n149.875 €¹\nFinanzierung ab 1.589 € mtl.\nTageszulassung • Kastenwagen • 5.950 mm • Bis 3.500 kg • EZ 01/2026 • 1.001 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2542 869633428",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2542 869633428"
+    ],
+    "raw_modal_text": "MP my life GmbH & Co. KG\n5 Sterne\n(1)\nMP my life GmbH & Co. KG\n\nBesucht uns in Gescher im Münsterland\n\nmy life INNOVA Sales Partner\nWir sind mittlerweile der größte Sales-Partner für den INNOVA Roadtrip in Deutschland.\nUnsere Stärken:\n\nMit unserer jahrelangen Vertriebserfahrung für Mercedes-Fahrzeuge liegen uns der Sprinter und seine Besitzer sehr am Herzen. Kundenzufriedenheit mit dem Fahrzeug steht für uns an oberster Stelle.Mit Liebe zum Detail in der Beratung hat der Kunde bei uns vom ersten Kontakt bis zur Auslieferung immer den gleichen Ansprechpartner.\n\nKeine monatelange Lieferzeit:\n\nEgal ob ein individuell neu geplanter INNOVA, ein Ausstellungs- oder Lagerfahrzeug (was je nach Kundenwunsch angepasst werden kann) - wir haben immer etwas zur Auswahl und kurzfristig verfügbar.\n\nProbe- oder Testfahrt:\n\nCamper muss man ausprobieren. Und die Unterschiede zu den Campern „von der Stange\" selbst erleben.\n\nDaher haben wir immer ein zugelassenes Fahrzeug zur Verfügung, das ausgiebig getestet werden kann.Wir freuen uns auf Ihren Anruf!\n\nAdresse\nDaimlerstr. 6\nDE-48712 Gescher\nKontakt\nTel.: +49 (0)2542 869633428\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Jahr\nInternet\nhttps://www.mp-mylife.com/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,72 @@
+{
+  "haendler_id": "C0000384",
+  "slug": "AH-HACKE",
+  "url": "https://home.mobile.de/AH-HACKE",
+  "deep_scraped": true,
+  "telephone": "+4902368914150",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 4,
+  "category_breakdown": {
+    "Pkw\n(4)": 4
+  },
+  "vehicle_count_found": 4,
+  "vehicles": [
+    {
+      "title": "Renault Limited SCe 75",
+      "price_raw": "7.990 €",
+      "first_registration": "06/2019",
+      "mileage_km": "76827",
+      "power_kw": "54",
+      "power_hp": "73",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Limited SCe 75\n7.990 €\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 06/2019 • 76.827 km • 54 kW (73 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "Seat Arona (KJ7)(2017->)",
+      "price_raw": "15.995 €",
+      "first_registration": "06/2022",
+      "mileage_km": "57590",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Arona (KJ7)(2017->)\n15.995 €\nFinanzierung ab 170 € mtl.\nUnfallfrei • EZ 06/2022 • 57.590 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "Hyundai Kona (OS)(2017->)",
+      "price_raw": "16.900 €",
+      "first_registration": "05/2019",
+      "mileage_km": "37115",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai Kona (OS)(2017->)\n16.900 €\nFinanzierung ab 180 € mtl.\nUnfallfrei • EZ 05/2019 • 37.115 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "Renault ZOE EXPERIENCE R110 Z.E. 50",
+      "price_raw": "10.490 €",
+      "first_registration": "10/2020",
+      "mileage_km": "12779",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Elektro",
+      "raw_text": "Renault ZOE EXPERIENCE R110 Z.E. 50\n10.490 €\nzzgl. Batteriemiete\nFinanzierung ab 112 € mtl.\nUnfallfrei • EZ 10/2020 • 12.779 km • 51 kW (69 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2368 969325413",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2368 969325413"
+    ],
+    "raw_modal_text": "Autohaus D. Hacke\nAutohaus D. Hacke GmbH\nHerzlich Willkommen\n\nUnser Unternehmen wurde 1968 von Dieter Hacke gegründet und wird bis heute als Familienbetrieb geführt.\n\nSeit fast 50 Jahren ist Autohaus D.Hacke GmbH aus Oer-Erkenschwick auf dem Markt vertreten und betreut dabei sowohl Privat- als auch Firmenkunden. Kundenorientiert richten wir uns nach Ihren Wünschen, beraten Sie von A bis Z und erstellen Ihnen gerne das passende Angebot.\n\nGegenseitiges Vertrauen ist für uns die Basis einer guten Zusammenarbeit - das gilt sowohl für unsere Kunden als auch für unsere Vertragspartner. Verlässlich, fair und kompetent – lernen Sie uns bald auch einmal persönlich kennen. Wir freuen uns auf Ihren Besuch!\n\nHerzlich Willkommen im Autohaus Hacke !\nRenault Vertragshändler\n\nNeuwagen\n\nGebrauchtwagen\n\nTageszulassung\n\nRahmenabkommen\n\nDACIA Neuwagen Vermittler\n\nFinanzierung / Leasing / Versicherungen\n\nEurorepar Car Service\n\nSchadenmanagement\n\nHU / AU / GAP\n\nSpezialisiert auf RENAULT und PEUGEOT Fahrzeuge\n\nUnfallinstandsetzung\n\nStandheizungen\n\nHi-Fi\n\nTuning\n\nReparaturen an Fremdmarken\n\nSpezialisiert auf französische Marken\n\nAdresse\nSchachtstrasse 13\nDE-45739 Oer-Erkenschwick\nKontakt\nTel.: +49 (0)2368 969325413\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n22 Jahren\nInternet\nhttp://www.autohaus-hacke.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

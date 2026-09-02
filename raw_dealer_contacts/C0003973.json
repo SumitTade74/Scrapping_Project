@@ -1,0 +1,150 @@
+{
+  "haendler_id": "C0003973",
+  "slug": "H-KERSTEN",
+  "url": "https://home.mobile.de/H-KERSTEN",
+  "deep_scraped": true,
+  "telephone": "+4902451484348",
+  "rating_value": "5",
+  "review_count": "34",
+  "vehicle_count": 11,
+  "category_breakdown": {
+    "Pkw\n(10)": 10,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 11,
+  "vehicles": [
+    {
+      "title": "NEUNissan Micra 1.2 Tekna *NAVI*PDC*PAN0RAMA-DACH*BLUETHO",
+      "price_raw": "3.950 €",
+      "first_registration": "07/2012",
+      "mileage_km": "122425",
+      "power_kw": "72",
+      "power_hp": "98",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUNissan Micra 1.2 Tekna *NAVI*PDC*PAN0RAMA-DACH*BLUETHO\n3.950 €\nFinanzierung ab 42 € mtl.\nUnfallfrei • EZ 07/2012 • 122.425 km • 72 kW (98 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "NEUOpel Corsa D 150 Jahre Opel SHZ +LHZ+KLIMA",
+      "price_raw": "3.700 €",
+      "first_registration": "10/2012",
+      "mileage_km": "129500",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUOpel Corsa D 150 Jahre Opel SHZ +LHZ+KLIMA\n3.700 €\nFinanzierung ab 40 € mtl.\nUnfallfrei • EZ 10/2012 • 129.500 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "NEUOpel Meriva B Innovation 1.4 SHZ+LHZ+KLIMA+1 HAND",
+      "price_raw": "5.800 €",
+      "first_registration": "04/2015",
+      "mileage_km": "149900",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUOpel Meriva B Innovation 1.4 SHZ+LHZ+KLIMA+1 HAND\n5.800 €\nFinanzierung ab 62 € mtl.\nUnfallfrei • EZ 04/2015 • 149.900 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "NEUSkoda Octavia Combi Ambition +DSG 7 +NAVI+SHZ+++",
+      "price_raw": "5.900 €",
+      "first_registration": "06/2019",
+      "mileage_km": "138000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUSkoda Octavia Combi Ambition +DSG 7 +NAVI+SHZ+++\n5.900 €\nFinanzierung ab 63 € mtl.\nBeschädigt • Unfallfahrzeug • Nicht fahrtauglich • EZ 06/2019 • 138.000 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "NEUOpel Movano B Kasten L2H2 3,5t NAVI +NETTO 10700",
+      "price_raw": "12.750 €¹",
+      "first_registration": "02/2021",
+      "mileage_km": "147092",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUOpel Movano B Kasten L2H2 3,5t NAVI +NETTO 10700\n12.750 €¹\nFinanzierung ab 136 € mtl.\nUnfallfrei • EZ 02/2021 • 147.092 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Opel Meriva 1.8 AUTOMATIK +KLIMA+SHZ+HU 01-2028",
+      "price_raw": "700 €",
+      "first_registration": "08/2007",
+      "mileage_km": "139662",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Meriva 1.8 AUTOMATIK +KLIMA+SHZ+HU 01-2028\n700 €\nFinanzierung ab 14 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 08/2007 • 139.662 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "NEUOpel Corsa 1.4 Edition +KLIMA+ HU 01-2028",
+      "price_raw": "2.950 €",
+      "first_registration": "10/2010",
+      "mileage_km": "168000",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUOpel Corsa 1.4 Edition +KLIMA+ HU 01-2028\n2.950 €\nFinanzierung ab 56 € mtl.\nUnfallfrei • EZ 10/2010 • 168.000 km • 64 kW (87 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Opel Astra H GTC 1.4 Selection \"110 Jahre\"",
+      "price_raw": "450 €",
+      "first_registration": "05/2009",
+      "mileage_km": "189000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra H GTC 1.4 Selection \"110 Jahre\"\n450 €\nBeschädigt • Unfallfahrzeug • Nicht fahrtauglich • EZ 05/2009 • 189.000 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Opel Vectra 1.6 16V Edition 2000 AUTOMATIK +KLIMAAUTO",
+      "price_raw": "1.250 €",
+      "first_registration": "10/2001",
+      "mileage_km": "145000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Vectra 1.6 16V Edition 2000 AUTOMATIK +KLIMAAUTO\n1.250 €\nFinanzierung ab 24 € mtl.\nUnfallfrei • EZ 10/2001 • 145.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "NEUBMW 318 3 Limousine 318i",
+      "price_raw": "500 €",
+      "first_registration": "09/2006",
+      "mileage_km": "214000",
+      "power_kw": "95",
+      "power_hp": "129",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 318 3 Limousine 318i\n500 €\nFinanzierung ab 10 € mtl.\nBeschädigt • Unfallfahrzeug • Nicht fahrtauglich • EZ 09/2006 • 214.000 km • 95 kW (129 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "NEUOpel Movano B Kasten L2H2 NETTO 10700EURO",
+      "price_raw": "10.714 € (Netto)¹",
+      "first_registration": "02/2021",
+      "mileage_km": "147092",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUOpel Movano B Kasten L2H2 NETTO 10700EURO\n10.714 € (Netto)¹\n12.750 € (Brutto)\nFinanzierung ab 136 € mtl.\nKastenwagen hoch + lang • EZ 02/2021 • 147.092 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2451 943486105",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2451 943486105"
+    ],
+    "raw_modal_text": "Autohandel-H.Kersten\n5 Sterne\n(34)\nAutohandel-H.Kersten\n\nGebrauchtwagenhändler\n\nAdresse\nF.-W.-Raiffeisen Str. 10\nDE-52531 Übach-Palenberg\nKontakt\nTel.: +49 (0)2451 943486105\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n24 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

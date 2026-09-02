@@ -1,0 +1,119 @@
+{
+  "haendler_id": "C0000078",
+  "slug": "ATAUTOHANDEL",
+  "url": "https://home.mobile.de/ATAUTOHANDEL",
+  "contact": {
+    "telephone": "+49017671922713",
+    "rating_value": "4.6",
+    "review_count": "175"
+  },
+  "category_breakdown": {
+    "default": {
+      "found": 9,
+      "stated": null
+    }
+  },
+  "vehicle_count_found": 9,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "BMW 218i Gran Tourer Aut. Sportsitze LED AHK 1Hand",
+      "price_raw": "12.900 €",
+      "first_registration": "03/2017",
+      "mileage_km": "124000",
+      "power_kw": "100",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 218i Gran Tourer Aut. Sportsitze LED AHK 1Hand\n12.900 €\nFinanzierung ab 137 € mtl.\nUnfallfrei • EZ 03/2017 • 124.000 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz Vito 109 CDI WORKER Tempomat 3 Sitze 1.Hand",
+      "price_raw": "11.490 €¹",
+      "first_registration": "01/2019",
+      "mileage_km": "70000",
+      "power_kw": "65",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito 109 CDI WORKER Tempomat 3 Sitze 1.Hand\n11.490 €¹\nFinanzierung ab 122 € mtl.\nUnfallfrei • EZ 01/2019 • 70.000 km • 65 kW (88 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz Vito 110 CDI 3 Sitze 75000 Km 1.Hand Regalsystem",
+      "price_raw": "9.490 €¹",
+      "first_registration": "01/2014",
+      "mileage_km": "75000",
+      "power_kw": "70",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito 110 CDI 3 Sitze 75000 Km 1.Hand Regalsystem\n9.490 €¹\nFinanzierung ab 101 € mtl.\nUnfallfrei • EZ 01/2014 • 75.000 km • 70 kW (95 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "BMW 118i Xenon Klimaautomat SHZ PDC Tempomat 1.Hand",
+      "price_raw": "4.900 €",
+      "first_registration": "10/2010",
+      "mileage_km": "123000",
+      "power_kw": "105",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118i Xenon Klimaautomat SHZ PDC Tempomat 1.Hand\n4.900 €\nFinanzierung ab 52 € mtl.\nUnfallfrei • EZ 10/2010 • 123.000 km • 105 kW (143 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Opel Insignia 1.6 Navi Xenon Tempomat Alu 1.Hand",
+      "price_raw": "6.999 €",
+      "first_registration": "02/2014",
+      "mileage_km": "120000",
+      "power_kw": "125",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Insignia 1.6 Navi Xenon Tempomat Alu 1.Hand\n6.999 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 02/2014 • 120.000 km • 125 kW (170 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Volkswagen Crafter 35 2.0 TDI Lang Koffer 2xPDC Alu 1.Hand",
+      "price_raw": "13.990 €¹",
+      "first_registration": "03/2020",
+      "mileage_km": "150000",
+      "power_kw": "75",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter 35 2.0 TDI Lang Koffer 2xPDC Alu 1.Hand\n13.990 €¹\nFinanzierung ab 146 € mtl.\nUnfallfrei • EZ 03/2020 • 150.000 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "BMW 114d Sport Line Navi Sportsitze PDC Alu 1.Hand",
+      "price_raw": "6.490 €",
+      "first_registration": "01/2014",
+      "mileage_km": "150000",
+      "power_kw": "70",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 114d Sport Line Navi Sportsitze PDC Alu 1.Hand\n6.490 €\nFinanzierung ab 69 € mtl.\nUnfallfrei • EZ 01/2014 • 150.000 km • 70 kW (95 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz Vito 114 CDI Automat 4x4 extralang AHK Tempomat",
+      "price_raw": "11.900 €",
+      "first_registration": "05/2016",
+      "mileage_km": "200000",
+      "power_kw": "100",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito 114 CDI Automat 4x4 extralang AHK Tempomat\n11.900 €\nFinanzierung ab 124 € mtl.\nUnfallfrei • EZ 05/2016 • 200.000 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz Vito Kasten 116 CDI Automatik Navi LED Klima SHZ",
+      "price_raw": "14.900 €¹",
+      "first_registration": "01/2021",
+      "mileage_km": "199000",
+      "power_kw": "120",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito Kasten 116 CDI Automatik Navi LED Klima SHZ\n14.900 €¹\nFinanzierung ab 158 € mtl.\nUnfallfrei • EZ 01/2021 • 199.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    }
+  ]
+}

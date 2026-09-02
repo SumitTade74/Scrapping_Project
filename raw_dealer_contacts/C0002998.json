@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0002998",
+  "slug": "carXpressoGmbH",
+  "url": "https://home.mobile.de/carXpressoGmbH",
+  "deep_scraped": true,
+  "telephone": "+4915167668727",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Kia ceed Sportswagon GT Line AHK 8fach",
+      "price_raw": "16.500 €¹",
+      "first_registration": "02/2024",
+      "mileage_km": "123800",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia ceed Sportswagon GT Line AHK 8fach\n16.500 €¹\nFinanzierung ab 175 € mtl.\nUnfallfrei • EZ 02/2024 • 123.800 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Polestar 2 Long Range Dual Performance AHK Garantie",
+      "price_raw": "31.900 €¹",
+      "first_registration": "01/2021",
+      "mileage_km": "65000",
+      "power_kw": "300",
+      "power_hp": "408",
+      "fuel_type": "Elektro",
+      "raw_text": "Polestar 2 Long Range Dual Performance AHK Garantie\n31.900 €¹\nFinanzierung ab 339 € mtl.\nUnfallfrei • EZ 01/2021 • 65.000 km • 300 kW (408 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2586 399983710",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2586 399983710"
+    ],
+    "raw_modal_text": "carXpresso GmbH\ncarXpresso GmbH\nAdresse\nSiemensstr.4a\nDE-48361 Beelen\nKontakt\nTel.: +49 (0)2586 399983710\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n5 Monaten\nInternet\nhttps://crxp.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

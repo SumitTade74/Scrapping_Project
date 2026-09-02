@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0001114",
+  "slug": "AUTOGALLERIA24BERGHEIM",
+  "url": "https://home.mobile.de/AUTOGALLERIA24BERGHEIM",
+  "deep_scraped": true,
+  "telephone": "+4922739918692",
+  "rating_value": "5",
+  "review_count": "90",
+  "vehicle_count": 34,
+  "category_breakdown": {
+    "Pkw\n(34)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "NEUAudi A6 Avant 3.0 TDI quattro Aut. S LINE SPORT Navi",
+      "price_raw": "11.900 €",
+      "first_registration": "09/2013",
+      "mileage_km": "206803",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nNEUAudi A6 Avant 3.0 TDI quattro Aut. S LINE SPORT Navi\n11.900 €\nFinanzierung ab 114 € mtl.\nEZ 09/2013 • 206.803 km • 180 kW (245 PS) • Diesel\nS LINE/KAMERA/XENON\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "BMW X1 sDrive18i Advantage Navi LED SCHECKHEFT Klima",
+      "price_raw": "14.800 €",
+      "first_registration": "01/2019",
+      "mileage_km": "94354",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X1 sDrive18i Advantage Navi LED SCHECKHEFT Klima\n14.800 €\nFinanzierung ab 142 € mtl.\nEZ 01/2019 • 94.354 km • 103 kW (140 PS) • Benzin\nSCHECKHEFT/NAVI/LED\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUVolkswagen Golf VII 1.5 TSI ACT DSG Sound Navi R-LINE ACC",
+      "price_raw": "14.700 €",
+      "first_registration": "09/2017",
+      "mileage_km": "130269",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUVolkswagen Golf VII 1.5 TSI ACT DSG Sound Navi R-LINE ACC\n14.700 €\nFinanzierung ab 141 € mtl.\nEZ 09/2017 • 130.269 km • 110 kW (150 PS) • Benzin\nR-LINE SPORTPAKET/AHK\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUMercedes-Benz B 180 Xenon AHK 1.HAND Klima SCHECKHEFT SHZ PDC",
+      "price_raw": "7.990 €",
+      "first_registration": "04/2013",
+      "mileage_km": "122442",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUMercedes-Benz B 180 Xenon AHK 1.HAND Klima SCHECKHEFT SHZ PDC\n7.990 €\nFinanzierung ab 77 € mtl.\nEZ 04/2013 • 122.442 km • 90 kW (122 PS) • Benzin\nDEUTSCHES FZG / 1.HAND\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUSeat Leon Style 1.4 TSI Klima SHZ Tempomat SPORTLENKR",
+      "price_raw": "12.800 €",
+      "first_registration": "08/2017",
+      "mileage_km": "93106",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUSeat Leon Style 1.4 TSI Klima SHZ Tempomat SPORTLENKR\n12.800 €\nFinanzierung ab 123 € mtl.\nEZ 08/2017 • 93.106 km • 110 kW (150 PS) • Benzin\nSCHECKHEFT / 2.HAND\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUOpel Grandland (X) 1.2 Aut. Ultimate Navi Leder Pano",
+      "price_raw": "13.900 €",
+      "first_registration": "09/2018",
+      "mileage_km": "90484",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUOpel Grandland (X) 1.2 Aut. Ultimate Navi Leder Pano\n13.900 €\nFinanzierung ab 134 € mtl.\nEZ 09/2018 • 90.484 km • 96 kW (131 PS) • Benzin\nSCHECKHEFT / 2.HAND\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUAudi Q3 2.0 TDI Navi Xenon Alcantara/Leder SPORTSITZE",
+      "price_raw": "12.490 €",
+      "first_registration": "09/2012",
+      "mileage_km": "94766",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUAudi Q3 2.0 TDI Navi Xenon Alcantara/Leder SPORTSITZE\n12.490 €\nFinanzierung ab 120 € mtl.\nEZ 09/2012 • 94.766 km • 103 kW (140 PS) • Diesel\nLEDER/NAVI/SPORT\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 T CGI BE Aut Navi SHZ Classic PDC Tempomat",
+      "price_raw": "6.990 €",
+      "first_registration": "12/2010",
+      "mileage_km": "130361",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 T CGI BE Aut Navi SHZ Classic PDC Tempomat\n6.990 €\nFinanzierung ab 67 € mtl.\nEZ 12/2010 • 130.361 km • 115 kW (156 PS) • Benzin\nAUTOMATIK / NAVIGATION\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUOpel Mokka X 1.4 Innovation Aut. Navi LED SPORTSITZE",
+      "price_raw": "11.850 €",
+      "first_registration": "07/2018",
+      "mileage_km": "112038",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUOpel Mokka X 1.4 Innovation Aut. Navi LED SPORTSITZE\n11.850 €\nFinanzierung ab 114 € mtl.\nEZ 07/2018 • 112.038 km • 103 kW (140 PS) • Benzin\nSCHECKHEFT / KAMERA\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Opel Crossland (X) 1.2 Limited Edition LED Kamera SHZ",
+      "price_raw": "9.700 €",
+      "first_registration": "05/2020",
+      "mileage_km": "91205",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Crossland (X) 1.2 Limited Edition LED Kamera SHZ\n9.700 €\nFinanzierung ab 93 € mtl.\nEZ 05/2020 • 91.205 km • 81 kW (110 PS) • Benzin\nSCHECKHEFT / 2.HAND\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUAudi A3 1.6 TDI SPBK S LINE Navi Leder LED SPORTFWK",
+      "price_raw": "12.800 €",
+      "first_registration": "04/2015",
+      "mileage_km": "146281",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUAudi A3 1.6 TDI SPBK S LINE Navi Leder LED SPORTFWK\n12.800 €\nFinanzierung ab 123 € mtl.\nEZ 04/2015 • 146.281 km • 81 kW (110 PS) • Diesel\nSCHECKHEFT / S-LINE\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUAudi A4 Avant 2.0 TDI sport Navi Leder Xenon S-LINE",
+      "price_raw": "15.800 €",
+      "first_registration": "06/2016",
+      "mileage_km": "153313",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUAudi A4 Avant 2.0 TDI sport Navi Leder Xenon S-LINE\n15.800 €\nFinanzierung ab 152 € mtl.\nEZ 06/2016 • 153.313 km • 110 kW (150 PS) • Diesel\nSCHECKHEFT / STANDHZG\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUKia Picanto Edition 7 Klima 1.HAND SCHECKHEFT",
+      "price_raw": "8.850 €",
+      "first_registration": "11/2021",
+      "mileage_km": "64914",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUKia Picanto Edition 7 Klima 1.HAND SCHECKHEFT\n8.850 €\nFinanzierung ab 85 € mtl.\nEZ 11/2021 • 64.914 km • 49 kW (67 PS) • Benzin\n1.HAND / SCHECKHEFT\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUMercedes-Benz B 170 Special Edition Aut. Navi PDC Tempo Klima",
+      "price_raw": "4.800 €",
+      "first_registration": "01/2008",
+      "mileage_km": "137046",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUMercedes-Benz B 170 Special Edition Aut. Navi PDC Tempo Klima\n4.800 €\nFinanzierung ab 54 € mtl.\nEZ 01/2008 • 137.046 km • 85 kW (116 PS) • Benzin\nAUTOMATIK/TÜV 03/2027\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUOpel Mokka Innova ecoFlex 4x4 Navi Xenon Leder Kamera",
+      "price_raw": "7.800 €",
+      "first_registration": "09/2015",
+      "mileage_km": "148650",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUOpel Mokka Innova ecoFlex 4x4 Navi Xenon Leder Kamera\n7.800 €\nFinanzierung ab 75 € mtl.\nEZ 09/2015 • 148.650 km • 103 kW (140 PS) • Benzin\nSCHECKHEFT/2.HAND/LEDE\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUVolkswagen Golf Sportsvan 2.0 TDI VII Lounge Xenon AHK ACC",
+      "price_raw": "10.800 €",
+      "first_registration": "11/2015",
+      "mileage_km": "171057",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUVolkswagen Golf Sportsvan 2.0 TDI VII Lounge Xenon AHK ACC\n10.800 €\nFinanzierung ab 104 € mtl.\nEZ 11/2015 • 171.057 km • 110 kW (150 PS) • Diesel\nSCHECKHEFT / 2.HAND\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUAudi A4 Avant 35 TDI advanced Aut Navi LED AHK Kamera",
+      "price_raw": "16.900 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "160185",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUAudi A4 Avant 35 TDI advanced Aut Navi LED AHK Kamera\n16.900 €¹\nFinanzierung ab 162 € mtl.\nEZ 11/2022 • 160.185 km • 120 kW (163 PS) • Diesel\nSCHECKHEFT / 2.HAND\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Hyundai i30 1.6 CRDi 81kW Klima 2.HAND PDC Freisprech",
+      "price_raw": "5.950 €",
+      "first_registration": "09/2013",
+      "mileage_km": "137403",
+      "power_kw": "81",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Hyundai i30 1.6 CRDi 81kW Klima 2.HAND PDC Freisprech\n5.950 €\nFinanzierung ab 57 € mtl.\nEZ 09/2013 • 137.403 km • 81 kW (110 PS) • Diesel\nKLIMA/2.HD/TÜV 05/2027\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Ford Kuga 2.0 TDCi 4x4 ST-Line Aut. Navi Leder Xenon",
+      "price_raw": "10.900 €",
+      "first_registration": "06/2017",
+      "mileage_km": "152014",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Kuga 2.0 TDCi 4x4 ST-Line Aut. Navi Leder Xenon\n10.900 €\nFinanzierung ab 105 € mtl.\nEZ 06/2017 • 152.014 km • 132 kW (179 PS) • Diesel\nZAHNRIEMEN GEWECHSELT\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUVolkswagen Golf Sportsvan VII 1.6 TDI Lounge Navi PDC SHZ",
+      "price_raw": "8.700 €",
+      "first_registration": "07/2015",
+      "mileage_km": "174998",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUVolkswagen Golf Sportsvan VII 1.6 TDI Lounge Navi PDC SHZ\n8.700 €\nFinanzierung ab 84 € mtl.\nEZ 07/2015 • 174.998 km • 81 kW (110 PS) • Diesel\nDEUTSCHES FZG / 2.HAND\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUAudi A1 1.2 TFSI attraction Apple CarPlay Klima SHZ",
+      "price_raw": "4.800 €",
+      "first_registration": "09/2011",
+      "mileage_km": "170114",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUAudi A1 1.2 TFSI attraction Apple CarPlay Klima SHZ\n4.800 €\nFinanzierung ab 46 € mtl.\nEZ 09/2011 • 170.114 km • 63 kW (86 PS) • Benzin\nApple CarPlay/HU 01/27\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2275 249014136",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2275 249014136"
+    ],
+    "raw_modal_text": "Oktay Carboga - autogalleria24\n5 Sterne\n(90)\nautogalleria24\nHerzlich Willkommen bei autogalleria24. Unsere Unternehmensphilosophie ist einfach erklärt - Gute Autos zu fairen Preisen! Wir freuen uns auf Ihren Besuch! Ihr autogalleria24 Team\n\nUnsere Öffnungszeiten: Montag - Freitag: 9:30 - 18:00 Uhr Samstag: 10:00 - 14.00 Uhr\n\n\n\n\n\n\n\nUnsere Leistungen im Überblick:\n\nAn- und Verkauf von gebrauchten Automobilen\n\nFinanzierung nach Maß\n\nInzahlungnahme Ihres Fahrzeuges\n\nGarantie bis zu 24 Monate möglich\n\nVermittlung von Neu- bzw. Vorführfahrzeugen\n\nBarankauf zu fairen Preisen\n\nAn- und Verkauf von gebrauchten Automobilen\nautogalleria24 - Gute Autos zu fairen Preisen\nAdresse\nFischbachstr. 49\nDE-50127 Bergheim\nKontakt\nTel.: +49 (0)2275 249014136\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n12 Jahren\nInternet\nhttps://www.autogalleria24.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

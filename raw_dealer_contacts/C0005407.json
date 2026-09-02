@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0005407",
+  "slug": "NELLESAUTOMOBILEGMBH",
+  "url": "https://home.mobile.de/NELLESAUTOMOBILEGMBH",
+  "deep_scraped": true,
+  "telephone": "+49022418445207",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Ford Ranger Limited Doppelkabine 4x4",
+      "price_raw": "15.450 €",
+      "first_registration": "12/2017",
+      "mileage_km": "205000",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Ranger Limited Doppelkabine 4x4\n15.450 €\nFinanzierung ab 140 € mtl.\nUnfallfrei • EZ 12/2017 • 205.000 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2241 123959501",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2241 123959501"
+    ],
+    "raw_modal_text": "Nelles Automobile GmbH\nNelles Automobile GmbH\nAdresse\nHeinkelstraße 5\nDE-53844 Troisdorf\nKontakt\nTel.: +49 (0)2241 123959501\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n16 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

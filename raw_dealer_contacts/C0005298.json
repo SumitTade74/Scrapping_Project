@@ -1,0 +1,271 @@
+{
+  "haendler_id": "C0005298",
+  "slug": "MPGMOBILPARTNERGMBH",
+  "url": "https://home.mobile.de/MPGMOBILPARTNERGMBH",
+  "deep_scraped": true,
+  "telephone": "+49524173263",
+  "rating_value": "4.3",
+  "review_count": "102",
+  "vehicle_count": 87,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(85)": 20,
+    "Pkw\n(2)": 2
+  },
+  "vehicle_count_found": 22,
+  "vehicles": [
+    {
+      "title": "Forster A 734 VB ID-419A",
+      "price_raw": "49.990 €",
+      "first_registration": "05/2018",
+      "mileage_km": "69403",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Forster A 734 VB ID-419A\n49.990 €\nFinanzierung ab 408 € mtl.\nAlkoven • 7.340 mm • Bis 3.500 kg • EZ 05/2018 • 69.403 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Dethleffs Trend T 6717 EB ID-492",
+      "price_raw": "52.980 €",
+      "first_registration": "02/2019",
+      "mileage_km": "67300",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Dethleffs Trend T 6717 EB ID-492\n52.980 €\nFinanzierung ab 432 € mtl.\nTeilintegrierter • 6.960 mm • Bis 3.499 kg • EZ 02/2019 • 67.300 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "NEUKnaus Sky Ti 700 QG MEG ID-540",
+      "price_raw": "54.990 €",
+      "first_registration": "04/2017",
+      "mileage_km": "61900",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUKnaus Sky Ti 700 QG MEG ID-540\n54.990 €\nFinanzierung ab 448 € mtl.\nTeilintegrierter • 7.520 mm • Bis 3.500 kg • EZ 04/2017 • 61.900 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Adria Coral XL Axess 600 DP ID-539",
+      "price_raw": "54.698 €",
+      "first_registration": "06/2020",
+      "mileage_km": "43100",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Adria Coral XL Axess 600 DP ID-539\n54.698 €\nFinanzierung ab 446 € mtl.\nAlkoven • 6.990 mm • Bis 3.500 kg • EZ 06/2020 • 43.100 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Carthago Malibu 640 ID-510",
+      "price_raw": "59.980 €¹",
+      "first_registration": "07/2020",
+      "mileage_km": "46600",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Carthago Malibu 640 ID-510\n59.980 €¹\nFinanzierung ab 489 € mtl.\nKastenwagen • 6.360 mm • Bis 3.500 kg • EZ 07/2020 • 46.600 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Eura Mobil Activa Style 770EB ID-482",
+      "price_raw": "69.950 €¹",
+      "first_registration": "05/2012",
+      "mileage_km": "50500",
+      "power_kw": "129",
+      "power_hp": "175",
+      "fuel_type": "Diesel",
+      "raw_text": "Eura Mobil Activa Style 770EB ID-482\n69.950 €¹\nFinanzierung ab 570 € mtl.\nAlkoven • 8.290 mm • Bis 5.300 kg • EZ 05/2012 • 50.500 km • 129 kW (175 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Niesmann + Bischoff Flair 710i CW ID-488",
+      "price_raw": "79.983 €",
+      "first_registration": "08/2011",
+      "mileage_km": "114000",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Niesmann + Bischoff Flair 710i CW ID-488\n79.983 €\nFinanzierung ab 652 € mtl.\nIntegrierter • 8.350 mm • Bis 6.700 kg • EZ 08/2011 • 114.000 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Eura Mobil Activa One 690 HB ID-806",
+      "price_raw": "59.990 €",
+      "first_registration": "04/2022",
+      "mileage_km": "29500",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Diesel",
+      "raw_text": "Eura Mobil Activa One 690 HB ID-806\n59.990 €\nFinanzierung ab 489 € mtl.\nAlkoven • 6.990 mm • Bis 3.500 kg • EZ 04/2022 • 29.500 km • 118 kW (160 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Volkswagen Grand California 680 ID-354",
+      "price_raw": "79.990 €",
+      "first_registration": "04/2023",
+      "mileage_km": "12615",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Grand California 680 ID-354\n79.990 €\nFinanzierung ab 652 € mtl.\nKastenwagen • 6.840 mm • Bis 3.880 kg • EZ 04/2023 • 12.615 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Sun Living V 60SP",
+      "price_raw": "57.198 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "130",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Sun Living V 60SP\n57.198 €¹\nFinanzierung ab 466 € mtl.\nTeilintegrierter • 5.990 mm • Bis 3.300 kg • EZ 02/2026 • 130 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Sun Living V 60SP ID-425",
+      "price_raw": "57.198 €",
+      "first_registration": "02/2026",
+      "mileage_km": "1",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Sun Living V 60SP ID-425\n57.198 €\nFinanzierung ab 466 € mtl.\nTageszulassung • Teilintegrierter • 5.990 mm • Bis 3.300 kg • EZ 02/2026 • 1 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Chausson Titanium 6040 Premium ID-498",
+      "price_raw": "79.980 €",
+      "first_registration": "07/2023",
+      "mileage_km": "15450",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Chausson Titanium 6040 Premium ID-498\n79.980 €\nFinanzierung ab 652 € mtl.\nIntegrierter • 6.970 mm • Bis 3.500 kg • EZ 07/2023 • 15.450 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Sun Living S 70SL ID-486",
+      "price_raw": "57.980 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "1",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Sun Living S 70SL ID-486\n57.980 €¹\nFinanzierung ab 473 € mtl.\nTeilintegrierter • 6.990 mm • Bis 3.500 kg • EZ 02/2026 • 1 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Sun Living S 72 DL ID-501",
+      "price_raw": "64.980 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "0",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Sun Living S 72 DL ID-501\n64.980 €¹\nFinanzierung ab 530 € mtl.\nTageszulassung • Teilintegrierter • 7.190 mm • Bis 3.500 kg • EZ 02/2026 • 0 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Sun Living S 72DL ID-503",
+      "price_raw": "74.980 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "499",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Sun Living S 72DL ID-503\n74.980 €¹\nFinanzierung ab 611 € mtl.\nTageszulassung • Teilintegrierter • 7.190 mm • Bis 3.500 kg • EZ 02/2026 • 499 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Phoenix MAN TGL 8800 ID-805",
+      "price_raw": "149.990 €",
+      "first_registration": "06/2012",
+      "mileage_km": "107000",
+      "power_kw": "162",
+      "power_hp": "220",
+      "fuel_type": "Diesel",
+      "raw_text": "Phoenix MAN TGL 8800 ID-805\n149.990 €\nFinanzierung ab 1.222 € mtl.\nAlkoven • 8.600 mm • Bis 7.500 kg • EZ 06/2012 • 107.000 km • 162 kW (220 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "LMC Cruiser T 662 G ID-436",
+      "price_raw": "79.990 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "156",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "LMC Cruiser T 662 G ID-436\n79.990 €¹\nFinanzierung ab 652 € mtl.\nTageszulassung • Teilintegrierter • 6.990 mm • Bis 3.500 kg • EZ 02/2026 • 156 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Adria Sonic 700SL ID-494",
+      "price_raw": "119.990 €¹",
+      "first_registration": "11/2023",
+      "mileage_km": "19970",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Adria Sonic 700SL ID-494\n119.990 €¹\nFinanzierung ab 978 € mtl.\nIntegrierter • 7.490 mm • Bis 4.400 kg • EZ 11/2023 • 19.970 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Carthago c-compactline I 141 LE ID-258 #Mega Deal#",
+      "price_raw": "99.999 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "0",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Carthago c-compactline I 141 LE ID-258 #Mega Deal#\n99.999 €¹\nFinanzierung ab 815 € mtl.\nTageszulassung • Integrierter • 6.670 mm • Bis 4.250 kg • EZ 02/2026 • 0 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Knaus Sport 420 QD ID-538",
+      "price_raw": "14.900 €",
+      "first_registration": "02/2012",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Knaus Sport 420 QD ID-538\n14.900 €\nFinanzierung ab 122 € mtl.\nWohnwagen • 6.400 mm • Bis 1.500 kg • EZ 02/2012\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(85)"
+    },
+    {
+      "title": "Volkswagen Tiguan Allspace R -Line 4Motion",
+      "price_raw": "27.990 €",
+      "first_registration": "08/2019",
+      "mileage_km": "73600",
+      "power_kw": "176",
+      "power_hp": "239",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan Allspace R -Line 4Motion\n27.990 €\nFinanzierung ab 297 € mtl.\nUnfallfrei • EZ 08/2019 • 73.600 km • 176 kW (239 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "MINI Andere",
+      "price_raw": "19.980 €",
+      "first_registration": "07/1974",
+      "mileage_km": "1455",
+      "power_kw": "28",
+      "power_hp": "38",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI Andere\n19.980 €\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 07/1974 • 1.455 km • 28 kW (38 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5241 504919413",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5241 504919413"
+    ],
+    "raw_modal_text": "MPG Mobilpartner GmbH\n4.3 Sterne\n(102)\nMPG Mobilpartner GmbH\nAdresse\nCarl-Zeiss Str. 36\nDE-33334 Gütersloh\nKontakt\nTel.: +49 (0)5241 504919413\nWir sprechen\nDeutsch, Español, English\nBei mobile.de seit\n23 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0004745",
+  "slug": "KSAUTOMARKTGMBH",
+  "url": "https://home.mobile.de/KSAUTOMARKTGMBH",
+  "deep_scraped": true,
+  "telephone": "+491773979595",
+  "rating_value": "4.8",
+  "review_count": "408",
+  "vehicle_count": 51,
+  "category_breakdown": {
+    "Pkw\n(51)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "BMW 550i xDrive*M Sport*MOTORSCHADEN*",
+      "price_raw": "6.950 €",
+      "first_registration": "11/2011",
+      "mileage_km": "238245",
+      "power_kw": "300",
+      "power_hp": "408",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nBMW 550i xDrive*M Sport*MOTORSCHADEN*\n6.950 €\nFinanzierung ab 74 € mtl.\nBeschädigt • Nicht fahrtauglich • EZ 11/2011 • 238.245 km • 300 kW (408 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "BMW 540 i Lim. xDrive Sport Line*Schiebedach*LED*",
+      "price_raw": "31.350 €",
+      "first_registration": "10/2019",
+      "mileage_km": "98300",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 540 i Lim. xDrive Sport Line*Schiebedach*LED*\n31.350 €\nFinanzierung ab 333 € mtl.\nEZ 10/2019 • 98.300 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "Mercedes-Benz V 220 EDITION*Automatik*Navi*LED*R-Kam*6-SITZ*",
+      "price_raw": "30.650 €",
+      "first_registration": "06/2015",
+      "mileage_km": "76940",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz V 220 EDITION*Automatik*Navi*LED*R-Kam*6-SITZ*\n30.650 €\nFinanzierung ab 319 € mtl.\nEZ 06/2015 • 76.940 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "BMW X4 xDrive35i*M Sport*Schiebedach*HeadUp*360°*",
+      "price_raw": "22.350 €",
+      "first_registration": "12/2015",
+      "mileage_km": "124900",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X4 xDrive35i*M Sport*Schiebedach*HeadUp*360°*\n22.350 €\nFinanzierung ab 237 € mtl.\nEZ 12/2015 • 124.900 km • 225 kW (306 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "BMW M850 i Gran Coupe xDrive*Panor*360°*Head-Up*ACC*",
+      "price_raw": "47.850 €¹",
+      "first_registration": "01/2021",
+      "mileage_km": "104030",
+      "power_kw": "390",
+      "power_hp": "530",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M850 i Gran Coupe xDrive*Panor*360°*Head-Up*ACC*\n47.850 €¹\nFinanzierung ab 508 € mtl.\nEZ 01/2021 • 104.030 km • 390 kW (530 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan VII Automatik*Navi*AHK*R-Kam*ACC*",
+      "price_raw": "13.350 €",
+      "first_registration": "11/2015",
+      "mileage_km": "75300",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Sportsvan VII Automatik*Navi*AHK*R-Kam*ACC*\n13.350 €\nFinanzierung ab 142 € mtl.\nEZ 11/2015 • 75.300 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan VII Comfortline*Navi*PDC*Klima*",
+      "price_raw": "11.350 €",
+      "first_registration": "07/2014",
+      "mileage_km": "101930",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Sportsvan VII Comfortline*Navi*PDC*Klima*\n11.350 €\nFinanzierung ab 121 € mtl.\nEZ 07/2014 • 101.930 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "NEUVolkswagen Golf Sportsvan VII*Automatik*R-Kam*Park-Assist*",
+      "price_raw": "12.850 €",
+      "first_registration": "07/2017",
+      "mileage_km": "70564",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUVolkswagen Golf Sportsvan VII*Automatik*R-Kam*Park-Assist*\n12.850 €\nFinanzierung ab 137 € mtl.\nEZ 07/2017 • 70.564 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "BMW 118 d Limousine*Automatik*Navi*",
+      "price_raw": "14.850 €",
+      "first_registration": "04/2019",
+      "mileage_km": "80220",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 118 d Limousine*Automatik*Navi*\n14.850 €\nFinanzierung ab 158 € mtl.\nEZ 04/2019 • 80.220 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan VII IQ.DRIVE*Aut.*Navi*ACC*PDC*",
+      "price_raw": "16.250 €",
+      "first_registration": "10/2019",
+      "mileage_km": "94700",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf Sportsvan VII IQ.DRIVE*Aut.*Navi*ACC*PDC*\n16.250 €\nFinanzierung ab 173 € mtl.\nEZ 10/2019 • 94.700 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "BMW X2 sDrive 18 i M Sport*Shadow*Navi*Head-Up*LED*",
+      "price_raw": "21.250 €",
+      "first_registration": "12/2019",
+      "mileage_km": "43300",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X2 sDrive 18 i M Sport*Shadow*Navi*Head-Up*LED*\n21.250 €\nFinanzierung ab 226 € mtl.\nEZ 12/2019 • 43.300 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "Volkswagen Tiguan Allspace R-Line 4Motion*Pano*7-Sitze*360°",
+      "price_raw": "34.850 €",
+      "first_registration": "01/2022",
+      "mileage_km": "53500",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Allspace R-Line 4Motion*Pano*7-Sitze*360°\n34.850 €\nFinanzierung ab 370 € mtl.\nEZ 01/2022 • 53.500 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "Volkswagen Polo V Sound*Navigation*Klima*PDC*Tempomat*",
+      "price_raw": "9.950 €",
+      "first_registration": "05/2017",
+      "mileage_km": "54680",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo V Sound*Navigation*Klima*PDC*Tempomat*\n9.950 €\nFinanzierung ab 106 € mtl.\nEZ 05/2017 • 54.680 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "BMW 120 d xDrive Sport Line*Aut*Navi*PDC*Tempomat*",
+      "price_raw": "13.250 €",
+      "first_registration": "06/2015",
+      "mileage_km": "122320",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 120 d xDrive Sport Line*Aut*Navi*PDC*Tempomat*\n13.250 €\nFinanzierung ab 141 € mtl.\nEZ 06/2015 • 122.320 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "NEUVolkswagen Polo V*Automatik*Navigation*Klima*PDC*",
+      "price_raw": "10.450 €",
+      "first_registration": "12/2015",
+      "mileage_km": "73680",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUVolkswagen Polo V*Automatik*Navigation*Klima*PDC*\n10.450 €\nFinanzierung ab 111 € mtl.\nEZ 12/2015 • 73.680 km • 66 kW (90 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "Suzuki Vitara 1.6 Comfort 4x4*ACC*Navi*R-Kamera*",
+      "price_raw": "13.350 €",
+      "first_registration": "03/2017",
+      "mileage_km": "82790",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Suzuki Vitara 1.6 Comfort 4x4*ACC*Navi*R-Kamera*\n13.350 €\nFinanzierung ab 142 € mtl.\nEZ 03/2017 • 82.790 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "BMW X5 xDrive 50 i*M Sport*Panorama*Leder* 21 ZOLL",
+      "price_raw": "22.450 €",
+      "first_registration": "06/2014",
+      "mileage_km": "157110",
+      "power_kw": "330",
+      "power_hp": "449",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X5 xDrive 50 i*M Sport*Panorama*Leder* 21 ZOLL\n22.450 €\nFinanzierung ab 239 € mtl.\nEZ 06/2014 • 157.110 km • 330 kW (449 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "Citroën C3 Aircross Shine*Aut.*Panorama*Navi*R-Kam*PDC*",
+      "price_raw": "10.950 €",
+      "first_registration": "04/2019",
+      "mileage_km": "100010",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 Aircross Shine*Aut.*Panorama*Navi*R-Kam*PDC*\n10.950 €\nFinanzierung ab 117 € mtl.\nEZ 04/2019 • 100.010 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "BMW X3 xDrive 35 i Sport*Aut*Pano*Navi*Leder*360°*",
+      "price_raw": "14.950 €",
+      "first_registration": "05/2011",
+      "mileage_km": "142530",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X3 xDrive 35 i Sport*Aut*Pano*Navi*Leder*360°*\n14.950 €\nFinanzierung ab 159 € mtl.\nEZ 05/2011 • 142.530 km • 225 kW (306 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "Ford Fiesta ST*Navi*PDC*Recaro*Klima*LED*Bang&Olufsen",
+      "price_raw": "15.450 €",
+      "first_registration": "06/2021",
+      "mileage_km": "85490",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta ST*Navi*PDC*Recaro*Klima*LED*Bang&Olufsen\n15.450 €\nFinanzierung ab 164 € mtl.\nEZ 06/2021 • 85.490 km • 147 kW (200 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    },
+    {
+      "title": "Volkswagen Passat Variant Elegance*Aut.*Navi*ACC*AHK*",
+      "price_raw": "21.350 €",
+      "first_registration": "11/2023",
+      "mileage_km": "78310",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Passat Variant Elegance*Aut.*Navi*ACC*AHK*\n21.350 €\nFinanzierung ab 227 € mtl.\nEZ 11/2023 • 78.310 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(51)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)201 8906314460",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)201 8906314460"
+    ],
+    "raw_modal_text": "KS Automarkt GmbH\n4.8 Sterne\n(408)\nKS Automarkt GmbH\nHERZLICH WILLKOMMEN BEI KS AUTOMARKT GMBH UNSERE ÖFFNUNGZEITEN SIND MO - FR VON 9:00 BIS 18:00 UHR SAMSTAG VON 9.00 BIS 15:00 UHR\n\nHerzlich- Willkommen Bei der Firma KS - Automarkt GmbH\n\n\n\n\nGegenseitiges Vertrauen ist für uns die Basis einer guten Zusammenarbeit dies gilt sowohl für unsere Kunden als auch für unsere Vertragspartner. Zuverlässigkeit, Pünktlichkeit und Fairness erwarten wir von unseren Lieferanten, denn die Zufriedenheit unserer Kunden steht  für uns an erster Stelle. Nur zufriedene Kunden machen unser Unternehmen aus.\n\n**\n\n**\n\nWir, als Unternehmer, achten penibel im Einkauf auf die Funktionalität des PKW's, damit wir unseren Kunden das anbieten, was wir uns selbst empfehlen.\n\nAdresse\nHövelstraße 115\nDE-45326 Essen\nKontakt\nTel.: +49 (0)201 8906314460\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n14 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

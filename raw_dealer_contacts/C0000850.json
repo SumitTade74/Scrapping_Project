@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0000850",
+  "slug": "AUTO-MEIER-LUEDENSCHEID",
+  "url": "https://home.mobile.de/AUTO-MEIER-LUEDENSCHEID",
+  "deep_scraped": true,
+  "telephone": "+49023519978760",
+  "rating_value": "3.7",
+  "review_count": "19",
+  "vehicle_count": 21,
+  "category_breakdown": {
+    "Pkw\n(21)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Skoda Superb Combi Sportline 4x4",
+      "price_raw": "25.990 €",
+      "first_registration": "04/2018",
+      "mileage_km": "82000",
+      "power_kw": "206",
+      "power_hp": "280",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Superb Combi Sportline 4x4\n25.990 €\nFinanzierung ab 243 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 04/2018 • 82.000 km • 206 kW (280 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Seat Leon",
+      "price_raw": "13.499 €",
+      "first_registration": "03/2018",
+      "mileage_km": "52189",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Leon\n13.499 €\nFinanzierung ab 126 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 03/2018 • 52.189 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda CX-30 SKYACTIV-X 2.0 M HYBRID",
+      "price_raw": "20.490 €",
+      "first_registration": "08/2021",
+      "mileage_km": "75000",
+      "power_kw": "137",
+      "power_hp": "186",
+      "fuel_type": "HYBRID",
+      "raw_text": "Mazda CX-30 SKYACTIV-X 2.0 M HYBRID\n20.490 €\nFinanzierung ab 191 € mtl.\nUnfallfrei • EZ 08/2021 • 75.000 km • 137 kW (186 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda CX-60 Homura Plug- In Hybrid AWD",
+      "price_raw": "35.990 €",
+      "first_registration": "06/2023",
+      "mileage_km": "75854",
+      "power_kw": "241",
+      "power_hp": "328",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mazda CX-60 Homura Plug- In Hybrid AWD\n35.990 €\nFinanzierung ab 336 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 06/2023 • 75.854 km • 241 kW (328 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda 2 Lim. Homura",
+      "price_raw": "17.950 €",
+      "first_registration": "03/2023",
+      "mileage_km": "30236",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 2 Lim. Homura\n17.950 €\nFinanzierung ab 168 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 03/2023 • 30.236 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda CX-30",
+      "price_raw": "21.990 €",
+      "first_registration": "08/2023",
+      "mileage_km": "28303",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-30\n21.990 €\nFinanzierung ab 205 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 08/2023 • 28.303 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda 2 Lim. Kizoku",
+      "price_raw": "16.490 €",
+      "first_registration": "12/2020",
+      "mileage_km": "15869",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 2 Lim. Kizoku\n16.490 €\nFinanzierung ab 154 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 12/2020 • 15.869 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda CX-5 Exclusive-Line 2WD",
+      "price_raw": "34.980 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "25522",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-5 Exclusive-Line 2WD\n34.980 €¹\nFinanzierung ab 326 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 12/2024 • 25.522 km • 143 kW (194 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda CX-5 SKYACTIV-G 160",
+      "price_raw": "21.990 €",
+      "first_registration": "08/2017",
+      "mileage_km": "22300",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": null,
+      "raw_text": "Mazda CX-5 SKYACTIV-G 160\n21.990 €\nFinanzierung ab 205 € mtl.\nUnfallfrei • EZ 08/2017 • 22.300 km • 118 kW (160 PS)\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda 3 Lim. 5-trg. Exclusive-Line",
+      "price_raw": "25.990 €",
+      "first_registration": "10/2025",
+      "mileage_km": "7436",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 3 Lim. 5-trg. Exclusive-Line\n25.990 €\nFinanzierung ab 243 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 10/2025 • 7.436 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda 3 Lim. 5-trg. Exclusive-Line",
+      "price_raw": "25.990 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "10",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 3 Lim. 5-trg. Exclusive-Line\n25.990 €¹\nFinanzierung ab 243 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 02/2026 • 10 km • 103 kW (140 PS) • Benzin\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda MX-5 1.5 SKYACTIV-G 132 Exclusive-Line",
+      "price_raw": "28.900 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "10",
+      "power_kw": "97",
+      "power_hp": "132",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda MX-5 1.5 SKYACTIV-G 132 Exclusive-Line\n28.900 €¹\nFinanzierung ab 270 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 06/2026 • 10 km • 97 kW (132 PS) • Benzin\n6,2 l/100km (komb.) • 140 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda 3 Lim. 5-trg. Prime-Line",
+      "price_raw": "23.990 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "10",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 3 Lim. 5-trg. Prime-Line\n23.990 €¹\nFinanzierung ab 224 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 03/2026 • 10 km • 103 kW (140 PS) • Benzin\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda CX-30",
+      "price_raw": "25.990 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "10",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-30\n25.990 €¹\nFinanzierung ab 243 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 06/2026 • 10 km • 103 kW (140 PS) • Benzin\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda 2 Hybrid Lim. Prime-Line",
+      "price_raw": "19.890 €¹",
+      "first_registration": "09/2025",
+      "mileage_km": "10",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mazda 2 Hybrid Lim. Prime-Line\n19.890 €¹\nFinanzierung ab 186 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 09/2025 • 10 km • 68 kW (92 PS) • Hybrid (Benzin/Elektro)\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda CX-60 Homura Hybrid AWD",
+      "price_raw": "45.960 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "10",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mazda CX-60 Homura Hybrid AWD\n45.960 €¹\nFinanzierung ab 429 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • Tageszulassung • EZ 01/2026 • 10 km • 141 kW (192 PS) • Hybrid (Benzin/Elektro)\n-- kWh/100km + -- l/100km (gew. komb.), -- l/100km (entladen, komb.) • -- g CO₂/km (gew. komb.) • CO₂-Klasse -- (gew. komb.), -- (entladen, komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda CX-80",
+      "price_raw": "58.990 €¹",
+      "first_registration": "04/2026",
+      "mileage_km": "10",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mazda CX-80\n58.990 €¹\nFinanzierung ab 550 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 04/2026 • 10 km • 141 kW (192 PS) • Hybrid (Benzin/Elektro)\n-- kWh/100km + -- l/100km (gew. komb.), -- l/100km (entladen, komb.) • -- g CO₂/km (gew. komb.) • CO₂-Klasse -- (gew. komb.), -- (entladen, komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda MX-5 Exclusive-Line",
+      "price_raw": "31.950 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "97",
+      "power_hp": "132",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda MX-5 Exclusive-Line\n31.950 €¹\nFinanzierung ab 298 € mtl.\nNeuwagen • 97 kW (132 PS) • Benzin\n6,1 l/100km (komb.) • 138 g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda 6e EV.-E-Auto Förderung möglich",
+      "price_raw": "36.390 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Elektro",
+      "raw_text": "Mazda 6e EV.-E-Auto Förderung möglich\n36.390 €¹\nFinanzierung ab 339 € mtl.\nVerfügbarkeit: In 3 Monaten ab Bestellung verfügbar\nNeuwagen • 190 kW (258 PS) • Elektro\n16,6 kWh/100km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mazda 6e EV Elektro.-E-Auto Förderung möglich",
+      "price_raw": "36.390 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Elektro",
+      "raw_text": "Mazda 6e EV Elektro.-E-Auto Förderung möglich\n36.390 €¹\nFinanzierung ab 339 € mtl.\nVerfügbarkeit: In 3 Monaten ab Bestellung verfügbar\nNeuwagen • 180 kW (245 PS) • Elektro\n-- kWh/100km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2351 879983025",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2351 879983025"
+    ],
+    "raw_modal_text": "Autohaus Meier GmbH\n3.7 Sterne\n(19)\nAutohaus Meier GmbH\nMAZDA-Vertragshändler\n\nMazda Vertragshändler u. Gebrauchtwagenhändler.\n\n\n\n\nAdresse\nKerkhagen 27\nDE-58513 Lüdenscheid\nKontakt\nTel.: +49 (0)2351 879983025\nWir sprechen\nDeutsch\nBei mobile.de seit\n24 Jahren\nInternet\nhttps://www.meier-luedenscheid.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

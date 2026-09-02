@@ -1,0 +1,105 @@
+{
+  "haendler_id": "C0000581",
+  "slug": "AMAutomobile",
+  "url": "https://home.mobile.de/AMAutomobile",
+  "deep_scraped": true,
+  "telephone": "+4915739464279",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 7,
+  "category_breakdown": {
+    "Pkw\n(7)": 7
+  },
+  "vehicle_count_found": 7,
+  "vehicles": [
+    {
+      "title": "Opel Corsa E 1.4 Edition*SHZ*LHZ*Klima*Neu Tüv*",
+      "price_raw": "6.790 €",
+      "first_registration": "08/2016",
+      "mileage_km": "103425",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa E 1.4 Edition*SHZ*LHZ*Klima*Neu Tüv*\n6.790 €\nFinanzierung ab 72 € mtl.\nEZ 08/2016 • 103.425 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Nissan Juke Acenta*AHK*Klima*Navi*R.Kamera*Neu Tüv*",
+      "price_raw": "7.490 €",
+      "first_registration": "11/2014",
+      "mileage_km": "124219",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Juke Acenta*AHK*Klima*Navi*R.Kamera*Neu Tüv*\n7.490 €\nFinanzierung ab 80 € mtl.\nEZ 11/2014 • 124.219 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Toyota Verso-S *Life*Klima*Rückfahrkamera*Neu Tüv*",
+      "price_raw": "7.490 €",
+      "first_registration": "03/2013",
+      "mileage_km": "65646",
+      "power_kw": "73",
+      "power_hp": "99",
+      "fuel_type": "Benzin",
+      "raw_text": "Toyota Verso-S *Life*Klima*Rückfahrkamera*Neu Tüv*\n7.490 €\nFinanzierung ab 80 € mtl.\nEZ 03/2013 • 65.646 km • 73 kW (99 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "BMW 318d*Edition Sport*Xenon*Klima*PDC*Neu Tüv*",
+      "price_raw": "6.990 €",
+      "first_registration": "02/2012",
+      "mileage_km": "195010",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 318d*Edition Sport*Xenon*Klima*PDC*Neu Tüv*\n6.990 €\nFinanzierung ab 75 € mtl.\nEZ 02/2012 • 195.010 km • 105 kW (143 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Dodge Nitro 2.8 SE*Klima*AHK*Standheizung*Tüv*",
+      "price_raw": "5.990 €",
+      "first_registration": "09/2008",
+      "mileage_km": "168300",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Dodge Nitro 2.8 SE*Klima*AHK*Standheizung*Tüv*\n5.990 €\nFinanzierung ab 64 € mtl.\nEZ 09/2008 • 168.300 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Mercedes-Benz C 220 T*CDI*Avantgarde Edition*Navi*Neu Tüv*",
+      "price_raw": "7.790 €",
+      "first_registration": "04/2014",
+      "mileage_km": "257180",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C 220 T*CDI*Avantgarde Edition*Navi*Neu Tüv*\n7.790 €\nFinanzierung ab 81 € mtl.\nEZ 04/2014 • 257.180 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "BMW 325 d*Automatik*Leder*Navi*Xenon*Neu Tüv*",
+      "price_raw": "7.450 €",
+      "first_registration": "04/2011",
+      "mileage_km": "243858",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 325 d*Automatik*Leder*Navi*Xenon*Neu Tüv*\n7.450 €\nFinanzierung ab 79 € mtl.\nEZ 04/2011 • 243.858 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2921 370209926",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2921 370209926"
+    ],
+    "raw_modal_text": "AM Automobile\nAM Automobile\nAdresse\nTeinenkamp 44\nDE-59494 Soest\nKontakt\nTel.: +49 (0)2921 370209926\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

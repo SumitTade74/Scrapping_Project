@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0002638",
+  "slug": "BestiAutomobile",
+  "url": "https://home.mobile.de/BestiAutomobile",
+  "deep_scraped": true,
+  "telephone": "+491754890296",
+  "rating_value": "4.8",
+  "review_count": "129",
+  "vehicle_count": 50,
+  "category_breakdown": {
+    "Pkw\n(50)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz GLC 250 4Matic AMG-LINE NIGHT-PAKET KAMERA BURME",
+      "price_raw": "29.499 €",
+      "first_registration": "10/2018",
+      "mileage_km": "83979",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 250 4Matic AMG-LINE NIGHT-PAKET KAMERA BURME\n29.499 €\nFinanzierung ab 241 € mtl.\nUnfallfrei • EZ 10/2018 • 83.979 km • 155 kW (211 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Mercedes-Benz GLA 200 AUTOMATIK COMAND LEDER ILS R.KAMERA",
+      "price_raw": "16.499 €",
+      "first_registration": "01/2016",
+      "mileage_km": "86550",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLA 200 AUTOMATIK COMAND LEDER ILS R.KAMERA\n16.499 €\nFinanzierung ab 135 € mtl.\nEZ 01/2016 • 86.550 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Mercedes-Benz C 200 CGI Avantgarde Navi 18 AMG Felgen Kamera",
+      "price_raw": "20.999 €",
+      "first_registration": "10/2016",
+      "mileage_km": "66756",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 200 CGI Avantgarde Navi 18 AMG Felgen Kamera\n20.999 €\nFinanzierung ab 172 € mtl.\nUnfallfrei • EZ 10/2016 • 66.756 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Volkswagen Tiguan Sound 4Motion Navi CarPlay DSG LED",
+      "price_raw": "17.900 €",
+      "first_registration": "11/2017",
+      "mileage_km": "104517",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Sound 4Motion Navi CarPlay DSG LED\n17.900 €\nFinanzierung ab 146 € mtl.\nUnfallfrei • EZ 11/2017 • 104.517 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Audi A4 Avant S-Line Automatik Navi 19´´Alu Export !",
+      "price_raw": "10.999 €",
+      "first_registration": "03/2015",
+      "mileage_km": "114987",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A4 Avant S-Line Automatik Navi 19´´Alu Export !\n10.999 €\nFinanzierung ab 90 € mtl.\nEZ 03/2015 • 114.987 km • 125 kW (170 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Lim. Life Navi CarPlay Kamera Keyless",
+      "price_raw": "22.999 €",
+      "first_registration": "06/2017",
+      "mileage_km": "59450",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VIII Lim. Life Navi CarPlay Kamera Keyless\n22.999 €\nFinanzierung ab 188 € mtl.\nUnfallfrei • EZ 06/2017 • 59.450 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Volkswagen Golf VII Lim. Comfortline BMT/Start-Stopp",
+      "price_raw": "17.999 €",
+      "first_registration": "04/2019",
+      "mileage_km": "47817",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VII Lim. Comfortline BMT/Start-Stopp\n17.999 €\nFinanzierung ab 147 € mtl.\nEZ 04/2019 • 47.817 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Volkswagen Tiguan Sound BMT/Start-Stopp/Navi/Panodach",
+      "price_raw": "17.999 €",
+      "first_registration": "06/2017",
+      "mileage_km": "49987",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Sound BMT/Start-Stopp/Navi/Panodach\n17.999 €\nFinanzierung ab 147 € mtl.\nEZ 06/2017 • 49.987 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Mercedes-Benz C 220 C Limousine C 220 CDI BlueEfficiency Navi",
+      "price_raw": "12.499 €",
+      "first_registration": "02/2013",
+      "mileage_km": "106875",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C 220 C Limousine C 220 CDI BlueEfficiency Navi\n12.499 €\nFinanzierung ab 102 € mtl.\nEZ 02/2013 • 106.875 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Audi A4 Avant 30 TDI basis",
+      "price_raw": "16.499 €",
+      "first_registration": "07/2019",
+      "mileage_km": "98745",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A4 Avant 30 TDI basis\n16.499 €\nFinanzierung ab 135 € mtl.\nUnfallfrei • EZ 07/2019 • 98.745 km • 90 kW (122 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Audi A5 Cabriolet 2.0TDI quattro S-Line Navi-MMI Xeno",
+      "price_raw": "19.999 €",
+      "first_registration": "04/2016",
+      "mileage_km": "55865",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A5 Cabriolet 2.0TDI quattro S-Line Navi-MMI Xeno\n19.999 €\nFinanzierung ab 163 € mtl.\nEZ 04/2016 • 55.865 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 250 CLA/ AMG PAKET",
+      "price_raw": "27.499 €",
+      "first_registration": "11/2020",
+      "mileage_km": "99874",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz CLA 250 CLA/ AMG PAKET\n27.499 €\nFinanzierung ab 224 € mtl.\nUnfallfrei • EZ 11/2020 • 99.874 km • 118 kW (160 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Suzuki Swift Sport Navi CarPlay Kamera Klimaautomatk",
+      "price_raw": "15.499 €",
+      "first_registration": "06/2019",
+      "mileage_km": "85052",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Suzuki Swift Sport Navi CarPlay Kamera Klimaautomatk\n15.499 €\nFinanzierung ab 127 € mtl.\nEZ 06/2019 • 85.052 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Mazda CX-3 Sports-Line Head-Up Navi CarPlay Kamera",
+      "price_raw": "13.999 €",
+      "first_registration": "07/2017",
+      "mileage_km": "110897",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-3 Sports-Line Head-Up Navi CarPlay Kamera\n13.999 €\nFinanzierung ab 115 € mtl.\nEZ 07/2017 • 110.897 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Mercedes-Benz E 300 de T-Modell Avantgarde Navi CarPlay Memory",
+      "price_raw": "24.499 €",
+      "first_registration": "05/2020",
+      "mileage_km": "95987",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz E 300 de T-Modell Avantgarde Navi CarPlay Memory\n24.499 €\nFinanzierung ab 200 € mtl.\nUnfallfrei • EZ 05/2020 • 95.987 km • 143 kW (194 PS) • Hybrid (Diesel/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Citroën C3 Shine Automatik Navi Parktronic",
+      "price_raw": "9.999 €",
+      "first_registration": "07/2018",
+      "mileage_km": "83459",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 Shine Automatik Navi Parktronic\n9.999 €\nFinanzierung ab 82 € mtl.\nEZ 07/2018 • 83.459 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Mazda CX-3 Sports-Line Navi Leder Automatik Kamera",
+      "price_raw": "16.999 €",
+      "first_registration": "04/2018",
+      "mileage_km": "59976",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-3 Sports-Line Navi Leder Automatik Kamera\n16.999 €\nFinanzierung ab 139 € mtl.\nEZ 04/2018 • 59.976 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Dacia Dokker Stepway Celebration NAVI KAMERA",
+      "price_raw": "7.499 €",
+      "first_registration": "07/2017",
+      "mileage_km": "105487",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Dokker Stepway Celebration NAVI KAMERA\n7.499 €\nFinanzierung ab 62 € mtl.\nEZ 07/2017 • 105.487 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Opel Adam Jam Automatik Navi-CarPlay Teilleder Alu",
+      "price_raw": "9.999 €",
+      "first_registration": "02/2016",
+      "mileage_km": "115987",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Adam Jam Automatik Navi-CarPlay Teilleder Alu\n9.999 €\nFinanzierung ab 82 € mtl.\nEZ 02/2016 • 115.987 km • 64 kW (87 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Mazda 2 Lim. Center-Line Klima",
+      "price_raw": "8.999 €",
+      "first_registration": "11/2019",
+      "mileage_km": "99887",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 2 Lim. Center-Line Klima\n8.999 €\nFinanzierung ab 74 € mtl.\nEZ 11/2019 • 99.887 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2064 625916115",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2064 625916115"
+    ],
+    "raw_modal_text": "Besti Automobile\n4.8 Sterne\n(129)\nBesti Automobile\nAdresse\nGrenzstr.220\nDE-46562 Voerde\nKontakt\nTel.: +49 (0)2064 625916115\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n10 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

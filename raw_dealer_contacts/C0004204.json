@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0004204",
+  "slug": "HUSCHERIMPEX",
+  "url": "https://home.mobile.de/HUSCHERIMPEX",
+  "deep_scraped": true,
+  "telephone": "+490213169544",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf Plus 1.4 TSI DSG STYLE *TOPZUSTAND*",
+      "price_raw": "11.250 €",
+      "first_registration": "01/2012",
+      "mileage_km": "28800",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nVolkswagen Golf Plus 1.4 TSI DSG STYLE *TOPZUSTAND*\n11.250 €\nFinanzierung ab 120 € mtl.\nUnfallfrei • EZ 01/2012 • 28.800 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    },
+    {
+      "title": "Volkswagen Golf Plus 1.4 TSI DSG STYLE *TOPZUSTAND*",
+      "price_raw": "11.250 €",
+      "first_registration": "01/2012",
+      "mileage_km": "28800",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Plus 1.4 TSI DSG STYLE *TOPZUSTAND*\n11.250 €\nFinanzierung ab 120 € mtl.\nUnfallfrei • EZ 01/2012 • 28.800 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2131 760146204",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2131 760146204"
+    ],
+    "raw_modal_text": "HUSCHER-Impex\nHUSCHER\nAdresse\nAm Hoverkamp 114\nDE-41564 Kaarst\nKontakt\nTel.: +49 (0)2131 760146204\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n20 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

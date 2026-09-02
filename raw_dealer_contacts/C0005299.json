@@ -1,0 +1,127 @@
+{
+  "haendler_id": "C0005299",
+  "slug": "MPMAutozentrum",
+  "url": "https://home.mobile.de/MPMAutozentrum",
+  "deep_scraped": true,
+  "telephone": "+4917681247727",
+  "rating_value": "5",
+  "review_count": "55",
+  "vehicle_count": 9,
+  "category_breakdown": {
+    "Pkw\n(9)": 9
+  },
+  "vehicle_count_found": 9,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz GLC 250 4Matic I Leder I 20\" I LED I Komfortsitz",
+      "price_raw": "25.490 €",
+      "first_registration": "07/2018",
+      "mileage_km": "67865",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 250 4Matic I Leder I 20\" I LED I Komfortsitz\n25.490 €\nFinanzierung ab 271 € mtl.\nUnfallfrei • EZ 07/2018 • 67.865 km • 155 kW (211 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Peugeot 5008 2.0 Family HDi FAP 150 I Panorama I AHK",
+      "price_raw": "8.990 €",
+      "first_registration": "07/2011",
+      "mileage_km": "91365",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot 5008 2.0 Family HDi FAP 150 I Panorama I AHK\n8.990 €\nFinanzierung ab 96 € mtl.\nUnfallfrei • EZ 07/2011 • 91.365 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen Touran Highline 1.Hand I Pano I LED I 7-Sitzer",
+      "price_raw": "14.270 €¹",
+      "first_registration": "01/2019",
+      "mileage_km": "186470",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Touran Highline 1.Hand I Pano I LED I 7-Sitzer\n14.270 €¹\nFinanzierung ab 152 € mtl.\nUnfallfrei • EZ 01/2019 • 186.470 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Opel Meriva Edition I Anhängerkupplung I Checkheft",
+      "price_raw": "3.490 €",
+      "first_registration": "05/2006",
+      "mileage_km": "111200",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Meriva Edition I Anhängerkupplung I Checkheft\n3.490 €\nFinanzierung ab 37 € mtl.\nUnfallfrei • EZ 05/2006 • 111.200 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "NEUCitroën C3 HDi 70 Confort I Klima I HU/AU neu I Service",
+      "price_raw": "2.390 €",
+      "first_registration": "04/2008",
+      "mileage_km": "117000",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUCitroën C3 HDi 70 Confort I Klima I HU/AU neu I Service\n2.390 €\nFinanzierung ab 45 € mtl.\nUnfallfrei • EZ 04/2008 • 117.000 km • 50 kW (68 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen Tiguan Cup Sport & Style BMT I Checkheft",
+      "price_raw": "5.400 €",
+      "first_registration": "03/2014",
+      "mileage_km": "216000",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Cup Sport & Style BMT I Checkheft\n5.400 €\nFinanzierung ab 58 € mtl.\nUnfallfrei • EZ 03/2014 • 216.000 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Subaru Forester Exclusive I Checkheft I Schiebedach AHK",
+      "price_raw": "6.990 €",
+      "first_registration": "08/2014",
+      "mileage_km": "184000",
+      "power_kw": "108",
+      "power_hp": "147",
+      "fuel_type": "Diesel",
+      "raw_text": "Subaru Forester Exclusive I Checkheft I Schiebedach AHK\n6.990 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 08/2014 • 184.000 km • 108 kW (147 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Hyundai i40 cw blue Trend Automatik I RFK I EURO 6",
+      "price_raw": "5.790 €",
+      "first_registration": "10/2016",
+      "mileage_km": "230000",
+      "power_kw": "104",
+      "power_hp": "141",
+      "fuel_type": "Diesel",
+      "raw_text": "Hyundai i40 cw blue Trend Automatik I RFK I EURO 6\n5.790 €\nFinanzierung ab 62 € mtl.\nUnfallfrei • EZ 10/2016 • 230.000 km • 104 kW (141 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Renault Laguna III Grandtour I Automatik I HU 12.27",
+      "price_raw": "2.750 €",
+      "first_registration": "04/2008",
+      "mileage_km": "213000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Laguna III Grandtour I Automatik I HU 12.27\n2.750 €\nFinanzierung ab 52 € mtl.\nUnfallfrei • EZ 04/2008 • 213.000 km • 125 kW (170 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2861 825254517",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2861 825254517"
+    ],
+    "raw_modal_text": "MPM Autozentrum\n5 Sterne\n(55)\nMPM Autozentrum\nAdresse\nHohe-Ost-Straße 63\nDE-46325 Borken\nKontakt\nTel.: +49 (0)2861 825254517\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n5 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

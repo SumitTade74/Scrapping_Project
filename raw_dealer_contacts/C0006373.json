@@ -1,0 +1,73 @@
+{
+  "haendler_id": "C0006373",
+  "slug": "SylwiaRegulaUGhaftungsbeschraenkt",
+  "url": "https://home.mobile.de/SylwiaRegulaUGhaftungsbeschraenkt",
+  "deep_scraped": true,
+  "telephone": "+49015140112657",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(2)": 2,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 2
+  },
+  "vehicle_count_found": 4,
+  "vehicles": [
+    {
+      "title": "Peugeot Boxer Kasten Hochraum 335 L2H2 Premium BlueHDi 1",
+      "price_raw": "12.971 €¹",
+      "first_registration": "11/2019",
+      "mileage_km": "106000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot Boxer Kasten Hochraum 335 L2H2 Premium BlueHDi 1\n12.971 €¹\nFinanzierung ab 138 € mtl.\nUnfallfrei • EZ 11/2019 • 106.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Toyota Corolla Touring Sports Hybrid Lounge",
+      "price_raw": "20.900 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "107000",
+      "power_kw": "112",
+      "power_hp": "152",
+      "fuel_type": "Hybrid",
+      "raw_text": "Toyota Corolla Touring Sports Hybrid Lounge\n20.900 €¹\nFinanzierung ab 222 € mtl.\nUnfallfrei • EZ 11/2022 • 107.000 km • 112 kW (152 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Peugeot Boxer Kasten Hochraum 335 L2H2 Premium BlueHDi 1",
+      "price_raw": "12.971 €¹",
+      "first_registration": "11/2019",
+      "mileage_km": "106000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot Boxer Kasten Hochraum 335 L2H2 Premium BlueHDi 1\n12.971 €¹\nFinanzierung ab 138 € mtl.\nUnfallfrei • EZ 11/2019 • 106.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "Toyota Corolla Touring Sports Hybrid Lounge",
+      "price_raw": "20.900 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "107000",
+      "power_kw": "112",
+      "power_hp": "152",
+      "fuel_type": "Hybrid",
+      "raw_text": "Toyota Corolla Touring Sports Hybrid Lounge\n20.900 €¹\nFinanzierung ab 222 € mtl.\nUnfallfrei • EZ 11/2022 • 107.000 km • 112 kW (152 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 (0)5234 908001606",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5234 908001606"
+    ],
+    "raw_modal_text": "Sylwia Regula UG (haftungsbeschränkt)\nSylwia Regula UG (haftungsbeschränkt)\nAdresse\nAm Ehrenmal 2\nDE-32805 Horn-Bad Meinberg\nKontakt\nTel.: +49 (0)5234 908001606\nWir sprechen\nDeutsch, Русский, Polski\nBei mobile.de seit\n12 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

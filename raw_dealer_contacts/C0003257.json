@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0003257",
+  "slug": "DiplIngHRoederGmbHCoKG",
+  "url": "https://home.mobile.de/DiplIngHRoederGmbHCoKG",
+  "deep_scraped": true,
+  "telephone": "+49285890872410",
+  "rating_value": "4.9",
+  "review_count": "20",
+  "vehicle_count": 78,
+  "category_breakdown": {
+    "Pkw\n(78)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Volkswagen Arteon Shooting Brake R-Line 2.0 TSI Voll NP:70K",
+      "price_raw": "27.990 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "116190",
+      "power_kw": "206",
+      "power_hp": "280",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Arteon Shooting Brake R-Line 2.0 TSI Voll NP:70K\n27.990 €¹\nFinanzierung ab 297 € mtl.\nEZ 06/2022 • 116.190 km • 206 kW (280 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Volkswagen Touareg TDI R-Line Matrix Pano Luft FAP+ VC AHK",
+      "price_raw": "42.990 €¹",
+      "first_registration": "12/2021",
+      "mileage_km": "90790",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Touareg TDI R-Line Matrix Pano Luft FAP+ VC AHK\n42.990 €¹\nFinanzierung ab 447 € mtl.\nUnfallfrei • EZ 12/2021 • 90.790 km • 170 kW (231 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Volkswagen Golf VIII GTD Navi-Pro Matrix HuD Side Kam LM18",
+      "price_raw": "28.750 €¹",
+      "first_registration": "10/2022",
+      "mileage_km": "65125",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VIII GTD Navi-Pro Matrix HuD Side Kam LM18\n28.750 €¹\nFinanzierung ab 305 € mtl.\nUnfallfrei • EZ 10/2022 • 65.125 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Audi A3 Sportback 35 TFSI sport",
+      "price_raw": "14.450 €",
+      "first_registration": "03/2019",
+      "mileage_km": "142000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 Sportback 35 TFSI sport\n14.450 €\nFinanzierung ab 154 € mtl.\nEZ 03/2019 • 142.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Volkswagen Golf VIII 2.0 TSI Style Navi Pano HuD RFK LM18",
+      "price_raw": "27.380 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "44885",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII 2.0 TSI Style Navi Pano HuD RFK LM18\n27.380 €¹\nFinanzierung ab 285 € mtl.\nUnfallfrei • EZ 06/2023 • 44.885 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Volkswagen Golf VIII GTI DSG Matrix Leder Navi HuD H&K Kam",
+      "price_raw": "28.790 €¹",
+      "first_registration": "10/2023",
+      "mileage_km": "44775",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII GTI DSG Matrix Leder Navi HuD H&K Kam\n28.790 €¹\nFinanzierung ab 306 € mtl.\nUnfallfrei • EZ 10/2023 • 44.775 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Volkswagen Golf VIII 1.5 eTSI DSG R-LINE Navi SHZ Kam. LM18",
+      "price_raw": "25.780 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "47020",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII 1.5 eTSI DSG R-LINE Navi SHZ Kam. LM18\n25.780 €¹\nFinanzierung ab 274 € mtl.\nUnfallfrei • EZ 04/2024 • 47.020 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Skoda Scala Style",
+      "price_raw": "17.890 €",
+      "first_registration": "05/2020",
+      "mileage_km": "63327",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Scala Style\n17.890 €\nFinanzierung ab 186 € mtl.\nUnfallfrei • EZ 05/2020 • 63.327 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Volkswagen Golf VIII GTI Matrix Navi-Pro Leder HuD H&K Kam",
+      "price_raw": "30.990 €¹",
+      "first_registration": "09/2023",
+      "mileage_km": "32890",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII GTI Matrix Navi-Pro Leder HuD H&K Kam\n30.990 €¹\nFinanzierung ab 323 € mtl.\nUnfallfrei • EZ 09/2023 • 32.890 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Volkswagen Golf Variant 2.0 TDI ALLTRACK IQ-L Pano H&K eHK",
+      "price_raw": "31.890 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "53395",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf Variant 2.0 TDI ALLTRACK IQ-L Pano H&K eHK\n31.890 €¹\nFinanzierung ab 339 € mtl.\nUnfallfrei • EZ 04/2024 • 53.395 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Skoda Karoq 1.5 TSI Sportline Navi LED VC eHK AHK LM19",
+      "price_raw": "25.750 €¹",
+      "first_registration": "09/2021",
+      "mileage_km": "59480",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Karoq 1.5 TSI Sportline Navi LED VC eHK AHK LM19\n25.750 €¹\nFinanzierung ab 268 € mtl.\nUnfallfrei • EZ 09/2021 • 59.480 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Volkswagen Golf VIII GTI DSG Matrix Navi-Pro H&K Kam LM18",
+      "price_raw": "30.350 €¹",
+      "first_registration": "09/2023",
+      "mileage_km": "30180",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII GTI DSG Matrix Navi-Pro H&K Kam LM18\n30.350 €¹\nFinanzierung ab 322 € mtl.\nUnfallfrei • EZ 09/2023 • 30.180 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Cupra Formentor VZ 2.0 TSI DSG",
+      "price_raw": "24.890 €",
+      "first_registration": "04/2021",
+      "mileage_km": "54500",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Cupra Formentor VZ 2.0 TSI DSG\n24.890 €\nFinanzierung ab 259 € mtl.\nEZ 04/2021 • 54.500 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Volkswagen Golf VIII 1.5 eTSI DSG Move Plus-Paket IQ LM17",
+      "price_raw": "23.990 €¹",
+      "first_registration": "01/2024",
+      "mileage_km": "27860",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII 1.5 eTSI DSG Move Plus-Paket IQ LM17\n23.990 €¹\nFinanzierung ab 255 € mtl.\nUnfallfrei • EZ 01/2024 • 27.860 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Skoda Octavia Combi TSI RS Edition Challenge AHK LM19",
+      "price_raw": "34.450 €¹",
+      "first_registration": "08/2023",
+      "mileage_km": "59300",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Octavia Combi TSI RS Edition Challenge AHK LM19\n34.450 €¹\nFinanzierung ab 359 € mtl.\nUnfallfrei • EZ 08/2023 • 59.300 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Volkswagen Golf VIII 1.5 eTSI DSG R-LINE APP SHZ RFK LM18",
+      "price_raw": "23.990 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "28690",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII 1.5 eTSI DSG R-LINE APP SHZ RFK LM18\n23.990 €¹\nFinanzierung ab 255 € mtl.\nUnfallfrei • EZ 04/2024 • 28.690 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Volkswagen ID.5 Pro Performance Komfort Assist WP AHK LM20",
+      "price_raw": "27.990 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "72995",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen ID.5 Pro Performance Komfort Assist WP AHK LM20\n27.990 €¹\nFinanzierung ab 297 € mtl.\nEZ 04/2023 • 72.995 km • 150 kW (204 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Skoda Kodiaq 1.5 TSI Style Navi ACC Kessy Kam AHK LM18",
+      "price_raw": "31.680 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "59810",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Kodiaq 1.5 TSI Style Navi ACC Kessy Kam AHK LM18\n31.680 €¹\nFinanzierung ab 330 € mtl.\nUnfallfrei • EZ 06/2024 • 59.810 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Volkswagen Golf VIII 1.5 TSI DSG STYLE Navi ACC SHZ Kam 18\"",
+      "price_raw": "23.450 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "24240",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII 1.5 TSI DSG STYLE Navi ACC SHZ Kam 18\"\n23.450 €¹\nFinanzierung ab 249 € mtl.\nUnfallfrei • EZ 06/2024 • 24.240 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    },
+    {
+      "title": "Skoda Kodiaq 2.0 TDI Style 4x4 Matrix Pano AHK StaHz.",
+      "price_raw": "35.550 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "71150",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Kodiaq 2.0 TDI Style 4x4 Matrix Pano AHK StaHz.\n35.550 €¹\nFinanzierung ab 370 € mtl.\nEZ 05/2023 • 71.150 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(78)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2858 459012471",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2858 459012471"
+    ],
+    "raw_modal_text": "Dipl.-Ing. H. Röder GmbH & Co.KG\n4.9 Sterne\n(20)\nDipl.-Ing. H.Röder GmbH&Co.KG\nHerzlichen Willkommen auf der Internetpräsenz vom Autoforum Röder und viel Spaß beim Rundgang durch unseren Fahrzeugbestand !\n\nWir begrüßen Sie gerne in unserem modernen Autohaus. Wenn Ihnen ein Fahrzeug gefällt und Sie wollen sich auf den Weg nach Hünxe machen um sich das Auto anzuschauen, rufen Sie bitte kurz an.\n\nDamit verhindern wir, dass Sie sich nicht umsonst auf den Weg machen weil das Auto vielleicht noch nicht eingetroffen oder auch schon verkauft ist.\n\n\n\n\nInfo Hotline 02858 - 90 87 20\n\nAdresse\nBannemer Feld 6\nDE-46569 Hünxe\nKontakt\nTel.: +49 (0)2858 459012471\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n10 Jahren\nInternet\nhttps://www.auto-roeder.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

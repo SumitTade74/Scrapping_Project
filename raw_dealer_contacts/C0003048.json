@@ -1,0 +1,260 @@
+{
+  "haendler_id": "C0003048",
+  "slug": "CLASSIC-AUTOMOBILE",
+  "url": "https://home.mobile.de/CLASSIC-AUTOMOBILE",
+  "deep_scraped": true,
+  "telephone": "+491785050060",
+  "rating_value": "5",
+  "review_count": "201",
+  "vehicle_count": 36,
+  "category_breakdown": {
+    "Pkw\n(35)": 20,
+    "Wohnmobil oder -wagen\n(1)": 1
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz C 63 AMG PERFORMANCE CARBON 360° MEMORY",
+      "price_raw": "49.950 €",
+      "first_registration": "03/2020",
+      "mileage_km": "83500",
+      "power_kw": "350",
+      "power_hp": "476",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 63 AMG PERFORMANCE CARBON 360° MEMORY\n49.950 €\nFinanzierung ab 530 € mtl.\nEZ 03/2020 • 83.500 km • 350 kW (476 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "BMW X2 xDrive 20d M Sport PANO HK RCAM LEDER LED 20\"",
+      "price_raw": "21.950 €",
+      "first_registration": "05/2018",
+      "mileage_km": "100000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X2 xDrive 20d M Sport PANO HK RCAM LEDER LED 20\"\n21.950 €\nFinanzierung ab 233 € mtl.\nEZ 05/2018 • 100.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "BMW X1 xDrive 25 d NAVI PANO SERVICE-INKLUSIVE-PAKET",
+      "price_raw": "19.500 €",
+      "first_registration": "04/2016",
+      "mileage_km": "82600",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X1 xDrive 25 d NAVI PANO SERVICE-INKLUSIVE-PAKET\n19.500 €\nFinanzierung ab 203 € mtl.\nEZ 04/2016 • 82.600 km • 170 kW (231 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Volkswagen Golf VIII 2.0 TDI R-Line IQ.LIGHT PANO ACC RCAM",
+      "price_raw": "23.950 €",
+      "first_registration": "10/2020",
+      "mileage_km": "87000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VIII 2.0 TDI R-Line IQ.LIGHT PANO ACC RCAM\n23.950 €\nFinanzierung ab 249 € mtl.\nEZ 10/2020 • 87.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz E 400 d Cabrio 4M AMG AIRSCARF 360° \"VOLL\"",
+      "price_raw": "42.950 €",
+      "first_registration": "05/2020",
+      "mileage_km": "118000",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 400 d Cabrio 4M AMG AIRSCARF 360° \"VOLL\"\n42.950 €\nFinanzierung ab 456 € mtl.\nEZ 05/2020 • 118.000 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "BMW X4 xDrive 20 d M Sport GRA T.LEDER RCAM",
+      "price_raw": "22.950 €¹",
+      "first_registration": "08/2017",
+      "mileage_km": "123900",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X4 xDrive 20 d M Sport GRA T.LEDER RCAM\n22.950 €¹\nFinanzierung ab 239 € mtl.\nEZ 08/2017 • 123.900 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz E 220 d Cabrio AMG DIST NIGHT 360° AIRSCARF 20\"",
+      "price_raw": "42.950 €¹",
+      "first_registration": "04/2021",
+      "mileage_km": "134900",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 220 d Cabrio AMG DIST NIGHT 360° AIRSCARF 20\"\n42.950 €¹\nFinanzierung ab 456 € mtl.\nEZ 04/2021 • 134.900 km • 143 kW (194 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Ford Kuga 1.5 ST-Line CARPLAY SELBST-PARK SYNC-3",
+      "price_raw": "14.950 €",
+      "first_registration": "06/2018",
+      "mileage_km": "71000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Kuga 1.5 ST-Line CARPLAY SELBST-PARK SYNC-3\n14.950 €\nFinanzierung ab 156 € mtl.\nEZ 06/2018 • 71.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Volkswagen Caddy Life LED VIRTUAL-COCKPIT ACC 2xSCHIEBETÜR",
+      "price_raw": "19.950 €¹",
+      "first_registration": "01/2021",
+      "mileage_km": "129000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Caddy Life LED VIRTUAL-COCKPIT ACC 2xSCHIEBETÜR\n19.950 €¹\nFinanzierung ab 208 € mtl.\nEZ 01/2021 • 129.000 km • 90 kW (122 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Smart ForFour Basis PANORAMA KLIMA NAVI GRA",
+      "price_raw": "7.800 €",
+      "first_registration": "06/2015",
+      "mileage_km": "88000",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Benzin",
+      "raw_text": "Smart ForFour Basis PANORAMA KLIMA NAVI GRA\n7.800 €\nFinanzierung ab 82 € mtl.\nEZ 06/2015 • 88.000 km • 52 kW (71 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Ford Puma 1.0 Titanium NAVI ACC MASSAGE B.LENKRAD",
+      "price_raw": "14.950 €",
+      "first_registration": "09/2020",
+      "mileage_km": "81250",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Puma 1.0 Titanium NAVI ACC MASSAGE B.LENKRAD\n14.950 €\nFinanzierung ab 156 € mtl.\nEZ 09/2020 • 81.250 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Audi A1 Sportback 25 TFSI advanced CARPLAY VIRTUAL",
+      "price_raw": "16.990 €¹",
+      "first_registration": "10/2021",
+      "mileage_km": "45800",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A1 Sportback 25 TFSI advanced CARPLAY VIRTUAL\n16.990 €¹\nFinanzierung ab 177 € mtl.\nEZ 10/2021 • 45.800 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz C 300 de T NAVI R.CAM PARK-P PANO LEDER TTW SPUR",
+      "price_raw": "24.950 €",
+      "first_registration": "07/2021",
+      "mileage_km": "78000",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz C 300 de T NAVI R.CAM PARK-P PANO LEDER TTW SPUR\n24.950 €\nFinanzierung ab 265 € mtl.\nEZ 07/2021 • 78.000 km • 143 kW (194 PS) • Hybrid (Diesel/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter II \"VIP-SHUTTLE\" TV EL-SCHIEBETÜR 6SEAT",
+      "price_raw": "35.950 €",
+      "first_registration": "08/2015",
+      "mileage_km": "24000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter II \"VIP-SHUTTLE\" TV EL-SCHIEBETÜR 6SEAT\n35.950 €\nFinanzierung ab 382 € mtl.\nEZ 08/2015 • 24.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Land Rover Discovery Sport 2.0 TD4 SE AWD PANO RCAM GRA",
+      "price_raw": "18.450 €",
+      "first_registration": "12/2018",
+      "mileage_km": "109500",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Discovery Sport 2.0 TD4 SE AWD PANO RCAM GRA\n18.450 €\nFinanzierung ab 192 € mtl.\nEZ 12/2018 • 109.500 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "NEUMercedes-Benz E 200 d AVANTGARDE PANO R.CAM AHK DISTRONIC TTW",
+      "price_raw": "37.950 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "43000",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMercedes-Benz E 200 d AVANTGARDE PANO R.CAM AHK DISTRONIC TTW\n37.950 €¹\nFinanzierung ab 403 € mtl.\nEZ 05/2023 • 43.000 km • 118 kW (160 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Porsche Cayenne S Diesel PANO AHK STD.HZG APPROVED 08/27",
+      "price_raw": "41.950 €",
+      "first_registration": "03/2015",
+      "mileage_km": "138000",
+      "power_kw": "283",
+      "power_hp": "385",
+      "fuel_type": "Diesel",
+      "raw_text": "Porsche Cayenne S Diesel PANO AHK STD.HZG APPROVED 08/27\n41.950 €\nFinanzierung ab 445 € mtl.\nEZ 03/2015 • 138.000 km • 283 kW (385 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz AMG GT 63 S 4M+ AERO PERFORMANCE HUD 4-SEAT",
+      "price_raw": "85.950 €",
+      "first_registration": "05/2019",
+      "mileage_km": "100000",
+      "power_kw": "470",
+      "power_hp": "639",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz AMG GT 63 S 4M+ AERO PERFORMANCE HUD 4-SEAT\n85.950 €\nFinanzierung ab 912 € mtl.\nEZ 05/2019 • 100.000 km • 470 kW (639 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "BMW 630 d GT xDrive MEMORY NAVI RCAM LEDER ACC TTW",
+      "price_raw": "23.950 €",
+      "first_registration": "04/2019",
+      "mileage_km": "162000",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 630 d GT xDrive MEMORY NAVI RCAM LEDER ACC TTW\n23.950 €\nFinanzierung ab 254 € mtl.\nEZ 04/2019 • 162.000 km • 195 kW (265 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz E 220 d AMG PANORAMA HUD LEDER 360° 19\" W-SCREEN",
+      "price_raw": "29.950 €",
+      "first_registration": "04/2018",
+      "mileage_km": "173000",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 220 d AMG PANORAMA HUD LEDER 360° 19\" W-SCREEN\n29.950 €\nFinanzierung ab 318 € mtl.\nEZ 04/2018 • 173.000 km • 143 kW (194 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Ahorn CANADA TQ PLUS DUSCHE KÜCHE SCHLAFZIMMER",
+      "price_raw": "45.950 €",
+      "first_registration": "07/2018",
+      "mileage_km": "52000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Ahorn CANADA TQ PLUS DUSCHE KÜCHE SCHLAFZIMMER\n45.950 €\nFinanzierung ab 488 € mtl.\nTeilintegrierter • 7.474 mm • Bis 3.500 kg • EZ 07/2018 • 52.000 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2181 228488156",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2181 228488156"
+    ],
+    "raw_modal_text": "Auto-Stern\n5 Sterne\n(201)\nAuto Stern\nWir freuen uns, Sie auf unserer Händlerseite begrüßen zu dürfen. Hier finden Sie unseren gesamten Fahrzeugbestand. Für Fragen rund um die Themen Ankauf, Verkauf und Finanzierung stehen wir Ihnen gerne zur Verfügung.\nAdresse\nRudolf-Diesel-Straße 19\nDE-41516 Grevenbroich\nKontakt\nTel.: +49 (0)2181 228488156\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n27 Jahren\nInternet\nhttps://www.auto-stern.com/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

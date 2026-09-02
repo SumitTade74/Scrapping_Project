@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0005242",
+  "slug": "MotojeckGmbH",
+  "url": "https://home.mobile.de/MotojeckGmbH",
+  "deep_scraped": true,
+  "telephone": "+492216711190",
+  "rating_value": "4.7",
+  "review_count": "3",
+  "vehicle_count": 48,
+  "category_breakdown": {
+    "Motorrad\n(48)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "MV Agusta Dragster RR ## IM KUNDENAUFTRAG ##",
+      "price_raw": "10.890 €",
+      "first_registration": "08/2016",
+      "mileage_km": "19547",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "MV Agusta Dragster RR ## IM KUNDENAUFTRAG ##\n10.890 €\nFinanzierung ab 116 € mtl.\nNaked Bike • EZ 08/2016 • 19.547 km • 103 kW (140 PS) • 798 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "KTM 1290 SUPER DUKE R # Quickshifter #",
+      "price_raw": "10.990 €",
+      "first_registration": "08/2020",
+      "mileage_km": "24858",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 1290 SUPER DUKE R # Quickshifter #\n10.990 €\nFinanzierung ab 117 € mtl.\nNaked Bike • EZ 08/2020 • 24.858 km • 132 kW (179 PS) • 1.301 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "KTM 1290 Super Duke GT",
+      "price_raw": "9.490 €",
+      "first_registration": "11/2017",
+      "mileage_km": "17441",
+      "power_kw": "127",
+      "power_hp": "173",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 1290 Super Duke GT\n9.490 €\nFinanzierung ab 101 € mtl.\nSporttourer • EZ 11/2017 • 17.441 km • 127 kW (173 PS) • 1.301 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "KTM 1290 Super Adventure R #TechPack-Akrapovic#",
+      "price_raw": "15.890 €",
+      "first_registration": "03/2023",
+      "mileage_km": "15695",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 1290 Super Adventure R #TechPack-Akrapovic#\n15.890 €\nFinanzierung ab 169 € mtl.\nEnduro/Reiseenduro • EZ 03/2023 • 15.695 km • 118 kW (160 PS) • 1.301 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "KTM 790 Adventure # A 2 gedrosselt #",
+      "price_raw": "7.990 €",
+      "first_registration": "05/2023",
+      "mileage_km": "18332",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 790 Adventure # A 2 gedrosselt #\n7.990 €\nFinanzierung ab 85 € mtl.\nEnduro/Reiseenduro • EZ 05/2023 • 18.332 km • 70 kW (95 PS) • 799 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "KTM 1290 Super Duke R EVO TechPack",
+      "price_raw": "15.790 €",
+      "first_registration": "09/2023",
+      "mileage_km": "446",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 1290 Super Duke R EVO TechPack\n15.790 €\nFinanzierung ab 168 € mtl.\nNaked Bike • EZ 09/2023 • 446 km • 132 kW (179 PS) • 1.301 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "Husqvarna Norden 901 # cooles Design # Viel Zubehör #",
+      "price_raw": "8.990 €",
+      "first_registration": "07/2023",
+      "mileage_km": "6210",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Husqvarna Norden 901 # cooles Design # Viel Zubehör #\n8.990 €\nFinanzierung ab 96 € mtl.\nEnduro/Reiseenduro • EZ 07/2023 • 6.210 km • 77 kW (105 PS) • 869 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "KTM 990 Duke # TechPack #",
+      "price_raw": "9.990 €",
+      "first_registration": "04/2024",
+      "mileage_km": "8900",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 990 Duke # TechPack #\n9.990 €\nFinanzierung ab 106 € mtl.\nNaked Bike • EZ 04/2024 • 8.900 km • 90 kW (122 PS) • 947 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "MV Agusta F3 RR",
+      "price_raw": "17.750 €",
+      "first_registration": "06/2024",
+      "mileage_km": "1100",
+      "power_kw": "108",
+      "power_hp": "147",
+      "fuel_type": "Benzin",
+      "raw_text": "MV Agusta F3 RR\n17.750 €\nFinanzierung ab 189 € mtl.\nSportler/Supersportler • EZ 06/2024 • 1.100 km • 108 kW (147 PS) • 798 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "KTM 890 SMT #TechPack#Akraprovic#",
+      "price_raw": "9.990 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "3984",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 890 SMT #TechPack#Akraprovic#\n9.990 €¹\nFinanzierung ab 106 € mtl.\nSporttourer • EZ 03/2024 • 3.984 km • 77 kW (105 PS) • 889 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "MV Agusta Brutale 800 RR # OTTANTESIMO OPTIK #",
+      "price_raw": "11.990 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "1650",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "MV Agusta Brutale 800 RR # OTTANTESIMO OPTIK #\n11.990 €¹\nFinanzierung ab 128 € mtl.\nNaked Bike • EZ 04/2024 • 1.650 km • 103 kW (140 PS) • 801 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "MV Agusta Turismo Veloce Lusso SCS",
+      "price_raw": "15.750 €",
+      "first_registration": "03/2025",
+      "mileage_km": "915",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "MV Agusta Turismo Veloce Lusso SCS\n15.750 €\nFinanzierung ab 167 € mtl.\nSporttourer • EZ 03/2025 • 915 km • 81 kW (110 PS) • 798 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "KTM 790 Duke #DROSSELUNG FÜR A2 MÖGLICH #",
+      "price_raw": "7.790 €",
+      "first_registration": "12/2024",
+      "mileage_km": "0",
+      "power_kw": "35",
+      "power_hp": "48",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 790 Duke #DROSSELUNG FÜR A2 MÖGLICH #\n7.790 €\nFinanzierung ab 83 € mtl.\nTageszulassung • Naked Bike • EZ 12/2024 • 0 km • 35 kW (48 PS) • 799 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "MV Agusta Turismo Veloce Lusso #Sofort Lieferbar#",
+      "price_raw": "15.990 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "1001",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "MV Agusta Turismo Veloce Lusso #Sofort Lieferbar#\n15.990 €¹\nFinanzierung ab 170 € mtl.\nTourer • EZ 06/2026 • 1.001 km • 81 kW (110 PS) • 798 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "Husqvarna Vitpilen 401 ### neues Modell ###",
+      "price_raw": "3.990 €",
+      "first_registration": "12/2024",
+      "mileage_km": "4100",
+      "power_kw": "32",
+      "power_hp": "44",
+      "fuel_type": "Benzin",
+      "raw_text": "Husqvarna Vitpilen 401 ### neues Modell ###\n3.990 €\nFinanzierung ab 43 € mtl.\nNaked Bike • EZ 12/2024 • 4.100 km • 32 kW (44 PS) • 373 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "CFMOTO 700 CL-X HERITAGE # TAGESZULASSUNG #",
+      "price_raw": "5.790 €",
+      "first_registration": "12/2024",
+      "mileage_km": "0",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Benzin",
+      "raw_text": "CFMOTO 700 CL-X HERITAGE # TAGESZULASSUNG #\n5.790 €\nFinanzierung ab 62 € mtl.\nTageszulassung • Naked Bike • EZ 12/2024 • 0 km • 52 kW (71 PS) • 693 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "Husqvarna Svartpilen 125 MY 23 #Tankrucksack#",
+      "price_raw": "3.333 €",
+      "first_registration": "08/2024",
+      "mileage_km": "1040",
+      "power_kw": "11",
+      "power_hp": "15",
+      "fuel_type": "Benzin",
+      "raw_text": "Husqvarna Svartpilen 125 MY 23 #Tankrucksack#\n3.333 €\nFinanzierung ab 36 € mtl.\nNaked Bike • EZ 08/2024 • 1.040 km • 11 kW (15 PS) • 125 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "CFMOTO 800NK ADVANCED # Kurzer Kennzeichenhalter#",
+      "price_raw": "7.690 €",
+      "first_registration": "07/2026",
+      "mileage_km": "0",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "CFMOTO 800NK ADVANCED # Kurzer Kennzeichenhalter#\n7.690 €\nFinanzierung ab 82 € mtl.\nNaked Bike • EZ 07/2026 • 0 km • 70 kW (95 PS) • 799 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "Harley-Davidson MT 500 ### EXTREM SELTEN ###",
+      "price_raw": "15.990 €",
+      "first_registration": "07/1993",
+      "mileage_km": "11222",
+      "power_kw": "25",
+      "power_hp": "34",
+      "fuel_type": null,
+      "raw_text": "Harley-Davidson MT 500 ### EXTREM SELTEN ###\n15.990 €\nFinanzierung ab 170 € mtl.\nAndere • EZ 07/1993 • 11.222 km • 25 kW (34 PS) • 500 cm³\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    },
+    {
+      "title": "MV Agusta Brutale 1000 RR",
+      "price_raw": "26.000 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "153",
+      "power_hp": "208",
+      "fuel_type": "Benzin",
+      "raw_text": "MV Agusta Brutale 1000 RR\n26.000 €\nFinanzierung ab 276 € mtl.\nNeufahrzeug • Naked Bike • 153 kW (208 PS) • 998 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(48)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)221 2923640695",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)221 2923640695"
+    ],
+    "raw_modal_text": "Motojeck GmbH\n4.7 Sterne\n(3)\nMotojeck GmbH\n\"jeck\" auf Motorräder - eben Motorradhändler aus Leidenschaft !\n\nWillkommen in unserem Shop.\n\n\n\n\nUnser Name ist Programm. Wir sind \"jeck\"* auf Motorräder und alles was dazu gehört.\n\n\n\n\n* Kölner Mundart für \"verrückt nach\"\n\nMV Agusta Flagshipstore - Vertragshändler für Mv Agusta und CF Moto\nthe art of motorcycle\nVerkauf, Vermietung und Service\n\nFlagshipstore MV Agusta Cologne.\n\nAutorisierter Vertragshändler für CF Moto& MV Agusta.\n\nSpezialist für Harley-Davidson, KTM* und Husqvarna*.\n\n\n\n\nLass Dich inspirieren und shoppe ganz easy alles was Du willst.\n\n\n\n\nVom Keychain bis zur exklusiven MV Agusta.Und natürlich liefern wir auf Wunsch alles \"frei Haus\"\n\n\n\n\n*Reparaturen und Servicearbeiten streng nach Herstellervorgaben\n\nAdresse\nRolshover Str. 416-418\nDE-51105 Köln\nKontakt\nTel.: +49 (0)221 2923640695\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n9 Monaten\nInternet\nhttp://www.motojeck.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

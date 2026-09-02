@@ -1,0 +1,184 @@
+{
+  "haendler_id": "C0002769",
+  "slug": "BOSCHSERVICE-SCHOEKEL",
+  "url": "https://home.mobile.de/BOSCHSERVICE-SCHOEKEL",
+  "deep_scraped": true,
+  "telephone": "+492874905430",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 14,
+  "category_breakdown": {
+    "Pkw\n(12)": 12,
+    "Wohnmobil oder -wagen\n(1)": 1,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 14,
+  "vehicles": [
+    {
+      "title": "Opel Corsa E Selection",
+      "price_raw": "7.949 €",
+      "first_registration": "04/2019",
+      "mileage_km": "94690",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa E Selection\n7.949 €\nFinanzierung ab 85 € mtl.\nEZ 04/2019 • 94.690 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Opel Cascada Active ecoFlex",
+      "price_raw": "14.288 €",
+      "first_registration": "02/2017",
+      "mileage_km": "104455",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Cascada Active ecoFlex\n14.288 €\nFinanzierung ab 152 € mtl.\nEZ 02/2017 • 104.455 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Opel Astra K Sports Tourer Business Start/Stop",
+      "price_raw": "10.884 €",
+      "first_registration": "07/2016",
+      "mileage_km": "112350",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Astra K Sports Tourer Business Start/Stop\n10.884 €\nFinanzierung ab 114 € mtl.\nUnfallfrei • EZ 07/2016 • 112.350 km • 118 kW (160 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Dacia Sandero III Stepway Expression+",
+      "price_raw": "15.944 €¹",
+      "first_registration": "10/2023",
+      "mileage_km": "47873",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Sandero III Stepway Expression+\n15.944 €¹\nFinanzierung ab 170 € mtl.\nUnfallfrei • EZ 10/2023 • 47.873 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Opel Corsa F GS Line Matrix",
+      "price_raw": "14.946 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "32790",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa F GS Line Matrix\n14.946 €¹\nFinanzierung ab 159 € mtl.\nUnfallfrei • EZ 03/2023 • 32.790 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Skoda Kamiq Ambition",
+      "price_raw": "18.846 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "27266",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Kamiq Ambition\n18.846 €¹\nFinanzierung ab 200 € mtl.\nUnfallfrei • EZ 04/2024 • 27.266 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Opel Vivaro Kasten Edition M Holzboden",
+      "price_raw": "27.444 €¹",
+      "first_registration": "01/2024",
+      "mileage_km": "5000",
+      "power_kw": "106",
+      "power_hp": "144",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Vivaro Kasten Edition M Holzboden\n27.444 €¹\nFinanzierung ab 291 € mtl.\nUnfallfrei • EZ 01/2024 • 5.000 km • 106 kW (144 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Opel Astra L Sports Tourer GS Line AHK",
+      "price_raw": "24.744 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": "10",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra L Sports Tourer GS Line AHK\n24.744 €¹\nFinanzierung ab 263 € mtl.\nUnfallfrei • EZ 04/2025 • 10 km • 96 kW (131 PS) • Benzin\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Opel Corsa F GS",
+      "price_raw": "17.448 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "5970",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa F GS\n17.448 €¹\nFinanzierung ab 185 € mtl.\nUnfallfrei • EZ 07/2025 • 5.970 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Opel Grandland",
+      "price_raw": "27.858 €¹",
+      "first_registration": "08/2025",
+      "mileage_km": "50",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Grandland\n27.858 €¹\nFinanzierung ab 296 € mtl.\nUnfallfrei • EZ 08/2025 • 50 km • 100 kW (136 PS) • Benzin\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Opel Mokka GS",
+      "price_raw": "23.488 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "10",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka GS\n23.488 €¹\nFinanzierung ab 250 € mtl.\nUnfallfrei • EZ 07/2025 • 10 km • 96 kW (131 PS) • Benzin\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Opel GT",
+      "price_raw": "39.990 €",
+      "first_registration": "03/1969",
+      "mileage_km": "83500",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel GT\n39.990 €\nFinanzierung ab 424 € mtl.\nUnfallfrei • EZ 03/1969 • 83.500 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Dethleffs C-Joy 410 QL Klimaanlage",
+      "price_raw": "17.544 €",
+      "first_registration": "05/2021",
+      "mileage_km": "10",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Dethleffs C-Joy 410 QL Klimaanlage\n17.544 €\nFinanzierung ab 183 € mtl.\nWohnwagen • 614 mm • Bis 1.360 kg • EZ 05/2021 • 10 km\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    },
+    {
+      "title": "Opel Vivaro Kasten Edition M",
+      "price_raw": "23.062 € (Netto)¹",
+      "first_registration": "01/2024",
+      "mileage_km": "5000",
+      "power_kw": "106",
+      "power_hp": "144",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Vivaro Kasten Edition M\n23.062 € (Netto)¹\n27.444 € (Brutto)\nKastenwagen • EZ 01/2024 • 5.000 km • 106 kW (144 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2874 613000212",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2874 613000212"
+    ],
+    "raw_modal_text": "Autohaus Schökel\nAutohaus Schökel\nBosch-Car-Service, Bosch-Diesel-Service\n\ndeutsche Neuwagen\n\nEU-Neuwagen\n\nJahreswagen\n\nGebrauchtwagen\n\nFinanzierung\n\nInzahlungnahme\n\nKomplettservice rund ums Automobil. Mo- Fr: 8:00- 17:30 Sa: 8:00 - 12:00 Kontakt: Tel: 02874/905430 Fax: 02874/905499 Opel-Service-Partner & Bosch-Car-Service\n\nwww.opel-schoekel-isselburg.de\n\nAdresse\nBollwerksweide 1\nDE-46419 Isselburg\nKontakt\nTel.: +49 (0)2874 613000212\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n22 Jahren\nInternet\nhttps://www.opel-schoekel-isselburg.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

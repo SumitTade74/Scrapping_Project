@@ -1,0 +1,85 @@
+{
+  "haendler_id": "C0003891",
+  "slug": "GOELDENITZ",
+  "url": "https://home.mobile.de/GOELDENITZ",
+  "deep_scraped": true,
+  "telephone": "+49234540189",
+  "rating_value": "5",
+  "review_count": "34",
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Transporter oder Lkw bis 7,5 t\n(3)": 3,
+    "Pkw\n(1)": 1,
+    "Anhänger\n(1)": 1
+  },
+  "vehicle_count_found": 5,
+  "vehicles": [
+    {
+      "title": "MAN TGL 8.180 HU 03/27 LBW 2xAHK LUFT HA",
+      "price_raw": "5.900 € (Netto)¹",
+      "first_registration": "05/2008",
+      "mileage_km": "416000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN TGL 8.180 HU 03/27 LBW 2xAHK LUFT HA\n5.900 € (Netto)¹\n7.021 € (Brutto)\nFinanzierung ab 73 € mtl.\nKoffer • EZ 05/2008 • 416.000 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter II Kasten 310 CDi Automatik Audio 15",
+      "price_raw": "7.400 € (Netto)¹",
+      "first_registration": "12/2014",
+      "mileage_km": "255214",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter II Kasten 310 CDi Automatik Audio 15\n7.400 € (Netto)¹\n8.806 € (Brutto)\nKastenwagen • EZ 12/2014 • 255.214 km • 70 kW (95 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter 310 CDI 1.Hd. Klima 2x Zusatzhzg.",
+      "price_raw": "9.580 € (Netto)¹",
+      "first_registration": "11/2011",
+      "mileage_km": "195988",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter 310 CDI 1.Hd. Klima 2x Zusatzhzg.\n9.580 € (Netto)¹\n11.400 € (Brutto)\nFinanzierung ab 121 € mtl.\nKastenwagen hoch + lang • EZ 11/2011 • 195.988 km • 70 kW (95 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Volkswagen Tiguan Sport & Style Bi Xenon 1.Hd. Scheckheft",
+      "price_raw": "5.900 €",
+      "first_registration": "11/2011",
+      "mileage_km": "254683",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Sport & Style Bi Xenon 1.Hd. Scheckheft\n5.900 €\nFinanzierung ab 63 € mtl.\nUnfallfrei • EZ 11/2011 • 254.683 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    },
+    {
+      "title": "Trebbiner FA1 LR 15.25 Verkehrsleittafel",
+      "price_raw": "1.800 € (Netto)¹",
+      "first_registration": "03/2010",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Trebbiner FA1 LR 15.25 Verkehrsleittafel\n1.800 € (Netto)¹\n2.142 € (Brutto)\nAndere Anhänger • Bis 1.500 kg • EZ 03/2010\nKontakt\nParken",
+      "category_label": "Anhänger\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)234 6014507862",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)234 6014507862"
+    ],
+    "raw_modal_text": "Achim Göldenitz Automobile\n5 Sterne\n(34)\nAchim Göldenitz Automobile\n\nUnsere Geschäftszeiten: Mo.-Fr. in der Zeit von 9.00-17.00Uhr\n\nAdresse\nOberscheidstrasse 31\nDE-44807 Bochum\nKontakt\nTel.: +49 (0)234 6014507862\nWir sprechen\nDeutsch\nBei mobile.de seit\n24 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

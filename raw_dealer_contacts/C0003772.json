@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0003772",
+  "slug": "FuhrwerkAutomotiveGmbH",
+  "url": "https://home.mobile.de/FuhrwerkAutomotiveGmbH",
+  "deep_scraped": true,
+  "telephone": "+4915161741984",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz G 63 AMG",
+      "price_raw": "257.040 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "430",
+      "power_hp": "585",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz G 63 AMG\n257.040 €¹\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nNeuwagen • 430 kW (585 PS) • Benzin\n14,9 l/100km (komb.) • 337 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2461 9160092",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2461 9160092"
+    ],
+    "raw_modal_text": "Fuhrwerk Automotive GmbH\nFuhrwerk Automotive GmbH\nAdresse\nHelmholtzstrasse 14\nDE-52428 Jülich\nKontakt\nTel.: +49 (0)2461 9160092\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Monat\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

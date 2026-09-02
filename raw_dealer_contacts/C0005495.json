@@ -1,0 +1,327 @@
+{
+  "haendler_id": "C0005495",
+  "slug": "NVCNUTZFAHRZEUGVETERANENCENTERGMBH",
+  "url": "https://home.mobile.de/NVCNUTZFAHRZEUGVETERANENCENTERGMBH",
+  "deep_scraped": true,
+  "telephone": "+490208823230",
+  "rating_value": "1",
+  "review_count": "22",
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Lkw über 7,5 t\n(26)": 20,
+    "Sattelzugmaschine (SZM)\n(4)": 4,
+    "Transporter oder Lkw bis 7,5 t\n(3)": 3
+  },
+  "vehicle_count_found": 27,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz Mercedes 2232, 6x4, Hub- Arbeitsbühne",
+      "price_raw": "25.900 € (Netto)¹",
+      "first_registration": "06/1981",
+      "mileage_km": "57000",
+      "power_kw": "235",
+      "power_hp": "320",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Mercedes 2232, 6x4, Hub- Arbeitsbühne\n25.900 € (Netto)¹\n30.821 € (Brutto)\nBeschädigt • Hubarbeitsbühne • Bis 22.000 kg • EZ 06/1981 • 57.000 km • 235 kW (320 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "Mercedes-Benz 1735 L , SK Baureihe, Pritschenwagen",
+      "price_raw": "41.933 € (Netto)¹",
+      "first_registration": "03/1992",
+      "mileage_km": "1137850",
+      "power_kw": "257",
+      "power_hp": "349",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 1735 L , SK Baureihe, Pritschenwagen\n41.933 € (Netto)¹\n49.900 € (Brutto)\nPritsche + Plane • Bis 18.000 kg • EZ 03/1992 • 1.137.850 km • 257 kW (349 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "Mercedes-Benz 1735 L , SK Baureihe, Pritschenwagen",
+      "price_raw": "41.933 € (Netto)¹",
+      "first_registration": "03/1992",
+      "mileage_km": "1137850",
+      "power_kw": "257",
+      "power_hp": "349",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 1735 L , SK Baureihe, Pritschenwagen\n41.933 € (Netto)¹\n49.900 € (Brutto)\nPritsche + Plane • Bis 18.000 kg • EZ 03/1992 • 1.137.850 km • 257 kW (349 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "Andere Büssing LS 11 Commodore mit Schenk Anhänger",
+      "price_raw": "38.900 € (Netto)¹",
+      "first_registration": "03/1963",
+      "mileage_km": "412557",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Diesel",
+      "raw_text": "Andere Büssing LS 11 Commodore mit Schenk Anhänger\n38.900 € (Netto)¹\n46.291 € (Brutto)\nKipper • Bis 16.000 kg • EZ 03/1963 • 412.557 km • 141 kW (192 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "MAN 19.343 Meiller-Kipper , 1. Hand",
+      "price_raw": "28.900 € (Netto)¹",
+      "first_registration": "10/1995",
+      "mileage_km": "200000",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN 19.343 Meiller-Kipper , 1. Hand\n28.900 € (Netto)¹\n34.391 € (Brutto)\nDreiseitenkipper • Bis 18.000 kg • EZ 10/1995 • 200.000 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "Mercedes-Benz L 326, LAK 326, Mercedes Feuerwehr",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": "03/1958",
+      "mileage_km": "36280",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz L 326, LAK 326, Mercedes Feuerwehr\nPreis auf Anfrage\nBeschädigt • Andere Lkw über 7,5 t • Bis 15.000 kg • EZ 03/1958 • 36.280 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "MAN 16.256 HK, Oldtimer , Top Restaurierung",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": "08/1972",
+      "mileage_km": "500",
+      "power_kw": "188",
+      "power_hp": "256",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN 16.256 HK, Oldtimer , Top Restaurierung\nPreis auf Anfrage\nKipper • Bis 16.000 kg • EZ 08/1972 • 500 km • 188 kW (256 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "Magirus Deutz 170 D 15 AK , 1. Hand super Patina",
+      "price_raw": "24.900 € (Netto)¹",
+      "first_registration": "01/1973",
+      "mileage_km": "325647",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Magirus Deutz 170 D 15 AK , 1. Hand super Patina\n24.900 € (Netto)¹\n29.631 € (Brutto)\nKipper • Bis 15.200 kg • EZ 01/1973 • 325.647 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "MAN 11.168 H Feuerwehr",
+      "price_raw": "24.900 € (Netto)¹",
+      "first_registration": "06/1977",
+      "mileage_km": "10810",
+      "power_kw": "124",
+      "power_hp": "169",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN 11.168 H Feuerwehr\n24.900 € (Netto)¹\n29.631 € (Brutto)\nAndere Lkw über 7,5 t • Bis 12.000 kg • EZ 06/1977 • 10.810 km • 124 kW (169 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "MAN 15.168 HAK, Meiller-Kipper",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": "08/1972",
+      "mileage_km": "100000",
+      "power_kw": "124",
+      "power_hp": "169",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN 15.168 HAK, Meiller-Kipper\nPreis auf Anfrage\nDreiseitenkipper • Bis 15.000 kg • EZ 08/1972 • 100.000 km • 124 kW (169 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "Magirus Deutz Mercur AK , Meiller-Kipper",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": "07/1959",
+      "mileage_km": "100000",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Diesel",
+      "raw_text": "Magirus Deutz Mercur AK , Meiller-Kipper\nPreis auf Anfrage\nKipper • Bis 9.350 kg • EZ 07/1959 • 100.000 km • 63 kW (86 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "Mercedes-Benz LK 1519, original Zustand mit Historie",
+      "price_raw": "16.900 €",
+      "first_registration": "12/1971",
+      "mileage_km": "226752",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz LK 1519, original Zustand mit Historie\n16.900 €\nKipper • Bis 14.800 kg • EZ 12/1971 • 226.752 km • 141 kW (192 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "Mercedes-Benz LAK 329",
+      "price_raw": "11.900 €",
+      "first_registration": "01/1962",
+      "mileage_km": "71269",
+      "power_kw": "172",
+      "power_hp": "234",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz LAK 329\n11.900 €\nFahrgestell • EZ 01/1962 • 71.269 km • 172 kW (234 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "Mercedes-Benz LAK 329",
+      "price_raw": "15.900 €",
+      "first_registration": "01/1962",
+      "mileage_km": "86217",
+      "power_kw": "127",
+      "power_hp": "173",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz LAK 329\n15.900 €\nFahrgestell • EZ 01/1962 • 86.217 km • 127 kW (173 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "Mercedes-Benz LAK 1620",
+      "price_raw": "41.900 € (Netto)¹",
+      "first_registration": "06/1967",
+      "mileage_km": "343000",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz LAK 1620\n41.900 € (Netto)¹\n49.861 € (Brutto)\nAbrollkipper • Bis 16.000 kg • EZ 06/1967 • 343.000 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "Mercedes-Benz LA 911, original",
+      "price_raw": "19.900 € (Netto)¹",
+      "first_registration": "06/1979",
+      "mileage_km": "54000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz LA 911, original\n19.900 € (Netto)¹\n23.681 € (Brutto)\nPritsche • Bis 9.000 kg • EZ 06/1979 • 54.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "Mercedes-Benz L 5000 KO , Sprengwagen",
+      "price_raw": "49.900 € (Netto)¹",
+      "first_registration": "12/1952",
+      "mileage_km": "25000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz L 5000 KO , Sprengwagen\n49.900 € (Netto)¹\n59.381 € (Brutto)\nAndere Lkw über 7,5 t • Bis 7.490 kg • EZ 12/1952 • 25.000 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "Mercedes-Benz Mercedes 2232, 6x4, Hub- Arbeitsbühne",
+      "price_raw": "25.900 € (Netto)¹",
+      "first_registration": "06/1981",
+      "mileage_km": "57000",
+      "power_kw": "235",
+      "power_hp": "320",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Mercedes 2232, 6x4, Hub- Arbeitsbühne\n25.900 € (Netto)¹\n30.821 € (Brutto)\nBeschädigt • Hubarbeitsbühne • Bis 22.000 kg • EZ 06/1981 • 57.000 km • 235 kW (320 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "Mercedes-Benz 1017 Fahrgestell mit 77.000 km",
+      "price_raw": "12.900 € (Netto)¹",
+      "first_registration": "12/1979",
+      "mileage_km": "77000",
+      "power_kw": "124",
+      "power_hp": "169",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 1017 Fahrgestell mit 77.000 km\n12.900 € (Netto)¹\n15.351 € (Brutto)\nAndere Lkw über 7,5 t • Bis 12.000 kg • EZ 12/1979 • 77.000 km • 124 kW (169 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "MAN 19.291 FLW/LL original 108.000km",
+      "price_raw": "39.900 € (Netto)¹",
+      "first_registration": "05/1987",
+      "mileage_km": "108000",
+      "power_kw": "213",
+      "power_hp": "290",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN 19.291 FLW/LL original 108.000km\n39.900 € (Netto)¹\n47.481 € (Brutto)\nWechselfahrgestell • Bis 14.700 kg • EZ 05/1987 • 108.000 km • 213 kW (290 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(26)"
+    },
+    {
+      "title": "Mercedes-Benz 2032 S 6x2/2 NG",
+      "price_raw": "44.900 € (Netto)¹",
+      "first_registration": "05/1977",
+      "mileage_km": "895000",
+      "power_kw": "235",
+      "power_hp": "320",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 2032 S 6x2/2 NG\n44.900 € (Netto)¹\n53.431 € (Brutto)\nAndere Sattelzugmaschinen • Bis 24.000 kg • EZ 05/1977 • 895.000 km • 235 kW (320 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(4)"
+    },
+    {
+      "title": "Mercedes-Benz Daimler-Benz LS 1924, Rundhauber, Doppelkabine",
+      "price_raw": "59.900 € (Netto)¹",
+      "first_registration": "01/1977",
+      "mileage_km": "127517",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Daimler-Benz LS 1924, Rundhauber, Doppelkabine\n59.900 € (Netto)¹\n71.281 € (Brutto)\nStandard-SZM • Bis 19.000 kg • EZ 01/1977 • 127.517 km • 177 kW (241 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(4)"
+    },
+    {
+      "title": "Mercedes-Benz LS 337, kompletter Tanksattelzug",
+      "price_raw": "69.900 € (Netto)¹",
+      "first_registration": "01/1965",
+      "mileage_km": "248890",
+      "power_kw": "127",
+      "power_hp": "173",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz LS 337, kompletter Tanksattelzug\n69.900 € (Netto)¹\n83.181 € (Brutto)\nStandard-SZM • Bis 12.000 kg • EZ 01/1965 • 248.890 km • 127 kW (173 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(4)"
+    },
+    {
+      "title": "Mercedes-Benz 2032 S 6x2/2 NG",
+      "price_raw": "44.900 € (Netto)¹",
+      "first_registration": "05/1977",
+      "mileage_km": "895000",
+      "power_kw": "235",
+      "power_hp": "320",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 2032 S 6x2/2 NG\n44.900 € (Netto)¹\n53.431 € (Brutto)\nAndere Sattelzugmaschinen • Bis 24.000 kg • EZ 05/1977 • 895.000 km • 235 kW (320 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(4)"
+    },
+    {
+      "title": "Mercedes-Benz 814 LN original 20150 km",
+      "price_raw": "13.900 €",
+      "first_registration": "03/1994",
+      "mileage_km": "20150",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 814 LN original 20150 km\n13.900 €\nFinanzierung ab 148 € mtl.\nAndere Transporter/Lkw bis 7,5 t • EZ 03/1994 • 20.113 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Andere 3 x Goliath , Goli Dreirad",
+      "price_raw": "6.999 €",
+      "first_registration": "07/1959",
+      "mileage_km": "999999",
+      "power_kw": "11",
+      "power_hp": "15",
+      "fuel_type": "Benzin",
+      "raw_text": "Andere 3 x Goliath , Goli Dreirad\n6.999 €\nFinanzierung ab 75 € mtl.\nBeschädigt • Pritsche • EZ 07/1959 • 999.999 km • 11 kW (15 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Hanomag F 46, Traum Zustand, original 68.000 km",
+      "price_raw": "11.900 € (Netto)¹",
+      "first_registration": "11/1969",
+      "mileage_km": "68000",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Diesel",
+      "raw_text": "Hanomag F 46, Traum Zustand, original 68.000 km\n11.900 € (Netto)¹\n14.161 € (Brutto)\nFinanzierung ab 151 € mtl.\nAndere Transporter/Lkw bis 7,5 t • EZ 11/1969 • 69.000 km • 59 kW (80 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)208 3067580264",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)208 3067580264"
+    ],
+    "raw_modal_text": "NVC-Nutzfahrzeug Veteranen Center GmbH\n1 Stern\n(22)\nNVC-Nutzfahrzeug Veteranen Center Gmbh\nAdresse\nFernewaldstr. 88\nDE-46145 Oberhausen\nKontakt\nTel.: +49 (0)208 3067580264\nWir sprechen\nDeutsch\nBei mobile.de seit\n14 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

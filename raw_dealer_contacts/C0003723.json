@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0003723",
+  "slug": "FPAUTOBECKER",
+  "url": "https://home.mobile.de/FPAUTOBECKER",
+  "deep_scraped": true,
+  "telephone": "+4920225049090",
+  "rating_value": "4.9",
+  "review_count": "186",
+  "vehicle_count": 69,
+  "category_breakdown": {
+    "Pkw\n(69)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz SLK 200 7G 1.Hand LEDER NAVI PANO AIRSCARF",
+      "price_raw": "22.970 €",
+      "first_registration": "05/2015",
+      "mileage_km": "95953",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SLK 200 7G 1.Hand LEDER NAVI PANO AIRSCARF\n22.970 €\nFinanzierung ab 220 € mtl.\nUnfallfrei • EZ 05/2015 • 95.953 km • 135 kW (184 PS) • Benzin\nSCHECKHEFT MB\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Volkswagen Golf VII GTI DSG 2.Hand NAVI LED K.LESS PANO",
+      "price_raw": "19.950 €",
+      "first_registration": "03/2017",
+      "mileage_km": "104286",
+      "power_kw": "169",
+      "power_hp": "230",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VII GTI DSG 2.Hand NAVI LED K.LESS PANO\n19.950 €\nFinanzierung ab 191 € mtl.\nEZ 03/2017 • 104.286 km • 169 kW (230 PS) • Benzin\nSCHECKHEFTGEPFLEGT\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 CGI Avantgarde Navi LED El. Sitze Tempomat",
+      "price_raw": "15.890 €",
+      "first_registration": "01/2015",
+      "mileage_km": "108453",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 CGI Avantgarde Navi LED El. Sitze Tempomat\n15.890 €\nFinanzierung ab 153 € mtl.\nUnfallfrei • EZ 01/2015 • 108.453 km • 115 kW (156 PS) • Benzin\nSCHECKHEFTGEPFLEGT\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Mercedes-Benz SL 350 7G Leder Navi BiXenon BRD Airscarf H/K",
+      "price_raw": "32.950 €",
+      "first_registration": "09/2011",
+      "mileage_km": "83362",
+      "power_kw": "232",
+      "power_hp": "315",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SL 350 7G Leder Navi BiXenon BRD Airscarf H/K\n32.950 €\nFinanzierung ab 316 € mtl.\nUnfallfrei • EZ 09/2011 • 83.362 km • 232 kW (315 PS) • Benzin\nORIGINAL ZUSTAND\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Mercedes-Benz C 43 AMG 4Matic Cabrio PAGA SCHALEN HUD KAM LED",
+      "price_raw": "38.890 €",
+      "first_registration": "11/2017",
+      "mileage_km": "130226",
+      "power_kw": "270",
+      "power_hp": "367",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 43 AMG 4Matic Cabrio PAGA SCHALEN HUD KAM LED\n38.890 €\nFinanzierung ab 373 € mtl.\nEZ 11/2017 • 130.226 km • 270 kW (367 PS) • Benzin\nVOLL SCHECKHEFT MB\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "BMW 650 Gran Coupé xDrive M Paket Pano HUD Soft H/K",
+      "price_raw": "29.950 €",
+      "first_registration": "07/2015",
+      "mileage_km": "123621",
+      "power_kw": "330",
+      "power_hp": "449",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 650 Gran Coupé xDrive M Paket Pano HUD Soft H/K\n29.950 €\nFinanzierung ab 287 € mtl.\nEZ 07/2015 • 123.621 km • 330 kW (449 PS) • Benzin\nFROZEN BRILLANT WHITE\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Mercedes-Benz ML 350 AMG PANO 360 DTR AIRMATIC BRD 21´ SOFT",
+      "price_raw": "31.490 €",
+      "first_registration": "05/2014",
+      "mileage_km": "129210",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz ML 350 AMG PANO 360 DTR AIRMATIC BRD 21´ SOFT\n31.490 €\nFinanzierung ab 302 € mtl.\nUnfallfrei • EZ 05/2014 • 129.210 km • 225 kW (306 PS) • Benzin\n2.HAND + SCHECKHEFT\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Mercedes-Benz C 400 4Matic 9G AMG PANO 360 DTR+ AIRMATIC HUD",
+      "price_raw": "28.490 €",
+      "first_registration": "05/2017",
+      "mileage_km": "134077",
+      "power_kw": "245",
+      "power_hp": "333",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 400 4Matic 9G AMG PANO 360 DTR+ AIRMATIC HUD\n28.490 €\nFinanzierung ab 273 € mtl.\nUnfallfrei • EZ 05/2017 • 134.077 km • 245 kW (333 PS) • Benzin\nSPORT-AUSPUFFANLAGE\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Mercedes-Benz CLS 400 2.HAND LEDER DTR+ 360 KAM MULTIBEAM LED",
+      "price_raw": "33.950 €",
+      "first_registration": "05/2015",
+      "mileage_km": "49861",
+      "power_kw": "245",
+      "power_hp": "333",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLS 400 2.HAND LEDER DTR+ 360 KAM MULTIBEAM LED\n33.950 €\nFinanzierung ab 325 € mtl.\nUnfallfrei • EZ 05/2015 • 49.861 km • 245 kW (333 PS) • Benzin\nFINANZIERUNG\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "BMW M5 SHADOW HUD LED H/K 360 KAM SOFT CARPLAY",
+      "price_raw": "34.990 €",
+      "first_registration": "03/2016",
+      "mileage_km": "131452",
+      "power_kw": "412",
+      "power_hp": "560",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M5 SHADOW HUD LED H/K 360 KAM SOFT CARPLAY\n34.990 €\nFinanzierung ab 335 € mtl.\nEZ 03/2016 • 131.452 km • 412 kW (560 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Mercedes-Benz SLK 200 LEDER NAVI AIRSCARF PDC SHZ TEMPOMAT",
+      "price_raw": "17.490 €",
+      "first_registration": "05/2011",
+      "mileage_km": "88442",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SLK 200 LEDER NAVI AIRSCARF PDC SHZ TEMPOMAT\n17.490 €\nFinanzierung ab 168 € mtl.\nEZ 05/2011 • 88.442 km • 135 kW (184 PS) • Benzin\n12 MONATE CAR GARANTIE\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "BMW X5 M50d PANO SOFT HUD VIRTUAL 22 ZOLL STANDHZG",
+      "price_raw": "39.890 €¹",
+      "first_registration": "12/2017",
+      "mileage_km": "106883",
+      "power_kw": "280",
+      "power_hp": "381",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X5 M50d PANO SOFT HUD VIRTUAL 22 ZOLL STANDHZG\n39.890 €¹\nFinanzierung ab 382 € mtl.\nUnfallfrei • EZ 12/2017 • 106.883 km • 280 kW (381 PS) • Diesel\nAC Schnitzer Alufelgen\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "BMW X5 M50d PANO SOFT HUD VIRTUAL 22 AC SCHNITZER",
+      "price_raw": "39.890 €¹",
+      "first_registration": "12/2017",
+      "mileage_km": "106883",
+      "power_kw": "280",
+      "power_hp": "381",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X5 M50d PANO SOFT HUD VIRTUAL 22 AC SCHNITZER\n39.890 €¹\nFinanzierung ab 382 € mtl.\nUnfallfrei • EZ 12/2017 • 106.883 km • 280 kW (381 PS) • Diesel\nAC Schnitzer Felgen\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "BMW 330 d M Sport Scheckheft BMW ACC VC H/K 360 KAM",
+      "price_raw": "36.950 €",
+      "first_registration": "10/2019",
+      "mileage_km": "88584",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 330 d M Sport Scheckheft BMW ACC VC H/K 360 KAM\n36.950 €\nFinanzierung ab 354 € mtl.\nEZ 10/2019 • 88.584 km • 195 kW (265 PS) • Diesel\nSHADOW DAB\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Audi RS5 4.2 FSI Quattro 2.HAND SCHALEN B&O PANO KAM",
+      "price_raw": "33.950 €¹",
+      "first_registration": "04/2011",
+      "mileage_km": "108710",
+      "power_kw": "331",
+      "power_hp": "450",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi RS5 4.2 FSI Quattro 2.HAND SCHALEN B&O PANO KAM\n33.950 €¹\nFinanzierung ab 325 € mtl.\nUnfallfrei • EZ 04/2011 • 108.710 km • 331 kW (450 PS) • Benzin\nSCHECKHEFTGEPFLEGT\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Volkswagen Beetle 1.4 TSI DSG 1.Hand Leder Pano R Line 20´",
+      "price_raw": "15.490 €",
+      "first_registration": "02/2013",
+      "mileage_km": "119086",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Beetle 1.4 TSI DSG 1.Hand Leder Pano R Line 20´\n15.490 €\nFinanzierung ab 149 € mtl.\nUnfallfrei • EZ 02/2013 • 119.086 km • 118 kW (160 PS) • Benzin\nVOLL SCHECKHEFT VW\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Audi S5 Cabriolet 3.0 TFSI Quattro 2.Hand Navi Leder",
+      "price_raw": "24.950 €",
+      "first_registration": "05/2014",
+      "mileage_km": "133304",
+      "power_kw": "245",
+      "power_hp": "333",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi S5 Cabriolet 3.0 TFSI Quattro 2.Hand Navi Leder\n24.950 €\nFinanzierung ab 239 € mtl.\nEZ 05/2014 • 133.304 km • 245 kW (333 PS) • Benzin\nSCHECKHEFTGEPFLEGT\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "BMW 220d Cabrio M Paket Sport Leder Navi 19 Zoll",
+      "price_raw": "19.950 €",
+      "first_registration": "04/2016",
+      "mileage_km": "130289",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 220d Cabrio M Paket Sport Leder Navi 19 Zoll\n19.950 €\nFinanzierung ab 191 € mtl.\nUnfallfrei • EZ 04/2016 • 130.289 km • 140 kW (190 PS) • Diesel\n12 MONATE CAR GARANTIE\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Mercedes-Benz SLK 200 Kompressor Automatik Scheckheft Leder",
+      "price_raw": "14.490 €",
+      "first_registration": "08/2009",
+      "mileage_km": "113705",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SLK 200 Kompressor Automatik Scheckheft Leder\n14.490 €\nFinanzierung ab 139 € mtl.\nEZ 08/2009 • 113.705 km • 135 kW (184 PS) • Benzin\nAIRSCARF PDC SHZ\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Audi TT Roadster 2.0 TFSI S Line 2.Hand Navi BiXenon",
+      "price_raw": "16.950 €",
+      "first_registration": "06/2011",
+      "mileage_km": "117517",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi TT Roadster 2.0 TFSI S Line 2.Hand Navi BiXenon\n16.950 €\nFinanzierung ab 163 € mtl.\nEZ 06/2011 • 117.517 km • 155 kW (211 PS) • Benzin\nBIXENON ALCANTARA\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)202 4304776244",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)202 4304776244"
+    ],
+    "raw_modal_text": "Autohaus F&P Becker\n4.9 Sterne\n(186)\n2x in Wuppertal. Ihr Jahres- und Gebrauchtwagenpartner aller Hersteller.\n\nAutohaus Becker \n\nBerlinerstr.9 42275 Wuppertal\n\nEinfahrt über Kohlgarten Nr.7 \n\nGegenüber des Parkhauses\n\n2x in Wuppertal\n\n\n\n\nAutohaus F&P Becker \n\nBerlinerstr.9 42275 Wuppertal\n\nEinfahrt über Kohlgarten Nr.7 \n\nGegenüber des Parkhauses\n\nWillkommen\nService\n\nFinanzierung\n\nInzahlungnahme\n\nAdresse\nBerlinerstr. 9\nDE-42275 Wuppertal\nKontakt\nTel.: +49 (0)202 4304776244\nWir sprechen\nDeutsch, Türkçe, English, Polski\nBei mobile.de seit\n12 Jahren\nInternet\nhttps://home.mobile.de/FPAUTOBECKER#ses\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

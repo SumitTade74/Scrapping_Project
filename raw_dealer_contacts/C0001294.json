@@ -1,0 +1,117 @@
+{
+  "haendler_id": "C0001294",
+  "slug": "AUTOHAUS-PRAUSE",
+  "url": "https://home.mobile.de/AUTOHAUS-PRAUSE",
+  "deep_scraped": true,
+  "telephone": "+49029316666",
+  "rating_value": "5",
+  "review_count": "14",
+  "vehicle_count": 8,
+  "category_breakdown": {
+    "Pkw\n(7)": 7,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 8,
+  "vehicles": [
+    {
+      "title": "Citroën Berlingo Shine M",
+      "price_raw": "17.950 €",
+      "first_registration": "01/2019",
+      "mileage_km": "77211",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën Berlingo Shine M\n17.950 €\nFinanzierung ab 187 € mtl.\nUnfallfrei • EZ 01/2019 • 77.211 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Peugeot 208 Allure",
+      "price_raw": "10.750 €",
+      "first_registration": "02/2021",
+      "mileage_km": "71407",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 208 Allure\n10.750 €\nFinanzierung ab 114 € mtl.\nUnfallfrei • EZ 02/2021 • 71.407 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Citroën C3 Aircross Shine *Automatik!*",
+      "price_raw": "9.490 €",
+      "first_registration": "04/2019",
+      "mileage_km": "146379",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 Aircross Shine *Automatik!*\n9.490 €\nFinanzierung ab 101 € mtl.\nUnfallfrei • EZ 04/2019 • 146.379 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Citroën C5 Tourer Confort *im Kundenauftrag*",
+      "price_raw": "6.990 €",
+      "first_registration": "01/2011",
+      "mileage_km": "107450",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën C5 Tourer Confort *im Kundenauftrag*\n6.990 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 01/2011 • 107.450 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Citroën C4 Picasso/Spacetourer Selection",
+      "price_raw": "6.590 €",
+      "first_registration": "05/2016",
+      "mileage_km": "157251",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C4 Picasso/Spacetourer Selection\n6.590 €\nFinanzierung ab 69 € mtl.\nUnfallfrei • EZ 05/2016 • 157.251 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Citroën C5 Aircross AG2R Citroën Team Hybrid",
+      "price_raw": "19.490 €¹",
+      "first_registration": "02/2022",
+      "mileage_km": "61645",
+      "power_kw": "133",
+      "power_hp": "181",
+      "fuel_type": "Hybrid",
+      "raw_text": "Citroën C5 Aircross AG2R Citroën Team Hybrid\n19.490 €¹\nFinanzierung ab 207 € mtl.\nUnfallfrei • EZ 02/2022 • 61.645 km • 133 kW (181 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Citroën C5 Aircross Shine *Automatik*",
+      "price_raw": "25.990 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "37740",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën C5 Aircross Shine *Automatik*\n25.990 €¹\nFinanzierung ab 276 € mtl.\nUnfallfrei • EZ 12/2024 • 37.740 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(7)"
+    },
+    {
+      "title": "Citroën Jumpy Kasten Club M Doppelkabine",
+      "price_raw": "16.798 € (Netto)¹",
+      "first_registration": "05/2021",
+      "mileage_km": "73329",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën Jumpy Kasten Club M Doppelkabine\n16.798 € (Netto)¹\n19.990 € (Brutto)\nFinanzierung ab 212 € mtl.\nKastenwagen • EZ 05/2021 • 73.329 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2931 871495205",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2931 871495205"
+    ],
+    "raw_modal_text": "Autohaus Prause GmbH\n5 Sterne\n(14)\n\nCITROEN - Neuwagenagentur\n\nCITROEN - Serviceparter\n\nPEUGEOT- Serviceparter\n\nHORWIN - Händler\n\nAdresse\nSauerlandstr. 73a\nDE-59823 Arnsberg\nKontakt\nTel.: +49 (0)2931 871495205\nWir sprechen\nDeutsch\nBei mobile.de seit\n24 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

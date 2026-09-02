@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0000966",
+  "slug": "AutocenterDellbrueckKoeln",
+  "url": "https://home.mobile.de/AutocenterDellbrueckKoeln",
+  "deep_scraped": true,
+  "telephone": "+491751692626",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "NEUMercedes-Benz A 150",
+      "price_raw": "890 €",
+      "first_registration": "06/2007",
+      "mileage_km": "175000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUMercedes-Benz A 150\n890 €\nFinanzierung ab 17 € mtl.\nEZ 06/2007 • 175.000 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Opel Astra Kombi Automatik - Tüv neu",
+      "price_raw": "1.500 €",
+      "first_registration": "10/2006",
+      "mileage_km": "354000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Astra Kombi Automatik - Tüv neu\n1.500 €\nFinanzierung ab 29 € mtl.\nEZ 10/2006 • 354.000 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)221 2920002611",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)221 2920002611"
+    ],
+    "raw_modal_text": "Autocenter Dellbrück\nAutocenter Dellbrück\nAdresse\nMöhlstr. 12-14\nDE-51069 Köln\nKontakt\nTel.: +49 (0)221 2920002611\nWir sprechen\nDeutsch\nBei mobile.de seit\n7 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

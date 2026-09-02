@@ -1,0 +1,127 @@
+{
+  "haendler_id": "C0005307",
+  "slug": "MRCARSJUECHEN",
+  "url": "https://home.mobile.de/MRCARSJUECHEN",
+  "deep_scraped": true,
+  "telephone": "+4915773565165",
+  "rating_value": "4.9",
+  "review_count": "166",
+  "vehicle_count": 9,
+  "category_breakdown": {
+    "Pkw\n(9)": 9
+  },
+  "vehicle_count_found": 9,
+  "vehicles": [
+    {
+      "title": "Ford Focus Turnier ST-Line Zahnriemen/Service Neu",
+      "price_raw": "9.850 €",
+      "first_registration": "03/2018",
+      "mileage_km": "100000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier ST-Line Zahnriemen/Service Neu\n9.850 €\nFinanzierung ab 105 € mtl.\nEZ 03/2018 • 100.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Ford EcoSport Trend Zahnriemen & Service neu",
+      "price_raw": "6.950 €",
+      "first_registration": "07/2015",
+      "mileage_km": "83000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford EcoSport Trend Zahnriemen & Service neu\n6.950 €\nFinanzierung ab 73 € mtl.\nEZ 07/2015 • 83.000 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Ford Business Edition 1 Hand Zahnriemen Service Neu",
+      "price_raw": "6.950 €",
+      "first_registration": "08/2016",
+      "mileage_km": "110000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Business Edition 1 Hand Zahnriemen Service Neu\n6.950 €\nFinanzierung ab 74 € mtl.\nEZ 08/2016 • 110.000 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "NEUBMW 520d aus 1 Hand Tüv/Au Neu",
+      "price_raw": "12.950 €",
+      "first_registration": "10/2010",
+      "mileage_km": "120000",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUBMW 520d aus 1 Hand Tüv/Au Neu\n12.950 €\nFinanzierung ab 138 € mtl.\nEZ 10/2010 • 120.000 km • 135 kW (184 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Ford Focus Turnier ST-Line aus 1 Hand Automatik",
+      "price_raw": "10.750 €",
+      "first_registration": "04/2020",
+      "mileage_km": "113900",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier ST-Line aus 1 Hand Automatik\n10.750 €\nFinanzierung ab 114 € mtl.\nEZ 04/2020 • 113.900 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz B 170 Automatik",
+      "price_raw": "4.950 €",
+      "first_registration": "07/2006",
+      "mileage_km": "95000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 170 Automatik\n4.950 €\nFinanzierung ab 53 € mtl.\nEZ 07/2006 • 95.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Mercedes-Benz E 55 AMG Deutsches Fahrzeug Leder,Navi,Xenon",
+      "price_raw": "24.950 €",
+      "first_registration": "04/2003",
+      "mileage_km": "112000",
+      "power_kw": "350",
+      "power_hp": "476",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 55 AMG Deutsches Fahrzeug Leder,Navi,Xenon\n24.950 €\nFinanzierung ab 265 € mtl.\nEZ 04/2003 • 112.000 km • 350 kW (476 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "MINI Countryman SE (Cooper)",
+      "price_raw": "14.950 €",
+      "first_registration": "10/2018",
+      "mileage_km": "75000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Hybrid",
+      "raw_text": "MINI Countryman SE (Cooper)\n14.950 €\nFinanzierung ab 156 € mtl.\nEZ 10/2018 • 75.000 km • 100 kW (136 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Ford Focus Lim. Trend 1,6 Euro 5 mit Klima",
+      "price_raw": "3.450 €",
+      "first_registration": "05/2011",
+      "mileage_km": "150000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Lim. Trend 1,6 Euro 5 mit Klima\n3.450 €\nFinanzierung ab 37 € mtl.\nEZ 05/2011 • 150.000 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 1577 3565165",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 1577 3565165"
+    ],
+    "raw_modal_text": "Mr.Cars\n4.9 Sterne\n(166)\nMr. Cars\nMr. Cars heißt Sie herzlich Willkommen auf unserer Gebrauchtwagen- Homepage!\nAdresse\nWaat 45\nDE-41363 Jüchen\nKontakt\nTel.: +49 1577 3565165\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n9 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

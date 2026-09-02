@@ -1,0 +1,141 @@
+{
+  "haendler_id": "C0000253",
+  "slug": "A-S-MOTORRAD",
+  "url": "https://home.mobile.de/A-S-MOTORRAD",
+  "deep_scraped": true,
+  "telephone": "+4902683966908",
+  "rating_value": "4.5",
+  "review_count": "113",
+  "vehicle_count": 11,
+  "category_breakdown": {
+    "Motorrad\n(11)": 11
+  },
+  "vehicle_count_found": 11,
+  "vehicles": [
+    {
+      "title": "Suzuki DL1000 V-Strom , Extras",
+      "price_raw": "5.990 €",
+      "first_registration": "10/2017",
+      "mileage_km": "44100",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Suzuki DL1000 V-Strom , Extras\n5.990 €\nFinanzierung ab 68 € mtl.\nEnduro/Reiseenduro • EZ 10/2017 • 44.100 km • 74 kW (101 PS) • 1.037 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(11)"
+    },
+    {
+      "title": "Yamaha TDM 900 ABS RN114",
+      "price_raw": "2.490 €",
+      "first_registration": "04/2005",
+      "mileage_km": "57787",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha TDM 900 ABS RN114\n2.490 €\nFinanzierung ab 47 € mtl.\nSporttourer • EZ 04/2005 • 57.787 km • 63 kW (86 PS) • 897 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(11)"
+    },
+    {
+      "title": "Indian Scout 101 200er Umbau by AS Customs",
+      "price_raw": "22.890 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "810",
+      "power_kw": "82",
+      "power_hp": "111",
+      "fuel_type": "Benzin",
+      "raw_text": "Indian Scout 101 200er Umbau by AS Customs\n22.890 €¹\nFinanzierung ab 259 € mtl.\nChopper/Cruiser • EZ 05/2025 • 810 km • 82 kW (111 PS) • 1.250 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(11)"
+    },
+    {
+      "title": "Yamaha YZF-R7",
+      "price_raw": "10.490 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "81",
+      "power_kw": "54",
+      "power_hp": "73",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha YZF-R7\n10.490 €¹\nFinanzierung ab 119 € mtl.\nSportler/Supersportler • EZ 06/2026 • 81 km • 54 kW (73 PS) • 689 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(11)"
+    },
+    {
+      "title": "Yamaha MT07 YAM-T",
+      "price_raw": "7.690 €",
+      "first_registration": "04/2025",
+      "mileage_km": "274",
+      "power_kw": "54",
+      "power_hp": "73",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha MT07 YAM-T\n7.690 €\nFinanzierung ab 87 € mtl.\nNaked Bike • EZ 04/2025 • 274 km • 54 kW (73 PS) • 689 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(11)"
+    },
+    {
+      "title": "Yamaha WR125 R",
+      "price_raw": "4.950 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "145",
+      "power_kw": "11",
+      "power_hp": "15",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha WR125 R\n4.950 €¹\nFinanzierung ab 56 € mtl.\nEnduro/Reiseenduro • EZ 02/2026 • 145 km • 11 kW (15 PS) • 125 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(11)"
+    },
+    {
+      "title": "Yamaha XTZ 700 Tenere Low",
+      "price_raw": "10.190 €",
+      "first_registration": "10/2025",
+      "mileage_km": "1424",
+      "power_kw": "54",
+      "power_hp": "73",
+      "fuel_type": null,
+      "raw_text": "Yamaha XTZ 700 Tenere Low\n10.190 €\nFinanzierung ab 115 € mtl.\nEnduro/Reiseenduro • EZ 10/2025 • 1.424 km • 54 kW (73 PS) • 689 cm³\nKontakt\nParken",
+      "category_label": "Motorrad\n(11)"
+    },
+    {
+      "title": "Indian Sport Scout RT",
+      "price_raw": "19.480 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Indian Sport Scout RT\n19.480 €¹\nFinanzierung ab 220 € mtl.\nNeufahrzeug • Chopper/Cruiser • 70 kW (95 PS) • 1.250 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(11)"
+    },
+    {
+      "title": "Yamaha XSR 900 Modell 25",
+      "price_raw": "10.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha XSR 900 Modell 25\n10.990 €¹\nFinanzierung ab 124 € mtl.\nNeufahrzeug • Naked Bike • 88 kW (120 PS) • 890 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(11)"
+    },
+    {
+      "title": "Yamaha MT09 2025",
+      "price_raw": "10.890 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha MT09 2025\n10.890 €¹\nFinanzierung ab 123 € mtl.\nNeufahrzeug • Naked Bike • 88 kW (120 PS) • 890 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(11)"
+    },
+    {
+      "title": "Yamaha YZF-R3 2025",
+      "price_raw": "6.790 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "31",
+      "power_hp": "42",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha YZF-R3 2025\n6.790 €¹\nFinanzierung ab 77 € mtl.\nNeufahrzeug • Sportler/Supersportler • 31 kW (42 PS) • 321 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(11)"
+    }
+  ],
+  "about_us": {
+    "modal_found": false
+  },
+  "confirmed_zero_listings": false
+}

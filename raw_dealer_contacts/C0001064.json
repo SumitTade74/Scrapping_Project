@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0001064",
+  "slug": "AutoForumCastrop",
+  "url": "https://home.mobile.de/AutoForumCastrop",
+  "deep_scraped": true,
+  "telephone": "+4915758551771",
+  "rating_value": "5",
+  "review_count": "10",
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "BMW 220 Active Tourer AUTOMATIK SPORT LINE NAVI KAM.",
+      "price_raw": "12.990 €",
+      "first_registration": "05/2015",
+      "mileage_km": "61000",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 220 Active Tourer AUTOMATIK SPORT LINE NAVI KAM.\n12.990 €\nFinanzierung ab 138 € mtl.\nUnfallfrei • EZ 05/2015 • 61.000 km • 141 kW (192 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Opel Grandland (X)",
+      "price_raw": "9.990 €",
+      "first_registration": "06/2019",
+      "mileage_km": "124450",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Grandland (X)\n9.990 €\nFinanzierung ab 106 € mtl.\nUnfallfrei • EZ 06/2019 • 124.450 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Ford Transit/Tourneo Custom Kombi 300 L1 Tourneo Tita",
+      "price_raw": "16.790 €",
+      "first_registration": "02/2015",
+      "mileage_km": "155000",
+      "power_kw": "114",
+      "power_hp": "155",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit/Tourneo Custom Kombi 300 L1 Tourneo Tita\n16.790 €\nFinanzierung ab 175 € mtl.\nUnfallfrei • EZ 02/2015 • 155.000 km • 114 kW (155 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2305 929955002",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2305 929955002"
+    ],
+    "raw_modal_text": "Auto-Forum Castrop\n5 Sterne\n(10)\nAuto-Forum Castrop\nAdresse\nMarsstraße 23\nDE-44579 Castrop-Rauxel\nKontakt\nTel.: +49 (0)2305 929955002\nWir sprechen\nDeutsch\nBei mobile.de seit\n8 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

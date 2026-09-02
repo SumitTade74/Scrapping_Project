@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0001425",
+  "slug": "AUTOHAUSBREITGMBH",
+  "url": "https://home.mobile.de/AUTOHAUSBREITGMBH",
+  "deep_scraped": true,
+  "telephone": "+49221603055",
+  "rating_value": "4.8",
+  "review_count": "21",
+  "vehicle_count": 50,
+  "category_breakdown": {
+    "Pkw\n(50)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Suzuki Vitara Hybrid 4x4 EU6e 1.5 Comfort+ Allgrip AGS",
+      "price_raw": "29.990 €¹",
+      "first_registration": "09/2025",
+      "mileage_km": "100",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Hybrid",
+      "raw_text": "Unsere Empfehlung\nSuzuki Vitara Hybrid 4x4 EU6e 1.5 Comfort+ Allgrip AGS\n29.990 €¹\nFinanzierung ab 272 € mtl.\nTageszulassung • EZ 09/2025 • 100 km • 75 kW (102 PS) • Hybrid (Benzin/Elektro)\n5,6 l/100km (komb.) • 127 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Mercedes-Benz SLK 250 Roadster BlueEFFICIENCY Automatik Leder",
+      "price_raw": "19.990 €",
+      "first_registration": "04/2012",
+      "mileage_km": "81659",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SLK 250 Roadster BlueEFFICIENCY Automatik Leder\n19.990 €\nFinanzierung ab 212 € mtl.\nEZ 04/2012 • 81.659 km • 150 kW (204 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Mercedes-Benz C 300 C-KLASSE 2.0 4-matic Avantgarde 360 Kamera",
+      "price_raw": "29.990 €",
+      "first_registration": "06/2022",
+      "mileage_km": "122200",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 300 C-KLASSE 2.0 4-matic Avantgarde 360 Kamera\n29.990 €\nFinanzierung ab 312 € mtl.\nEZ 06/2022 • 122.200 km • 190 kW (258 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "BMW i3 S electric Navi LED Apple CarPlay Android Aut",
+      "price_raw": "19.890 €¹",
+      "first_registration": "12/2019",
+      "mileage_km": "66155",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "electric",
+      "raw_text": "BMW i3 S electric Navi LED Apple CarPlay Android Aut\n19.890 €¹\nFinanzierung ab 211 € mtl.\nEZ 12/2019 • 66.155 km • 75 kW (102 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Alfa Romeo Stelvio Veloce Q4 2.0 Turbo 16V 206kW (280PS)",
+      "price_raw": "39.990 €",
+      "first_registration": "05/2023",
+      "mileage_km": "68149",
+      "power_kw": "206",
+      "power_hp": "280",
+      "fuel_type": "Benzin",
+      "raw_text": "Alfa Romeo Stelvio Veloce Q4 2.0 Turbo 16V 206kW (280PS)\n39.990 €\nFinanzierung ab 424 € mtl.\nEZ 05/2023 • 68.149 km • 206 kW (280 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Alfa Romeo Giulia MY22 Sprint 2.0 Turbo Navi Bi-Xenon ACC A",
+      "price_raw": "29.990 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "50900",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Benzin",
+      "raw_text": "Alfa Romeo Giulia MY22 Sprint 2.0 Turbo Navi Bi-Xenon ACC A\n29.990 €¹\nFinanzierung ab 318 € mtl.\nEZ 03/2022 • 50.900 km • 147 kW (200 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Jeep Compass 2021 JEEP TRAILHAWK 4XE PHEV",
+      "price_raw": "26.990 €¹",
+      "first_registration": "07/2021",
+      "mileage_km": "45775",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Jeep Compass 2021 JEEP TRAILHAWK 4XE PHEV\n26.990 €¹\nFinanzierung ab 245 € mtl.\nEZ 07/2021 • 45.775 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Jeep Wrangler Unlimited Rubicon 2.0l T-GDI 200 kW (27",
+      "price_raw": "54.990 €",
+      "first_registration": "08/2024",
+      "mileage_km": "68338",
+      "power_kw": "200",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Jeep Wrangler Unlimited Rubicon 2.0l T-GDI 200 kW (27\n54.990 €\nFinanzierung ab 499 € mtl.\nEZ 08/2024 • 68.338 km • 200 kW (272 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Jeep Compass 2020 JEEP S MODEL 4X4 PHEV",
+      "price_raw": "26.990 €",
+      "first_registration": "09/2020",
+      "mileage_km": "24580",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Jeep Compass 2020 JEEP S MODEL 4X4 PHEV\n26.990 €\nFinanzierung ab 245 € mtl.\nEZ 09/2020 • 24.580 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Abarth 500 Cabrio 595C 1.4 T-Jet 107kW (145 PS) Carplay",
+      "price_raw": "19.990 €",
+      "first_registration": "06/2022",
+      "mileage_km": "35786",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Benzin",
+      "raw_text": "Abarth 500 Cabrio 595C 1.4 T-Jet 107kW (145 PS) Carplay\n19.990 €\nFinanzierung ab 182 € mtl.\nEZ 06/2022 • 35.786 km • 107 kW (145 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Jeep Compass e-Hybrid Limited 1.5l 48V MHEV",
+      "price_raw": "26.990 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "29490",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Hybrid",
+      "raw_text": "Jeep Compass e-Hybrid Limited 1.5l 48V MHEV\n26.990 €¹\nFinanzierung ab 245 € mtl.\nVorführfahrzeug • EZ 04/2023 • 29.490 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Jeep Renegade Longitude 1.5 Mild-Hybrid 4x2",
+      "price_raw": "22.990 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "24400",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Hybrid",
+      "raw_text": "Jeep Renegade Longitude 1.5 Mild-Hybrid 4x2\n22.990 €¹\nFinanzierung ab 209 € mtl.\nEZ 12/2022 • 24.400 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Alfa Romeo Tonale Edizione Speciale 1.5 Mild Hybrid 160",
+      "price_raw": "29.990 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "25117",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Hybrid",
+      "raw_text": "Alfa Romeo Tonale Edizione Speciale 1.5 Mild Hybrid 160\n29.990 €¹\nFinanzierung ab 318 € mtl.\nEZ 03/2024 • 25.117 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Jeep Compass Night Eagle Mild-Hybrid 1.5 MultiAir LON",
+      "price_raw": "26.990 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "20600",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Hybrid",
+      "raw_text": "Jeep Compass Night Eagle Mild-Hybrid 1.5 MultiAir LON\n26.990 €¹\nFinanzierung ab 245 € mtl.\nEZ 07/2023 • 20.600 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Jeep Renegade Plug-In-Hybrid Model S 4XE PHV",
+      "price_raw": "21.990 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "58990",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Plug-In-Hybrid",
+      "raw_text": "Jeep Renegade Plug-In-Hybrid Model S 4XE PHV\n21.990 €¹\nFinanzierung ab 200 € mtl.\nEZ 11/2022 • 58.990 km • 132 kW (179 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Jeep Compass Trailhawk Plug-In 4WD",
+      "price_raw": "33.990 €¹",
+      "first_registration": "06/2021",
+      "mileage_km": "43602",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Hybrid",
+      "raw_text": "Jeep Compass Trailhawk Plug-In 4WD\n33.990 €¹\nFinanzierung ab 308 € mtl.\nUnfallfrei • EZ 06/2021 • 43.602 km • 177 kW (241 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Jeep Compass Trailhawk Plug-In Hybrid 4WD 1.3 EU6d 20",
+      "price_raw": "26.990 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "43602",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Hybrid",
+      "raw_text": "Jeep Compass Trailhawk Plug-In Hybrid 4WD 1.3 EU6d 20\n26.990 €¹\nFinanzierung ab 245 € mtl.\nEZ 05/2021 • 43.602 km • 177 kW (241 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Jeep Compass Mild-Hybrid 1.5 MultiAir S MODEL 4X2",
+      "price_raw": "28.990 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "16964",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Hybrid",
+      "raw_text": "Jeep Compass Mild-Hybrid 1.5 MultiAir S MODEL 4X2\n28.990 €¹\nFinanzierung ab 263 € mtl.\nEZ 05/2023 • 16.964 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Jeep Compass Trailhawk Plug-In Hybrid 4WD 1.3 EU6d 20",
+      "price_raw": "23.990 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "43550",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Hybrid",
+      "raw_text": "Jeep Compass Trailhawk Plug-In Hybrid 4WD 1.3 EU6d 20\n23.990 €¹\nFinanzierung ab 218 € mtl.\nEZ 05/2021 • 43.550 km • 132 kW (179 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Alfa Romeo Tonale Speciale 1,5 VGT 160 Hybrid",
+      "price_raw": "31.990 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "19990",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Hybrid",
+      "raw_text": "Alfa Romeo Tonale Speciale 1,5 VGT 160 Hybrid\n31.990 €¹\nFinanzierung ab 268 € mtl.\nVorführfahrzeug • EZ 03/2024 • 19.990 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    },
+    {
+      "title": "Fiat 500e Icon MJ22 42kWh Navi Apple CarPlay Android",
+      "price_raw": "16.990 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "57997",
+      "power_kw": "42",
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "Fiat 500e Icon MJ22 42kWh Navi Apple CarPlay Android\n16.990 €¹\nFinanzierung ab 154 € mtl.\nEZ 11/2022 • 57.997 km • 87 kW (118 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(50)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)221 6695997328",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)221 6695997328"
+    ],
+    "raw_modal_text": "Autohaus Breit GmbH\n4.8 Sterne\n(21)\nAutohaus Breit GmbH Vertragspartner f. Suzuki, Service f. Alfa Romeo, Jeep, Abarth u. Fiat Prof.\n\nVertragspartner für Suzuki sowie Servicepartner für Alfa Romeo, Jeep, Abarth und Fiat Professional !\n\nWILLKOMMEN IM AUTOHAUS BREIT in Köln Dünnwald\n\nTorsten Arendt und Salvatore Barbone, seit 2009 alleinige Geschäftsführer des Autohauses Breit, erwarten Sie mit einem aktuellen und umfassenden Fahrzeugangebot mit den Marken Alfa Romeo, Suzuki, Jeep, Abarth und FIAT Professional.\n\n\n\n\nGanz gleich welchen Wunsch Sie haben, bei uns finden Sie immer einen persönlichen Ansprechpartner und werden individuell beraten.\n\nVerkauf\n\nJahreswagen\n\nVorführfahrzeuge\n\nGebrauchtfahrzeuge\n\nNutzfahrzeuge\n\nNeuwagen und Tageszulassungen\n\nOriginal- und Zubehörteile\n\nInzahlungnahme und Ankauf Ihres Gebrauchten\n\nWerkstatt-Leistungen\n\nReparaturen und Wartungsarbeiten an allen Fahrzeugen\n\nReparaturen und Wartungsarbeiten an Wohnmobilen\n\nKarosserie- und Lackierarbeiten für alle\n\nFahrzeugmarken\n\nAchsevermessung an PKW und Wohnmobilen\n\nPrüfung und Reparaturen von Gasanlagen an PKW und\n\nWohnmobilen\n\nHU/-AU Abnahmen\n\nComputergesteuerte Achsvermessung\n\nComputerdiagnosen\n\nAutoglasfachstation\n\nUnfallinstandsetzung aller Marken\n\nKarosserie- und Lackierarbeiten aller Marken\n\nService-Leistungen\n\nGewährleistungsservice\n\nGarantiesachbearbeitung Suzuki, Fiat Professional, Abarth, Jeep und Alfa Romeo\n\nFinanzierung/Leasing über die CA Bank, Credit Plus Bank und die Santander Consumer Bank\n\nReparaturfinanzierung bis 96 Monate\n\nZulassung und Ummeldung von Fahrzeugen\n\nErsatzwagen-Angebote\n\nLagerung von Sommer- und Winterreifen\n\nOriginal- und Zubehörteile\n\nProfessionelle Fahrzeugpflege für innen und außen\n\nKlimaanlagenservice\n\nGasprüfungsabnahmen G607\n\nAdresse\nKunstfelder Str. 9\nDE-51069 Köln\nKontakt\nTel.: +49 (0)221 6695997328\nWir sprechen\nDeutsch, English, Italiano\nBei mobile.de seit\n18 Jahren\nInternet\nhttps://www.auto-breit.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

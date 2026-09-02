@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0002851",
+  "slug": "CAMPERLAND-BONG",
+  "url": "https://home.mobile.de/CAMPERLAND-BONG",
+  "deep_scraped": true,
+  "telephone": "+49022269098200",
+  "rating_value": "4.5",
+  "review_count": "49",
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(102)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Weinsberg CaraCompact EDITION PEPPER 600 MEG",
+      "price_raw": "45.880 €",
+      "first_registration": "02/2018",
+      "mileage_km": "84954",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Weinsberg CaraCompact EDITION PEPPER 600 MEG\n45.880 €\nFinanzierung ab 487 € mtl.\nTeilintegrierter • 6.740 mm • Bis 3.500 kg • EZ 02/2018 • 84.954 km • 120 kW (163 PS) • Diesel\nAbwassertank isoliert\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Knaus BoxDrive 680 ME Verkauf im Kundenauftrag",
+      "price_raw": "69.980 €",
+      "first_registration": "05/2019",
+      "mileage_km": "7748",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Knaus BoxDrive 680 ME Verkauf im Kundenauftrag\n69.980 €\nFinanzierung ab 742 € mtl.\nKastenwagen • 6.840 mm • Bis 4.000 kg • EZ 05/2019 • 7.748 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Hobby Vantana De Luxe K65 ET *Markise*Navi*RFK*LMF",
+      "price_raw": "63.980 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "20000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Hobby Vantana De Luxe K65 ET *Markise*Navi*RFK*LMF\n63.980 €¹\nFinanzierung ab 679 € mtl.\nTageszulassung • Kastenwagen • 6.370 mm • Bis 3.500 kg • EZ 01/2026 • 20.000 km • 103 kW (140 PS) • Diesel\nModell 2024\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Weinsberg CaraSuite 700 ME",
+      "price_raw": "65.940 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "14191",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Weinsberg CaraSuite 700 ME\n65.940 €¹\nFinanzierung ab 700 € mtl.\nTeilintegrierter • 7.410 mm • Bis 3.500 kg • EZ 05/2025 • 14.191 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Hobby OnTour T 710 GE",
+      "price_raw": "72.980 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "20000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Hobby OnTour T 710 GE\n72.980 €¹\nFinanzierung ab 774 € mtl.\nTeilintegrierter • 7.060 mm • Bis 3.500 kg • EZ 01/2026 • 20.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Pössl Summit Shine 600 Citroen 165 PS ABVERKAUF!!!",
+      "price_raw": "61.400 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "100",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Pössl Summit Shine 600 Citroen 165 PS ABVERKAUF!!!\n61.400 €¹\nFinanzierung ab 651 € mtl.\nTageszulassung • Kastenwagen • 5.990 mm • Bis 3.500 kg • EZ 10/2025 • 100 km • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Hobby Optima OnTour T70 E",
+      "price_raw": "62.980 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "0",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Hobby Optima OnTour T70 E\n62.980 €¹\nFinanzierung ab 668 € mtl.\nTageszulassung • Teilintegrierter • 7.430 mm • Bis 3.500 kg • EZ 01/2026 • 0 km • 103 kW (140 PS) • Diesel\nModell 2024\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Knaus BoxLife PLATINUM SELECTION 600 MQ Care-Drive",
+      "price_raw": "70.950 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "0",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Knaus BoxLife PLATINUM SELECTION 600 MQ Care-Drive\n70.950 €¹\nFinanzierung ab 753 € mtl.\nKastenwagen • 5.990 mm • Bis 3.500 kg • EZ 01/2026 • 0 km • 103 kW (140 PS) • Diesel\nAutomatik\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Hobby Optima De Luxe T70 GE",
+      "price_raw": "79.980 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "0",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Hobby Optima De Luxe T70 GE\n79.980 €¹\nFinanzierung ab 848 € mtl.\nTageszulassung • Teilintegrierter • 7.480 mm • Bis 3.500 kg • EZ 02/2026 • 0 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "LMC Tourer Alkoven A 690 G Fiat",
+      "price_raw": "83.851 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "0",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "LMC Tourer Alkoven A 690 G Fiat\n83.851 €¹\nFinanzierung ab 889 € mtl.\nAlkoven • 6.990 mm • Bis 3.500 kg • EZ 01/2026 • 0 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Bürstner B66 485 TS XXL-Abverkauf!",
+      "price_raw": "25.500 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Bürstner B66 485 TS XXL-Abverkauf!\n25.500 €¹\nFinanzierung ab 271 € mtl.\nWohnwagen • 7.430 mm • Bis 2.000 kg • EZ 05/2026\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "NEUBürstner B66 510 TK Plus Abverkauf",
+      "price_raw": "26.980 €¹",
+      "first_registration": "08/2026",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "NEUBürstner B66 510 TK Plus Abverkauf\n26.980 €¹\nFinanzierung ab 287 € mtl.\nTageszulassung • Wohnwagen • 7.540 mm • Bis 2.000 kg • EZ 08/2026\nAuflastung 2.000kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Hobby OnTour Van 600 FT",
+      "price_raw": "54.740 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Hobby OnTour Van 600 FT\n54.740 €¹\nFinanzierung ab 581 € mtl.\nNeufahrzeug • Kastenwagen • 6.000 mm • Bis 3.500 kg • 103 kW (140 PS) • Diesel\nPaket Safety\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Hobby OnTour Van 600 FT",
+      "price_raw": "54.780 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Hobby OnTour Van 600 FT\n54.780 €¹\nFinanzierung ab 581 € mtl.\nNeufahrzeug • Kastenwagen • 6.000 mm • Bis 3.500 kg • 103 kW (140 PS) • Diesel\nPaket Safety\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Sunlight Adventure V 66 Abverkauf",
+      "price_raw": "57.480 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Sunlight Adventure V 66 Abverkauf\n57.480 €¹\nFinanzierung ab 610 € mtl.\nNeufahrzeug • Teilintegrierter • 6.660 mm • Bis 3.500 kg • 103 kW (140 PS) • Diesel\nMarkise\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Sunlight Adventure Cliff 600 Automatik",
+      "price_raw": "60.600 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Sunlight Adventure Cliff 600 Automatik\n60.600 €¹\nFinanzierung ab 630 € mtl.\nNeufahrzeug • Kastenwagen • 5.990 mm • Bis 3.500 kg • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "ROADfans Hopper 640",
+      "price_raw": "61.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "ROADfans Hopper 640\n61.990 €¹\nFinanzierung ab 658 € mtl.\nNeufahrzeug • Kastenwagen • 6.400 mm • Bis 3.500 kg • 103 kW (140 PS) • Diesel\nAutomatik\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Sunlight Adventure V 67S Automatik",
+      "price_raw": "62.980 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Sunlight Adventure V 67S Automatik\n62.980 €¹\nFinanzierung ab 668 € mtl.\nNeufahrzeug • Teilintegrierter • 6.980 mm • Bis 3.500 kg • 103 kW (140 PS) • Diesel\nSafety Paket + ACC\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Sunlight Cliff X 640 Automatik",
+      "price_raw": "64.600 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Sunlight Cliff X 640 Automatik\n64.600 €¹\nFinanzierung ab 672 € mtl.\nNeufahrzeug • Kastenwagen • 6.360 mm • Bis 3.500 kg • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    },
+    {
+      "title": "Hobby OnTour C 700 GQ",
+      "price_raw": "65.480 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Hobby OnTour C 700 GQ\n65.480 €¹\nFinanzierung ab 681 € mtl.\nNeufahrzeug • Teilintegrierter • 6.980 mm • Bis 3.500 kg • 103 kW (140 PS) • Diesel\nSafety-Paket\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(102)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2226 892906271",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2226 892906271"
+    ],
+    "raw_modal_text": "Camperland Bong GmbH\n4.5 Sterne\n(49)\nCamperland Bong GmbH\nWir sind eines der größten Caravan und Reisemobil Handelsunternehmen in Deutschland. Seit nunmehr 50 Jahren in diesem Bereich mit hohen Ansprüchen an unsere eigenen Leistungen rund um Caravan, Reisemobil und Freizeit für Sie da.\n\nUnsere Standorte:\n\nCamperland Bong in Rheinbach\n\nHeerstraßenbenden 15, D- 53359 Rheinbach,\n\nTel: + 049 - (0)2226 / 9098200, Gewerbepark Nord 1\n\nCamperland Bong in Wesseling\n\nVorgebirgsstraße 7, D- 50389 Wesseling,\n\nTel: + 049 - (0)2236 / 947003, Gewerbepark Rheinbogen\n\n**Camperland Bong in Kerpen\n\n**\n\nHeinrich-Hertz-Str. 22, D- 50170 Kerpen-Sindorf,\n\nTel: + 049 - (0)2273 / 999730, Gewerbepark Kerpen-Sindorf\n\nVertragshändler für:\n\nHOBBY\n\nFENDT\n\nRent & Travel Vermietung\n\nBerger Freizeitmärkte\n\ndreimal im Rheinland!\n\nWir geben Ihrer Freizeit ein Zuhause ...\nSie möchten einen Caravan oder Reisemobil kaufen? Dann schauen Sie doch einmal an einem unserer drei Standorte im Großraum Köln, Bonn, Aachen, Koblenz vorbei. Überzeugen Sie sich von unserem umfassenden Angebot rund um die mobile Freizeit. Wir beraten Sie gerne ...\nRiesen Auswahl und kompetente Beratung ...\n\nVielleicht wünschen Sie sich noch das ein oder andere Extra, wenn Sie einen Wohnwagen oder ein Wohnmobil neu kaufen. Ist dies der Fall, finden Sie im Camperland Bong ein großes Sortiment an Wohnwagenzubehör, damit Sie im Urlaub auf nichts verzichten müssen und Ihre mobile Freizeit besonders komfortabel und bequem verbringen können – von der ersten Minute an.\n\nIhr Anspruch ist unsere Herausforderung ...\n\nAls Kunde im Camperland genießen Sie nicht nur eine große Auswahl hochwertig ausgestatteter Wohnmobile und Wohnwagen, sondern auch jederzeit einen fachkundigen Wohnmobil und Wohnwagen Service.Wohnwagen und Wohnmobil Service in unserer Fachwerkstatt\n\nUnser Werkstatt-Service betreut Sie an allen drei Standorten in angenehmer Atmosphäre und zu sehr guten Konditionen, wenn Ihr Reisemobil oder Ihr Caravan umgebaut, repariert, oder gewartet werden muss.\n\nWohnwagen und Wohnmobil Service in unserer Fachwerkstatt ...\n\nWartung, TÜV und Inspektionen gehören ebenso zu unserem umfassenden Leistungsspektrum wie die Prüfung wichtiger Dichtungen und Installationen und der Anbau oder Einbau benötigter Träger und Geräte. Service wird bei uns groß geschrieben, denn wenn Sie unsere Reisemobile und Caravans kaufen oder auch mieten, möchten wir gewährleisten, dass Sie einen schönen, komfortablen und gut ausgestatteten Wohnmobilurlaub verbringen.\n\nUnsere Werkstatt - Leistungen im Überblick!\n\nUmbauten / Einbauten jedlicher Art\n\nUnfallinstandsetzung\n\nTüV fast täglich im Hause\n\nPrüfung der Gasanlage\n\nDichtigkeitsprüfung\n\nSatellitenanlagen\n\nSolaranlagen vieler Hersteller\n\nRangierhilfen\n\nALKO Stützpunkthändler\n\nTHETFORD Service Stützpunk\n\nTRUMA Vertragshändler\n\nDOMETIC Service\n\nFahrzeug Aufbereitung\n\nAnbau von Anhängerkupplungen\n\nAnbau von Motorradträgern\n\nAdresse\nHeerstraßenbenden 15\nDE-53359 Rheinbach\nKontakt\nTel.: +49 (0)2226 892906271\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n22 Jahren\nInternet\nhttps://www.camperland-bong.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

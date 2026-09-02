@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0004467",
+  "slug": "KastnerAutomobile",
+  "url": "https://home.mobile.de/KastnerAutomobile",
+  "deep_scraped": true,
+  "telephone": "+4920330890094",
+  "rating_value": "5",
+  "review_count": "4",
+  "vehicle_count": 22,
+  "category_breakdown": {
+    "Pkw\n(22)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Hyundai i20 Active Style 88kW (120PS) 6-Gang, Kamera",
+      "price_raw": "10.990 €",
+      "first_registration": "01/2018",
+      "mileage_km": "94328",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i20 Active Style 88kW (120PS) 6-Gang, Kamera\n10.990 €\nFinanzierung ab 78 € mtl.\nUnfallfrei • EZ 01/2018 • 94.328 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volkswagen up! KLiMA Bluetooth",
+      "price_raw": "10.590 €",
+      "first_registration": "11/2020",
+      "mileage_km": "29999",
+      "power_kw": "48",
+      "power_hp": "65",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen up! KLiMA Bluetooth\n10.590 €\nFinanzierung ab 75 € mtl.\nEZ 11/2020 • 29.999 km • 48 kW (65 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Hyundai i10 Edition 30 AndroidAuto AppleCP Sitzhzg",
+      "price_raw": "11.490 €",
+      "first_registration": "04/2021",
+      "mileage_km": "43515",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 Edition 30 AndroidAuto AppleCP Sitzhzg\n11.490 €\nFinanzierung ab 81 € mtl.\nUnfallfrei • EZ 04/2021 • 43.515 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Hyundai i20 YES! Klima Sitzheizung",
+      "price_raw": "7.990 €",
+      "first_registration": "08/2017",
+      "mileage_km": "92260",
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i20 YES! Klima Sitzheizung\n7.990 €\nFinanzierung ab 57 € mtl.\nUnfallfrei • EZ 08/2017 • 92.260 km • 62 kW (84 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Hyundai i10 1.2 FIFA Sitzhzg, Lenkradhzg, Klima",
+      "price_raw": "5.999 €",
+      "first_registration": "09/2015",
+      "mileage_km": "93216",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 1.2 FIFA Sitzhzg, Lenkradhzg, Klima\n5.999 €\nFinanzierung ab 43 € mtl.\nUnfallfrei • EZ 09/2015 • 93.216 km • 64 kW (87 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Hyundai ix20 1.6 Automatik Keyless Klimatronic Sitzhzg",
+      "price_raw": "9.999 €",
+      "first_registration": "01/2014",
+      "mileage_km": "77143",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai ix20 1.6 Automatik Keyless Klimatronic Sitzhzg\n9.999 €\nFinanzierung ab 71 € mtl.\nUnfallfrei • EZ 01/2014 • 77.143 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Hyundai i10 YES!",
+      "price_raw": "8.990 €",
+      "first_registration": "10/2019",
+      "mileage_km": "84092",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 YES!\n8.990 €\nFinanzierung ab 64 € mtl.\nUnfallfrei • EZ 10/2019 • 84.092 km • 64 kW (87 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Hyundai i10 Intro Edition",
+      "price_raw": "5.990 €",
+      "first_registration": "04/2014",
+      "mileage_km": "89402",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 Intro Edition\n5.990 €\nFinanzierung ab 43 € mtl.\nUnfallfrei • EZ 04/2014 • 89.402 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Hyundai i10 1.2 Klima Sitzhzg Lenkradhzg",
+      "price_raw": "7.990 €",
+      "first_registration": "05/2017",
+      "mileage_km": "65900",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 1.2 Klima Sitzhzg Lenkradhzg\n7.990 €\nFinanzierung ab 57 € mtl.\nUnfallfrei • EZ 05/2017 • 65.900 km • 64 kW (87 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Nissan X-Trail N-Connecta Navi Automatik Panoramadach",
+      "price_raw": "14.990 €",
+      "first_registration": "11/2016",
+      "mileage_km": "73756",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Nissan X-Trail N-Connecta Navi Automatik Panoramadach\n14.990 €\nFinanzierung ab 106 € mtl.\nUnfallfrei • EZ 11/2016 • 73.756 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Hyundai ix20 blue YES! Klima Sitzhzg PDC",
+      "price_raw": "10.790 €",
+      "first_registration": "12/2017",
+      "mileage_km": "51184",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai ix20 blue YES! Klima Sitzhzg PDC\n10.790 €\nFinanzierung ab 77 € mtl.\nUnfallfrei • EZ 12/2017 • 51.184 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Kia Stonic 1.0 T-GDI",
+      "price_raw": "13.750 €",
+      "first_registration": "05/2021",
+      "mileage_km": "49680",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Stonic 1.0 T-GDI\n13.750 €\nFinanzierung ab 97 € mtl.\nUnfallfrei • EZ 05/2021 • 49.680 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Hyundai Kona Trend Sitzhzg, AndoidAuto, AppleCP",
+      "price_raw": "12.990 €",
+      "first_registration": "10/2019",
+      "mileage_km": "43115",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai Kona Trend Sitzhzg, AndoidAuto, AppleCP\n12.990 €\nFinanzierung ab 92 € mtl.\nEZ 10/2019 • 43.115 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Hyundai i10 FIFA World Cup Edition",
+      "price_raw": "6.990 €",
+      "first_registration": "03/2015",
+      "mileage_km": "46346",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 FIFA World Cup Edition\n6.990 €\nFinanzierung ab 50 € mtl.\nUnfallfrei • EZ 03/2015 • 46.346 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Hyundai i10 Klima Sitzhzg Spurhalte+Frontkollisionsassis",
+      "price_raw": "8.990 €",
+      "first_registration": "07/2018",
+      "mileage_km": "32239",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 Klima Sitzhzg Spurhalte+Frontkollisionsassis\n8.990 €\nFinanzierung ab 64 € mtl.\nUnfallfrei • EZ 07/2018 • 32.239 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Hyundai i10 Connect & Go",
+      "price_raw": "13.590 €",
+      "first_registration": "06/2023",
+      "mileage_km": "44661",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 Connect & Go\n13.590 €\nFinanzierung ab 96 € mtl.\nUnfallfrei • EZ 06/2023 • 44.661 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Hyundai i10 Trend AUTOMATIK, NAVI, KAMERA",
+      "price_raw": "12.990 €",
+      "first_registration": "01/2021",
+      "mileage_km": "30000",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 Trend AUTOMATIK, NAVI, KAMERA\n12.990 €\nFinanzierung ab 92 € mtl.\nUnfallfrei • EZ 01/2021 • 30.000 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Mitsubishi Outlander PHEV Top 4WD Leder, SD, Automatik",
+      "price_raw": "21.990 €",
+      "first_registration": "03/2019",
+      "mileage_km": "48825",
+      "power_kw": "99",
+      "power_hp": "135",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mitsubishi Outlander PHEV Top 4WD Leder, SD, Automatik\n21.990 €\nFinanzierung ab 155 € mtl.\nUnfallfrei • EZ 03/2019 • 48.825 km • 99 kW (135 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Renault Captur Limited",
+      "price_raw": "11.990 €",
+      "first_registration": "09/2019",
+      "mileage_km": "10804",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Captur Limited\n11.990 €\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 09/2019 • 10.804 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Suzuki Swift 5türer Klima Alufelgen",
+      "price_raw": "2.250 €",
+      "first_registration": "08/2008",
+      "mileage_km": "156000",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Benzin",
+      "raw_text": "Suzuki Swift 5türer Klima Alufelgen\n2.250 €\nFinanzierung ab 43 € mtl.\nUnfallfrei • EZ 08/2008 • 156.000 km • 68 kW (92 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)203 3965291775",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)203 3965291775"
+    ],
+    "raw_modal_text": "Kastner-Automobile\n5 Sterne\n(4)\nKastner Automobile\nHerzlich willkommen bei Kastner Automobile.\n\nFairkauf bei Kastner-Automobile! Herzlich wilkommen in unserem kleinen (halbierten) Autohaus. Die meisten Fahrzeuge bekommen eine komplette Gebrauchtwagengarantie für ein Jahr, Sie können bei uns finanzieren und auch Ihren Altwagen in Zahlung geben.\n\nErfahrung in der Automobilbranche seit 1989\n\nNeuwagen\n\nGebrauchtwagen\n\nFinanzierung\n\nAn- und Verkauf von Gebraucht- und Neuwagen\nhier werden Sie fündig, unsere Fahrzeuge sind größtenteils jung und haben wenige Kilometer gelaufen. Qualität und Vertrauen ist die Basis dieses Geschäfts.\nFinanzierung möglich\n\num sich seinen automobilen Traum zu erfüllen\n\nbraucht man heutzutage nicht mehr über die\n\nkomplette Summe zu verfügen.\n\nWenn Sie in einem Arbeitsverhältnis stehen,\n\nreichen unserer Partnerbank Ihr Ausweis und\n\ndie letzten drei Gehaltsabrechnungen als\n\nKopie - nach dem Motto: Sie bestimmen nämlich die Anzahlung / Laufzeit oder die monatliche Rate.\n\nAnkauf von Gebrauchtwagen\n\nFalls Sie sich von Ihrem Fahrzeug trennen möchten, bieten wir Ihnen eine faire Bewertung an.\n\nAdresse\nAm Kiekenbusch 7\nDE-47269 Duisburg\nKontakt\nTel.: +49 (0)203 3965291775\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Jahr\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

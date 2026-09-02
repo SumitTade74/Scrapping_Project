@@ -1,0 +1,127 @@
+{
+  "haendler_id": "C0000532",
+  "slug": "AlbrechtCars",
+  "url": "https://home.mobile.de/AlbrechtCars",
+  "deep_scraped": true,
+  "telephone": "+491722983488",
+  "rating_value": "4.9",
+  "review_count": "27",
+  "vehicle_count": 8,
+  "category_breakdown": {
+    "Pkw\n(8)": 9
+  },
+  "vehicle_count_found": 9,
+  "vehicles": [
+    {
+      "title": "Audi E-Tron Sportback 55 S-Line Pano ACC HUD B&O 21",
+      "price_raw": "39.950 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "67290",
+      "power_kw": "300",
+      "power_hp": "408",
+      "fuel_type": "Elektro",
+      "raw_text": "Unsere Empfehlung\nAudi E-Tron Sportback 55 S-Line Pano ACC HUD B&O 21\n39.950 €¹\nFinanzierung ab 362 € mtl.\nUnfallfrei • EZ 03/2023 • 67.290 km • 300 kW (408 PS) • Elektro\n1.Hand/BlackEdition\nSoftClose/S-Sitze/360°\nUPE 114.460€\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Volkswagen Golf VIII R Performance AKRA IQ HUD ACC LEDER 19",
+      "price_raw": "40.790 €¹",
+      "first_registration": "02/2024",
+      "mileage_km": "45250",
+      "power_kw": "245",
+      "power_hp": "333",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII R Performance AKRA IQ HUD ACC LEDER 19\n40.790 €¹\nFinanzierung ab 370 € mtl.\nUnfallfrei • EZ 02/2024 • 45.250 km • 245 kW (333 PS) • Benzin\n1.Hand/unfallfrei/270\nBlackStyle/Leder\nUPE: 74.770€\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Volkswagen T6 Transporter Kasten 2.0 TDI AHK KLIMA LKW",
+      "price_raw": "19.190 €¹",
+      "first_registration": "03/2019",
+      "mileage_km": "46750",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6 Transporter Kasten 2.0 TDI AHK KLIMA LKW\n19.190 €¹\nFinanzierung ab 174 € mtl.\nUnfallfrei • EZ 03/2019 • 46.750 km • 75 kW (102 PS) • Diesel\n1. Hand / unfallfrei\nLKW-Zulassung/MwSt.\nUPE: 35.370€\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Audi E-Tron Sportback 55 S-Line Pano ACC HUD B&O 21",
+      "price_raw": "39.950 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "67290",
+      "power_kw": "300",
+      "power_hp": "408",
+      "fuel_type": "Elektro",
+      "raw_text": "Audi E-Tron Sportback 55 S-Line Pano ACC HUD B&O 21\n39.950 €¹\nFinanzierung ab 362 € mtl.\nUnfallfrei • EZ 03/2023 • 67.290 km • 300 kW (408 PS) • Elektro\n1.Hand/BlackEdition\nSoftClose/S-Sitze/360°\nUPE 114.460€\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz Vito Kasten lang 111 CDI AHK TEMPO KLIMA",
+      "price_raw": "13.390 €",
+      "first_registration": "04/2015",
+      "mileage_km": "170000",
+      "power_kw": "84",
+      "power_hp": "114",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito Kasten lang 111 CDI AHK TEMPO KLIMA\n13.390 €\nFinanzierung ab 122 € mtl.\nUnfallfrei • EZ 04/2015 • 170.000 km • 84 kW (114 PS) • Diesel\n1. Hand / unfallfrei\nAHK/ TEMPOMAT\nKLIMA\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Audi e-tron 55 S-line AHK PANO NACHT ACC B&O LM21",
+      "price_raw": "42.350 €¹",
+      "first_registration": "01/2023",
+      "mileage_km": "49990",
+      "power_kw": "300",
+      "power_hp": "408",
+      "fuel_type": "Elektro",
+      "raw_text": "Audi e-tron 55 S-line AHK PANO NACHT ACC B&O LM21\n42.350 €¹\nFinanzierung ab 384 € mtl.\nEZ 01/2023 • 49.990 km • 300 kW (408 PS) • Elektro\n1.Hand / SOH 98,7 %\nHUD/360/MATRIX/4SEASON\nUPE: 108.860€\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Audi e-tron Sportback 55 S-line AHK ACC B&O HUD LM21",
+      "price_raw": "41.390 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "35590",
+      "power_kw": "300",
+      "power_hp": "408",
+      "fuel_type": "Elektro",
+      "raw_text": "Audi e-tron Sportback 55 S-line AHK ACC B&O HUD LM21\n41.390 €¹\nFinanzierung ab 375 € mtl.\nUnfallfrei • EZ 02/2023 • 35.590 km • 300 kW (408 PS) • Elektro\n1.Hand/unfallfrei/SOH\n2.AC/360/MATRIX/ASSIST\nUPE: 108.470€\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Skoda Enyaq Coupé RS Lounge PANO ACC WäPu HUD CANTON",
+      "price_raw": "39.490 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "48990",
+      "power_kw": "220",
+      "power_hp": "299",
+      "fuel_type": "Elektro",
+      "raw_text": "Skoda Enyaq Coupé RS Lounge PANO ACC WäPu HUD CANTON\n39.490 €¹\nFinanzierung ab 358 € mtl.\nUnfallfrei • EZ 04/2023 • 48.990 km • 220 kW (299 PS) • Elektro\n1.Hand/unfallfrei/SOH\nMASSAGE/MATRIX/ACC/DCC\nUPE: 61.920€\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Audi e-tron GT LASER LUFT PANO HUD RAUTE B&O ACC LM21",
+      "price_raw": "61.950 €¹",
+      "first_registration": "10/2023",
+      "mileage_km": "34950",
+      "power_kw": "350",
+      "power_hp": "476",
+      "fuel_type": "Elektro",
+      "raw_text": "Audi e-tron GT LASER LUFT PANO HUD RAUTE B&O ACC LM21\n61.950 €¹\nFinanzierung ab 562 € mtl.\nUnfallfrei • EZ 10/2023 • 34.950 km • 350 kW (476 PS) • Elektro\nSOH 94%\nAnschlussgarantie\nUPE: 129.850€\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)571 7846079706",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)571 7846079706"
+    ],
+    "raw_modal_text": "AlbrechtCars\n4.9 Sterne\n(27)\nAlbrechtCars\nVon Alltag bis Adrenalin\nFinanzierung\n\nWir bieten flexible Finanzierungsmöglichkeiten an, so behalten Sie Ihre finanzielle Planung jederzeit im Griff.\n\nGarantie\n\nAuf unsere Fahrzeuge erhalten Sie eine umfassende Garantie, die Ihnen zusätzliche Sicherheit und Schutz vor unerwarteten Defekten bietet.\n\nLieferung nach Hause\n\nAuf Wunsch liefern wir Ihr neues Fahrzeug direkt und zuverlässig bis vor die Haustür. Wir koordinieren wir den Liefertermin flexibel nach Ihrem Zeitplan.\n\nAbholung Bahnhof/Flughafen\n\nWir holen Sie gern direkt am Bahnhof ab. So beginnt Ihr Besuch bei uns entspannt und ohne organisatorischen Aufwand.\n\nAdresse\nSaarring 6D\nDE-32425 Minden\nKontakt\nTel.: +49 (0)571 7846079706\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n1 Jahr\nInternet\nhttps://www.albrecht-cars.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

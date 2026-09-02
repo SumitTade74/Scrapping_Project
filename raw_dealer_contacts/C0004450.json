@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0004450",
+  "slug": "KAMUXAUTOGMBHDUEREN",
+  "url": "https://home.mobile.de/KAMUXAUTOGMBHDUEREN",
+  "deep_scraped": true,
+  "telephone": "+492421934190",
+  "rating_value": "4.4",
+  "review_count": "47",
+  "vehicle_count": 67,
+  "category_breakdown": {
+    "Pkw\n(67)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "BMW 218 i Gran Tourer Luxury Line NAVI+LED+LEDER+AHK",
+      "price_raw": "17.590 €",
+      "first_registration": "07/2020",
+      "mileage_km": "89000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 218 i Gran Tourer Luxury Line NAVI+LED+LEDER+AHK\n17.590 €\nFinanzierung ab 178 € mtl.\nEZ 07/2020 • 89.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "BMW 540 i Touring Mild Hybrid xDrive LED+NAVI+SHZ+KA",
+      "price_raw": "35.850 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "93260",
+      "power_kw": "245",
+      "power_hp": "333",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW 540 i Touring Mild Hybrid xDrive LED+NAVI+SHZ+KA\n35.850 €¹\nFinanzierung ab 362 € mtl.\nEZ 07/2022 • 93.260 km • 245 kW (333 PS) • Benzin\nKredit ohne Anzahlung\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "NEUAudi A3 30TFSI Lim.S-Tronic+LED+NAVI+GSD+TEMPO+PDC",
+      "price_raw": "17.990 €",
+      "first_registration": "05/2019",
+      "mileage_km": "73060",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUAudi A3 30TFSI Lim.S-Tronic+LED+NAVI+GSD+TEMPO+PDC\n17.990 €\nFinanzierung ab 182 € mtl.\nEZ 05/2019 • 73.060 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "Mercedes-Benz C 63 AMG S T 7G-tronic*Night-Paket*LED+NAVI+PANO",
+      "price_raw": "39.890 €",
+      "first_registration": "12/2017",
+      "mileage_km": "88240",
+      "power_kw": "375",
+      "power_hp": "510",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 63 AMG S T 7G-tronic*Night-Paket*LED+NAVI+PANO\n39.890 €\nFinanzierung ab 403 € mtl.\nEZ 12/2017 • 88.240 km • 375 kW (510 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "BMW 120 d Aut. M-Sport Paket LED+NAVI+PDC+AHK+",
+      "price_raw": "20.900 €",
+      "first_registration": "08/2020",
+      "mileage_km": "123125",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 120 d Aut. M-Sport Paket LED+NAVI+PDC+AHK+\n20.900 €\nFinanzierung ab 211 € mtl.\nEZ 08/2020 • 123.125 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 220 4Matic 7G-DCT Urban+LED+NAVI+KAMERA+TEMP",
+      "price_raw": "20.290 €",
+      "first_registration": "08/2017",
+      "mileage_km": "87001",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLA 220 4Matic 7G-DCT Urban+LED+NAVI+KAMERA+TEMP\n20.290 €\nFinanzierung ab 205 € mtl.\nEZ 08/2017 • 87.001 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "NEUFord Focus 1.5EB Aut.ST-Line+NAVI+KAMERA+B&O+SHZ",
+      "price_raw": "14.990 €",
+      "first_registration": "04/2019",
+      "mileage_km": "79500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFord Focus 1.5EB Aut.ST-Line+NAVI+KAMERA+B&O+SHZ\n14.990 €\nFinanzierung ab 152 € mtl.\nEZ 04/2019 • 79.500 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "BMW X1 20i Steptronic M Sport+LED+NAVI+KAMERA+TEMPO",
+      "price_raw": "22.980 €",
+      "first_registration": "07/2019",
+      "mileage_km": "79200",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X1 20i Steptronic M Sport+LED+NAVI+KAMERA+TEMPO\n22.980 €\nFinanzierung ab 232 € mtl.\nEZ 07/2019 • 79.200 km • 141 kW (192 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "Mercedes-Benz C 300 T 9G-Tronic AMG Line+LED+NAVI+KAMERA+TEMPO",
+      "price_raw": "28.850 €",
+      "first_registration": "01/2020",
+      "mileage_km": "63998",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 300 T 9G-Tronic AMG Line+LED+NAVI+KAMERA+TEMPO\n28.850 €\nFinanzierung ab 291 € mtl.\nEZ 01/2020 • 63.998 km • 190 kW (258 PS) • Benzin\nKredit ohne Anzahlung\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "Ford Kuga 1.5 EcoBoost Titanium X Navi+HUD+AHK+ACC+LE",
+      "price_raw": "17.490 €",
+      "first_registration": "01/2021",
+      "mileage_km": "72000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Kuga 1.5 EcoBoost Titanium X Navi+HUD+AHK+ACC+LE\n17.490 €\nFinanzierung ab 177 € mtl.\nEZ 01/2021 • 72.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "Hyundai Tucson 1.6 T-GDi Aut.N Line LED+NAVI+KAMERA+AHK",
+      "price_raw": "21.850 €",
+      "first_registration": "10/2020",
+      "mileage_km": "62530",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai Tucson 1.6 T-GDi Aut.N Line LED+NAVI+KAMERA+AHK\n21.850 €\nFinanzierung ab 221 € mtl.\nEZ 10/2020 • 62.530 km • 130 kW (177 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "Audi Q3 2.0TFSI quattro S-tronic +NAVI+AHK+BOSE",
+      "price_raw": "18.790 €",
+      "first_registration": "01/2017",
+      "mileage_km": "90000",
+      "power_kw": "162",
+      "power_hp": "220",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi Q3 2.0TFSI quattro S-tronic +NAVI+AHK+BOSE\n18.790 €\nFinanzierung ab 190 € mtl.\nEZ 01/2017 • 90.000 km • 162 kW (220 PS) • Benzin\nKredit ohne Anzahlung\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "Kia Ceed GT 1.6T-GDI Navi+Leder+ACC+Virtual+Memory+",
+      "price_raw": "18.950 €",
+      "first_registration": "01/2020",
+      "mileage_km": "42655",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Ceed GT 1.6T-GDI Navi+Leder+ACC+Virtual+Memory+\n18.950 €\nFinanzierung ab 191 € mtl.\nEZ 01/2020 • 42.655 km • 150 kW (204 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "Mercedes-Benz Vito Tourer 119 CDI Edition lang LED+AHK+NAVI+ST",
+      "price_raw": "28.880 €",
+      "first_registration": "05/2017",
+      "mileage_km": "135000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito Tourer 119 CDI Edition lang LED+AHK+NAVI+ST\n28.880 €\nFinanzierung ab 292 € mtl.\nEZ 05/2017 • 135.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "NEUSeat Arona 1.5TSI DSG FR+LED+NAVI+KAMERA+CARPLAY",
+      "price_raw": "19.890 €¹",
+      "first_registration": "07/2024",
+      "mileage_km": "61214",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUSeat Arona 1.5TSI DSG FR+LED+NAVI+KAMERA+CARPLAY\n19.890 €¹\nFinanzierung ab 201 € mtl.\nEZ 07/2024 • 61.214 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "Volkswagen Passat Variant 1.5eTSI DSG+LED+NAVI+TEMPO+PDC",
+      "price_raw": "21.990 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "88930",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Passat Variant 1.5eTSI DSG+LED+NAVI+TEMPO+PDC\n21.990 €¹\nFinanzierung ab 222 € mtl.\nEZ 06/2024 • 88.930 km • 110 kW (150 PS) • Benzin\nKredit ohne Anzahlung\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "BMW 116 i Steptronic Advantage+LED+NAVI+VIRTUAL+PDC",
+      "price_raw": "17.690 €¹",
+      "first_registration": "02/2024",
+      "mileage_km": "71548",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 116 i Steptronic Advantage+LED+NAVI+VIRTUAL+PDC\n17.690 €¹\nFinanzierung ab 179 € mtl.\nEZ 02/2024 • 71.548 km • 80 kW (109 PS) • Benzin\nKredit ohne Anzahlung\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "Mercedes-Benz B 200 7G-DCT Style LED+VIRTUAL+TEMPO+PDC+SHZ",
+      "price_raw": "19.790 €",
+      "first_registration": "05/2019",
+      "mileage_km": "30876",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 200 7G-DCT Style LED+VIRTUAL+TEMPO+PDC+SHZ\n19.790 €\nFinanzierung ab 200 € mtl.\nEZ 05/2019 • 30.876 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "Skoda Kodiaq 2.0TSI 4x4 DSG Style+LED+NAVI+PANO+AHK",
+      "price_raw": "26.990 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "89285",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Kodiaq 2.0TSI 4x4 DSG Style+LED+NAVI+PANO+AHK\n26.990 €¹\nFinanzierung ab 273 € mtl.\nEZ 05/2021 • 89.285 km • 140 kW (190 PS) • Benzin\nKredit ohne Anzahlung\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    },
+    {
+      "title": "Nissan Qashqai 1.3 DIG-T Aut. N-CONNECTA LED+NAVI+KAMER",
+      "price_raw": "16.450 €",
+      "first_registration": "03/2020",
+      "mileage_km": "96284",
+      "power_kw": "117",
+      "power_hp": "159",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Qashqai 1.3 DIG-T Aut. N-CONNECTA LED+NAVI+KAMER\n16.450 €\nFinanzierung ab 166 € mtl.\nEZ 03/2020 • 96.284 km • 117 kW (159 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(67)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2421 480702915",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2421 480702915"
+    ],
+    "raw_modal_text": "Kamux Auto GmbH\n4.4 Sterne\n(47)\nKamux Auto GmbH - Düren\nKamux - Nur das, was du brauchst.\n\nWillkommen bei Kamux in Düren!\n\nKamux Auto GmbH\n\nRudolf-Diesel-Straße 5\n\n52351 Düren\n\nKamux - Nur das, was du brauchst.\nKamux - Ein zuverlässiger Partner\n\nKamux ist eine Händlerkette, die auf den Handel mit Gebrauchtwagen und dazugehörigen integrierten Services spezialisiert ist. Die Kamux Corporation ist an der Nasdaq Helsinki notiert. Unser Ziel ist der führende Händler für Gebrauchtfahrzeuge in Europa zu werden.\n\nGuter Service - Günstige Preise\n\nFür unsere Kunden wollen wir ein verlässlicher Partner sein dessen Ziel es ist, stets den bestmöglichen Service zu einem attraktiven Preis zu bieten.\n\nFinanzierung, Garantie & Lieferung\n\nWir bieten auch die entsprechenden integrierten Services zum Autokauf an. Dazu gehört eine günstige und flexible Finanzierung, zusätzliche Garantie und eine deutschlandweite Lieferung.\n\nFirmeninformationen\n\nKamux hat eine Geschichte starken und profitablen, organischen Wachstums. 2025 betrug der Umsatz von Kamux etwa 875,9 Millionen Euro. Die durchschnittliche Beschäftigungszahl entspricht einem Vollzeitäquivalent von 902 Mitarbeitern. Der Gründer, Juha Kalliokoski, ist der Geschäftsführer der Kamux Group.\n\nAdresse\nRudolf-Diesel-Straße 5\nDE-52351 Düren\nKontakt\nTel.: +49 (0)2421 480702915\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n3 Jahren\nInternet\nhttps://www.kamux.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

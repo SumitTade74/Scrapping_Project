@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0005785",
+  "slug": "RANAUTOMOBILEKFZVERMITTLUNG",
+  "url": "https://home.mobile.de/RANAUTOMOBILEKFZVERMITTLUNG",
+  "deep_scraped": true,
+  "telephone": "+491789778725",
+  "rating_value": "5",
+  "review_count": "137",
+  "vehicle_count": 36,
+  "category_breakdown": {
+    "Pkw\n(36)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz A 200 A Limousine A 200 Edition 19 AUT.",
+      "price_raw": "24.500 €",
+      "first_registration": "07/2020",
+      "mileage_km": "50000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 200 A Limousine A 200 Edition 19 AUT.\n24.500 €\nFinanzierung ab 260 € mtl.\nEZ 07/2020 • 50.000 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "BMW 118 1 Limousine 118i, *XENON LEDER SHZ PDC*",
+      "price_raw": "5.950 €",
+      "first_registration": "06/2011",
+      "mileage_km": "142000",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118 1 Limousine 118i, *XENON LEDER SHZ PDC*\n5.950 €\nFinanzierung ab 64 € mtl.\nEZ 06/2011 • 142.000 km • 105 kW (143 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "Ford Transit Kasten 350 L4 Trend, *Klima, Kamera*",
+      "price_raw": "11.950 €",
+      "first_registration": "02/2020",
+      "mileage_km": "150000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Kasten 350 L4 Trend, *Klima, Kamera*\n11.950 €\nFinanzierung ab 127 € mtl.\nEZ 02/2020 • 150.000 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "BMW 118 1 Limousine 118 i, mit NAVI",
+      "price_raw": "4.950 €",
+      "first_registration": "05/2010",
+      "mileage_km": "180000",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118 1 Limousine 118 i, mit NAVI\n4.950 €\nFinanzierung ab 53 € mtl.\nEZ 05/2010 • 180.000 km • 105 kW (143 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "BMW 116 1 Limousine 116i, TÜV NEU, 5-TÜRER",
+      "price_raw": "3.450 €",
+      "first_registration": "03/2005",
+      "mileage_km": "150000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 116 1 Limousine 116i, TÜV NEU, 5-TÜRER\n3.450 €\nFinanzierung ab 37 € mtl.\nEZ 03/2005 • 150.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "Citroën DS3 SportChic, mit LEDER",
+      "price_raw": "3.950 €",
+      "first_registration": "10/2010",
+      "mileage_km": "160000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën DS3 SportChic, mit LEDER\n3.950 €\nFinanzierung ab 42 € mtl.\nEZ 10/2010 • 160.000 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "BMW 320 Baureihe 3 Touring 320i, *LEDER NAVI XENON*",
+      "price_raw": "6.750 €",
+      "first_registration": "10/2008",
+      "mileage_km": "180000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 320 Baureihe 3 Touring 320i, *LEDER NAVI XENON*\n6.750 €\nFinanzierung ab 72 € mtl.\nEZ 10/2008 • 180.000 km • 125 kW (170 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "Mercedes-Benz E 350 E -Klasse Coupe E 350 CDI BlueEfficiency",
+      "price_raw": "13.950 €",
+      "first_registration": "09/2009",
+      "mileage_km": "185000",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 350 E -Klasse Coupe E 350 CDI BlueEfficiency\n13.950 €\nFinanzierung ab 148 € mtl.\nEZ 09/2009 • 185.000 km • 170 kW (231 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "MINI COOPER_S Clubman Cooper S, *Leder Navi Xenon*",
+      "price_raw": "7.250 €",
+      "first_registration": "06/2013",
+      "mileage_km": "180000",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI COOPER_S Clubman Cooper S, *Leder Navi Xenon*\n7.250 €\nFinanzierung ab 76 € mtl.\nEZ 06/2013 • 180.000 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "Skoda Roomster, Benzin und LPG GAS",
+      "price_raw": "4.950 €",
+      "first_registration": "06/2014",
+      "mileage_km": "185000",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Roomster, Benzin und LPG GAS\n4.950 €\nFinanzierung ab 53 € mtl.\nEZ 06/2014 • 185.000 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "Audi A6 Lim. 2.8 FSI Aut., LEDER, NAVI, XENON",
+      "price_raw": "6.950 €",
+      "first_registration": "10/2008",
+      "mileage_km": "185000",
+      "power_kw": "154",
+      "power_hp": "209",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A6 Lim. 2.8 FSI Aut., LEDER, NAVI, XENON\n6.950 €\nFinanzierung ab 74 € mtl.\nEZ 10/2008 • 185.000 km • 154 kW (209 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "BMW 320 Baureihe 3 Lim. 320i AUT., *TEIL-LEDER, PDC*",
+      "price_raw": "6.450 €",
+      "first_registration": "11/2008",
+      "mileage_km": "190000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 320 Baureihe 3 Lim. 320i AUT., *TEIL-LEDER, PDC*\n6.450 €\nFinanzierung ab 69 € mtl.\nEZ 11/2008 • 190.000 km • 125 kW (170 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "Ford Fiesta Trend, 5 türer, mit KLIMA, PDC",
+      "price_raw": "4.250 €",
+      "first_registration": "07/2013",
+      "mileage_km": "170000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Fiesta Trend, 5 türer, mit KLIMA, PDC\n4.250 €\nFinanzierung ab 45 € mtl.\nEZ 07/2013 • 170.000 km • 55 kW (75 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "Mercedes-Benz CLC 200 CDI *LEDER* TÜV NEU",
+      "price_raw": "5.750 €",
+      "first_registration": "05/2008",
+      "mileage_km": "180000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz CLC 200 CDI *LEDER* TÜV NEU\n5.750 €\nFinanzierung ab 61 € mtl.\nEZ 05/2008 • 180.000 km • 90 kW (122 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "Mazda 6 Kombi Sports-Line AUTOMATIK, *LEDER NAVI XENON",
+      "price_raw": "8.950 €",
+      "first_registration": "11/2013",
+      "mileage_km": "180000",
+      "power_kw": "129",
+      "power_hp": "175",
+      "fuel_type": "Diesel",
+      "raw_text": "Mazda 6 Kombi Sports-Line AUTOMATIK, *LEDER NAVI XENON\n8.950 €\nFinanzierung ab 95 € mtl.\nEZ 11/2013 • 180.000 km • 129 kW (175 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "Volkswagen Golf Plus VI Team BMT AUTOMATIK, TÜV NEU, *Navi*",
+      "price_raw": "6.250 €",
+      "first_registration": "09/2010",
+      "mileage_km": "195000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf Plus VI Team BMT AUTOMATIK, TÜV NEU, *Navi*\n6.250 €\nFinanzierung ab 65 € mtl.\nEZ 09/2010 • 195.000 km • 77 kW (105 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "Toyota Avensis Kombi 2.2 D-4D Edition AUTOMATIK, *Navi*",
+      "price_raw": "7.250 €",
+      "first_registration": "03/2011",
+      "mileage_km": "170000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Toyota Avensis Kombi 2.2 D-4D Edition AUTOMATIK, *Navi*\n7.250 €\nFinanzierung ab 77 € mtl.\nEZ 03/2011 • 170.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "Jaguar XF 3.0 V6 Diesel Edition, LEDER XENON, Scheckhef",
+      "price_raw": "8.950 €",
+      "first_registration": "07/2011",
+      "mileage_km": "180000",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Diesel",
+      "raw_text": "Jaguar XF 3.0 V6 Diesel Edition, LEDER XENON, Scheckhef\n8.950 €\nFinanzierung ab 94 € mtl.\nEZ 07/2011 • 180.000 km • 155 kW (211 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "Mazda 3 Lim. Edition, Scheckheft, *NAVI, PDC, SHZ*",
+      "price_raw": "5.450 €",
+      "first_registration": "05/2012",
+      "mileage_km": "180000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Mazda 3 Lim. Edition, Scheckheft, *NAVI, PDC, SHZ*\n5.450 €\nFinanzierung ab 58 € mtl.\nEZ 05/2012 • 180.000 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    },
+    {
+      "title": "Mercedes-Benz B 200 B -Klasse B 200 CDI Automatik",
+      "price_raw": "4.750 €",
+      "first_registration": "05/2007",
+      "mileage_km": "185000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz B 200 B -Klasse B 200 CDI Automatik\n4.750 €\nFinanzierung ab 50 € mtl.\nEZ 05/2007 • 185.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(36)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)211 5422454119",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)211 5422454119"
+    ],
+    "raw_modal_text": "Ran-Automobile/ KFZ-Vermittlung\n5 Sterne\n(137)\nRan–Automobile KFZ-Vermittlung\nHerzlich Willkommen bei der KFZ-Vermittlung aller Fabrikate in Düsseldorf !\nAdresse\nKölner Landstraße 280\nDE-40589 Düsseldorf\nKontakt\nTel.: +49 (0)211 5422454119\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n11 Jahren\nInternet\nhttps://home.mobile.de/RANAUTOMOBILEKFZVERMITTLUNG#\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

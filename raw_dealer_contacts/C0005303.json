@@ -1,0 +1,138 @@
+{
+  "haendler_id": "C0005303",
+  "slug": "MQAutomobileRecklinghausenGermany",
+  "url": "https://home.mobile.de/MQAutomobileRecklinghausenGermany",
+  "deep_scraped": true,
+  "telephone": "+49015753775091",
+  "rating_value": "5",
+  "review_count": "17",
+  "vehicle_count": 10,
+  "category_breakdown": {
+    "Pkw\n(10)": 10
+  },
+  "vehicle_count_found": 10,
+  "vehicles": [
+    {
+      "title": "Volkswagen up! move up!/ Automatik/Klima/Navi/5 Türig",
+      "price_raw": "6.999 €",
+      "first_registration": "10/2012",
+      "mileage_km": "108000",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen up! move up!/ Automatik/Klima/Navi/5 Türig\n6.999 €\nFinanzierung ab 73 € mtl.\nEZ 10/2012 • 108.000 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Peugeot 508 Active/Automatik/Limo/Klima Auto",
+      "price_raw": "10.999 €",
+      "first_registration": "07/2015",
+      "mileage_km": "72217",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 508 Active/Automatik/Limo/Klima Auto\n10.999 €\nFinanzierung ab 117 € mtl.\nEZ 07/2015 • 72.217 km • 121 kW (165 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Skoda Fabia Active/Neu Tüv/Klima/8fach",
+      "price_raw": "6.499 €",
+      "first_registration": "05/2015",
+      "mileage_km": "94301",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia Active/Neu Tüv/Klima/8fach\n6.499 €\nFinanzierung ab 69 € mtl.\nEZ 05/2015 • 94.301 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Opel Mokka X Edition/ AppleCarplay/PDC/SHZ",
+      "price_raw": "12.499 €",
+      "first_registration": "01/2019",
+      "mileage_km": "81037",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Mokka X Edition/ AppleCarplay/PDC/SHZ\n12.499 €\nFinanzierung ab 133 € mtl.\nEZ 01/2019 • 81.037 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Mazda 3 Lim. Edition/Totwinkel/SHZ/Klima/Tempomat",
+      "price_raw": "7.499 €",
+      "first_registration": "01/2012",
+      "mileage_km": "55802",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 3 Lim. Edition/Totwinkel/SHZ/Klima/Tempomat\n7.499 €\nFinanzierung ab 80 € mtl.\nUnfallfrei • EZ 01/2012 • 55.802 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Volvo V40 Kinetic/Automatik/Navi/Unfallfrei",
+      "price_raw": "9.499 €",
+      "first_registration": "04/2016",
+      "mileage_km": "150000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo V40 Kinetic/Automatik/Navi/Unfallfrei\n9.499 €\nFinanzierung ab 101 € mtl.\nUnfallfrei • EZ 04/2016 • 150.000 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Renault Twingo Zen/1.Hand/Carplay/PDC/Klima",
+      "price_raw": "8.999 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "32000",
+      "power_kw": "48",
+      "power_hp": "65",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Twingo Zen/1.Hand/Carplay/PDC/Klima\n8.999 €¹\nFinanzierung ab 96 € mtl.\nEZ 04/2022 • 32.000 km • 48 kW (65 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Kia Magentis EX Top/1.Hand/Klima/SHZ/Leder",
+      "price_raw": "5.999 €",
+      "first_registration": "11/2006",
+      "mileage_km": "27244",
+      "power_kw": "138",
+      "power_hp": "188",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Magentis EX Top/1.Hand/Klima/SHZ/Leder\n5.999 €\nFinanzierung ab 64 € mtl.\nEZ 11/2006 • 27.244 km • 138 kW (188 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Kia cee'd / Ceed",
+      "price_raw": "2.999 €",
+      "first_registration": "04/2012",
+      "mileage_km": "212220",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia cee'd / Ceed\n2.999 €\nFinanzierung ab 57 € mtl.\nEZ 04/2012 • 212.220 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Volvo V90 Momentum/AHK/ACC/Autopilot/Carplay/Leder",
+      "price_raw": "11.999 €",
+      "first_registration": "12/2017",
+      "mileage_km": "307000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo V90 Momentum/AHK/ACC/Autopilot/Carplay/Leder\n11.999 €\nFinanzierung ab 128 € mtl.\nEZ 12/2017 • 307.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2361 970210249",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2361 970210249"
+    ],
+    "raw_modal_text": "MQ Automobile\n5 Sterne\n(17)\nMQ Automobile\nAdresse\nBochumer strasse 175\nDE-45661 Recklinghausen, Germany\nKontakt\nTel.: +49 (0)2361 970210249\nWir sprechen\nDeutsch, English, Русский\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

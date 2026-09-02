@@ -1,0 +1,72 @@
+{
+  "haendler_id": "C0004611",
+  "slug": "KFZVERMITTLUNGSTEINFURT",
+  "url": "https://home.mobile.de/KFZVERMITTLUNGSTEINFURT",
+  "deep_scraped": true,
+  "telephone": "+4901777446008",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 4,
+  "category_breakdown": {
+    "Pkw\n(4)": 4
+  },
+  "vehicle_count_found": 4,
+  "vehicles": [
+    {
+      "title": "BMW X3 xDrive 20 d AHK Standh LED Akustikverglasung",
+      "price_raw": "32.999 €¹",
+      "first_registration": "05/2022",
+      "mileage_km": "77000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X3 xDrive 20 d AHK Standh LED Akustikverglasung\n32.999 €¹\nFinanzierung ab 350 € mtl.\nUnfallfrei • EZ 05/2022 • 77.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "Volkswagen Passat Variant IQ.LIGHT ,Panorama ,Ambientebeleu",
+      "price_raw": "18.700 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "80000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Passat Variant IQ.LIGHT ,Panorama ,Ambientebeleu\n18.700 €¹\nFinanzierung ab 199 € mtl.\nUnfallfrei • EZ 05/2021 • 80.000 km • 90 kW (122 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "Toyota Proace Kasten L2",
+      "price_raw": "10.948 €¹",
+      "first_registration": "05/2017",
+      "mileage_km": "77000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Diesel",
+      "raw_text": "Toyota Proace Kasten L2\n10.948 €¹\nFinanzierung ab 114 € mtl.\nUnfallfrei • EZ 05/2017 • 77.000 km • 70 kW (95 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "Mercedes-Benz Vito Kasten 114/116/119 CDI/BT RWD lang",
+      "price_raw": "13.900 €",
+      "first_registration": "06/2015",
+      "mileage_km": "224000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito Kasten 114/116/119 CDI/BT RWD lang\n13.900 €\nFinanzierung ab 148 € mtl.\nUnfallfrei • EZ 06/2015 • 224.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2552 927980119",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2552 927980119"
+    ],
+    "raw_modal_text": "SD Fahrzeughandel\nKFZ Vermittlung\nAdresse\nDumter str 17\nDE-48565 Steinfurt\nKontakt\nTel.: +49 (0)2552 927980119\nWir sprechen\nDeutsch\nBei mobile.de seit\n16 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

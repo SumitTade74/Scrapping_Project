@@ -1,0 +1,28 @@
+{
+  "haendler_id": "C0002736",
+  "slug": "BOEMERAUTOMOBILE",
+  "url": "https://home.mobile.de/BOEMERAUTOMOBILE",
+  "deep_scraped": true,
+  "telephone": "+4915786455092",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 201 382874",
+    "mobile_phone": "+49 1578 6455092",
+    "fax": "+49 201 382874",
+    "all_numbers_found": [
+      "+49 1578 6455092",
+      "+49 201 382874"
+    ],
+    "raw_modal_text": "Bömer-Automobile\nWillkommen bei Bömer-Automobile – Ihrem zuverlässigen Partner rund um den Fahrzeugkauf.\nAdresse\nIndustriestr.20-22\nDE-45899 Gelsenkirchen\nKontakt\nTel.: +49 1578 6455092\nFax: +49 201 382874\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n10 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

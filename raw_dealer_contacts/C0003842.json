@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0003842",
+  "slug": "GERMANMOTORSMGGMBH",
+  "url": "https://home.mobile.de/GERMANMOTORSMGGMBH",
+  "deep_scraped": true,
+  "telephone": "+491752555555",
+  "rating_value": "5",
+  "review_count": "114",
+  "vehicle_count": 34,
+  "category_breakdown": {
+    "Pkw\n(34)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz GLE 350 d 4Matic AMG-LINE|PANO|HUD|360°|AHK 3,5t",
+      "price_raw": "40.999 €",
+      "first_registration": "08/2019",
+      "mileage_km": "78270",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nMercedes-Benz GLE 350 d 4Matic AMG-LINE|PANO|HUD|360°|AHK 3,5t\n40.999 €\nFinanzierung ab 435 € mtl.\nEZ 08/2019 • 78.270 km • 190 kW (258 PS) • Diesel\nHARMAN-KARDON LOGIC7\nDISTROINC-TOTWINK-SPUR\nSTANDHEIZUNG\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz SLK 200 AMG-Line & CarbonLOOK Edition PANORAMA",
+      "price_raw": "22.900 €",
+      "first_registration": "01/2015",
+      "mileage_km": "112436",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SLK 200 AMG-Line & CarbonLOOK Edition PANORAMA\n22.900 €\nFinanzierung ab 243 € mtl.\nEZ 01/2015 • 112.436 km • 135 kW (184 PS) • Benzin\nHARMAN-KARDON\nBI-XENON-PLUS\nNAVIGATION\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz A 200 7G-DCT Limousine AMG-LINE & NIGHT-PAKET",
+      "price_raw": "22.999 €¹",
+      "first_registration": "10/2020",
+      "mileage_km": "94867",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 200 7G-DCT Limousine AMG-LINE & NIGHT-PAKET\n22.999 €¹\nFinanzierung ab 240 € mtl.\nEZ 10/2020 • 94.867 km • 120 kW (163 PS) • Benzin\nNETTOPREIS: 19.327,-€\nSPURHALTE & TOTWINKEL\nLIMOUSINE STUFENHECK\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz C 200 4Matic Lim. AMG-LINE|PANO|KEYL|LEDER BRAUN",
+      "price_raw": "34.999 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "101740",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 200 4Matic Lim. AMG-LINE|PANO|KEYL|LEDER BRAUN\n34.999 €¹\nFinanzierung ab 372 € mtl.\nEZ 04/2022 • 101.740 km • 150 kW (204 PS) • Benzin\nNETTOPREIS.: 29.411,-€\nMEMORY-PAKET\n1. HAND & SCHEKCHEFT\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 CGi Lim. Avantgarde *AUTOMATIK|NAVI|PDC*",
+      "price_raw": "14.999 €",
+      "first_registration": "11/2013",
+      "mileage_km": "77206",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 CGi Lim. Avantgarde *AUTOMATIK|NAVI|PDC*\n14.999 €\nFinanzierung ab 156 € mtl.\nUnfallfrei • EZ 11/2013 • 77.206 km • 115 kW (156 PS) • Benzin\nKLIMAAUTOMATIK\nWENIG KM\nTEMPOMAT\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Audi SQ2 2.0 TFSI Quattro OPTIK|PANO|ACC|CAM|1. HAND",
+      "price_raw": "26.950 €",
+      "first_registration": "05/2019",
+      "mileage_km": "109530",
+      "power_kw": "221",
+      "power_hp": "300",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi SQ2 2.0 TFSI Quattro OPTIK|PANO|ACC|CAM|1. HAND\n26.950 €\nFinanzierung ab 286 € mtl.\nUnfallfrei • EZ 05/2019 • 109.530 km • 221 kW (300 PS) • Benzin\nANHÄNGERKUPPLUNG\nVOLL-LEDERSITZE\n19' V-DESIGN ALUFELGEN\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 350 d 4Matic AMG-LINE|PANO|HUD|360°|AHK 3,5t",
+      "price_raw": "40.999 €",
+      "first_registration": "08/2019",
+      "mileage_km": "78270",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLE 350 d 4Matic AMG-LINE|PANO|HUD|360°|AHK 3,5t\n40.999 €\nFinanzierung ab 435 € mtl.\nEZ 08/2019 • 78.270 km • 190 kW (258 PS) • Diesel\nHARMAN-KARDON LOGIC7\nDISTROINC-TOTWINK-SPUR\nSTANDHEIZUNG\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Audi A1 Sportb. 1.4 TFSi Sport \"Admired & Active St.\"",
+      "price_raw": "14.700 €",
+      "first_registration": "06/2016",
+      "mileage_km": "100000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A1 Sportb. 1.4 TFSi Sport \"Admired & Active St.\"\n14.700 €\nFinanzierung ab 156 € mtl.\nEZ 06/2016 • 100.000 km • 92 kW (125 PS) • Benzin\nOFFROAD LOOK\n5 SITZER\nXENON PLUS\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz B 220 4Matic Urban Style Edition NIGHT|BUSINESS",
+      "price_raw": "18.999 €",
+      "first_registration": "12/2018",
+      "mileage_km": "54071",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 220 4Matic Urban Style Edition NIGHT|BUSINESS\n19.499 €\n18.999 €\nFinanzierung ab 202 € mtl.\nEZ 12/2018 • 54.071 km • 135 kW (184 PS) • Benzin\nAUTOMATIK 7G-DCT\nNAVIGATION\nHP-LED-SCHEINWERFER\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz A 45s AMG 4Matic+ EDITION 1|PERFOR|DRIVER'S|AERO",
+      "price_raw": "37.800 €",
+      "first_registration": "03/2020",
+      "mileage_km": "136709",
+      "power_kw": "310",
+      "power_hp": "421",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 45s AMG 4Matic+ EDITION 1|PERFOR|DRIVER'S|AERO\n37.800 €\nFinanzierung ab 401 € mtl.\nUnfallfrei • EZ 03/2020 • 136.709 km • 310 kW (421 PS) • Benzin\nPANORAMA | MEMORY\nPERFORMANCE-SITZE\nDISTRONIC+SPUR+TOTWINK\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 250 4Matic Coupe AMG-LINE|NIGHT|360°|DISTRON",
+      "price_raw": "27.999 €",
+      "first_registration": "03/2017",
+      "mileage_km": "144208",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 250 4Matic Coupe AMG-LINE|NIGHT|360°|DISTRON\n27.999 €\nFinanzierung ab 297 € mtl.\nUnfallfrei • EZ 03/2017 • 144.208 km • 155 kW (211 PS) • Benzin\nMEMORY-SITZE\nSPORT-ABGASANLAGE\n20' AMG LM-FELGEN\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz A 220 4Matic Lim. Progressive *LEDER BEIGE|360°*",
+      "price_raw": "21.420 €¹",
+      "first_registration": "12/2020",
+      "mileage_km": "131678",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 220 4Matic Lim. Progressive *LEDER BEIGE|360°*\n21.420 €¹\nFinanzierung ab 223 € mtl.\nUnfallfrei • EZ 12/2020 • 131.678 km • 140 kW (190 PS) • Benzin\nNETTOPREIS: 18.000,-€\nKEYLESS-GO-PAKET\nTOTWINKEL & SPURHALTE\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz C 400 T 4Matic AMG-LINE|PANO|BURM|360°|DISTRONIC",
+      "price_raw": "23.950 €",
+      "first_registration": "07/2016",
+      "mileage_km": "146174",
+      "power_kw": "245",
+      "power_hp": "333",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 400 T 4Matic AMG-LINE|PANO|BURM|360°|DISTRONIC\n23.950 €\nFinanzierung ab 254 € mtl.\nEZ 07/2016 • 146.174 km • 245 kW (333 PS) • Benzin\nAIRMATIC | KEYLESS\nDISRONIC | TOTWINKEL\nSCHECKHEFT BEI MB\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz E 450 4Matic AMG-LINE|PANO|360°CAM|DISTRONIC|LED",
+      "price_raw": "27.999 €",
+      "first_registration": "05/2019",
+      "mileage_km": "146534",
+      "power_kw": "270",
+      "power_hp": "367",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 450 4Matic AMG-LINE|PANO|360°CAM|DISTRONIC|LED\n28.999 €\n27.999 €\nFinanzierung ab 292 € mtl.\nEZ 05/2019 • 146.534 km • 270 kW (367 PS) • Benzin\nAPPLE CARPLAY/ANDROID\nWIDESCREEN DISPLAY\nVOLL-LEDERSITZE NAPPA\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Audi Q2 40 2.0 TFSI Quattro Design|S Line B&O|KAMERA",
+      "price_raw": "17.999 €¹",
+      "first_registration": "04/2019",
+      "mileage_km": "131374",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi Q2 40 2.0 TFSI Quattro Design|S Line B&O|KAMERA\n17.999 €¹\nFinanzierung ab 188 € mtl.\nUnfallfrei • EZ 04/2019 • 131.374 km • 140 kW (190 PS) • Benzin\nNETTOPREIS: 15.125,-€\nACC + SPUR + TOTWINKEL\nBANG & OLUFSEN SOUND\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz GLA 250 4Matic AMG-LINE|PANO|OFF-ROAD|LED|CAM",
+      "price_raw": "24.999 €",
+      "first_registration": "10/2020",
+      "mileage_km": "146664",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLA 250 4Matic AMG-LINE|PANO|OFF-ROAD|LED|CAM\n24.999 €\nFinanzierung ab 260 € mtl.\nUnfallfrei • EZ 10/2020 • 146.664 km • 165 kW (224 PS) • Benzin\nAPPLE CARPLAY&ANDROID\nTOTWINKEL & SPURHALTE\nLED-SCHEINWERFER\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Jeep Wrangler 2.0 T-GDi Unlimited Sahara El. FALTDACH",
+      "price_raw": "37.950 €",
+      "first_registration": "11/2019",
+      "mileage_km": "114913",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Benzin",
+      "raw_text": "Jeep Wrangler 2.0 T-GDi Unlimited Sahara El. FALTDACH\n37.950 €\nFinanzierung ab 395 € mtl.\nUnfallfrei • EZ 11/2019 • 114.913 km • 200 kW (272 PS) • Benzin\nSOFTTOP SKY ONE-TOUCH\nCAMERA | LEDER | LED\nALPINE | AHK | OFFROAD\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz E 200 CGi 7G Limousine Avantgarde *WENIG KM*",
+      "price_raw": "22.999 €",
+      "first_registration": "12/2014",
+      "mileage_km": "27235",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 200 CGi 7G Limousine Avantgarde *WENIG KM*\n22.999 €\nFinanzierung ab 244 € mtl.\nEZ 12/2014 • 27.235 km • 135 kW (184 PS) • Benzin\nORIGINAL KM 27.235!\nMB SCHECKHEFT\nTEMPOMAT (SPEEDTRONIC)\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 Limousine AMG-LINE|NIGHT|GLASDACH|LED|CAM",
+      "price_raw": "34.999 €¹",
+      "first_registration": "10/2022",
+      "mileage_km": "41023",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 Limousine AMG-LINE|NIGHT|GLASDACH|LED|CAM\n34.999 €¹\nFinanzierung ab 372 € mtl.\nEZ 10/2022 • 41.023 km • 125 kW (170 PS) • Benzin\nNETTOPREIS: 29.411,-€\nTOTWINKEL & SPUR\nAPPLE CARPLAY/ ANDROID\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 400 d 4Matic AMG-LINE|AIRMATIC|PANO|BURMEST.",
+      "price_raw": "37.950 €",
+      "first_registration": "01/2020",
+      "mileage_km": "147872",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 400 d 4Matic AMG-LINE|AIRMATIC|PANO|BURMEST.\n37.950 €\nFinanzierung ab 403 € mtl.\nUnfallfrei • EZ 01/2020 • 147.872 km • 243 kW (330 PS) • Diesel\nSTANDHEIZUNG\nMEMORY-SITZE\n360° CAM | DISTRONIC\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "BMW 318 d Limousine Sport Line LEDER|LIVE|M-LENKRAD",
+      "price_raw": "24.990 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "126167",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 318 d Limousine Sport Line LEDER|LIVE|M-LENKRAD\n24.990 €¹\nFinanzierung ab 265 € mtl.\nEZ 06/2022 • 126.167 km • 110 kW (150 PS) • Diesel\nNETTOPREIS: 21.000,-€\nANHÄNGERKUPPLUNG\nLED-SCHEINWERFER\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2166 989321914",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2166 989321914"
+    ],
+    "raw_modal_text": "German Motors MG GmbH\n5 Sterne\n(114)\nGerman Motors MG GmbH\nAdresse\nAm Schomm 7\nDE-41199 Mönchengladbach\nKontakt\nTel.: +49 (0)2166 989321914\nWir sprechen\nDeutsch, العربية, English\nBei mobile.de seit\n3 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

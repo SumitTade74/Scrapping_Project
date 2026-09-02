@@ -1,0 +1,271 @@
+{
+  "haendler_id": "C0003657",
+  "slug": "FIATSERVICEKUEHNE",
+  "url": "https://home.mobile.de/FIATSERVICEKUEHNE",
+  "deep_scraped": true,
+  "telephone": "+49024016029992",
+  "rating_value": "4.3",
+  "review_count": "61",
+  "vehicle_count": 40,
+  "category_breakdown": {
+    "Pkw\n(38)": 20,
+    "Transporter oder Lkw bis 7,5 t\n(2)": 2
+  },
+  "vehicle_count_found": 22,
+  "vehicles": [
+    {
+      "title": "Fiat Panda Cross MY22 GARMIN Hybrid 1.0 GSE 51kw",
+      "price_raw": "12.990 €¹",
+      "first_registration": "09/2022",
+      "mileage_km": "32584",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Hybrid",
+      "raw_text": "Fiat Panda Cross MY22 GARMIN Hybrid 1.0 GSE 51kw\n12.990 €¹\nFinanzierung ab 136 € mtl.\nVorführfahrzeug • EZ 09/2022 • 32.584 km • 52 kW (71 PS) • Benzin\nGarmin\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Jeep Compass 1.4 MultiAir 103kW Limited MY20 Alpine",
+      "price_raw": "22.399 €¹",
+      "first_registration": "11/2020",
+      "mileage_km": "9221",
+      "power_kw": "103",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Jeep Compass 1.4 MultiAir 103kW Limited MY20 Alpine\n22.399 €¹\nFinanzierung ab 233 € mtl.\nUnfallfrei • EZ 11/2020 • 9.221 km • 103 kW (140 PS) • Benzin\nLenkradheizung\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat Tipo 5- Türer HYBRID 1.5 GSE DCT 130 PS",
+      "price_raw": "20.990 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "5",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "HYBRID",
+      "raw_text": "Fiat Tipo 5- Türer HYBRID 1.5 GSE DCT 130 PS\n20.990 €¹\nFinanzierung ab 223 € mtl.\nUnfallfrei • EZ 03/2023 • 5 km • 96 kW (131 PS) • Benzin\n6,2 l/100km (komb.) • 120 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nDCT\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat 500X Sport 1.0 Firefly 120 PS MY 2023 EU- FZ",
+      "price_raw": "22.899 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "5",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat 500X Sport 1.0 Firefly 120 PS MY 2023 EU- FZ\n22.899 €¹\nFinanzierung ab 243 € mtl.\nUnfallfrei • Tageszulassung • EZ 07/2023 • 5 km • 88 kW (120 PS) • Benzin\n6,7 l/100km (komb.) • 147 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nLED-Scheinwerfer Sport\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat 500X Sport 1.0 Firefly 120 PS MY 2023 EU- FZ",
+      "price_raw": "22.790 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "5",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat 500X Sport 1.0 Firefly 120 PS MY 2023 EU- FZ\n22.790 €¹\nFinanzierung ab 242 € mtl.\nUnfallfrei • Tageszulassung • EZ 07/2023 • 5 km • 88 kW (120 PS) • Benzin\n6,7 l/100km (komb.) • 147 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nLED-Scheinwerfer Sport\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat Tipo Kombi MY24 LIFE Tipo Kombi HYBRID 1.5 GSE 9",
+      "price_raw": "21.780 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "5",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "HYBRID",
+      "raw_text": "Fiat Tipo Kombi MY24 LIFE Tipo Kombi HYBRID 1.5 GSE 9\n21.780 €¹\nFinanzierung ab 231 € mtl.\nUnfallfrei • EZ 06/2024 • 5 km • 96 kW (131 PS) • Benzin\n5,4 l/100km (komb.) • 117 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nAutomatik DCT\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat Tipo 5-Türe MY24 HYBRID 1.5 GSE DCT 130 PS 96KW",
+      "price_raw": "20.680 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "5",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "HYBRID",
+      "raw_text": "Fiat Tipo 5-Türe MY24 HYBRID 1.5 GSE DCT 130 PS 96KW\n20.680 €¹\nFinanzierung ab 220 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2024 • 5 km • 96 kW (131 PS) • Benzin\n6,2 l/100km (komb.) • 115 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nDCT\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat 500C 1.0 Dolcevita GSE N3 Hybrid Sitzheizung",
+      "price_raw": "18.480 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "5",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Hybrid",
+      "raw_text": "Fiat 500C 1.0 Dolcevita GSE N3 Hybrid Sitzheizung\n18.480 €¹\nFinanzierung ab 196 € mtl.\nUnfallfrei • EZ 03/2024 • 5 km • 52 kW (71 PS) • Benzin\n5,2 l/100km (komb.) • 114 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nKlima Sitzheizung\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat 500C 1.0 Dolcevita GSE N3 Hybrid Sitzheizung",
+      "price_raw": "18.480 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "5",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Hybrid",
+      "raw_text": "Fiat 500C 1.0 Dolcevita GSE N3 Hybrid Sitzheizung\n18.480 €¹\nFinanzierung ab 196 € mtl.\nUnfallfrei • EZ 03/2024 • 5 km • 52 kW (71 PS) • Benzin\n5,2 l/100km (komb.) • 114 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nKlimaautomatik Sitzhei\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat 500C 1.0 GSE N3 Hybrid Sitzheizung Fahrerseite",
+      "price_raw": "18.299 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "5",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Hybrid",
+      "raw_text": "Fiat 500C 1.0 GSE N3 Hybrid Sitzheizung Fahrerseite\n18.299 €¹\nFinanzierung ab 195 € mtl.\nUnfallfrei • EZ 03/2024 • 5 km • 52 kW (71 PS) • Benzin\n5,2 l/100km (komb.) • 114 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nKlimaautomatik Sitzhei\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat 500C 1.0 GSE N3 Hybrid Sitzheizung Fahrerseite",
+      "price_raw": "17.999 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "5",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Hybrid",
+      "raw_text": "Fiat 500C 1.0 GSE N3 Hybrid Sitzheizung Fahrerseite\n17.999 €¹\nFinanzierung ab 191 € mtl.\nUnfallfrei • EZ 03/2024 • 5 km • 52 kW (71 PS) • Benzin\n5,2 l/100km (komb.) • 114 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nKlimaautomatik Sitzhei\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat Grande Panda 1.2 Hybrid eDCT La Prima",
+      "price_raw": "24.880 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "1500",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Hybrid",
+      "raw_text": "Fiat Grande Panda 1.2 Hybrid eDCT La Prima\n24.880 €¹\nFinanzierung ab 259 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 07/2025 • 1.500 km • 81 kW (110 PS) • Benzin\nSitzheizung\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat 500 1.0 FireFly Hybrid Torino 2026",
+      "price_raw": "20.990 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "1500",
+      "power_kw": "48",
+      "power_hp": "65",
+      "fuel_type": "Hybrid",
+      "raw_text": "Fiat 500 1.0 FireFly Hybrid Torino 2026\n20.990 €¹\nFinanzierung ab 219 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 01/2026 • 1.500 km • 48 kW (65 PS) • Benzin\n5,3 l/100km (komb.) • 119 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nTorino\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat 600 Hybrid Business Edition 1.2 T3 DCT 81KW",
+      "price_raw": "24.990 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "5",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Hybrid",
+      "raw_text": "Fiat 600 Hybrid Business Edition 1.2 T3 DCT 81KW\n24.990 €¹\nFinanzierung ab 265 € mtl.\nUnfallfrei • Tageszulassung • EZ 05/2026 • 5 km • 81 kW (110 PS) • Benzin\n4,9 l/100km (komb.) • 111 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nAllwetterreifen\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat 600 Hybrid Business Edition 1.2 T3 DCT 81KW",
+      "price_raw": "24.990 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "5",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Hybrid",
+      "raw_text": "Fiat 600 Hybrid Business Edition 1.2 T3 DCT 81KW\n24.990 €¹\nFinanzierung ab 265 € mtl.\nUnfallfrei • Tageszulassung • EZ 05/2026 • 5 km • 81 kW (110 PS) • Benzin\n4,9 l/100km (komb.) • 111 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nAllwetterreifen\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat 600 Hybrid Business Edition 1.2 T3 DCT 81KW",
+      "price_raw": "24.990 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "5",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Hybrid",
+      "raw_text": "Fiat 600 Hybrid Business Edition 1.2 T3 DCT 81KW\n24.990 €¹\nFinanzierung ab 265 € mtl.\nUnfallfrei • Tageszulassung • EZ 05/2026 • 5 km • 81 kW (110 PS) • Benzin\n4,9 l/100km (komb.) • 111 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nAllwetterreifen\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat Panda 1.0 GSE Pandina Hybrid Dach schwarz",
+      "price_raw": "15.990 €¹",
+      "first_registration": "09/2025",
+      "mileage_km": "1500",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Hybrid",
+      "raw_text": "Fiat Panda 1.0 GSE Pandina Hybrid Dach schwarz\n15.990 €¹\nFinanzierung ab 167 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 09/2025 • 1.500 km • 52 kW (71 PS) • Benzin\nKlimaanlage\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat 600 Hybrid Business Edition 1.2 T3 DCT 81KW",
+      "price_raw": "23.980 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "5",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Hybrid",
+      "raw_text": "Fiat 600 Hybrid Business Edition 1.2 T3 DCT 81KW\n23.980 €¹\nFinanzierung ab 255 € mtl.\nUnfallfrei • Tageszulassung • EZ 05/2026 • 5 km • 81 kW (110 PS) • Benzin\n4,9 l/100km (komb.) • 111 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nNavigation\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat FIAT 500 Hybrid Cabrio 500 Hybrid La Prima 48kW",
+      "price_raw": "22.580 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "5",
+      "power_kw": "48",
+      "power_hp": null,
+      "fuel_type": "Hybrid",
+      "raw_text": "Fiat FIAT 500 Hybrid Cabrio 500 Hybrid La Prima 48kW\n22.580 €¹\nFinanzierung ab 240 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2026 • 5 km • 48 kW (65 PS) • Benzin\n5,3 l/100km (komb.) • 122 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nSmartphone Mirroring\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat Doblo 1.5 Maxi Diesel 7 Sitzer",
+      "price_raw": "26.990 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "10",
+      "power_kw": "97",
+      "power_hp": "132",
+      "fuel_type": "Diesel",
+      "raw_text": "Fiat Doblo 1.5 Maxi Diesel 7 Sitzer\n26.990 €¹\nFinanzierung ab 287 € mtl.\nUnfallfrei • EZ 11/2024 • 10 km • 97 kW (132 PS) • Diesel\n6,7 l/100km (komb.) • 149 g CO₂/km (komb.) • CO₂-Klasse F (komb.)\nLenkradheizung\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat Ducato Grossr.-Kasten 35 140 L4H2 RS: 4035 mm",
+      "price_raw": "28.563 € (Netto)¹",
+      "first_registration": "07/2023",
+      "mileage_km": "25",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Fiat Ducato Grossr.-Kasten 35 140 L4H2 RS: 4035 mm\n28.563 € (Netto)¹\n33.990 € (Brutto)\nFinanzierung ab 354 € mtl.\nKastenwagen hoch • EZ 07/2023 • 25 km • 103 kW (140 PS) • Diesel\nKlimaanlage\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    },
+    {
+      "title": "Fiat Ducato Grossr.-Kasten 35 140 L4H2 RS: 4035 mm",
+      "price_raw": "29.411 € (Netto)¹",
+      "first_registration": "04/2023",
+      "mileage_km": "10",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Fiat Ducato Grossr.-Kasten 35 140 L4H2 RS: 4035 mm\n29.411 € (Netto)¹\n34.999 € (Brutto)\nFinanzierung ab 364 € mtl.\nKastenwagen hoch • EZ 04/2023 • 10 km • 103 kW (140 PS) • Diesel\nKlimaanlage\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2401 394930722",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2401 394930722"
+    ],
+    "raw_modal_text": "Fiat Kühne GmbH & Co. KG\n4.3 Sterne\n(61)\nFIAT-Service-Kühne\nFiat-Service Kühne ... der bessere Service für Alfa Romeo, Fiat PKW und Fiat Transporter\n\nUnsere Öffnungszeiten Mo-Fr: 09:30 Uhr-18:30 Uhr Sa 09:30 Uhr-14:00 Uhr\n\nAdresse\nAachener Straße 205+223\nDE-52499 Baesweiler\nKontakt\nTel.: +49 (0)2401 394930722\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n18 Jahren\nInternet\nhttps://www.fiat-service-kuehne.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

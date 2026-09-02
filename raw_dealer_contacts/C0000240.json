@@ -1,0 +1,240 @@
+{
+  "haendler_id": "C0000240",
+  "slug": "3HCAMPINGCENTERHEINSBERGGMBH",
+  "url": "https://home.mobile.de/3HCAMPINGCENTERHEINSBERGGMBH",
+  "deep_scraped": true,
+  "telephone": "+492433939090",
+  "rating_value": "4.4",
+  "review_count": "81",
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(73)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Bürstner Nexxo T 660",
+      "price_raw": "30.990 €",
+      "first_registration": "01/2011",
+      "mileage_km": "106513",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Bürstner Nexxo T 660\n30.990 €\nFinanzierung ab 258 € mtl.\nTeilintegrierter • 6.790 mm • Bis 3.500 kg • EZ 01/2011 • 106.513 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "Niesmann + Bischoff Arto 76 E",
+      "price_raw": "85.990 €",
+      "first_registration": "09/2015",
+      "mileage_km": "98255",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Niesmann + Bischoff Arto 76 E\n85.990 €\nFinanzierung ab 701 € mtl.\nIntegrierter • 7.680 mm • Bis 4.800 kg • EZ 09/2015 • 98.255 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "Malibu Van 640 LE",
+      "price_raw": "62.990 €",
+      "first_registration": "03/2021",
+      "mileage_km": "66700",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Diesel",
+      "raw_text": "Malibu Van 640 LE\n62.990 €\nFinanzierung ab 513 € mtl.\nKastenwagen • 6.350 mm • Bis 3.500 kg • EZ 03/2021 • 66.700 km • 118 kW (160 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "HYMER / ERIBA / HYMERCAR Free Blue Evolution 540",
+      "price_raw": "57.990 €",
+      "first_registration": "03/2022",
+      "mileage_km": "44131",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "HYMER / ERIBA / HYMERCAR Free Blue Evolution 540\n57.990 €\nFinanzierung ab 473 € mtl.\nKastenwagen • 5.410 mm • Bis 3.500 kg • EZ 03/2022 • 44.131 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "Adria Alpina 663UK",
+      "price_raw": "22.990 €",
+      "first_registration": "04/2015",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Alpina 663UK\n22.990 €\nFinanzierung ab 188 € mtl.\nWohnwagen • 8.620 mm • Bis 2.000 kg • EZ 04/2015\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "HYMER / ERIBA / HYMERCAR Eriba Touring Troll 530 forever young",
+      "price_raw": "15.990 €",
+      "first_registration": "10/2009",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "HYMER / ERIBA / HYMERCAR Eriba Touring Troll 530 forever young\n15.990 €\nFinanzierung ab 157 € mtl.\nWohnwagen • 5.790 mm • Bis 1.300 kg • EZ 10/2009\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "Pössl 2Win Vario Citroen 165 PS",
+      "price_raw": "61.990 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "24912",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Pössl 2Win Vario Citroen 165 PS\n61.990 €¹\nFinanzierung ab 505 € mtl.\nKastenwagen • 5.990 mm • Bis 3.500 kg • EZ 03/2023 • 24.912 km • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "Laika Kreos 3008 mit Hubbett",
+      "price_raw": "65.990 €",
+      "first_registration": "07/2020",
+      "mileage_km": "11760",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Laika Kreos 3008 mit Hubbett\n65.990 €\nFinanzierung ab 538 € mtl.\nTeilintegrierter • 6.990 mm • Bis 4.250 kg • EZ 07/2020 • 11.760 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "HYMER / ERIBA / HYMERCAR B-Klasse MC T 680",
+      "price_raw": "91.990 €",
+      "first_registration": "01/2023",
+      "mileage_km": "41336",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "HYMER / ERIBA / HYMERCAR B-Klasse MC T 680\n91.990 €\nFinanzierung ab 750 € mtl.\nTeilintegrierter • 7.390 mm • Bis 4.080 kg • EZ 01/2023 • 41.336 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "Frankia Neo MT7 GDK BlackLine",
+      "price_raw": "79.990 €",
+      "first_registration": "06/2022",
+      "mileage_km": "26495",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Frankia Neo MT7 GDK BlackLine\n79.990 €\nFinanzierung ab 652 € mtl.\nTeilintegrierter • 6.990 mm • Bis 3.500 kg • EZ 06/2022 • 26.495 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "HYMER / ERIBA / HYMERCAR B-Klasse ML I 790 Hubstützen,Klima,AHK,Leder...",
+      "price_raw": "147.990 €",
+      "first_registration": "06/2023",
+      "mileage_km": "29685",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "HYMER / ERIBA / HYMERCAR B-Klasse ML I 790 Hubstützen,Klima,AHK,Leder...\n147.990 €\nFinanzierung ab 1.206 € mtl.\nIntegrierter • 7.890 mm • Bis 4.500 kg • EZ 06/2023 • 29.685 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "HYMER / ERIBA / HYMERCAR Eriba Touring 542",
+      "price_raw": "31.990 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "HYMER / ERIBA / HYMERCAR Eriba Touring 542\n31.990 €¹\nFinanzierung ab 261 € mtl.\nWohnwagen • 5.990 mm • Bis 1.500 kg • EZ 04/2025\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "HYMER / ERIBA / HYMERCAR Eriba Novaline 470",
+      "price_raw": "30.990 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "HYMER / ERIBA / HYMERCAR Eriba Novaline 470\n30.990 €¹\nFinanzierung ab 253 € mtl.\nWohnwagen • 6.440 mm • Bis 1.600 kg • EZ 03/2026\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "Adria Altea 492 LU",
+      "price_raw": "24.444 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Altea 492 LU\n24.444 €¹\nFinanzierung ab 200 € mtl.\nNeufahrzeug • Wohnwagen • 6.900 mm • Bis 1.500 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "Adria Aviva 563 PT",
+      "price_raw": "25.490 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Aviva 563 PT\n25.490 €¹\nFinanzierung ab 208 € mtl.\nNeufahrzeug • Wohnwagen • 7.610 mm • Bis 1.800 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "Adria Altea 542 PK (2. Stockbetten)",
+      "price_raw": "25.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Altea 542 PK (2. Stockbetten)\n25.990 €¹\nFinanzierung ab 212 € mtl.\nNeufahrzeug • Wohnwagen • 7.400 mm • Bis 1.700 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "HYMER / ERIBA / HYMERCAR Eriba Touring 630",
+      "price_raw": "33.990 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "HYMER / ERIBA / HYMERCAR Eriba Touring 630\n33.990 €¹\nFinanzierung ab 277 € mtl.\nWohnwagen • 6.460 mm • Bis 1.600 kg • EZ 05/2025\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "HYMER / ERIBA / HYMERCAR Eriba Touring 530 -8.129,- ich-will-weg-Preis!",
+      "price_raw": "26.500 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "HYMER / ERIBA / HYMERCAR Eriba Touring 530 -8.129,- ich-will-weg-Preis!\n26.500 €¹\nFinanzierung ab 216 € mtl.\nNeufahrzeug • Wohnwagen • 5.990 mm • Bis 1.500 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "Adria Action 391 PD",
+      "price_raw": "27.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Action 391 PD\n27.990 €¹\nFinanzierung ab 228 € mtl.\nNeufahrzeug • Wohnwagen • 6.100 mm • Bis 1.500 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    },
+    {
+      "title": "Adria Action 391 LH Sports",
+      "price_raw": "28.390 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Action 391 LH Sports\n28.390 €¹\nFinanzierung ab 232 € mtl.\nNeufahrzeug • Wohnwagen • 5.950 mm • Bis 1.300 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(73)"
+    }
+  ],
+  "about_us": {
+    "modal_found": false
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,250 @@
+{
+  "haendler_id": "C0001638",
+  "slug": "AUTOHAUSMOELDERSGMBH",
+  "url": "https://home.mobile.de/AUTOHAUSMOELDERSGMBH",
+  "deep_scraped": true,
+  "telephone": "+4928459484904",
+  "rating_value": "4.6",
+  "review_count": "30",
+  "vehicle_count": 54,
+  "category_breakdown": {
+    "Pkw\n(54)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz GLC 43 AMG 4Matic *Garantie*AHK*399€ mtl.",
+      "price_raw": "39.750 €",
+      "first_registration": "01/2019",
+      "mileage_km": "71000",
+      "power_kw": "270",
+      "power_hp": "367",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 43 AMG 4Matic *Garantie*AHK*399€ mtl.\n39.750 €\nFinanzierung ab 360 € mtl.\nUnfallfrei • EZ 01/2019 • 71.000 km • 270 kW (367 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Mercedes-Benz GLA 200 *Garantie*Automatik*Navi*Xenon*249€ mtl.",
+      "price_raw": "18.950 €",
+      "first_registration": "08/2015",
+      "mileage_km": "78000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLA 200 *Garantie*Automatik*Navi*Xenon*249€ mtl.\n18.950 €\nFinanzierung ab 172 € mtl.\nEZ 08/2015 • 78.000 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 T *Garantie*AHK*Navi*249€ mtl.",
+      "price_raw": "21.450 €",
+      "first_registration": "04/2019",
+      "mileage_km": "78000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 T *Garantie*AHK*Navi*249€ mtl.\n21.450 €\nFinanzierung ab 195 € mtl.\nEZ 04/2019 • 78.000 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Mercedes-Benz B 180 AMG *Garantie*AHK*Navi*LED*189€ mtl.",
+      "price_raw": "16.750 €",
+      "first_registration": "06/2017",
+      "mileage_km": "73000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 180 AMG *Garantie*AHK*Navi*LED*189€ mtl.\n16.750 €\nFinanzierung ab 152 € mtl.\nEZ 06/2017 • 73.000 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Volkswagen Tiguan 1,4 TSI Sound *Garantie*AHK*199€mtl.",
+      "price_raw": "17.950 €",
+      "first_registration": "12/2017",
+      "mileage_km": "84000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan 1,4 TSI Sound *Garantie*AHK*199€mtl.\n17.950 €\nFinanzierung ab 163 € mtl.\nEZ 12/2017 • 84.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Mercedes-Benz GLA 200 AMG *Garantie*Navi*LED*239€ mtl.",
+      "price_raw": "17.450 €",
+      "first_registration": "09/2018",
+      "mileage_km": "127000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLA 200 AMG *Garantie*Navi*LED*239€ mtl.\n17.450 €\nFinanzierung ab 159 € mtl.\nEZ 09/2018 • 127.000 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 T Avantgarde *Garantie*Navi*229€ mtl.",
+      "price_raw": "17.950 €",
+      "first_registration": "06/2015",
+      "mileage_km": "51000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 T Avantgarde *Garantie*Navi*229€ mtl.\n17.950 €\nFinanzierung ab 163 € mtl.\nEZ 06/2015 • 51.000 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 350d 4Matic AMG*Garantie*LED*AHK*445€ mtl.",
+      "price_raw": "47.550 €",
+      "first_registration": "01/2020",
+      "mileage_km": "89100",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLE 350d 4Matic AMG*Garantie*LED*AHK*445€ mtl.\n47.550 €\nFinanzierung ab 431 € mtl.\nEZ 01/2020 • 89.100 km • 200 kW (272 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Audi Q2 1,4 TFSI *Garantie*AHK*229€ mtl.",
+      "price_raw": "16.950 €",
+      "first_registration": "07/2018",
+      "mileage_km": "72000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi Q2 1,4 TFSI *Garantie*AHK*229€ mtl.\n16.950 €\nFinanzierung ab 154 € mtl.\nEZ 07/2018 • 72.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Volkswagen Tiguan Join*Garantie*LED*ACC*AHK*239€mtl.",
+      "price_raw": "22.750 €",
+      "first_registration": "11/2018",
+      "mileage_km": "91000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan Join*Garantie*LED*ACC*AHK*239€mtl.\n22.750 €\nFinanzierung ab 207 € mtl.\nUnfallfrei • EZ 11/2018 • 91.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Volkswagen Polo 1,0 *Garantie*Klima*139€ mtl.",
+      "price_raw": "7.950 €",
+      "first_registration": "02/2015",
+      "mileage_km": "108000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo 1,0 *Garantie*Klima*139€ mtl.\n7.950 €\nFinanzierung ab 72 € mtl.\nEZ 02/2015 • 108.000 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Mercedes-Benz B 200 CDI *Garantie*Navi*179€ mtl.",
+      "price_raw": "13.950 €",
+      "first_registration": "07/2013",
+      "mileage_km": "93000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz B 200 CDI *Garantie*Navi*179€ mtl.\n13.950 €\nFinanzierung ab 127 € mtl.\nEZ 07/2013 • 93.000 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "BMW 420d Cabrio Modern*Garantie*Navi*Head-Up*289€mtl",
+      "price_raw": "24.950 €",
+      "first_registration": "05/2014",
+      "mileage_km": "65500",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 420d Cabrio Modern*Garantie*Navi*Head-Up*289€mtl\n24.950 €\nFinanzierung ab 226 € mtl.\nUnfallfrei • EZ 05/2014 • 65.500 km • 135 kW (184 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Audi A4 Avant 40 TDI quattro*Garantie*LED*AHK*279€mtl",
+      "price_raw": "27.250 €",
+      "first_registration": "01/2020",
+      "mileage_km": "79000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A4 Avant 40 TDI quattro*Garantie*LED*AHK*279€mtl\n27.250 €\nFinanzierung ab 247 € mtl.\nUnfallfrei • EZ 01/2020 • 79.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Volkswagen T-Roc 1,5 TSI Active *Garantie*DSG*AHK*229€ mtl.",
+      "price_raw": "21.450 €",
+      "first_registration": "08/2021",
+      "mileage_km": "55000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc 1,5 TSI Active *Garantie*DSG*AHK*229€ mtl.\n21.450 €\nFinanzierung ab 195 € mtl.\nEZ 08/2021 • 55.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "BMW 520 d Luxury Line*Garantie*Laser*Navi*359€ mtl.",
+      "price_raw": "33.750 €",
+      "first_registration": "04/2023",
+      "mileage_km": "96000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 520 d Luxury Line*Garantie*Laser*Navi*359€ mtl.\n33.750 €\nFinanzierung ab 306 € mtl.\nUnfallfrei • EZ 04/2023 • 96.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Audi A3 1,0 TFSI SB *Garantie*Navi*LED*179€ mtl.",
+      "price_raw": "14.950 €",
+      "first_registration": "08/2018",
+      "mileage_km": "44000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 1,0 TFSI SB *Garantie*Navi*LED*179€ mtl.\n14.950 €\nFinanzierung ab 136 € mtl.\nUnfallfrei • EZ 08/2018 • 44.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Opel Mokka X Innovation*Garantie*LED*Navi*159€ mtl.",
+      "price_raw": "12.950 €",
+      "first_registration": "09/2017",
+      "mileage_km": "101500",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka X Innovation*Garantie*LED*Navi*159€ mtl.\n12.950 €\nFinanzierung ab 118 € mtl.\nEZ 09/2017 • 101.500 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Mercedes-Benz V 300 d Lang Garantie *AMG*AHK*7-Sitzer*435€ mtl",
+      "price_raw": "48.950 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "71000",
+      "power_kw": "174",
+      "power_hp": "237",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz V 300 d Lang Garantie *AMG*AHK*7-Sitzer*435€ mtl\n48.950 €¹\nFinanzierung ab 444 € mtl.\nEZ 06/2023 • 71.000 km • 174 kW (237 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    },
+    {
+      "title": "Cupra Leon ST*ACC*Navi*LED*229€ mtl.",
+      "price_raw": "20.750 €",
+      "first_registration": "07/2019",
+      "mileage_km": "116100",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "Cupra Leon ST*ACC*Navi*LED*229€ mtl.\n20.750 €\nFinanzierung ab 188 € mtl.\nEZ 07/2019 • 116.100 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(54)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "02845-9484904",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "02845-9484904",
+      "02845-9484926",
+      "+49 (0)2845 395486927"
+    ],
+    "raw_modal_text": "Autohaus Mölders GmbH\n4.6 Sterne\n(30)\nAutohaus Mölders GmbH\nHerzlich Willkommen in unserem Autohaus mit dem besonderen Service.\n\nWir beschaffen Ihnen Ihr Wunschfahrzeug. * Markenunabhängig.\n\nSchnell.\n\nZuverlässig.\n\nÜberzeugen Sie sich selbst.\n\nWir haben einen ständig wechselnden Bestand an Jahreswagen von Mercedes-Benz, Opel, VW und anderer Marken, sowie junge Gebrauchtwagen aller Fabrikate. Bei allen Fahrzeugen ist eine Finanzierung oder Leasing auch ohne Anzahlung möglich. Gerne unterbreiten wir Ihnen ein persönliches Angebot.\n\nGarantiepaket\n\nOptional kann eine Komfort-Garantie bis zu 60 Monaten (gemäß den Bedingungen der Garantiegesellschaft) erworben werden. Finanzierung bis zu 96 Monaten (auch ohne Anzahlung) möglich !! Faire Inzahlungnahme !! Bestehende Finanzierung können abgelöst oder verrechnet werden !! Für weitere Informationen steht Ihnen gerne Herr Edgar Helten unter der Rufnummer 02845-9484904 und Herr Lukas Mölders unter der Rufnummer 02845-9484926 zur Verfügung.\n\nAdresse\nNiederend 42\nDE-47509 Rheurdt\nKontakt\nTel.: +49 (0)2845 395486927\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n19 Jahren\nInternet\nhttps://www.autohaus-moelders.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0003756",
+  "slug": "FRIEDRICH-HOFFMANN-ARNSBERG",
+  "url": "https://home.mobile.de/FRIEDRICH-HOFFMANN-ARNSBERG",
+  "deep_scraped": true,
+  "telephone": "+492932890180",
+  "rating_value": "4.8",
+  "review_count": "47",
+  "vehicle_count": 93,
+  "category_breakdown": {
+    "Pkw\n(93)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Audi Q2 35 TFSI AHK+Kamera+Matrix+Navi",
+      "price_raw": "22.450 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "73974",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi Q2 35 TFSI AHK+Kamera+Matrix+Navi\n22.450 €¹\nFinanzierung ab 239 € mtl.\nEZ 06/2023 • 73.974 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi A4 Avant 40 TDI q. advanced Pano+Navi+LED+Kamera",
+      "price_raw": "26.450 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "98941",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A4 Avant 40 TDI q. advanced Pano+Navi+LED+Kamera\n26.450 €¹\nFinanzierung ab 281 € mtl.\nUnfallfrei • EZ 02/2023 • 98.941 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi Q5 50 TDI quattro S line Navi+AHK+LED+Kamera",
+      "price_raw": "38.990 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "108118",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q5 50 TDI quattro S line Navi+AHK+LED+Kamera\n38.990 €¹\nFinanzierung ab 414 € mtl.\nUnfallfrei • EZ 07/2022 • 108.118 km • 210 kW (286 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi A1 Sportback 35 TFSI s-tronic S line LED+LM17",
+      "price_raw": "19.990 €",
+      "first_registration": "05/2019",
+      "mileage_km": "40980",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A1 Sportback 35 TFSI s-tronic S line LED+LM17\n19.990 €\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 05/2019 • 40.980 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi A4 Avant 40 TDI q. S line Navi+Matrix+Kamera",
+      "price_raw": "34.990 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "81340",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A4 Avant 40 TDI q. S line Navi+Matrix+Kamera\n34.990 €¹\nFinanzierung ab 364 € mtl.\nEZ 06/2023 • 81.340 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi A4 Avant 35 TDI S line Kamera+PDC+Navi",
+      "price_raw": "24.990 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "78634",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A4 Avant 35 TDI S line Kamera+PDC+Navi\n24.990 €¹\nFinanzierung ab 265 € mtl.\nEZ 06/2023 • 78.634 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi S4 Avant 3.0TDI quatt. AHK+Matrix+B&O+HuD+Kamera",
+      "price_raw": "41.990 €¹",
+      "first_registration": "01/2023",
+      "mileage_km": "70030",
+      "power_kw": "251",
+      "power_hp": "341",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi S4 Avant 3.0TDI quatt. AHK+Matrix+B&O+HuD+Kamera\n41.990 €¹\nFinanzierung ab 437 € mtl.\nUnfallfrei • EZ 01/2023 • 70.030 km • 251 kW (341 PS) • Diesel\nStandheizung\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi A1 Sportback 30 TFSI S-tronic Kamera+Tempomat",
+      "price_raw": "21.350 €",
+      "first_registration": "07/2020",
+      "mileage_km": "29799",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A1 Sportback 30 TFSI S-tronic Kamera+Tempomat\n21.350 €\nFinanzierung ab 227 € mtl.\nUnfallfrei • EZ 07/2020 • 29.799 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi SQ5 Sportback 3.0 TDI quattro AHK+Matrix+ACC",
+      "price_raw": "51.980 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "51873",
+      "power_kw": "251",
+      "power_hp": "341",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi SQ5 Sportback 3.0 TDI quattro AHK+Matrix+ACC\n51.980 €¹\nFinanzierung ab 552 € mtl.\nEZ 02/2023 • 51.873 km • 251 kW (341 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi Q8 50 TDI quattro S line Matrix+AHK+Stdhzg+B&O",
+      "price_raw": "59.990 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "63390",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q8 50 TDI quattro S line Matrix+AHK+Stdhzg+B&O\n59.990 €¹\nFinanzierung ab 637 € mtl.\nUnfallfrei • EZ 12/2022 • 63.390 km • 210 kW (286 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi Q5 Sportback 50 TFSI e q. S line PANO+LED+Navi",
+      "price_raw": "36.990 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "67758",
+      "power_kw": "220",
+      "power_hp": "299",
+      "fuel_type": "Hybrid",
+      "raw_text": "Audi Q5 Sportback 50 TFSI e q. S line PANO+LED+Navi\n36.990 €¹\nFinanzierung ab 393 € mtl.\nEZ 05/2023 • 67.758 km • 220 kW (299 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi A1 Sportback 40 TFSI S line LED+Kamera+Carplay",
+      "price_raw": "31.750 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "21716",
+      "power_kw": "152",
+      "power_hp": "207",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A1 Sportback 40 TFSI S line LED+Kamera+Carplay\n31.750 €¹\nFinanzierung ab 337 € mtl.\nEZ 02/2023 • 21.716 km • 152 kW (207 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi Q3 Sportback 45 TFSI e Kamera+CarPlay+PDC",
+      "price_raw": "28.750 €¹",
+      "first_registration": "05/2022",
+      "mileage_km": "56123",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Hybrid",
+      "raw_text": "Audi Q3 Sportback 45 TFSI e Kamera+CarPlay+PDC\n28.750 €¹\nFinanzierung ab 305 € mtl.\nEZ 05/2022 • 56.123 km • 180 kW (245 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi SQ7 4.0 TFSI q. AHK+Pano+Keramik+Laser+Kamera",
+      "price_raw": "73.990 €",
+      "first_registration": "10/2022",
+      "mileage_km": "57745",
+      "power_kw": "373",
+      "power_hp": "507",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi SQ7 4.0 TFSI q. AHK+Pano+Keramik+Laser+Kamera\n73.990 €\nFinanzierung ab 785 € mtl.\nUnfallfrei • EZ 10/2022 • 57.745 km • 373 kW (507 PS) • Benzin\nAllradlenkung+HuD+B&O\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi A7 Sportback 55 TFSI e B&O+Matrix+Navi+ACC+LM20",
+      "price_raw": "46.990 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "64106",
+      "power_kw": "270",
+      "power_hp": "367",
+      "fuel_type": "Hybrid",
+      "raw_text": "Audi A7 Sportback 55 TFSI e B&O+Matrix+Navi+ACC+LM20\n46.990 €¹\nFinanzierung ab 499 € mtl.\nUnfallfrei • EZ 05/2023 • 64.106 km • 270 kW (367 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi Q4 Sportback 50 e-tron q. S line AHK+Navi+LED",
+      "price_raw": "33.950 €¹",
+      "first_registration": "05/2022",
+      "mileage_km": "47477",
+      "power_kw": "220",
+      "power_hp": "299",
+      "fuel_type": "Elektro",
+      "raw_text": "Audi Q4 Sportback 50 e-tron q. S line AHK+Navi+LED\n33.950 €¹\nFinanzierung ab 360 € mtl.\nEZ 05/2022 • 47.477 km • 220 kW (299 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi Q4 e-tron 40 S line LED+Carplay",
+      "price_raw": "31.990 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "53660",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Elektro",
+      "raw_text": "Audi Q4 e-tron 40 S line LED+Carplay\n31.990 €¹\nFinanzierung ab 340 € mtl.\nUnfallfrei • EZ 05/2023 • 53.660 km • 150 kW (204 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi Q8 Sportback e-tron 55 quattro S line AHK+Pano",
+      "price_raw": "53.990 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "64727",
+      "power_kw": "300",
+      "power_hp": "408",
+      "fuel_type": "Elektro",
+      "raw_text": "Audi Q8 Sportback e-tron 55 quattro S line AHK+Pano\n53.990 €¹\nFinanzierung ab 562 € mtl.\nUnfallfrei • EZ 05/2023 • 64.727 km • 300 kW (408 PS) • Elektro\nBang&Olufsen\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi A1 Sportback 30 TFSI S line Navi+SONOS+LED+ACC",
+      "price_raw": "23.650 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "14955",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A1 Sportback 30 TFSI S line Navi+SONOS+LED+ACC\n23.650 €¹\nFinanzierung ab 251 € mtl.\nUnfallfrei • EZ 06/2023 • 14.955 km • 81 kW (110 PS) • Benzin\nAnschlussgarantie\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    },
+    {
+      "title": "Audi A6 Limousine 45 TDI quattro sport LED+Navi+Leder",
+      "price_raw": "38.850 €¹",
+      "first_registration": "11/2023",
+      "mileage_km": "23929",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A6 Limousine 45 TDI quattro sport LED+Navi+Leder\n38.850 €¹\nFinanzierung ab 412 € mtl.\nUnfallfrei • EZ 11/2023 • 23.929 km • 180 kW (245 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(93)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 (0)2932 939040171",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2932 939040171"
+    ],
+    "raw_modal_text": "Autohaus Friedrich Hoffmann\n4.8 Sterne\n(47)\nFriedrich Hoffmann GmbH & Co. KG in Arnsberg\n\nAls Audi Partner bieten wir Ihnen eine große Auswahl an Neuwagen und jungen Gebrauchten. Erwarten Sie Fachkenntnis, freundliche und umfassende Beratung, erstklassige und zuverlässige Serviceleistungen sowie Qualitätsarbeit aus unserer Werkstatt.\n\nTradition und Fortschritt kennzeichnen unser Unternehmen. Seit mehr als 80\n\nJahren steht der Mensch mit seinen Bedürfnissen und Wünschen im Mittelpunkt\n\nunserer Bemühungen. Mit einem großen Team aus qualifizierten Mitarbeitern\n\nengagieren wir uns für die Marke Audi.\n\nWir freuen uns auf Ihren Besuch!\n\nAdresse\nNiedereimerfeld 37-39\nDE-59823 Arnsberg\nKontakt\nTel.: +49 (0)2932 939040171\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n20 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

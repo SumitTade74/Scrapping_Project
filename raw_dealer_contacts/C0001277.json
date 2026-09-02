@@ -1,0 +1,215 @@
+{
+  "haendler_id": "C0001277",
+  "slug": "AUTOHAUS-MAHNERFELD-GMBH",
+  "url": "https://home.mobile.de/AUTOHAUS-MAHNERFELD-GMBH",
+  "deep_scraped": true,
+  "telephone": "+4957326832206",
+  "rating_value": "4.6",
+  "review_count": "72",
+  "vehicle_count": 17,
+  "category_breakdown": {
+    "Pkw\n(17)": 17
+  },
+  "vehicle_count_found": 17,
+  "vehicles": [
+    {
+      "title": "Porsche Cayenne S Coupe SportDesign/Sportabgas/HeadUp",
+      "price_raw": "91.890 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "62048",
+      "power_kw": "349",
+      "power_hp": "475",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Cayenne S Coupe SportDesign/Sportabgas/HeadUp\n91.890 €¹\nFinanzierung ab 975 € mtl.\nBeschädigt • Unfallfrei • EZ 11/2024 • 62.048 km • 349 kW (475 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche Macan Panorama/RCam/BOSE/Alcantara/Memory",
+      "price_raw": "54.790 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "25",
+      "power_kw": "185",
+      "power_hp": "252",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Macan Panorama/RCam/BOSE/Alcantara/Memory\n54.790 €¹\nFinanzierung ab 581 € mtl.\nUnfallfrei • EZ 05/2026 • 25 km • 185 kW (252 PS) • Benzin\n-- l/100km (komb.) • 261 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche Macan Panorama/RCam/BOSE/Alcantara/Memory",
+      "price_raw": "54.890 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "25",
+      "power_kw": "185",
+      "power_hp": "252",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Macan Panorama/RCam/BOSE/Alcantara/Memory\n54.890 €¹\nFinanzierung ab 582 € mtl.\nUnfallfrei • EZ 05/2026 • 25 km • 185 kW (252 PS) • Benzin\n-- l/100km (komb.) • 261 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche 718 Cayman Style Edition Sportabgas/RCam",
+      "price_raw": "69.590 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "75",
+      "power_kw": "220",
+      "power_hp": "299",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 718 Cayman Style Edition Sportabgas/RCam\n69.590 €¹\nFinanzierung ab 738 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2026 • 75 km • 220 kW (299 PS) • Benzin\n9,2 l/100km (komb.) • 208 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche Panamera SportChrono/Panorama/360°/Ambiente/GRA",
+      "price_raw": "84.790 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "20",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Panamera SportChrono/Panorama/360°/Ambiente/GRA\n84.790 €¹\nFinanzierung ab 899 € mtl.\nUnfallfrei • Tageszulassung • EZ 05/2026 • 20 km • 243 kW (330 PS) • Benzin\n8,6 l/100km (komb.) • 287 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche Panamera PlatinumEdition/SportChrono/Sportabgas",
+      "price_raw": "85.690 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "30",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Panamera PlatinumEdition/SportChrono/Sportabgas\n85.690 €¹\nFinanzierung ab 909 € mtl.\nUnfallfrei • Tageszulassung • EZ 05/2026 • 30 km • 243 kW (330 PS) • Benzin\n8,7 l/100km (komb.) • 287 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche Cayenne E-Hybrid Platinum Edition/SportChrono",
+      "price_raw": "81.890 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "25",
+      "power_kw": "285",
+      "power_hp": "387",
+      "fuel_type": "Hybrid",
+      "raw_text": "Porsche Cayenne E-Hybrid Platinum Edition/SportChrono\n81.890 €¹\nFinanzierung ab 869 € mtl.\nUnfallfrei • EZ 05/2026 • 25 km • 285 kW (387 PS) • Hybrid (Benzin/Elektro)\n-- kWh/100km + -- l/100km (gew. komb.), 2,5 l/100km (entladen, komb.) • 244 g CO₂/km (gew. komb.) • CO₂-Klasse -- (gew. komb.), G (entladen, komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche 911 Carrera SportDesign/Sportabgas/G-Dach/BOSE",
+      "price_raw": "129.911 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "2770",
+      "power_kw": "290",
+      "power_hp": "394",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 911 Carrera SportDesign/Sportabgas/G-Dach/BOSE\n129.911 €¹\nFinanzierung ab 1.378 € mtl.\nBeschädigt • Unfallfrei • EZ 01/2026 • 2.770 km • 290 kW (394 PS) • Benzin\n10,3 l/100km (komb.) • 229 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche 992 Carrera SportDesign/Sportabgas/G-Dach/BOSE",
+      "price_raw": "129.992 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "2770",
+      "power_kw": "290",
+      "power_hp": "394",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 992 Carrera SportDesign/Sportabgas/G-Dach/BOSE\n129.992 €¹\nFinanzierung ab 1.379 € mtl.\nBeschädigt • Unfallfrei • EZ 01/2026 • 2.770 km • 290 kW (394 PS) • Benzin\n10,3 l/100km (komb.) • 229 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche 911 Carrera T Cabriolet PASM/Lift/Sportabgas",
+      "price_raw": "157.911 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "15",
+      "power_kw": "290",
+      "power_hp": "394",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 911 Carrera T Cabriolet PASM/Lift/Sportabgas\n157.911 €¹\nFinanzierung ab 1.675 € mtl.\nBeschädigt • Unfallfrei • Tageszulassung • EZ 05/2026 • 15 km • 290 kW (394 PS) • Benzin\n10,8 l/100km (komb.) • 245 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche 992 Carrera T Cabriolet PASM/Lift/Sportabgas",
+      "price_raw": "157.992 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "15",
+      "power_kw": "290",
+      "power_hp": "394",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 992 Carrera T Cabriolet PASM/Lift/Sportabgas\n157.992 €¹\nFinanzierung ab 1.676 € mtl.\nBeschädigt • Unfallfrei • Tageszulassung • EZ 05/2026 • 15 km • 290 kW (394 PS) • Benzin\n10,8 l/100km (komb.) • 245 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche 911 GT3 Weissach/ClubSport/Lift/LP 265T€",
+      "price_raw": "216.911 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "25",
+      "power_kw": "375",
+      "power_hp": "510",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 911 GT3 Weissach/ClubSport/Lift/LP 265T€\n216.911 €¹\nFinanzierung ab 1.845 € mtl.\nUnfallfrei • EZ 05/2025 • 25 km • 375 kW (510 PS) • Benzin\n12,4 l/100km (komb.) • 312 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche 992 GT3 Weissach/ClubSport/Lift/LP 265T€",
+      "price_raw": "216.992 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "25",
+      "power_kw": "375",
+      "power_hp": "510",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 992 GT3 Weissach/ClubSport/Lift/LP 265T€\n216.992 €¹\nFinanzierung ab 1.845 € mtl.\nUnfallfrei • EZ 05/2025 • 25 km • 375 kW (510 PS) • Benzin\n12,4 l/100km (komb.) • 312 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche 911 Carrera GTS T-H Sportabgas/BOSE/ACC/360°",
+      "price_raw": "168.911 €¹",
+      "first_registration": "07/2026",
+      "mileage_km": "40",
+      "power_kw": "398",
+      "power_hp": "541",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 911 Carrera GTS T-H Sportabgas/BOSE/ACC/360°\n168.911 €¹\nFinanzierung ab 1.791 € mtl.\nUnfallfrei • Tageszulassung • EZ 07/2026 • 40 km • 398 kW (541 PS) • Benzin\n12,4 l/100km (komb.) • 242 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche 992 Carrera GTS T-H Sportabgas/BOSE/ACC/360°",
+      "price_raw": "168.992 €¹",
+      "first_registration": "07/2026",
+      "mileage_km": "40",
+      "power_kw": "398",
+      "power_hp": "541",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 992 Carrera GTS T-H Sportabgas/BOSE/ACC/360°\n168.992 €¹\nFinanzierung ab 1.792 € mtl.\nUnfallfrei • Tageszulassung • EZ 07/2026 • 40 km • 398 kW (541 PS) • Benzin\n12,4 l/100km (komb.) • 242 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche 911 Carrera 4 GTS Cabriolet T-H 360°/Matrix/ACC",
+      "price_raw": "177.911 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "25",
+      "power_kw": "398",
+      "power_hp": "541",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 911 Carrera 4 GTS Cabriolet T-H 360°/Matrix/ACC\n177.911 €¹\nFinanzierung ab 1.887 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2026 • 25 km • 398 kW (541 PS) • Benzin\n10,9 l/100km (komb.) • 248 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    },
+    {
+      "title": "Porsche 992 Carrera 4 GTS Cabriolet T-H 360°/Matrix/ACC",
+      "price_raw": "177.992 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "25",
+      "power_kw": "398",
+      "power_hp": "541",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 992 Carrera 4 GTS Cabriolet T-H 360°/Matrix/ACC\n177.992 €¹\nFinanzierung ab 1.888 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2026 • 25 km • 398 kW (541 PS) • Benzin\n10,9 l/100km (komb.) • 248 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(17)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5732 680990386",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5732 680990386"
+    ],
+    "raw_modal_text": "Autohaus Mahnerfeld GmbH & Co. KG\n4.6 Sterne\n(72)\nAutohaus Mahnerfeld GmbH & Co. KG -- KFZ-Meisterbetrieb --\nBei Irrtümern, Eingabefehlern oder zwischenzeitlichem Verkauf des Fahrzeugs keine Haftung\n\nAutohaus Mahnerfeld Betriebskommanditgesellschaft GmbH vertr. durch: Autohaus Mahnerfeld Verwaltung GmbH/AG Bad Oeynhausen, HR A 7393 / HR B 11099\n\nAdresse\nOeynhausener Str. 87\nDE-32584 Löhne\nKontakt\nTel.: +49 (0)5732 680990386\nWir sprechen\nDeutsch, English, Français\nBei mobile.de seit\n20 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

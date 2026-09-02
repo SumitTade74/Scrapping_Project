@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0004712",
+  "slug": "KOMUFAGmbH",
+  "url": "https://home.mobile.de/KOMUFAGmbH",
+  "deep_scraped": true,
+  "telephone": "+4925833003170",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Ford Transit m. Plane",
+      "price_raw": "8.000 €",
+      "first_registration": "07/2015",
+      "mileage_km": "153690",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit m. Plane\n8.000 €\nFinanzierung ab 85 € mtl.\nVerfügbarkeit: Ab 27.08.2026\nPritsche + Plane • EZ 07/2015 • 153.690 km • 74 kW (101 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2522 995980216",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2522 995980216"
+    ],
+    "raw_modal_text": "KOMUFA GmbH\nKOMUFA GmbH\nWir veräußern interessante Fahrzeuge und Geräte- alle aus kommunaler Hand. Schauen Sie gerne auf unserer Website, dort werden viele weitere Fahrzeuge angeboten. Wir freuen uns auf Sie!\n\nKOMUFA hat einen Fokus: Kommunal! Wir bieten Ihnen Fahrzeuge, Maschinen und Geräte von Städten, Behörden oder Verbänden.\n\nKOMUFA- Ihr Spezialist für kommunale Technik! Bei uns finden Sie alles was für einen kommunalen Bauhof typisch ist: Angefangen von PKW oder Pritschenwagen, über Sonderfahrzeuge (Abfallsammelfahrzeuge, Saug-und Spülfahrzeuge, Kehrmaschinen) bis hin zu Land- und Baumaschinen (Traktoren etc.). Schauen Sie regelmäßig auf unserer Website vorbei, um nichts zu verpassen!\n\nAdresse\nWarendorfer Str. 41\nDE-59302 Oelde\nKontakt\nTel.: +49 (0)2522 995980216\nWir sprechen\nDeutsch\nBei mobile.de seit\n3 Jahren\nInternet\nhttps://www.komufa.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

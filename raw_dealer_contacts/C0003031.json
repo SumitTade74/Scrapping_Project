@@ -1,0 +1,28 @@
+{
+  "haendler_id": "C0003031",
+  "slug": "CITROEN-SCHNABEL",
+  "url": "https://home.mobile.de/CITROEN-SCHNABEL",
+  "deep_scraped": true,
+  "telephone": "+4921668426",
+  "rating_value": "5",
+  "review_count": "10",
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 2166 8426",
+    "mobile_phone": null,
+    "fax": "+49 2166 8424",
+    "all_numbers_found": [
+      "+49 2166 8426",
+      "+49 2166 8424"
+    ],
+    "raw_modal_text": "Autohaus Schnabel GmbH\n5 Sterne\n(10)\nAutohaus Schnabel GmbH\nAdresse\nErftstrasse 21\nDE-41238 Mönchengladbach\nKontakt\nTel.: +49 2166 8426\nFax: +49 2166 8424\nWir sprechen\nDeutsch\nBei mobile.de seit\n26 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

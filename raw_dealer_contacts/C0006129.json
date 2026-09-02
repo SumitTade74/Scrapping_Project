@@ -1,0 +1,315 @@
+{
+  "haendler_id": "C0006129",
+  "slug": "ScuderiaAutomobile1GmbH",
+  "url": "https://home.mobile.de/ScuderiaAutomobile1GmbH",
+  "deep_scraped": true,
+  "telephone": "+4922157071100",
+  "rating_value": "5",
+  "review_count": "21",
+  "vehicle_count": 14,
+  "category_breakdown": {
+    "Pkw\n(13)": 13,
+    "Motorrad\n(1)": 13
+  },
+  "vehicle_count_found": 26,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz G63 AMG |Carbon|Burmester|Standheizung | 22\"",
+      "price_raw": "118.000 €",
+      "first_registration": "08/2019",
+      "mileage_km": "115500",
+      "power_kw": "430",
+      "power_hp": "585",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz G63 AMG |Carbon|Burmester|Standheizung | 22\"\n118.000 €\nFinanzierung ab 1.064 € mtl.\nUnfallfrei • EZ 08/2019 • 115.500 km • 430 kW (585 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen R-LINE FINAL EDITION 4MOTION HUD PANO AHK 360",
+      "price_raw": "81.890 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "10",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen R-LINE FINAL EDITION 4MOTION HUD PANO AHK 360\n81.890 €¹\nFinanzierung ab 738 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2026 • 10 km • 210 kW (286 PS) • Diesel\n8,2 l/100km (komb.) • 214 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Lamborghini Urus 4.0 V8 | B&O | Night Vision | 4-Sitzer",
+      "price_raw": "199.900 €",
+      "first_registration": "09/2018",
+      "mileage_km": "58000",
+      "power_kw": "478",
+      "power_hp": "650",
+      "fuel_type": "Benzin",
+      "raw_text": "Lamborghini Urus 4.0 V8 | B&O | Night Vision | 4-Sitzer\n199.900 €\nFinanzierung ab 1.802 € mtl.\nUnfallfrei • EZ 09/2018 • 58.000 km • 478 kW (650 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "BMW M4 Coupe CSL KERAMIK CARBON M-DRIVERS SOFORT",
+      "price_raw": "156.961 €¹",
+      "first_registration": "01/2023",
+      "mileage_km": "2950",
+      "power_kw": "405",
+      "power_hp": "551",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M4 Coupe CSL KERAMIK CARBON M-DRIVERS SOFORT\n156.961 €¹\nFinanzierung ab 1.415 € mtl.\nUnfallfrei • EZ 01/2023 • 2.950 km • 405 kW (551 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Bentley Continental Convertible / Cabrio V8 6,75 L",
+      "price_raw": "111.900 €",
+      "first_registration": "09/1992",
+      "mileage_km": "87595",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Benzin",
+      "raw_text": "Bentley Continental Convertible / Cabrio V8 6,75 L\n111.900 €\nFinanzierung ab 1.187 € mtl.\nUnfallfrei • EZ 09/1992 • 87.595 km • 165 kW (224 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen T7 Transporter Kasten 150 Klima Temp LED DigCo",
+      "price_raw": "36.295 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T7 Transporter Kasten 150 Klima Temp LED DigCo\n36.295 €¹\nFinanzierung ab 328 € mtl.\nVerfügbarkeit: In 4 Monaten ab Bestellung verfügbar\nNeuwagen • 110 kW (150 PS) • Diesel\n7,1 l/100km (komb.) • 185 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen T7 Transporter Kasten DSG Klima Temp LED DigCo",
+      "price_raw": "38.199 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T7 Transporter Kasten DSG Klima Temp LED DigCo\n38.199 €¹\nFinanzierung ab 345 € mtl.\nVerfügbarkeit: In 4 Monaten ab Bestellung verfügbar\nNeuwagen • 110 kW (150 PS) • Diesel\n7,5 l/100km (komb.) • 198 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen T7 Transporter Kasten 2.0 TDI DSG 4Motion",
+      "price_raw": "41.449 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T7 Transporter Kasten 2.0 TDI DSG 4Motion\n41.449 €¹\nFinanzierung ab 374 € mtl.\nVerfügbarkeit: In 4 Monaten ab Bestellung verfügbar\nNeuwagen • 110 kW (150 PS) • Diesel\n8,3 l/100km (komb.) • 231 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen 3.0 TDI PanAmericana V6 4Motion AUTO ACC MATRIX",
+      "price_raw": "59.999 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen 3.0 TDI PanAmericana V6 4Motion AUTO ACC MATRIX\n59.999 €¹\nFinanzierung ab 541 € mtl.\nNeuwagen • 177 kW (241 PS) • Diesel\n10,2 l/100km (komb.) • 266 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen 3.0 TDI PanAmericana V6 4Motion AUTO ACC MATRIX",
+      "price_raw": "59.999 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen 3.0 TDI PanAmericana V6 4Motion AUTO ACC MATRIX\n59.999 €¹\nFinanzierung ab 541 € mtl.\nNeuwagen • 177 kW (241 PS) • Diesel\n10,2 l/100km (komb.) • 266 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen 3.0 TDI PanAmericana V6 4Motion AUTO ACC MATRIX",
+      "price_raw": "59.999 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen 3.0 TDI PanAmericana V6 4Motion AUTO ACC MATRIX\n59.999 €¹\nFinanzierung ab 541 € mtl.\nNeuwagen • 177 kW (241 PS) • Diesel\n10,2 l/100km (komb.) • 266 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen 3.0 TDI PanAmericana V6 4Motion EL. Rollo SOFORT",
+      "price_raw": "62.475 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen 3.0 TDI PanAmericana V6 4Motion EL. Rollo SOFORT\n62.475 €¹\nFinanzierung ab 563 € mtl.\nNeuwagen • 177 kW (241 PS) • Diesel\n10,2 l/100km (komb.) • 266 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Rolls-Royce Cullinan Black Badge",
+      "price_raw": "600.999 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "441",
+      "power_hp": "600",
+      "fuel_type": "Benzin",
+      "raw_text": "Rolls-Royce Cullinan Black Badge\n600.999 €¹\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nNeuwagen • 441 kW (600 PS) • Benzin\n16,2 l/100km (komb.) • 344 g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Mercedes-Benz G63 AMG |Carbon|Burmester|Standheizung | 22\"",
+      "price_raw": "118.000 €",
+      "first_registration": "08/2019",
+      "mileage_km": "115500",
+      "power_kw": "430",
+      "power_hp": "585",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz G63 AMG |Carbon|Burmester|Standheizung | 22\"\n118.000 €\nFinanzierung ab 1.064 € mtl.\nUnfallfrei • EZ 08/2019 • 115.500 km • 430 kW (585 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Volkswagen R-LINE FINAL EDITION 4MOTION HUD PANO AHK 360",
+      "price_raw": "81.890 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "10",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen R-LINE FINAL EDITION 4MOTION HUD PANO AHK 360\n81.890 €¹\nFinanzierung ab 738 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2026 • 10 km • 210 kW (286 PS) • Diesel\n8,2 l/100km (komb.) • 214 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Lamborghini Urus 4.0 V8 | B&O | Night Vision | 4-Sitzer",
+      "price_raw": "199.900 €",
+      "first_registration": "09/2018",
+      "mileage_km": "58000",
+      "power_kw": "478",
+      "power_hp": "650",
+      "fuel_type": "Benzin",
+      "raw_text": "Lamborghini Urus 4.0 V8 | B&O | Night Vision | 4-Sitzer\n199.900 €\nFinanzierung ab 1.802 € mtl.\nUnfallfrei • EZ 09/2018 • 58.000 km • 478 kW (650 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "BMW M4 Coupe CSL KERAMIK CARBON M-DRIVERS SOFORT",
+      "price_raw": "156.961 €¹",
+      "first_registration": "01/2023",
+      "mileage_km": "2950",
+      "power_kw": "405",
+      "power_hp": "551",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M4 Coupe CSL KERAMIK CARBON M-DRIVERS SOFORT\n156.961 €¹\nFinanzierung ab 1.415 € mtl.\nUnfallfrei • EZ 01/2023 • 2.950 km • 405 kW (551 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Bentley Continental Convertible / Cabrio V8 6,75 L",
+      "price_raw": "111.900 €",
+      "first_registration": "09/1992",
+      "mileage_km": "87595",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Benzin",
+      "raw_text": "Bentley Continental Convertible / Cabrio V8 6,75 L\n111.900 €\nFinanzierung ab 1.187 € mtl.\nUnfallfrei • EZ 09/1992 • 87.595 km • 165 kW (224 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Volkswagen T7 Transporter Kasten 150 Klima Temp LED DigCo",
+      "price_raw": "36.295 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T7 Transporter Kasten 150 Klima Temp LED DigCo\n36.295 €¹\nFinanzierung ab 328 € mtl.\nVerfügbarkeit: In 4 Monaten ab Bestellung verfügbar\nNeuwagen • 110 kW (150 PS) • Diesel\n7,1 l/100km (komb.) • 185 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Volkswagen T7 Transporter Kasten DSG Klima Temp LED DigCo",
+      "price_raw": "38.199 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T7 Transporter Kasten DSG Klima Temp LED DigCo\n38.199 €¹\nFinanzierung ab 345 € mtl.\nVerfügbarkeit: In 4 Monaten ab Bestellung verfügbar\nNeuwagen • 110 kW (150 PS) • Diesel\n7,5 l/100km (komb.) • 198 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Volkswagen T7 Transporter Kasten 2.0 TDI DSG 4Motion",
+      "price_raw": "41.449 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T7 Transporter Kasten 2.0 TDI DSG 4Motion\n41.449 €¹\nFinanzierung ab 374 € mtl.\nVerfügbarkeit: In 4 Monaten ab Bestellung verfügbar\nNeuwagen • 110 kW (150 PS) • Diesel\n8,3 l/100km (komb.) • 231 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Volkswagen 3.0 TDI PanAmericana V6 4Motion AUTO ACC MATRIX",
+      "price_raw": "59.999 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen 3.0 TDI PanAmericana V6 4Motion AUTO ACC MATRIX\n59.999 €¹\nFinanzierung ab 541 € mtl.\nNeuwagen • 177 kW (241 PS) • Diesel\n10,2 l/100km (komb.) • 266 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Volkswagen 3.0 TDI PanAmericana V6 4Motion AUTO ACC MATRIX",
+      "price_raw": "59.999 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen 3.0 TDI PanAmericana V6 4Motion AUTO ACC MATRIX\n59.999 €¹\nFinanzierung ab 541 € mtl.\nNeuwagen • 177 kW (241 PS) • Diesel\n10,2 l/100km (komb.) • 266 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Volkswagen 3.0 TDI PanAmericana V6 4Motion AUTO ACC MATRIX",
+      "price_raw": "59.999 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen 3.0 TDI PanAmericana V6 4Motion AUTO ACC MATRIX\n59.999 €¹\nFinanzierung ab 541 € mtl.\nNeuwagen • 177 kW (241 PS) • Diesel\n10,2 l/100km (komb.) • 266 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Volkswagen 3.0 TDI PanAmericana V6 4Motion EL. Rollo SOFORT",
+      "price_raw": "62.475 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen 3.0 TDI PanAmericana V6 4Motion EL. Rollo SOFORT\n62.475 €¹\nFinanzierung ab 563 € mtl.\nNeuwagen • 177 kW (241 PS) • Diesel\n10,2 l/100km (komb.) • 266 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Rolls-Royce Cullinan Black Badge",
+      "price_raw": "600.999 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "441",
+      "power_hp": "600",
+      "fuel_type": "Benzin",
+      "raw_text": "Rolls-Royce Cullinan Black Badge\n600.999 €¹\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nNeuwagen • 441 kW (600 PS) • Benzin\n16,2 l/100km (komb.) • 344 g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)221 2926282830",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)221 2926282830"
+    ],
+    "raw_modal_text": "Scuderia Automobile 1 GmbH\n5 Sterne\n(21)\nScuderia Automobile GmbH\nAdresse\nButzweilerstraße 35-39\nDE-50829 Köln\nKontakt\nTel.: +49 (0)221 2926282830\nWir sprechen\nDeutsch, Français, العربية, English\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

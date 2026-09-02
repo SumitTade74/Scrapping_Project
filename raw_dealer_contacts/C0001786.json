@@ -1,0 +1,282 @@
+{
+  "haendler_id": "C0001786",
+  "slug": "AUTOHAUSWAGNERZWEIGNIEDERLASSUNGDERREINTGESAUTOSERVICEGMBH",
+  "url": "https://home.mobile.de/AUTOHAUSWAGNERZWEIGNIEDERLASSUNGDERREINTGESAUTOSERVICEGMBH",
+  "deep_scraped": true,
+  "telephone": "+492043964621",
+  "rating_value": "5",
+  "review_count": "186",
+  "vehicle_count": 55,
+  "category_breakdown": {
+    "Pkw\n(52)": 20,
+    "Transporter oder Lkw bis 7,5 t\n(3)": 3
+  },
+  "vehicle_count_found": 23,
+  "vehicles": [
+    {
+      "title": "Hyundai Tucson blue Advantage 2WD",
+      "price_raw": "12.990 €",
+      "first_registration": "05/2017",
+      "mileage_km": "118270",
+      "power_kw": "97",
+      "power_hp": "132",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai Tucson blue Advantage 2WD\n12.990 €\nFinanzierung ab 125 € mtl.\nUnfallfrei • EZ 05/2017 • 118.270 km • 97 kW (132 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Kia XCeed Platinum Edition Vollausstattung",
+      "price_raw": "14.990 €",
+      "first_registration": "03/2020",
+      "mileage_km": "109167",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia XCeed Platinum Edition Vollausstattung\n14.990 €\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 03/2020 • 109.167 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Kia Sportage GT-Line 4WD RFK DriveW P Pano",
+      "price_raw": "25.990 €",
+      "first_registration": "05/2022",
+      "mileage_km": "78103",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Sportage GT-Line 4WD RFK DriveW P Pano\n25.990 €\nFinanzierung ab 249 € mtl.\nUnfallfrei • EZ 05/2022 • 78.103 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Ford Kuga Titanium-WINTER PAKET- NAVI-RFK-PDC-AHK-",
+      "price_raw": "12.990 €",
+      "first_registration": "01/2019",
+      "mileage_km": "123237",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Kuga Titanium-WINTER PAKET- NAVI-RFK-PDC-AHK-\n12.990 €\nFinanzierung ab 125 € mtl.\nEZ 01/2019 • 123.237 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Kia Rio Start Klima-gepflegter Kleinwagen-",
+      "price_raw": "6.750 €",
+      "first_registration": "03/2016",
+      "mileage_km": "124183",
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Rio Start Klima-gepflegter Kleinwagen-\n6.750 €\nFinanzierung ab 65 € mtl.\nUnfallfrei • EZ 03/2016 • 124.183 km • 62 kW (84 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Kia Sportage 1.6 GDI 2WD NAVI -RFK - PDC v. und h.",
+      "price_raw": "15.850 €",
+      "first_registration": "02/2019",
+      "mileage_km": "45200",
+      "power_kw": "97",
+      "power_hp": "132",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Sportage 1.6 GDI 2WD NAVI -RFK - PDC v. und h.\n15.850 €\nFinanzierung ab 152 € mtl.\nEZ 02/2019 • 45.200 km • 97 kW (132 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Ford Kuga ST-Line-Winter Paket-RFK-NAVI-PDC V+H-",
+      "price_raw": "19.990 €",
+      "first_registration": "07/2022",
+      "mileage_km": "58349",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Kuga ST-Line-Winter Paket-RFK-NAVI-PDC V+H-\n19.990 €\nFinanzierung ab 192 € mtl.\nEZ 07/2022 • 58.349 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Ford Fiesta Cool & Connect-Winterpaket- PDC V+H-",
+      "price_raw": "11.990 €",
+      "first_registration": "06/2019",
+      "mileage_km": "49824",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Cool & Connect-Winterpaket- PDC V+H-\n11.990 €\nFinanzierung ab 115 € mtl.\nEZ 06/2019 • 49.824 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Kia Stonic GT-Line Navi-RFK-SH-LH-LMR-",
+      "price_raw": "15.990 €",
+      "first_registration": "10/2021",
+      "mileage_km": "51125",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Stonic GT-Line Navi-RFK-SH-LH-LMR-\n15.990 €\nFinanzierung ab 154 € mtl.\nUnfallfrei • EZ 10/2021 • 51.125 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Hyundai Tucson blue Passion 2WD-NAVI-RFK-WINTER PAKET-",
+      "price_raw": "17.990 €",
+      "first_registration": "05/2018",
+      "mileage_km": "26037",
+      "power_kw": "97",
+      "power_hp": "132",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai Tucson blue Passion 2WD-NAVI-RFK-WINTER PAKET-\n17.990 €\nFinanzierung ab 173 € mtl.\nUnfallfrei • EZ 05/2018 • 26.037 km • 97 kW (132 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Ford Fiesta 1.1 S&S COOL&CONNECT",
+      "price_raw": "11.990 €¹",
+      "first_registration": "08/2022",
+      "mileage_km": "33427",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta 1.1 S&S COOL&CONNECT\n11.990 €¹\nFinanzierung ab 115 € mtl.\nEZ 08/2022 • 33.427 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Kia cee'd / Ceed Spirit -Winter Paket- NAVI-RFK-SD-",
+      "price_raw": "20.990 €",
+      "first_registration": "12/2022",
+      "mileage_km": "23307",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia cee'd / Ceed Spirit -Winter Paket- NAVI-RFK-SD-\n20.990 €\nFinanzierung ab 201 € mtl.\nUnfallfrei • EZ 12/2022 • 23.307 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Kia XCeed JBL Sound Edition Winter P- Navi-",
+      "price_raw": "20.880 €",
+      "first_registration": "09/2022",
+      "mileage_km": "8293",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia XCeed JBL Sound Edition Winter P- Navi-\n20.880 €\nFinanzierung ab 200 € mtl.\nUnfallfrei • EZ 09/2022 • 8.293 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Kia Sportage 1.6 CRDI 2WD SPIRIT DCT DIENSTWAGEN",
+      "price_raw": "28.990 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "34510",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Kia Sportage 1.6 CRDI 2WD SPIRIT DCT DIENSTWAGEN\n28.990 €¹\nFinanzierung ab 278 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 07/2025 • 34.510 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Kia Sportage 1.6 T-GDI GT-LINE DCT-DRIVEWISE PAKET-",
+      "price_raw": "31.990 €¹",
+      "first_registration": "10/2024",
+      "mileage_km": "8325",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Sportage 1.6 T-GDI GT-LINE DCT-DRIVEWISE PAKET-\n31.990 €¹\nFinanzierung ab 307 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 10/2024 • 8.325 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Kia Stonic Vision - RFK-PDC-KLIMA-WINTER-DIENSTWAGEN",
+      "price_raw": "15.990 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "13194",
+      "power_kw": "58",
+      "power_hp": "79",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Stonic Vision - RFK-PDC-KLIMA-WINTER-DIENSTWAGEN\n15.990 €¹\nFinanzierung ab 154 € mtl.\nUnfallfrei • EZ 12/2024 • 13.194 km • 58 kW (79 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Ford Puma ST-Line Automatik Garantiepaket",
+      "price_raw": "22.450 €",
+      "first_registration": "09/2025",
+      "mileage_km": "11751",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Puma ST-Line Automatik Garantiepaket\n22.450 €\nFinanzierung ab 215 € mtl.\nUnfallfrei • EZ 09/2025 • 11.751 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Kia Sportage 1.6 T-GDI AWD DCT GT-line",
+      "price_raw": "39.990 €¹",
+      "first_registration": "08/2025",
+      "mileage_km": "5000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Sportage 1.6 T-GDI AWD DCT GT-line\n39.990 €¹\nFinanzierung ab 383 € mtl.\nUnfallfrei • EZ 08/2025 • 5.000 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Kia XCeed 1.5 T-GDI OPF DCT7 GT-LINE-VOLLAUSSTATTUNG",
+      "price_raw": "27.990 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "25",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia XCeed 1.5 T-GDI OPF DCT7 GT-LINE-VOLLAUSSTATTUNG\n27.990 €¹\nFinanzierung ab 268 € mtl.\nUnfallfrei • EZ 02/2025 • 25 km • 103 kW (140 PS) • Benzin\n6,4 l/100km (komb.) • 144 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Kia Stonic 1.2 Vision-WINTER PAKET-LED PAKET-",
+      "price_raw": "18.990 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "10",
+      "power_kw": "58",
+      "power_hp": "79",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Stonic 1.2 Vision-WINTER PAKET-LED PAKET-\n18.990 €¹\nFinanzierung ab 182 € mtl.\nUnfallfrei • EZ 12/2024 • 10 km • 58 kW (79 PS) • Benzin\n5,8 l/100km (komb.) • 132 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(52)"
+    },
+    {
+      "title": "Kia PV5 Cargo Elite L2H1 Vollausstattung",
+      "price_raw": "31.723 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Elektro",
+      "raw_text": "Kia PV5 Cargo Elite L2H1 Vollausstattung\n31.723 € (Netto)¹\n37.750 € (Brutto)\nFinanzierung ab 393 € mtl.\nVerfügbarkeit: In 4 Monaten ab Bestellung verfügbar\nNeufahrzeug • Kastenwagen • 120 kW (163 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Ford Transit Custom 320 L1 Trend 5 Jahre Garantie",
+      "price_raw": "29.370 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Custom 320 L1 Trend 5 Jahre Garantie\n29.370 € (Netto)¹\n34.950 € (Brutto)\nFinanzierung ab 371 € mtl.\nVerfügbarkeit: In 4 Wochen ab Bestellung verfügbar\nNeufahrzeug • Kastenwagen • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Ford Transit 350 L3H2 Lkw Trend",
+      "price_raw": "29.370 € (Netto)¹",
+      "first_registration": "01/2026",
+      "mileage_km": "80",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit 350 L3H2 Lkw Trend\n29.370 € (Netto)¹\n34.950 € (Brutto)\nFinanzierung ab 371 € mtl.\nKastenwagen • EZ 01/2026 • 80 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2043 921033738",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2043 921033738"
+    ],
+    "raw_modal_text": "Autohaus Wagner GmbH\n5 Sterne\n(186)\nAutohaus Wagner GmbH\nAutokauf ist Vertrauenssache: Wir sind Ihr namhafter FORD- und KIA-Vertragshändler und seit fast 100 Jahren eine der Gladbecker Traditionsfirmen!\n\nWir haben in unserer Gebrauchtwagenausstellung immer TOP-gepflegte Fahrzeuge in allen Preisklassen für Sie parat.\n\nSprechen Sie uns einfach mit Ihren Wünschen an, und wir haben das passende Fahrzeug für Sie da.\n\n\n\n\nAutohaus Wagner in Gladbeck:\n\nServiceorientiert und kundenfreundlich\n\nGroße Auswahl an Neu-, Jahres- und Gebrauchtwagen\n\nFinanzierungsservice zu günstigen Konditionen\n\nKostenlose Bewertung Ihres jetzigen Fahrzeuges nach Schwacke\n\nVersicherungsservice als Agentur der Nürnberger Versicherungs AG\n\nWir freuen uns auf Ihren Besuch - Ihr Autohaus Wagner!\n\nAdresse\nHelmutstrasse 45\nDE-45968 Gladbeck\nKontakt\nTel.: +49 (0)2043 921033738\nWir sprechen\nDeutsch, Español, Türkçe, English, Italiano, Polski\nBei mobile.de seit\n12 Jahren\nInternet\nhttps://ankauf.wagner-angebote.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

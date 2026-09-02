@@ -1,0 +1,260 @@
+{
+  "haendler_id": "C0004270",
+  "slug": "ISMAIL-AUTOHANDEL",
+  "url": "https://home.mobile.de/ISMAIL-AUTOHANDEL",
+  "deep_scraped": true,
+  "telephone": "+49029213447775",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 30,
+  "category_breakdown": {
+    "Pkw\n(29)": 20,
+    "Lkw über 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Peugeot 2008 Active",
+      "price_raw": "6.450 €",
+      "first_registration": "09/2018",
+      "mileage_km": "109000",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 2008 Active\n6.450 €\nFinanzierung ab 69 € mtl.\nEZ 09/2018 • 109.000 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Golf VI Variant Comfortline",
+      "price_raw": "3.800 €",
+      "first_registration": "08/2012",
+      "mileage_km": "145000",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VI Variant Comfortline\n3.800 €\nFinanzierung ab 41 € mtl.\nEZ 08/2012 • 145.000 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Citroën C3 Feel",
+      "price_raw": "4.950 €",
+      "first_registration": "10/2017",
+      "mileage_km": "125000",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 Feel\n4.950 €\nFinanzierung ab 53 € mtl.\nEZ 10/2017 • 125.000 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Citroën C3 Red Block",
+      "price_raw": "4.499 €",
+      "first_registration": "09/2014",
+      "mileage_km": "127000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 Red Block\n4.499 €\nFinanzierung ab 48 € mtl.\nEZ 09/2014 • 127.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Citroën DS3 Cabrio SoChic",
+      "price_raw": "5.150 €",
+      "first_registration": "05/2013",
+      "mileage_km": "60000",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën DS3 Cabrio SoChic\n5.150 €\nFinanzierung ab 55 € mtl.\nEZ 05/2013 • 60.000 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Peugeot 208 Active",
+      "price_raw": "5.950 €",
+      "first_registration": "11/2013",
+      "mileage_km": "53000",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 208 Active\n5.950 €\nFinanzierung ab 64 € mtl.\nEZ 11/2013 • 53.000 km • 50 kW (68 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Hyundai i30 cw blue Trend",
+      "price_raw": "6.500 €",
+      "first_registration": "04/2017",
+      "mileage_km": "125000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Hyundai i30 cw blue Trend\n6.500 €\nFinanzierung ab 69 € mtl.\nEZ 04/2017 • 125.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Chevrolet Cruze Hatchback LT",
+      "price_raw": "2.499 €",
+      "first_registration": "09/2011",
+      "mileage_km": "157000",
+      "power_kw": "91",
+      "power_hp": "124",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Cruze Hatchback LT\n2.499 €\nFinanzierung ab 47 € mtl.\nEZ 09/2011 • 157.000 km • 91 kW (124 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mercedes-Benz E 220 E Limousine E 220 BlueTec",
+      "price_raw": "12.950 €",
+      "first_registration": "08/2015",
+      "mileage_km": "200000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 220 E Limousine E 220 BlueTec\n12.950 €\nFinanzierung ab 138 € mtl.\nEZ 08/2015 • 200.000 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Citroën C4 Lim. Selection",
+      "price_raw": "3.499 €",
+      "first_registration": "01/2016",
+      "mileage_km": "177124",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C4 Lim. Selection\n3.499 €\nFinanzierung ab 38 € mtl.\nEZ 01/2016 • 177.124 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Kia ANDERE Ceed Sportswagon Edition 7",
+      "price_raw": "3.250 €",
+      "first_registration": "12/2012",
+      "mileage_km": "173000",
+      "power_kw": "73",
+      "power_hp": "99",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia ANDERE Ceed Sportswagon Edition 7\n3.250 €\nFinanzierung ab 35 € mtl.\nEZ 12/2012 • 173.000 km • 73 kW (99 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Citroën C1 Advance",
+      "price_raw": "1.950 €",
+      "first_registration": "09/2007",
+      "mileage_km": "146000",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C1 Advance\n1.950 €\nFinanzierung ab 37 € mtl.\nEZ 09/2007 • 146.000 km • 50 kW (68 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Citroën C4 Lim. Selection",
+      "price_raw": "2.750 €",
+      "first_registration": "04/2014",
+      "mileage_km": "188000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C4 Lim. Selection\n2.750 €\nFinanzierung ab 52 € mtl.\nEZ 04/2014 • 188.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 C Limousine C 180 Kompressor",
+      "price_raw": "4.450 €",
+      "first_registration": "09/2007",
+      "mileage_km": "190000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 C Limousine C 180 Kompressor\n4.450 €\nFinanzierung ab 48 € mtl.\nEZ 09/2007 • 190.000 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Hyundai Santa Fe 2.2 CRDi GLS",
+      "price_raw": "5.299 €",
+      "first_registration": "01/2007",
+      "mileage_km": "147000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Hyundai Santa Fe 2.2 CRDi GLS\n5.299 €\nFinanzierung ab 56 € mtl.\nEZ 01/2007 • 147.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Mercedes-Benz GLK 320 CDI 4Matic Avantgarde",
+      "price_raw": "6.500 €",
+      "first_registration": "12/2009",
+      "mileage_km": "199000",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLK 320 CDI 4Matic Avantgarde\n6.500 €\nFinanzierung ab 69 € mtl.\nUnfallfrei • EZ 12/2009 • 199.000 km • 165 kW (224 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Citroën C3 Advance",
+      "price_raw": "2.900 €",
+      "first_registration": "08/2012",
+      "mileage_km": "190000",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 Advance\n2.900 €\nFinanzierung ab 55 € mtl.\nEZ 08/2012 • 190.000 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Citroën Berlingo Kombi Selection",
+      "price_raw": "4.200 €",
+      "first_registration": "11/2014",
+      "mileage_km": "200000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën Berlingo Kombi Selection\n4.200 €\nFinanzierung ab 45 € mtl.\nEZ 11/2014 • 200.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Chevrolet Nubira Wagon SX",
+      "price_raw": "999 €",
+      "first_registration": "10/2010",
+      "mileage_km": "190000",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Nubira Wagon SX\n999 €\nFinanzierung ab 19 € mtl.\nEZ 10/2010 • 190.000 km • 80 kW (109 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Audi A4 Avant 2.0",
+      "price_raw": "1.750 €",
+      "first_registration": "05/2008",
+      "mileage_km": "200000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A4 Avant 2.0\n1.750 €\nFinanzierung ab 33 € mtl.\nEZ 05/2008 • 200.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Iveco EuroCargo 110EL 220 Automatik Pritsche",
+      "price_raw": "8.200 € (Netto)¹",
+      "first_registration": "04/2016",
+      "mileage_km": "599000",
+      "power_kw": "162",
+      "power_hp": "220",
+      "fuel_type": "Diesel",
+      "raw_text": "Iveco EuroCargo 110EL 220 Automatik Pritsche\n8.200 € (Netto)¹\n9.758 € (Brutto)\nPritsche • Bis 7.490 kg • EZ 04/2016 • 599.000 km • 162 kW (220 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2921 948373018",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2921 948373018"
+    ],
+    "raw_modal_text": "Ismail Autohandel\nIsmail Autohandel Inh- H-Ismail\nAdresse\nMartin-Opitz-Strasse 4\nDE-59494 Soest\nKontakt\nTel.: +49 (0)2921 948373018\nWir sprechen\nDeutsch, العربية\nBei mobile.de seit\n21 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,226 @@
+{
+  "haendler_id": "C0006316",
+  "slug": "STERNAUTO",
+  "url": "https://home.mobile.de/STERNAUTO",
+  "deep_scraped": true,
+  "telephone": "+4917623549136",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 18,
+  "category_breakdown": {
+    "Pkw\n(18)": 18
+  },
+  "vehicle_count_found": 18,
+  "vehicles": [
+    {
+      "title": "Audi A4 Lim. Attraction*PDC*Scheckheft*Top Zustand",
+      "price_raw": "10.499 €",
+      "first_registration": "09/2011",
+      "mileage_km": "90000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A4 Lim. Attraction*PDC*Scheckheft*Top Zustand\n10.499 €\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 09/2011 • 90.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz AMG GT 4-trg. 43 4Matic+*Top Zustand",
+      "price_raw": "59.999 €",
+      "first_registration": "04/2019",
+      "mileage_km": "49000",
+      "power_kw": "270",
+      "power_hp": "367",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz AMG GT 4-trg. 43 4Matic+*Top Zustand\n59.999 €\nFinanzierung ab 482 € mtl.\nUnfallfrei • EZ 04/2019 • 49.000 km • 270 kW (367 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Volkswagen Tiguan Lounge Sport & Style BMT*Kamera*Top Zsd",
+      "price_raw": "13.499 €",
+      "first_registration": "04/2015",
+      "mileage_km": "64000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan Lounge Sport & Style BMT*Kamera*Top Zsd\n13.499 €\nFinanzierung ab 109 € mtl.\nUnfallfrei • EZ 04/2015 • 64.000 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Volkswagen Golf VI Trendline*Klima*Garantie*Top Zustand",
+      "price_raw": "5.599 €",
+      "first_registration": "11/2010",
+      "mileage_km": "113000",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VI Trendline*Klima*Garantie*Top Zustand\n5.599 €\nFinanzierung ab 45 € mtl.\nUnfallfrei • EZ 11/2010 • 113.000 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Volkswagen Passat Lim.*Xenon*Sitzheizung*PDC*Top Zustand",
+      "price_raw": "7.999 €",
+      "first_registration": "01/2009",
+      "mileage_km": "79000",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Passat Lim.*Xenon*Sitzheizung*PDC*Top Zustand\n7.999 €\nFinanzierung ab 69 € mtl.\nUnfallfrei • EZ 01/2009 • 79.000 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz B 170*AHK*Klima*Guter Zustand",
+      "price_raw": "6.299 €",
+      "first_registration": "10/2006",
+      "mileage_km": "100000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 170*AHK*Klima*Guter Zustand\n6.299 €\nFinanzierung ab 70 € mtl.\nUnfallfrei • EZ 10/2006 • 100.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Skoda Octavia Combi Ambiente*PDC*Tempomat*Top Zustand",
+      "price_raw": "6.499 €",
+      "first_registration": "05/2011",
+      "mileage_km": "108000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Octavia Combi Ambiente*PDC*Tempomat*Top Zustand\n6.499 €\nFinanzierung ab 53 € mtl.\nUnfallfrei • EZ 05/2011 • 108.000 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Opel Combo D Edition L1H1*PDC*Klima*7Sitzer*Top Zsd",
+      "price_raw": "8.499 €",
+      "first_registration": "02/2012",
+      "mileage_km": "106000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Combo D Edition L1H1*PDC*Klima*7Sitzer*Top Zsd\n8.499 €\nFinanzierung ab 69 € mtl.\nUnfallfrei • EZ 02/2012 • 106.000 km • 77 kW (105 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Volkswagen Touran Conceptline*Automatik*Klima*PDC*Top Zsd",
+      "price_raw": "6.499 €",
+      "first_registration": "05/2007",
+      "mileage_km": "134000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran Conceptline*Automatik*Klima*PDC*Top Zsd\n6.499 €\nFinanzierung ab 73 € mtl.\nUnfallfrei • EZ 05/2007 • 134.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Opel Insignia A Sports Tourer Sport*Pano*Top Zsd",
+      "price_raw": "7.499 €",
+      "first_registration": "11/2010",
+      "mileage_km": "122000",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Insignia A Sports Tourer Sport*Pano*Top Zsd\n7.499 €\nFinanzierung ab 61 € mtl.\nUnfallfrei • EZ 11/2010 • 122.000 km • 118 kW (160 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "NEUMitsubishi Outlander Instyle 4WD*AHK*7Sitzer*Kamera",
+      "price_raw": "8.499 €",
+      "first_registration": "03/2011",
+      "mileage_km": "135000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMitsubishi Outlander Instyle 4WD*AHK*7Sitzer*Kamera\n8.499 €\nFinanzierung ab 69 € mtl.\nUnfallfrei • EZ 03/2011 • 135.000 km • 115 kW (156 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Volkswagen Golf VII Variant Comfortline BMT/Start-Stopp",
+      "price_raw": "8.499 €",
+      "first_registration": "07/2020",
+      "mileage_km": "199000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VII Variant Comfortline BMT/Start-Stopp\n8.499 €\nFinanzierung ab 69 € mtl.\nUnfallfrei • EZ 07/2020 • 199.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz C 220 C T-Modell C 220 BlueTec / d T",
+      "price_raw": "10.499 €",
+      "first_registration": "06/2015",
+      "mileage_km": "211000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C 220 C T-Modell C 220 BlueTec / d T\n10.499 €\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 06/2015 • 211.000 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Renault Megane II Coupe / Cabrio Authentique*Klima*TÜV",
+      "price_raw": "4.499 €",
+      "first_registration": "10/2004",
+      "mileage_km": "132000",
+      "power_kw": "83",
+      "power_hp": "113",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Megane II Coupe / Cabrio Authentique*Klima*TÜV\n4.499 €\nFinanzierung ab 48 € mtl.\nUnfallfrei • EZ 10/2004 • 132.000 km • 83 kW (113 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter II Kasten 310/311/313/314/316 CDI",
+      "price_raw": "10.999 €",
+      "first_registration": "01/2012",
+      "mileage_km": "265000",
+      "power_kw": "95",
+      "power_hp": "129",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter II Kasten 310/311/313/314/316 CDI\n10.999 €\nFinanzierung ab 89 € mtl.\nUnfallfrei • EZ 01/2012 • 265.000 km • 95 kW (129 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Mercedes-Benz E -Klasse Lim. E 320 CDI",
+      "price_raw": "998 €",
+      "first_registration": "12/2005",
+      "mileage_km": "225000",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E -Klasse Lim. E 320 CDI\n998 €\nFinanzierung ab 19 € mtl.\nUnfallfrei • EZ 12/2005 • 225.000 km • 165 kW (224 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Seat Leon Stella*TÜV*Klima",
+      "price_raw": "1.699 €",
+      "first_registration": "07/2003",
+      "mileage_km": "210000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Leon Stella*TÜV*Klima\n1.699 €\nFinanzierung ab 32 € mtl.\nUnfallfrei • Nicht fahrtauglich • EZ 07/2003 • 210.000 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW 318*Klima*TÜV Neu+Inspektion*Top Zustand",
+      "price_raw": "2.799 €",
+      "first_registration": "07/2002",
+      "mileage_km": "262000",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 318*Klima*TÜV Neu+Inspektion*Top Zustand\n2.799 €\nFinanzierung ab 53 € mtl.\nUnfallfrei • EZ 07/2002 • 262.000 km • 105 kW (143 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5732 680996616",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5732 680996616"
+    ],
+    "raw_modal_text": "Stern Auto\nStern Auto\nAdresse\nBahnhofstraße 37\nDE-32584 Löhne\nKontakt\nTel.: +49 (0)5732 680996616\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n13 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,138 @@
+{
+  "haendler_id": "C0000352",
+  "slug": "AH-BRODOWSKI",
+  "url": "https://home.mobile.de/AH-BRODOWSKI",
+  "deep_scraped": true,
+  "telephone": "+4905235501500",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 10,
+  "category_breakdown": {
+    "Pkw\n(10)": 10
+  },
+  "vehicle_count_found": 10,
+  "vehicles": [
+    {
+      "title": "Dacia Duster TCe 130 Journey+SHZ+NAVI+PDC",
+      "price_raw": "26.530 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "10",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Duster TCe 130 Journey+SHZ+NAVI+PDC\n26.530 €¹\nFinanzierung ab 241 € mtl.\nUnfallfrei • Tageszulassung • EZ 02/2025 • 10 km • 96 kW (131 PS) • Benzin\n5,5 l/100km (komb.) • 124 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Dacia Bigster TCe 140 Journey LKHZ+SHZ+PDC+RFK",
+      "price_raw": "30.710 €¹",
+      "first_registration": "08/2025",
+      "mileage_km": "20",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Bigster TCe 140 Journey LKHZ+SHZ+PDC+RFK\n30.710 €¹\nFinanzierung ab 279 € mtl.\nUnfallfrei • Tageszulassung • EZ 08/2025 • 20 km • 103 kW (140 PS) • Benzin\n5,5 l/100km (komb.) • 124 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Mitsubishi Outlander Intro Edition 2.4 l PHEV Plug-in Hybri",
+      "price_raw": "44.780 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "35",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Outlander Intro Edition 2.4 l PHEV Plug-in Hybri\n44.780 €¹\nFinanzierung ab 406 € mtl.\nTageszulassung • EZ 06/2025 • 35 km • 225 kW (306 PS) • Benzin\n7,1 l/100km (komb.) • 19 g CO₂/km (komb.) • CO₂-Klasse B (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Mitsubishi Colt Plus 1.0 T-Benziner 6-Gang",
+      "price_raw": "21.330 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "15",
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Colt Plus 1.0 T-Benziner 6-Gang\n21.330 €¹\nFinanzierung ab 194 € mtl.\nTageszulassung • EZ 11/2025 • 15 km • 67 kW (91 PS) • Benzin\n5,2 l/100km (komb.) • 118 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Renault Twizy zzgl. Batteriemiete oder -Ablöse",
+      "price_raw": "6.400 €",
+      "first_registration": "04/2020",
+      "mileage_km": "2600",
+      "power_kw": "9",
+      "power_hp": "12",
+      "fuel_type": "Elektro",
+      "raw_text": "Renault Twizy zzgl. Batteriemiete oder -Ablöse\n6.400 €\nFinanzierung ab 58 € mtl.\nEZ 04/2020 • 2.600 km • 9 kW (12 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Mitsubishi Colt Hybrid Plus",
+      "price_raw": "25.500 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "25",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mitsubishi Colt Hybrid Plus\n25.500 €¹\nFinanzierung ab 231 € mtl.\nTageszulassung • EZ 12/2025 • 25 km • 105 kW (143 PS) • Hybrid (Benzin/Elektro)\n4,3 l/100km (komb.) • 97 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Renault R 21 Turbo",
+      "price_raw": "16.900 €",
+      "first_registration": "09/1987",
+      "mileage_km": "135606",
+      "power_kw": "129",
+      "power_hp": "175",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault R 21 Turbo\n16.900 €\nFinanzierung ab 180 € mtl.\nEZ 09/1987 • 135.606 km • 129 kW (175 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Mitsubishi Eclipse Cross Diamant TOP mit Luxury-Paket",
+      "price_raw": "53.630 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "35",
+      "power_kw": "160",
+      "power_hp": "218",
+      "fuel_type": "Elektro",
+      "raw_text": "Mitsubishi Eclipse Cross Diamant TOP mit Luxury-Paket\n53.630 €¹\nFinanzierung ab 486 € mtl.\nTageszulassung • EZ 01/2026 • 35 km • 160 kW (218 PS) • Elektro\n17,1 kWh/100km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Mercedes-Benz 190",
+      "price_raw": "4.400 €",
+      "first_registration": "09/1991",
+      "mileage_km": "205720",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz 190\n4.400 €\nFinanzierung ab 46 € mtl.\nEZ 09/1991 • 205.720 km • 80 kW (109 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Mercedes-Benz SLC 350",
+      "price_raw": "14.990 €",
+      "first_registration": "03/1979",
+      "mileage_km": "216500",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SLC 350\n14.990 €\nFinanzierung ab 159 € mtl.\nOldtimer • EZ 03/1979 • 216.500 km • 143 kW (194 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5235 421000411",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5235 421000411"
+    ],
+    "raw_modal_text": "Autohaus Klaus-Arne Brodowski GmbH & Co. KG\nAutohaus Brodowski\nService mit Herz und Verstand\n\nUnsere Öffnungszeiten sind:\n\n\n\n\nMontag - Freitag 08:00 bis 17:30\n\n\n\n\nSamstag 09:00 bis 12:30\n\nAutohaus Klaus-Arne Brodowski GmbH & Co. KG\nVertragshändler für Mitsubishi, Servicebetrieb für Renault, Servicebetrieb für Dacia, Servicebetrieb für Opel\nAdresse\nNederlandstr. 22\nDE-32825 Blomberg\nKontakt\nTel.: +49 (0)5235 421000411\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n24 Jahren\nInternet\nhttps://autohaus-brodowski.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

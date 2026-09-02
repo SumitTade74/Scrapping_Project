@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0005899",
+  "slug": "RMVLUEBBECKEGMBHCOKG",
+  "url": "https://home.mobile.de/RMVLUEBBECKEGMBHCOKG",
+  "deep_scraped": true,
+  "telephone": "+495741234922",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(1)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Tourne Cruise 6.4 140 2026",
+      "price_raw": "77.390 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "104",
+      "power_hp": "141",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nTourne Cruise 6.4 140 2026\n77.390 €¹\nFinanzierung ab 805 € mtl.\nNeufahrzeug • Kastenwagen • 6.360 mm • Bis 3.500 kg • 104 kW (141 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    },
+    {
+      "title": "Tourne Cruise 6.4 140 2026",
+      "price_raw": "77.390 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "104",
+      "power_hp": "141",
+      "fuel_type": "Diesel",
+      "raw_text": "Tourne Cruise 6.4 140 2026\n77.390 €¹\nFinanzierung ab 805 € mtl.\nNeufahrzeug • Kastenwagen • 6.360 mm • Bis 3.500 kg • 104 kW (141 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5741 237905858",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5741 237905858"
+    ],
+    "raw_modal_text": "RMV Lübbecke GmbH & Co.KG\nWohnmobile Lübbecke, RMV Lübbbecke GmbH & Co.KG\nAdresse\nLangekamp 15\nDE-32312 Lübbecke\nKontakt\nTel.: +49 (0)5741 237905858\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Jahr\nInternet\nhttps://www.wohnmobile-luebbecke.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0002343",
+  "slug": "AUTOUNDSERVICELOHREGMBH",
+  "url": "https://home.mobile.de/AUTOUNDSERVICELOHREGMBH",
+  "deep_scraped": true,
+  "telephone": "+49052333830200",
+  "rating_value": "4.8",
+  "review_count": "32",
+  "vehicle_count": 24,
+  "category_breakdown": {
+    "Pkw\n(24)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Audi Q3 1.5 TFSI Sportback 35 S-LINE",
+      "price_raw": "26.920 €",
+      "first_registration": "03/2020",
+      "mileage_km": "82646",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi Q3 1.5 TFSI Sportback 35 S-LINE\n26.920 €\nFinanzierung ab 258 € mtl.\nUnfallfrei • EZ 03/2020 • 82.646 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Audi A3 Limousine 30 1.0 TFSI",
+      "price_raw": "15.495 €",
+      "first_registration": "05/2019",
+      "mileage_km": "95748",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 Limousine 30 1.0 TFSI\n15.495 €\nFinanzierung ab 149 € mtl.\nUnfallfrei • EZ 05/2019 • 95.748 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan 1.2 TSI Comfortline",
+      "price_raw": "13.920 €",
+      "first_registration": "03/2018",
+      "mileage_km": "77268",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Sportsvan 1.2 TSI Comfortline\n13.920 €\nFinanzierung ab 134 € mtl.\nUnfallfrei • EZ 03/2018 • 77.268 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan 1.0 TSI VII IQ.DRIVE",
+      "price_raw": "11.920 €",
+      "first_registration": "12/2019",
+      "mileage_km": "122911",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Sportsvan 1.0 TSI VII IQ.DRIVE\n11.920 €\nFinanzierung ab 115 € mtl.\nUnfallfrei • EZ 12/2019 • 122.911 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Volkswagen Golf VIII 1.5 TSI Style * Head-up-Display*",
+      "price_raw": "18.450 €",
+      "first_registration": "09/2020",
+      "mileage_km": "55063",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII 1.5 TSI Style * Head-up-Display*\n18.450 €\nFinanzierung ab 177 € mtl.\nUnfallfrei • EZ 09/2020 • 55.063 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Volkswagen T-Cross 1.0 TSI Life",
+      "price_raw": "16.920 €",
+      "first_registration": "07/2019",
+      "mileage_km": "60107",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross 1.0 TSI Life\n16.920 €\nFinanzierung ab 162 € mtl.\nUnfallfrei • EZ 07/2019 • 60.107 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Audi Q2 40 2.0TFSI quattro S line",
+      "price_raw": "24.420 €",
+      "first_registration": "12/2021",
+      "mileage_km": "70000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi Q2 40 2.0TFSI quattro S line\n24.420 €\nFinanzierung ab 234 € mtl.\nUnfallfrei • EZ 12/2021 • 70.000 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Volkswagen Polo 1.0 TSI Highline",
+      "price_raw": "14.560 €",
+      "first_registration": "09/2018",
+      "mileage_km": "55968",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo 1.0 TSI Highline\n14.560 €\nFinanzierung ab 140 € mtl.\nUnfallfrei • EZ 09/2018 • 55.968 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Audi Q2 30 2.0 TDI",
+      "price_raw": "23.450 €",
+      "first_registration": "07/2022",
+      "mileage_km": "67394",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q2 30 2.0 TDI\n23.450 €\nFinanzierung ab 225 € mtl.\nUnfallfrei • EZ 07/2022 • 67.394 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Volkswagen Polo 1.0 UNITED",
+      "price_raw": "14.890 €",
+      "first_registration": "09/2020",
+      "mileage_km": "40065",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo 1.0 UNITED\n14.890 €\nFinanzierung ab 143 € mtl.\nUnfallfrei • EZ 09/2020 • 40.065 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Volkswagen Taigo 1.0 TSI Goal *5JahreGaranite*",
+      "price_raw": "21.920 €¹",
+      "first_registration": "10/2024",
+      "mileage_km": "29089",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo 1.0 TSI Goal *5JahreGaranite*\n21.920 €¹\nFinanzierung ab 210 € mtl.\nUnfallfrei • EZ 10/2024 • 29.089 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Volkswagen Tiguan 2.0 TDI Goal*HeadUP,AHK,Kamera*",
+      "price_raw": "33.980 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "25678",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan 2.0 TDI Goal*HeadUP,AHK,Kamera*\n33.980 €¹\nFinanzierung ab 326 € mtl.\nUnfallfrei • EZ 06/2025 • 25.678 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Volkswagen Passat Variant 2.0 TDI Business",
+      "price_raw": "34.490 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "22769",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Passat Variant 2.0 TDI Business\n34.490 €¹\nFinanzierung ab 331 € mtl.\nUnfallfrei • Jahreswagen • EZ 03/2025 • 22.769 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Volkswagen T-Cross 1.0 TSI Life *4Jahre Garantie*",
+      "price_raw": "27.340 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "10",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross 1.0 TSI Life *4Jahre Garantie*\n27.340 €¹\nFinanzierung ab 262 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2025 • 10 km • 85 kW (116 PS) • Benzin\n5,9 l/100km (komb.) • 134 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Skoda Superb Combi 1.5 TSI Selection*5JahreGarantie*",
+      "price_raw": "36.920 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "17644",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Superb Combi 1.5 TSI Selection*5JahreGarantie*\n36.920 €¹\nFinanzierung ab 354 € mtl.\nUnfallfrei • Jahreswagen • EZ 05/2025 • 17.644 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Skoda Fabia 1.0 MPI Essence *5JahreGarantie*",
+      "price_raw": "16.920 €¹",
+      "first_registration": "07/2024",
+      "mileage_km": "4500",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia 1.0 MPI Essence *5JahreGarantie*\n16.920 €¹\nFinanzierung ab 162 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 07/2024 • 4.500 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Volkswagen T-Roc 1.5 eTSI Trend *4JahreGarantie*",
+      "price_raw": "29.920 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc 1.5 eTSI Trend *4JahreGarantie*\n29.920 €¹\nFinanzierung ab 287 € mtl.\nNeuwagen • 85 kW (116 PS) • Benzin\n5,5 l/100km (komb.) • 126 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Volkswagen T-Roc 1.5 Trend *4Jahre Garantie*",
+      "price_raw": "29.920 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc 1.5 Trend *4Jahre Garantie*\n29.920 €¹\nFinanzierung ab 287 € mtl.\nNeuwagen • 85 kW (116 PS) • Benzin\n5,5 l/100km (komb.) • 126 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Volkswagen Tiguan 1.5 eTSI Life *Kamera,LED,DSG*",
+      "price_raw": "38.920 €",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan 1.5 eTSI Life *Kamera,LED,DSG*\n38.920 €\nFinanzierung ab 373 € mtl.\nNeuwagen • 110 kW (150 PS) • Benzin\n5,9 l/100km (komb.) • 135 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Volkswagen T-Roc 1.5 eTSI R-LINE *AHK,DSG,IQ-Light*",
+      "price_raw": "39.390 €",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc 1.5 eTSI R-LINE *AHK,DSG,IQ-Light*\n39.390 €\nFinanzierung ab 377 € mtl.\nNeuwagen • 110 kW (150 PS) • Benzin\n5,6 l/100km (komb.) • 128 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5233 702994475",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5233 702994475"
+    ],
+    "raw_modal_text": "Auto & Service Lohre GmbH\n4.8 Sterne\n(32)\nAuto & Service Lohre GmbH\nIhr Volkswagen-Partner in Steinheim\nAdresse\nHöxterstr. 44\nDE-32839 Steinheim\nKontakt\nTel.: +49 (0)5233 702994475\nWir sprechen\nDeutsch\nBei mobile.de seit\n15 Jahren\nInternet\nhttps://www.aslohre.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

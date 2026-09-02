@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0000682",
+  "slug": "ArisoyAutomobile",
+  "url": "https://home.mobile.de/ArisoyAutomobile",
+  "deep_scraped": true,
+  "telephone": "+4901738720919",
+  "rating_value": "5",
+  "review_count": "38",
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz CLA Shooting Brake 200 CDI/AMG Paket/Pano/LED",
+      "price_raw": "16.999 €",
+      "first_registration": "10/2018",
+      "mileage_km": "131700",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz CLA Shooting Brake 200 CDI/AMG Paket/Pano/LED\n16.999 €\nFinanzierung ab 181 € mtl.\nEZ 10/2018 • 131.700 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Volkswagen CC Basis BMT/Pano/Navi/Leder/BI-Xeon/Kamera/DSG",
+      "price_raw": "13.999 €",
+      "first_registration": "11/2018",
+      "mileage_km": "122780",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen CC Basis BMT/Pano/Navi/Leder/BI-Xeon/Kamera/DSG\n13.999 €\nFinanzierung ab 149 € mtl.\nEZ 11/2018 • 122.780 km • 135 kW (184 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2137 147479401",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2137 147479401"
+    ],
+    "raw_modal_text": "Arisoy Automobile\n5 Sterne\n(38)\nArisoy Automobile\nAdresse\nMainstr. 67\nDE-41469 Neuss\nKontakt\nTel.: +49 (0)2137 147479401\nWir sprechen\nDeutsch\nBei mobile.de seit\n6 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

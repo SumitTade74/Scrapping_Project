@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0001441",
+  "slug": "AutohausClemensGmbHCoKG",
+  "url": "https://home.mobile.de/AutohausClemensGmbHCoKG",
+  "deep_scraped": true,
+  "telephone": "+492114056980",
+  "rating_value": "5",
+  "review_count": "5",
+  "vehicle_count": 31,
+  "category_breakdown": {
+    "Pkw\n(31)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf VIII Lim. GTI Clubsport",
+      "price_raw": "42.650 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "34847",
+      "power_kw": "221",
+      "power_hp": "300",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Lim. GTI Clubsport\n42.650 €¹\nFinanzierung ab 444 € mtl.\nUnfallfrei • EZ 04/2024 • 34.847 km • 221 kW (300 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Golf Variant R-Line 1,5l. Black AHK, Panorama",
+      "price_raw": "29.950 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "16256",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Variant R-Line 1,5l. Black AHK, Panorama\n29.950 €¹\nFinanzierung ab 312 € mtl.\nUnfallfrei • EZ 03/2024 • 16.256 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Taigo Style 1,0l TSI 81KW 6-Gang",
+      "price_raw": "19.750 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "20328",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo Style 1,0l TSI 81KW 6-Gang\n19.750 €¹\nFinanzierung ab 206 € mtl.\nUnfallfrei • EZ 03/2023 • 20.328 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Taigo 1,0l. 7-Gang-DSG Goal KAMERA",
+      "price_raw": "23.900 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "26241",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo 1,0l. 7-Gang-DSG Goal KAMERA\n23.900 €¹\nFinanzierung ab 249 € mtl.\nUnfallfrei • EZ 02/2025 • 26.241 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Touran GOAL R-Line Ext., AHK, KAMERA",
+      "price_raw": "35.500 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "20237",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran GOAL R-Line Ext., AHK, KAMERA\n35.500 €¹\nFinanzierung ab 369 € mtl.\nUnfallfrei • EZ 11/2024 • 20.237 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Lim. 1.5 TSI 85 kW Goal AHK KAMERA",
+      "price_raw": "23.950 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "16572",
+      "power_kw": "85",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Lim. 1.5 TSI 85 kW Goal AHK KAMERA\n23.950 €¹\nFinanzierung ab 249 € mtl.\nUnfallfrei • EZ 02/2025 • 16.572 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Tiguan Allspace Move 1,5l TSI SSD, PLUS-PAKET",
+      "price_raw": "34.990 €¹",
+      "first_registration": "11/2023",
+      "mileage_km": "10409",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Allspace Move 1,5l TSI SSD, PLUS-PAKET\n34.990 €¹\nFinanzierung ab 364 € mtl.\nUnfallfrei • EZ 11/2023 • 10.409 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Tiguan 1.5 R-Line BLACK STYLE",
+      "price_raw": "41.850 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "17965",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan 1.5 R-Line BLACK STYLE\n41.850 €¹\nFinanzierung ab 435 € mtl.\nUnfallfrei • EZ 12/2024 • 17.965 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Touran Move 1,5l TSI DSG AHK, 7-Sitzer",
+      "price_raw": "35.550 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "13300",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran Move 1,5l TSI DSG AHK, 7-Sitzer\n35.550 €¹\nFinanzierung ab 370 € mtl.\nUnfallfrei • EZ 06/2024 • 13.300 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Taigo R-Line BLACK STYLE Panorama",
+      "price_raw": "26.300 €¹",
+      "first_registration": "02/2024",
+      "mileage_km": "12672",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo R-Line BLACK STYLE Panorama\n26.300 €¹\nFinanzierung ab 274 € mtl.\nUnfallfrei • EZ 02/2024 • 12.672 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Variant 2.0 TSI 150 kW 4Motion Style",
+      "price_raw": "41.950 €¹",
+      "first_registration": "09/2025",
+      "mileage_km": "13355",
+      "power_kw": "150",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Variant 2.0 TSI 150 kW 4Motion Style\n41.950 €¹\nFinanzierung ab 437 € mtl.\nUnfallfrei • EZ 09/2025 • 13.355 km • 150 kW (204 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Golf 1.5 eTSI 110 kW Goal KAMERA",
+      "price_raw": "28.750 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "7765",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf 1.5 eTSI 110 kW Goal KAMERA\n28.750 €¹\nFinanzierung ab 299 € mtl.\nUnfallfrei • EZ 12/2024 • 7.765 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Touran Move R-LINE AHK 7-SITZER",
+      "price_raw": "34.350 €¹",
+      "first_registration": "12/2023",
+      "mileage_km": "6936",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran Move R-LINE AHK 7-SITZER\n34.350 €¹\nFinanzierung ab 358 € mtl.\nUnfallfrei • EZ 12/2023 • 6.936 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Tayron 1.5 eTSI 110 kW Life",
+      "price_raw": "38.800 €¹",
+      "first_registration": "08/2025",
+      "mileage_km": "17480",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tayron 1.5 eTSI 110 kW Life\n38.800 €¹\nFinanzierung ab 404 € mtl.\nUnfallfrei • EZ 08/2025 • 17.480 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Lim. 1.5 eTSI 85 kW Goal",
+      "price_raw": "28.750 €¹",
+      "first_registration": "08/2025",
+      "mileage_km": "8978",
+      "power_kw": "85",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Lim. 1.5 eTSI 85 kW Goal\n28.750 €¹\nFinanzierung ab 299 € mtl.\nUnfallfrei • EZ 08/2025 • 8.978 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Taigo R-Line KAMERA",
+      "price_raw": "27.650 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "13887",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo R-Line KAMERA\n27.650 €¹\nFinanzierung ab 288 € mtl.\nUnfallfrei • EZ 02/2025 • 13.887 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Passat Variant 2.0 TDI R-line Black Style",
+      "price_raw": "37.450 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "24840",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Passat Variant 2.0 TDI R-line Black Style\n37.450 €¹\nFinanzierung ab 390 € mtl.\nUnfallfrei • EZ 12/2024 • 24.840 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Tiguan 1.5 eTSI Goal PANORAMA, KAMERA",
+      "price_raw": "39.750 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "10180",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan 1.5 eTSI Goal PANORAMA, KAMERA\n39.750 €¹\nFinanzierung ab 414 € mtl.\nUnfallfrei • EZ 11/2024 • 10.180 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Variant 2.0 TDI R-Line BLACK STYLE",
+      "price_raw": "32.950 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "15173",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VIII Variant 2.0 TDI R-Line BLACK STYLE\n32.950 €¹\nFinanzierung ab 343 € mtl.\nUnfallfrei • EZ 12/2024 • 15.173 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen T-Roc R-Line BLACK STYLE",
+      "price_raw": "36.350 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "8342",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc R-Line BLACK STYLE\n36.350 €¹\nFinanzierung ab 378 € mtl.\nUnfallfrei • EZ 11/2024 • 8.342 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)211 5422475882",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)211 5422475882"
+    ],
+    "raw_modal_text": "Autohaus Clemens GmbH & Co. KG\n5 Sterne\n(5)\nAutohaus Clemens GmbH & Co. KG\nAdresse\nTiefenbroicher Weg 12\nDE-40472 Düsseldorf\nKontakt\nTel.: +49 (0)211 5422475882\nWir sprechen\nDeutsch\nBei mobile.de seit\n6 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,304 @@
+{
+  "haendler_id": "C0002277",
+  "slug": "AUTOSERVICELIEMKE",
+  "url": "https://home.mobile.de/AUTOSERVICELIEMKE",
+  "deep_scraped": true,
+  "telephone": "+4952079297878",
+  "rating_value": "4.9",
+  "review_count": "137",
+  "vehicle_count": 46,
+  "category_breakdown": {
+    "Pkw\n(43)": 21,
+    "Transporter oder Lkw bis 7,5 t\n(3)": 4
+  },
+  "vehicle_count_found": 25,
+  "vehicles": [
+    {
+      "title": "Ford Tourneo Connect ACTIVE SHZ LED CarPlay Kam Pano.",
+      "price_raw": "23.900 €",
+      "first_registration": "04/2024",
+      "mileage_km": "45309",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nFord Tourneo Connect ACTIVE SHZ LED CarPlay Kam Pano.\n23.900 €\nFinanzierung ab 195 € mtl.\nEZ 04/2024 • 45.309 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen Golf Variant HIGHLINE 1.5 DSG AHK SHZ CarPlay",
+      "price_raw": "18.990 €",
+      "first_registration": "03/2018",
+      "mileage_km": "87813",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Variant HIGHLINE 1.5 DSG AHK SHZ CarPlay\n18.990 €\nFinanzierung ab 155 € mtl.\nEZ 03/2018 • 87.813 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen Golf Variant Comfortline ACC LED CarPlay M&S Kam",
+      "price_raw": "16.750 €",
+      "first_registration": "10/2017",
+      "mileage_km": "89205",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Variant Comfortline ACC LED CarPlay M&S Kam\n16.750 €\nFinanzierung ab 137 € mtl.\nEZ 10/2017 • 89.205 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen Golf Variant JOIN DSG ACC NAVI SHZ CarPlay M&S",
+      "price_raw": "15.750 €",
+      "first_registration": "04/2018",
+      "mileage_km": "77282",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Variant JOIN DSG ACC NAVI SHZ CarPlay M&S\n15.750 €\nFinanzierung ab 129 € mtl.\nEZ 04/2018 • 77.282 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen Golf IQ.DRIVE DSG ACC NAV SHZ KAM PDC M&S CarPl.",
+      "price_raw": "17.490 €",
+      "first_registration": "05/2019",
+      "mileage_km": "72215",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf IQ.DRIVE DSG ACC NAV SHZ KAM PDC M&S CarPl.\n17.490 €\nFinanzierung ab 143 € mtl.\nEZ 05/2019 • 72.215 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen Tiguan Comfortline 4Motion AHK NAVI SHZ CarPlay",
+      "price_raw": "19.990 €",
+      "first_registration": "02/2017",
+      "mileage_km": "78417",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Comfortline 4Motion AHK NAVI SHZ CarPlay\n19.990 €\nFinanzierung ab 163 € mtl.\nEZ 02/2017 • 78.417 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen Golf JOIN 150PS NAVI SHZ CarPlay M&S PDC",
+      "price_raw": "16.990 €",
+      "first_registration": "09/2018",
+      "mileage_km": "58390",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf JOIN 150PS NAVI SHZ CarPlay M&S PDC\n16.990 €\nFinanzierung ab 139 € mtl.\nEZ 09/2018 • 58.390 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Porsche Macan Turbo Performance SportChrono BOSE Pano.",
+      "price_raw": "38.990 €",
+      "first_registration": "11/2017",
+      "mileage_km": "97096",
+      "power_kw": "324",
+      "power_hp": "441",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Macan Turbo Performance SportChrono BOSE Pano.\n38.990 €\nFinanzierung ab 318 € mtl.\nEZ 11/2017 • 97.096 km • 324 kW (441 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen T6 Multivan Comfortl. AHK 2xSchietür Stdhzg. M&S",
+      "price_raw": "33.990 €",
+      "first_registration": "03/2017",
+      "mileage_km": "72555",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6 Multivan Comfortl. AHK 2xSchietür Stdhzg. M&S\n33.990 €\nFinanzierung ab 277 € mtl.\nEZ 03/2017 • 72.555 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen T6 Multivan Comfortline 2x Schiebetür Stdhzg M&S",
+      "price_raw": "32.990 €",
+      "first_registration": "03/2017",
+      "mileage_km": "72555",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6 Multivan Comfortline 2x Schiebetür Stdhzg M&S\n32.990 €\nFinanzierung ab 269 € mtl.\nEZ 03/2017 • 72.555 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen Golf GTD IQ.Light Stdhzg CarPlay Sitzhzg HUD h/k",
+      "price_raw": "22.990 €",
+      "first_registration": "03/2022",
+      "mileage_km": "97008",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf GTD IQ.Light Stdhzg CarPlay Sitzhzg HUD h/k\n22.990 €\nFinanzierung ab 188 € mtl.\nEZ 03/2022 • 97.008 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Corvette C7 6.2 V8 AT8 Stingray Cabrio 2LT HUD KAM",
+      "price_raw": "44.490 €",
+      "first_registration": "12/2015",
+      "mileage_km": "100827",
+      "power_kw": "343",
+      "power_hp": "466",
+      "fuel_type": "Benzin",
+      "raw_text": "Corvette C7 6.2 V8 AT8 Stingray Cabrio 2LT HUD KAM\n44.490 €\nFinanzierung ab 363 € mtl.\nEZ 12/2015 • 100.827 km • 343 kW (466 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen T-Roc STYLE LED NAV SHZ TEL LaneAss. CarPlay M&S",
+      "price_raw": "15.490 €",
+      "first_registration": "07/2018",
+      "mileage_km": "47895",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc STYLE LED NAV SHZ TEL LaneAss. CarPlay M&S\n15.490 €\nFinanzierung ab 127 € mtl.\nEZ 07/2018 • 47.895 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen Tiguan 150PS DSG AHK NAV SHZ PDC KAM CarPlay LED",
+      "price_raw": "21.250 €",
+      "first_registration": "08/2018",
+      "mileage_km": "41880",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan 150PS DSG AHK NAV SHZ PDC KAM CarPlay LED\n21.250 €\nFinanzierung ab 174 € mtl.\nEZ 08/2018 • 41.880 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "BMW 520i Luxury Line G30 M5-Optik HUD SoftClose LED",
+      "price_raw": "19.990 €",
+      "first_registration": "02/2013",
+      "mileage_km": "145929",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 520i Luxury Line G30 M5-Optik HUD SoftClose LED\n19.990 €\nFinanzierung ab 163 € mtl.\nEZ 02/2013 • 145.929 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen Polo HIGHLINE R-line DSG NAV Tel CarPlay PDC LED",
+      "price_raw": "16.490 €",
+      "first_registration": "05/2021",
+      "mileage_km": "50472",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo HIGHLINE R-line DSG NAV Tel CarPlay PDC LED\n16.490 €\nFinanzierung ab 135 € mtl.\nEZ 05/2021 • 50.472 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Cupra Ateca LIMITED EDITION 360Grad CarPlay NAVI M&S",
+      "price_raw": "24.490 €",
+      "first_registration": "03/2020",
+      "mileage_km": "69807",
+      "power_kw": "221",
+      "power_hp": "300",
+      "fuel_type": "Benzin",
+      "raw_text": "Cupra Ateca LIMITED EDITION 360Grad CarPlay NAVI M&S\n24.490 €\nFinanzierung ab 200 € mtl.\nEZ 03/2020 • 69.807 km • 221 kW (300 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Ford C-Max TREND Sitzhzg. PDC beh.Lenkr. beh.WSS M&S",
+      "price_raw": "7.990 €",
+      "first_registration": "12/2016",
+      "mileage_km": "94329",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford C-Max TREND Sitzhzg. PDC beh.Lenkr. beh.WSS M&S\n7.990 €\nFinanzierung ab 66 € mtl.\nEZ 12/2016 • 94.329 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen T-Cross STYLE DSG NAV SHZ PDC M&S CarPlay",
+      "price_raw": "18.750 €",
+      "first_registration": "01/2020",
+      "mileage_km": "35893",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross STYLE DSG NAV SHZ PDC M&S CarPlay\n18.750 €\nFinanzierung ab 153 € mtl.\nEZ 01/2020 • 35.893 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Seat Leon STYLE 1.5 NAVI TEL CarPlay M&S",
+      "price_raw": "12.990 €",
+      "first_registration": "12/2019",
+      "mileage_km": "83378",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Leon STYLE 1.5 NAVI TEL CarPlay M&S\n12.990 €\nFinanzierung ab 106 € mtl.\nEZ 12/2019 • 83.378 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Volkswagen Golf Variant LIFE 1.5 eTSI AHK SHZ CarPlay M&S",
+      "price_raw": "21.990 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": "54501",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Variant LIFE 1.5 eTSI AHK SHZ CarPlay M&S\n21.990 €¹\nFinanzierung ab 180 € mtl.\nEZ 04/2025 • 54.501 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(43)"
+    },
+    {
+      "title": "Porsche Macan Turbo Performance SportChrono BOSE Pano.",
+      "price_raw": "38.990 €",
+      "first_registration": "11/2017",
+      "mileage_km": "97096",
+      "power_kw": "324",
+      "power_hp": "441",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nPorsche Macan Turbo Performance SportChrono BOSE Pano.\n38.990 €\nFinanzierung ab 318 € mtl.\nEZ 11/2017 • 97.096 km • 324 kW (441 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Renault Master III Kasten L3H2 KOMFORT NAVI TEL KAM PDC",
+      "price_raw": "16.798 € (Netto)¹",
+      "first_registration": "06/2023",
+      "mileage_km": "81510",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Master III Kasten L3H2 KOMFORT NAVI TEL KAM PDC\n16.798 € (Netto)¹\n19.990 € (Brutto)\nKastenwagen hoch + lang • EZ 06/2023 • 81.510 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter 416 CDI Abschleppwagen AHK Seilwinde",
+      "price_raw": "10.924 € (Netto)¹",
+      "first_registration": "03/2006",
+      "mileage_km": "224856",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter 416 CDI Abschleppwagen AHK Seilwinde\n10.924 € (Netto)¹\n13.000 € (Brutto)\nFinanzierung ab 138 € mtl.\nAbschleppwagen • EZ 03/2006 • 224.856 km • 115 kW (156 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Citroën Berlingo DRIVER 2x Schiebetür AHK CarPlay Kamera",
+      "price_raw": "9.000 € (Netto)¹",
+      "first_registration": "10/2019",
+      "mileage_km": "123296",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën Berlingo DRIVER 2x Schiebetür AHK CarPlay Kamera\n9.000 € (Netto)¹\n10.710 € (Brutto)\nFinanzierung ab 112 € mtl.\nKastenwagen • EZ 10/2019 • 123.296 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5207 958483768",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5207 958483768"
+    ],
+    "raw_modal_text": "Autoservice Liemke GmbH\n4.9 Sterne\n(137)\nKFZ-Meisterwerkstatt u. Gebrauchtwagenhandel\nAdresse\nKaunitzer Str. 340\nDE-33758 Schloß Holte-Stukenbrock\nKontakt\nTel.: +49 (0)5207 958483768\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n14 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

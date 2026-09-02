@@ -1,0 +1,94 @@
+{
+  "haendler_id": "C0002933",
+  "slug": "CarFlowViersen",
+  "url": "https://home.mobile.de/CarFlowViersen",
+  "deep_scraped": true,
+  "telephone": "+4915252605512",
+  "rating_value": "5",
+  "review_count": "3",
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Pkw\n(5)": 6
+  },
+  "vehicle_count_found": 6,
+  "vehicles": [
+    {
+      "title": "Opel Corsa D CATCH ME Tempomat | Sitzheiz. | Klima",
+      "price_raw": "3.599 €",
+      "first_registration": "05/2007",
+      "mileage_km": "101920",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nOpel Corsa D CATCH ME Tempomat | Sitzheiz. | Klima\n3.599 €\nFinanzierung ab 46 € mtl.\nEZ 05/2007 • 101.920 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Dacia Duster I Essentiel | Start/Stop | ECO-Modus",
+      "price_raw": "6.299 €",
+      "first_registration": "12/2017",
+      "mileage_km": "86008",
+      "power_kw": "84",
+      "power_hp": "114",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Duster I Essentiel | Start/Stop | ECO-Modus\n6.299 €\nFinanzierung ab 60 € mtl.\nEZ 12/2017 • 86.008 km • 84 kW (114 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Hyundai i10 | Sitzheiz. | Tempomat | PDC | TÜV bis 2028",
+      "price_raw": "8.899 €",
+      "first_registration": "12/2018",
+      "mileage_km": "28378",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 | Sitzheiz. | Tempomat | PDC | TÜV bis 2028\n8.899 €\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 12/2018 • 28.378 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Opel Corsa D CATCH ME Tempomat | Sitzheiz. | Klima",
+      "price_raw": "3.599 €",
+      "first_registration": "05/2007",
+      "mileage_km": "101920",
+      "power_kw": "59",
+      "power_hp": "80",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa D CATCH ME Tempomat | Sitzheiz. | Klima\n3.599 €\nFinanzierung ab 46 € mtl.\nEZ 05/2007 • 101.920 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Ford Ka Titanium | Klima | el. Fensterh. | TÜV 08/27",
+      "price_raw": "1.999 €",
+      "first_registration": "04/2009",
+      "mileage_km": "141418",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Ka Titanium | Klima | el. Fensterh. | TÜV 08/27\n1.999 €\nFinanzierung ab 39 € mtl.\nEZ 04/2009 • 141.418 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Peugeot 308 1.6 eHDi Limousine Urban Move Sondermodell",
+      "price_raw": "4.399 €",
+      "first_registration": "06/2011",
+      "mileage_km": "147545",
+      "power_kw": "82",
+      "power_hp": "111",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot 308 1.6 eHDi Limousine Urban Move Sondermodell\n4.399 €\nFinanzierung ab 42 € mtl.\nEZ 06/2011 • 147.545 km • 82 kW (111 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2162 547103207",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2162 547103207"
+    ],
+    "raw_modal_text": "Car Flow Viersen\n5 Sterne\n(3)\nCar Flow Viersen\nAdresse\nVorster Straße 58\nDE-41748 Viersen\nKontakt\nTel.: +49 (0)2162 547103207\nWir sprechen\nDeutsch, العربية, English\nBei mobile.de seit\n8 Monaten\nInternet\nhttps://www.carflow-viersen.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

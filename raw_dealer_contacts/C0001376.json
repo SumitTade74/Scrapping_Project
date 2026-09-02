@@ -1,0 +1,193 @@
+{
+  "haendler_id": "C0001376",
+  "slug": "AutohausAsberg",
+  "url": "https://home.mobile.de/AutohausAsberg",
+  "deep_scraped": true,
+  "telephone": "+4917632884101",
+  "rating_value": "4.9",
+  "review_count": "44",
+  "vehicle_count": 15,
+  "category_breakdown": {
+    "Pkw\n(15)": 15
+  },
+  "vehicle_count_found": 15,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz C 400 4Matic AMG LINE/BURM/MEMORY/LED/NIGHT",
+      "price_raw": "32.290 €",
+      "first_registration": "06/2019",
+      "mileage_km": "108000",
+      "power_kw": "245",
+      "power_hp": "333",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 400 4Matic AMG LINE/BURM/MEMORY/LED/NIGHT\n32.290 €\nFinanzierung ab 293 € mtl.\nUnfallfrei • EZ 06/2019 • 108.000 km • 245 kW (333 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Mercedes-Benz A180 Edition 19/AMBI/WIDESCREEN/NIGHT/KAM./TOTW.",
+      "price_raw": "19.790 €",
+      "first_registration": "11/2019",
+      "mileage_km": "86169",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A180 Edition 19/AMBI/WIDESCREEN/NIGHT/KAM./TOTW.\n19.790 €\nFinanzierung ab 180 € mtl.\nUnfallfrei • EZ 11/2019 • 86.169 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Mercedes-Benz E 200 Cabrio AMG LINE/MEMORY/WIDESC./NIGHT/LEDER",
+      "price_raw": "39.900 €",
+      "first_registration": "07/2021",
+      "mileage_km": "97000",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 200 Cabrio AMG LINE/MEMORY/WIDESC./NIGHT/LEDER\n39.900 €\nFinanzierung ab 362 € mtl.\nEZ 07/2021 • 97.000 km • 145 kW (197 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 350d 4M. Coupe AMG/PANO/H&K/NIGHT/360°/AHK",
+      "price_raw": "39.900 €",
+      "first_registration": "10/2017",
+      "mileage_km": "99740",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLE 350d 4M. Coupe AMG/PANO/H&K/NIGHT/360°/AHK\n39.900 €\nFinanzierung ab 362 € mtl.\nUnfallfrei • EZ 10/2017 • 99.740 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 220 d 4M. Coupe AMG/SDACH/DIGITAL/NIGHT/AHK",
+      "price_raw": "36.990 €",
+      "first_registration": "07/2019",
+      "mileage_km": "107900",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 220 d 4M. Coupe AMG/SDACH/DIGITAL/NIGHT/AHK\n36.990 €\nFinanzierung ab 335 € mtl.\nUnfallfrei • EZ 07/2019 • 107.900 km • 143 kW (194 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "NEUMercedes-Benz E 400d Limo 4Matic AMG/PANO/360°/TOTW/MBEAM",
+      "price_raw": "41.990 €",
+      "first_registration": "11/2020",
+      "mileage_km": "105850",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMercedes-Benz E 400d Limo 4Matic AMG/PANO/360°/TOTW/MBEAM\n41.990 €\nFinanzierung ab 381 € mtl.\nEZ 11/2020 • 105.850 km • 243 kW (330 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Mercedes-Benz E 220 d Limo AMG LINE/NGHT/PANO/TOTW/LED/WIDE",
+      "price_raw": "38.190 €",
+      "first_registration": "06/2021",
+      "mileage_km": "99500",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 220 d Limo AMG LINE/NGHT/PANO/TOTW/LED/WIDE\n38.190 €\nFinanzierung ab 346 € mtl.\nUnfallfrei • EZ 06/2021 • 99.500 km • 143 kW (194 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 300d Coupe 4M AMG/SDACH/DIGI/BURM/MEMO/360°",
+      "price_raw": "39.900 €",
+      "first_registration": "09/2019",
+      "mileage_km": "119000",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 300d Coupe 4M AMG/SDACH/DIGI/BURM/MEMO/360°\n39.900 €\nFinanzierung ab 362 € mtl.\nUnfallfrei • EZ 09/2019 • 119.000 km • 180 kW (245 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 350d Coupe 4Matic AMG/PANO/BURM/TOTW/WIDE",
+      "price_raw": "58.900 €",
+      "first_registration": "12/2020",
+      "mileage_km": "94500",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLE 350d Coupe 4Matic AMG/PANO/BURM/TOTW/WIDE\n58.900 €\nFinanzierung ab 534 € mtl.\nUnfallfrei • EZ 12/2020 • 94.500 km • 200 kW (272 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Mercedes-Benz C220 d Limo AMG/AVANGARDE/DISTR./KAMERA/",
+      "price_raw": "19.900 €",
+      "first_registration": "05/2019",
+      "mileage_km": "153000",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C220 d Limo AMG/AVANGARDE/DISTR./KAMERA/\n19.900 €\nFinanzierung ab 181 € mtl.\nEZ 05/2019 • 153.000 km • 143 kW (194 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Volvo XC90 R Design AWD/DIGITAL/HEADUP/MEMORY/360°/AHK",
+      "price_raw": "31.490 €",
+      "first_registration": "03/2018",
+      "mileage_km": "123000",
+      "power_kw": "173",
+      "power_hp": "235",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo XC90 R Design AWD/DIGITAL/HEADUP/MEMORY/360°/AHK\n31.490 €\nFinanzierung ab 286 € mtl.\nUnfallfrei • EZ 03/2018 • 123.000 km • 173 kW (235 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Mercedes-Benz GLS 400 d 4Matic AMG/PANO/BURM/7SITZ/HEADUP/360°",
+      "price_raw": "69.490 €",
+      "first_registration": "08/2020",
+      "mileage_km": "125500",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLS 400 d 4Matic AMG/PANO/BURM/7SITZ/HEADUP/360°\n69.490 €\nFinanzierung ab 630 € mtl.\nUnfallfrei • EZ 08/2020 • 125.500 km • 243 kW (330 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Land Rover Range Rover Sport HSE Dynamic/PANO/AHK/STHZ/TV",
+      "price_raw": "55.900 €",
+      "first_registration": "02/2018",
+      "mileage_km": "71490",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover Sport HSE Dynamic/PANO/AHK/STHZ/TV\n55.900 €\nFinanzierung ab 507 € mtl.\nUnfallfrei • EZ 02/2018 • 71.490 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Porsche Cayenne Coupe S Platinum SPORTD/HUD/PANO/STHZ/22",
+      "price_raw": "71.900 €",
+      "first_registration": "07/2022",
+      "mileage_km": "76102",
+      "power_kw": "324",
+      "power_hp": "441",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Cayenne Coupe S Platinum SPORTD/HUD/PANO/STHZ/22\n71.900 €\nFinanzierung ab 652 € mtl.\nEZ 07/2022 • 76.102 km • 324 kW (441 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Porsche Cayenne Coupe E-Hybrid MATRIX/ALLRADL./21\"/360°",
+      "price_raw": "62.900 €¹",
+      "first_registration": "03/2020",
+      "mileage_km": "90400",
+      "power_kw": "340",
+      "power_hp": "462",
+      "fuel_type": "Hybrid",
+      "raw_text": "Porsche Cayenne Coupe E-Hybrid MATRIX/ALLRADL./21\"/360°\n62.900 €¹\nFinanzierung ab 570 € mtl.\nUnfallfrei • EZ 03/2020 • 90.400 km • 340 kW (462 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)521 7598106955",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)521 7598106955"
+    ],
+    "raw_modal_text": "Autohaus Asberg\n4.9 Sterne\n(44)\nAutohaus Asberg\nAdresse\nMindener Straße 111-113\nDE-32547 Bad Oeynhausen\nKontakt\nTel.: +49 (0)521 7598106955\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n4 Jahren\nInternet\nhttps://autohaus-asberg.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

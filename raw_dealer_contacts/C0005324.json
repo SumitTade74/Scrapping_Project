@@ -1,0 +1,83 @@
+{
+  "haendler_id": "C0005324",
+  "slug": "MSAUTOMOBILEKOELN",
+  "url": "https://home.mobile.de/MSAUTOMOBILEKOELN",
+  "deep_scraped": true,
+  "telephone": "+491737497572",
+  "rating_value": "5",
+  "review_count": "5",
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Pkw\n(5)": 5
+  },
+  "vehicle_count_found": 5,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz C 43 AMG Aut. MATT/PERFOR-SCHALENSITZE/PANO/360°",
+      "price_raw": "44.990 €",
+      "first_registration": "01/2019",
+      "mileage_km": "64700",
+      "power_kw": "287",
+      "power_hp": "390",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 43 AMG Aut. MATT/PERFOR-SCHALENSITZE/PANO/360°\n44.990 €\nFinanzierung ab 477 € mtl.\nUnfallfrei • EZ 01/2019 • 64.700 km • 287 kW (390 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Land Rover Discovery 5 HSE TD6 Aut. 7 SITZE/PANO/KAMERA/AHK",
+      "price_raw": "31.750 €",
+      "first_registration": "03/2017",
+      "mileage_km": "79750",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Discovery 5 HSE TD6 Aut. 7 SITZE/PANO/KAMERA/AHK\n31.750 €\nFinanzierung ab 337 € mtl.\nUnfallfrei • EZ 03/2017 • 79.750 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "BMW 116 i Limousine 5-trg. XENON/NAVI/KLIMA/PDC/BLUE",
+      "price_raw": "6.950 €",
+      "first_registration": "03/2012",
+      "mileage_km": "145500",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 116 i Limousine 5-trg. XENON/NAVI/KLIMA/PDC/BLUE\n6.950 €\nFinanzierung ab 74 € mtl.\nEZ 03/2012 • 145.500 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Porsche Panamera 4 E-Hybrid Edition 10 PANO/SOFT/CHRONO",
+      "price_raw": "75.900 €",
+      "first_registration": "10/2020",
+      "mileage_km": "36500",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Hybrid",
+      "raw_text": "Porsche Panamera 4 E-Hybrid Edition 10 PANO/SOFT/CHRONO\n75.900 €\nFinanzierung ab 805 € mtl.\nUnfallfrei • EZ 10/2020 • 36.500 km • 243 kW (330 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "NEUMercedes-Benz E 350 CDI Limousine Aut. AMG Line /NAVI/KAMER/LE",
+      "price_raw": "9.900 €",
+      "first_registration": "01/2012",
+      "mileage_km": "295500",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMercedes-Benz E 350 CDI Limousine Aut. AMG Line /NAVI/KAMER/LE\n9.900 €\nFinanzierung ab 105 € mtl.\nEZ 01/2012 • 295.500 km • 195 kW (265 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)221 2926990917",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)221 2926990917"
+    ],
+    "raw_modal_text": "MS Automobile\n5 Sterne\n(5)\nMS Automobile\nMo - Fr. 09:00 - 18:00 Uhr / Sa. 10:00 - 15:00 Uhr\nAdresse\nNeusser Straße 774\nDE-50737 Köln\nKontakt\nTel.: +49 (0)221 2926990917\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n1 Jahr\nInternet\nhttps://www.instagram.com/msautomobilede/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

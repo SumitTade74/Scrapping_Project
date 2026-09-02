@@ -1,0 +1,27 @@
+{
+  "haendler_id": "C0002966",
+  "slug": "CarProfAutomobile",
+  "url": "https://home.mobile.de/CarProfAutomobile",
+  "deep_scraped": true,
+  "telephone": "+4915156150769",
+  "rating_value": "5",
+  "review_count": "103",
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 1515 6150769",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 1515 6150769"
+    ],
+    "raw_modal_text": "CarProf Automobile\n5 Sterne\n(103)\nCarProf Automobile\nAdresse\nPrinzeß-Luise-Straße 186\nDE-45479 Mülheim an der Ruhr\nKontakt\nTel.: +49 1515 6150769\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n5 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

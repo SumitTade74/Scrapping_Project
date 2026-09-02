@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0004154",
+  "slug": "HOMOELLE",
+  "url": "https://home.mobile.de/HOMOELLE",
+  "deep_scraped": true,
+  "telephone": "+49025615786",
+  "rating_value": "5",
+  "review_count": "494",
+  "vehicle_count": 20,
+  "category_breakdown": {
+    "Pkw\n(20)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz GLA 180 7G-DCT ''URBAN'' AHK 360°RFK LED PDC AL",
+      "price_raw": "17.950 €",
+      "first_registration": "04/2018",
+      "mileage_km": "86049",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLA 180 7G-DCT ''URBAN'' AHK 360°RFK LED PDC AL\n17.950 €\nFinanzierung ab 147 € mtl.\nUnfallfrei • EZ 04/2018 • 86.049 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 T 7G-TRO'' AVANTGARDE LED AHK PDC NAV ALU",
+      "price_raw": "16.950 €",
+      "first_registration": "03/2016",
+      "mileage_km": "105589",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 T 7G-TRO'' AVANTGARDE LED AHK PDC NAV ALU\n16.950 €\nFinanzierung ab 139 € mtl.\nEZ 03/2016 • 105.589 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz E 200 T 9G-Tronic AVANTGARDE AHK NAV PDC RFK LED",
+      "price_raw": "21.390 €",
+      "first_registration": "05/2017",
+      "mileage_km": "115748",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 200 T 9G-Tronic AVANTGARDE AHK NAV PDC RFK LED\n21.390 €\nFinanzierung ab 175 € mtl.\nUnfallfrei • EZ 05/2017 • 115.748 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen Touran 1.4 TSI DSG ''SOUND'' AHK PDC RFK AHK LED",
+      "price_raw": "19.950 €",
+      "first_registration": "02/2018",
+      "mileage_km": "96685",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran 1.4 TSI DSG ''SOUND'' AHK PDC RFK AHK LED\n19.950 €\nFinanzierung ab 163 € mtl.\nEZ 02/2018 • 96.685 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen Golf 1.5 eTSI ''LIFE'' DSG NAV LED RFK LM STHZ P",
+      "price_raw": "17.450 €¹",
+      "first_registration": "01/2022",
+      "mileage_km": "103758",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf 1.5 eTSI ''LIFE'' DSG NAV LED RFK LM STHZ P\n17.450 €¹\nFinanzierung ab 143 € mtl.\nEZ 01/2022 • 103.758 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Audi A3 Lim Design 30 S-tronic STANDH. NAVI BC LM MFL",
+      "price_raw": "18.450 €",
+      "first_registration": "07/2018",
+      "mileage_km": "68703",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 Lim Design 30 S-tronic STANDH. NAVI BC LM MFL\n18.450 €\nFinanzierung ab 151 € mtl.\nUnfallfrei • EZ 07/2018 • 68.703 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz A 200 7G-DCT AMG LINE KAMERA NIGHT PDC LED ALU19",
+      "price_raw": "22.990 €",
+      "first_registration": "10/2018",
+      "mileage_km": "43968",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 200 7G-DCT AMG LINE KAMERA NIGHT PDC LED ALU19\n22.990 €\nFinanzierung ab 188 € mtl.\nUnfallfrei • EZ 10/2018 • 43.968 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 220 d 4M AMG-LINE AHK NAV LM 19 RFK 360° LED",
+      "price_raw": "26.650 €",
+      "first_registration": "10/2017",
+      "mileage_km": "128907",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 220 d 4M AMG-LINE AHK NAV LM 19 RFK 360° LED\n26.650 €\nFinanzierung ab 218 € mtl.\nEZ 10/2017 • 128.907 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen Tiguan 2.0 TSI 4M DSG HIGHL AHK PANO LED RFK PDC",
+      "price_raw": "25.450 €",
+      "first_registration": "03/2019",
+      "mileage_km": "50989",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan 2.0 TSI 4M DSG HIGHL AHK PANO LED RFK PDC\n25.450 €\nFinanzierung ab 208 € mtl.\nUnfallfrei • EZ 03/2019 • 50.989 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz T 180 ''Edition'' 7G-Tronic NAV PDC RFK LED TWA",
+      "price_raw": "23.450 €",
+      "first_registration": "02/2023",
+      "mileage_km": "60987",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz T 180 ''Edition'' 7G-Tronic NAV PDC RFK LED TWA\n23.450 €\nFinanzierung ab 191 € mtl.\nUnfallfrei • EZ 02/2023 • 60.987 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen T-Roc IQ.DRIVE 4M 2.0 TDI DSG AHK NAV NBA ACC RF",
+      "price_raw": "18.990 €",
+      "first_registration": "07/2019",
+      "mileage_km": "112993",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T-Roc IQ.DRIVE 4M 2.0 TDI DSG AHK NAV NBA ACC RF\n18.990 €\nFinanzierung ab 155 € mtl.\nUnfallfrei • EZ 07/2019 • 112.993 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz C 200 d T Avantgarde 9G LED AHK RFK LED PDC NAV",
+      "price_raw": "28.450 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "77158",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C 200 d T Avantgarde 9G LED AHK RFK LED PDC NAV\n28.450 €¹\nFinanzierung ab 232 € mtl.\nUnfallfrei • EZ 04/2023 • 77.158 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen up! GTI 1.0 TSI RFK ALU 17° BC PDC NSW Tempomat",
+      "price_raw": "15.890 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "52818",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen up! GTI 1.0 TSI RFK ALU 17° BC PDC NSW Tempomat\n15.890 €¹\nFinanzierung ab 130 € mtl.\nEZ 04/2022 • 52.818 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz EQA 250 AMG NIGHT-P. PANO LM RFK 360° NAV AHK LE",
+      "price_raw": "31.450 €",
+      "first_registration": "05/2022",
+      "mileage_km": "69455",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Elektro",
+      "raw_text": "Mercedes-Benz EQA 250 AMG NIGHT-P. PANO LM RFK 360° NAV AHK LE\n31.450 €\nFinanzierung ab 257 € mtl.\nUnfallfrei • EZ 05/2022 • 69.455 km • 140 kW (190 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen Taigo 1.0 TSI DSG ''MOVE'' LED LM ACC DC APP-C G",
+      "price_raw": "21.950 €¹",
+      "first_registration": "02/2024",
+      "mileage_km": "22989",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo 1.0 TSI DSG ''MOVE'' LED LM ACC DC APP-C G\n21.950 €¹\nFinanzierung ab 179 € mtl.\nUnfallfrei • EZ 02/2024 • 22.989 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Skoda Kamiq 1.0 TSI ''Ambition Tour'' ALU RFK PDC NAV",
+      "price_raw": "20.950 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "42066",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Kamiq 1.0 TSI ''Ambition Tour'' ALU RFK PDC NAV\n20.950 €¹\nFinanzierung ab 171 € mtl.\nEZ 04/2023 • 42.066 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 220 d SB 8G-DCT AHK LED NAVI KAMERA ALU19°",
+      "price_raw": "17.950 €",
+      "first_registration": "02/2020",
+      "mileage_km": "176975",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz CLA 220 d SB 8G-DCT AHK LED NAVI KAMERA ALU19°\n17.950 €\nFinanzierung ab 147 € mtl.\nUnfallfrei • EZ 02/2020 • 176.975 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen T-Roc 2.0 TDI BLACK-STYLE R-LINE LED AHK PANO RF",
+      "price_raw": "31.650 €",
+      "first_registration": "03/2024",
+      "mileage_km": "30438",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T-Roc 2.0 TDI BLACK-STYLE R-LINE LED AHK PANO RF\n31.650 €\nFinanzierung ab 258 € mtl.\nUnfallfrei • EZ 03/2024 • 30.438 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Seat Ibiza 1.0 DSG FR Pro Black Edition RFK LED NAV S",
+      "price_raw": "18.480 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "24900",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Ibiza 1.0 DSG FR Pro Black Edition RFK LED NAV S\n18.480 €¹\nFinanzierung ab 151 € mtl.\nEZ 02/2023 • 24.900 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Seat Arona 1.0 TSI DSG ''FR'' RFK PDC LED NAV ACC SHZ",
+      "price_raw": "19.950 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "13258",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Arona 1.0 TSI DSG ''FR'' RFK PDC LED NAV ACC SHZ\n19.950 €¹\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 05/2023 • 13.258 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2561 446920230",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2561 446920230"
+    ],
+    "raw_modal_text": "Autohaus A. Homölle GmbH\n5 Sterne\n(494)\nseit 1975 Autohaus A. Homölle GmbH\nDas freundliche Autohaus im Westmünsterland\n\n** * Seit 1975 Autohaus.A.Homölle\n\nWir haben Zugriff auf über 12.000 Jahreswagen / Dienstfahrzeuge der Daimler AG\n\nweitere Jahreswagen von Audi Opel Seat und VW\n\nhttp://www.homoelle.de\n\n**\n\nWerkstatt des Vertrauens 2008 / 2009 ausgewählt vom Autofahrer\n\nKFZ-Meisterwerkstatt\n\nReparaturen aller Art\n\nPartnerwerkstatt der LVM Versicherung\n\nDas Autohaus A. Homölle in Heek bietet seinen gewerblichen und privaten Kunden eine breite Auswahl an Neu- und Gebrauchtwagen aller Fabrikate und Fahrzeugklassen.\nAdresse\nKapellenhook 56\nDE-48619 Heek\nKontakt\nTel.: +49 (0)2561 446920230\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n26 Jahren\nInternet\nhttps://www.homoelle.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

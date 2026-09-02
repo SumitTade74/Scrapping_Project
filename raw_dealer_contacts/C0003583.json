@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0003583",
+  "slug": "FAHRZEUGHANDELHARTWIGALLRADGARAGEDE",
+  "url": "https://home.mobile.de/FAHRZEUGHANDELHARTWIGALLRADGARAGEDE",
+  "deep_scraped": true,
+  "telephone": "+491775250025",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Ford Ranger Wildtrak 2.0 Eco 4x4",
+      "price_raw": "39.500 €¹",
+      "first_registration": "08/2023",
+      "mileage_km": "29000",
+      "power_kw": "151",
+      "power_hp": "205",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Ranger Wildtrak 2.0 Eco 4x4\n39.500 €¹\nFinanzierung ab 419 € mtl.\nUnfallfrei • EZ 08/2023 • 29.000 km • 151 kW (205 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)221 29271125",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)221 29271125"
+    ],
+    "raw_modal_text": "allradgarage.de\nallradgarage.de\nDanke für Ihr Interesse, bitte bedenken Sie vor einer Kontaktaufnahme, dass Ihre Daten auf Grundlage der aktuellen Datenschutz-Grundverordnung (DSGVO) ggf. verarbeitet werden!\nAdresse\nSeyengasse 1a\nDE-50678 Köln\nKontakt\nTel.: +49 (0)221 29271125\nWir sprechen\nDeutsch, Français, English\nBei mobile.de seit\n9 Jahren\nInternet\nhttps://www.allradgarage.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

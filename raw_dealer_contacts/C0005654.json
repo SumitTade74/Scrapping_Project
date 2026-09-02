@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0005654",
+  "slug": "PMBielefeldBielefeld",
+  "url": "https://home.mobile.de/PMBielefeldBielefeld",
+  "deep_scraped": true,
+  "telephone": "+4917632107235",
+  "rating_value": "5",
+  "review_count": "116",
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz S 400 d 4Matic LANG AMG NIGHT FIRST CLASS",
+      "price_raw": "99.900 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "75000",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz S 400 d 4Matic LANG AMG NIGHT FIRST CLASS\n99.900 €¹\nFinanzierung ab 1.039 € mtl.\nEZ 07/2023 • 75.000 km • 243 kW (330 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "BMW 318 d Advantage SCHECKHEFT VOLL",
+      "price_raw": "17.900 €",
+      "first_registration": "07/2021",
+      "mileage_km": "212000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 318 d Advantage SCHECKHEFT VOLL\n17.900 €\nFinanzierung ab 190 € mtl.\nEZ 07/2021 • 212.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Audi A4 Avant quattro design",
+      "price_raw": "14.900 €",
+      "first_registration": "04/2016",
+      "mileage_km": "221000",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A4 Avant quattro design\n14.900 €\nFinanzierung ab 158 € mtl.\nEZ 04/2016 • 221.000 km • 200 kW (272 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)521 1639191263",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)521 1639191263"
+    ],
+    "raw_modal_text": "Prestige Motors\n5 Sterne\n(116)\nPrestige Motors\nLUXURY & QUALITY CAR BOUTIQUE\nAdresse\nHenleinstr 2\nDE-33689 Bielefeld\nKontakt\nTel.: +49 (0)521 1639191263\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n10 Jahren\nInternet\nhttps://www.prestigemotors-bielefeld.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

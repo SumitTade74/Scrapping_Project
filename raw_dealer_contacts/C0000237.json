@@ -1,0 +1,274 @@
+{
+  "haendler_id": "C0000237",
+  "slug": "3HAUTOMOBILEGMBH",
+  "url": "https://home.mobile.de/3HAUTOMOBILEGMBH",
+  "deep_scraped": true,
+  "telephone": "+492241252090",
+  "rating_value": "4.6",
+  "review_count": "116",
+  "vehicle_count": 33,
+  "category_breakdown": {
+    "Pkw\n(30)": 20,
+    "Transporter oder Lkw bis 7,5 t\n(3)": 3
+  },
+  "vehicle_count_found": 23,
+  "vehicles": [
+    {
+      "title": "NEUOpel Astra K 1.4 Turbo Dynamic NAVI*SHZ*LHZ*KAMERA*PD",
+      "price_raw": "9.290 €",
+      "first_registration": "09/2016",
+      "mileage_km": "92500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUOpel Astra K 1.4 Turbo Dynamic NAVI*SHZ*LHZ*KAMERA*PD\n9.290 €\nFinanzierung ab 99 € mtl.\nUnfallfrei • EZ 09/2016 • 92.500 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "NEULexus NX 300h Amazing Edition *SHZ*LHZ*KAMERA*",
+      "price_raw": "27.490 €",
+      "first_registration": "09/2020",
+      "mileage_km": "90000",
+      "power_kw": "114",
+      "power_hp": "155",
+      "fuel_type": "Benzin",
+      "raw_text": "NEULexus NX 300h Amazing Edition *SHZ*LHZ*KAMERA*\n27.490 €\nFinanzierung ab 292 € mtl.\nUnfallfrei • EZ 09/2020 • 90.000 km • 114 kW (155 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Renault Koleos Initiale *SHZ*LHZ*MASSAGE*SITZKLIMA*",
+      "price_raw": "19.990 €",
+      "first_registration": "11/2020",
+      "mileage_km": "67000",
+      "power_kw": "116",
+      "power_hp": "158",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Koleos Initiale *SHZ*LHZ*MASSAGE*SITZKLIMA*\n19.990 €\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 11/2020 • 67.000 km • 116 kW (158 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Toyota Yaris 1.5-l Comfort *KAMERA*BT*SpurH.*ISOFIX*",
+      "price_raw": "11.990 €",
+      "first_registration": "08/2019",
+      "mileage_km": "133000",
+      "power_kw": "82",
+      "power_hp": "111",
+      "fuel_type": "Benzin",
+      "raw_text": "Toyota Yaris 1.5-l Comfort *KAMERA*BT*SpurH.*ISOFIX*\n11.990 €\nFinanzierung ab 128 € mtl.\nUnfallfrei • EZ 08/2019 • 133.000 km • 82 kW (111 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Astra L Elegance 5-türig*KAMERA*PDC*CarPlay*",
+      "price_raw": "19.490 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "46047",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra L Elegance 5-türig*KAMERA*PDC*CarPlay*\n19.490 €¹\nFinanzierung ab 207 € mtl.\nUnfallfrei • EZ 06/2023 • 46.047 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Mokka GS *KAMERA*PDC*LHZ*SHZ*CARPLAY*SpurH.*",
+      "price_raw": "19.490 €¹",
+      "first_registration": "01/2024",
+      "mileage_km": "49950",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka GS *KAMERA*PDC*LHZ*SHZ*CARPLAY*SpurH.*\n19.490 €¹\nFinanzierung ab 207 € mtl.\nUnfallfrei • EZ 01/2024 • 49.950 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Mokka 1.2 Turbo GS *SHZ*LHZ*KAMERA*NAVI*",
+      "price_raw": "19.990 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "44650",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka 1.2 Turbo GS *SHZ*LHZ*KAMERA*NAVI*\n19.990 €¹\nFinanzierung ab 208 € mtl.\nUnfallfrei • EZ 05/2024 • 44.650 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Corsa *KAMERA*SHZ*LHZ*CARPLAY*PDC*KLIMA*SpurH.",
+      "price_raw": "15.190 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "39716",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa *KAMERA*SHZ*LHZ*CARPLAY*PDC*KLIMA*SpurH.\n15.190 €¹\nFinanzierung ab 158 € mtl.\nUnfallfrei • EZ 05/2023 • 39.716 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Crossland Elegance *SHZ*LHZ*NAVI*KAMERA*",
+      "price_raw": "17.490 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "36500",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Crossland Elegance *SHZ*LHZ*NAVI*KAMERA*\n17.490 €¹\nFinanzierung ab 182 € mtl.\nUnfallfrei • EZ 06/2024 • 36.500 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Mokka ULTIMATE *KAMERA*NAVI*SpurH*PDC*KLIMA*",
+      "price_raw": "18.990 €¹",
+      "first_registration": "01/2024",
+      "mileage_km": "30833",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka ULTIMATE *KAMERA*NAVI*SpurH*PDC*KLIMA*\n18.990 €¹\nFinanzierung ab 202 € mtl.\nUnfallfrei • EZ 01/2024 • 30.833 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Mokka 1.2 Turbo Elegance *SHZ*LHZ*KAMERA*CARPLAY",
+      "price_raw": "18.990 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "32400",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka 1.2 Turbo Elegance *SHZ*LHZ*KAMERA*CARPLAY\n18.990 €¹\nFinanzierung ab 202 € mtl.\nUnfallfrei • EZ 06/2024 • 32.400 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Mokka ULTIMATE 1.2 *NAVI*PDC*KAMERA*CARPLAY*",
+      "price_raw": "20.390 €¹",
+      "first_registration": "01/2024",
+      "mileage_km": "26664",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka ULTIMATE 1.2 *NAVI*PDC*KAMERA*CARPLAY*\n20.390 €¹\nFinanzierung ab 217 € mtl.\nUnfallfrei • EZ 01/2024 • 26.664 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Mokka 1.2 Turbo Ultimate *SHZ*LHZ*KAMERA*",
+      "price_raw": "21.490 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "26976",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka 1.2 Turbo Ultimate *SHZ*LHZ*KAMERA*\n21.490 €¹\nFinanzierung ab 224 € mtl.\nUnfallfrei • EZ 06/2024 • 26.976 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Grandland. GS. 1.2 Direct Inje *NAVI*SHZ*LHZ*KAM",
+      "price_raw": "22.990 €¹",
+      "first_registration": "01/2024",
+      "mileage_km": "23239",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Grandland. GS. 1.2 Direct Inje *NAVI*SHZ*LHZ*KAM\n22.990 €¹\nFinanzierung ab 244 € mtl.\nUnfallfrei • EZ 01/2024 • 23.239 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Grandland GS 1.2 *NAVI*SHZ*LHZ*KAM*",
+      "price_raw": "22.990 €¹",
+      "first_registration": "01/2024",
+      "mileage_km": "21728",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Grandland GS 1.2 *NAVI*SHZ*LHZ*KAM*\n22.990 €¹\nFinanzierung ab 244 € mtl.\nUnfallfrei • EZ 01/2024 • 21.728 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Mokka 1.2 Turbo GS *SHZ*LHZ*KAMERA*SpurH.*",
+      "price_raw": "21.490 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "23800",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka 1.2 Turbo GS *SHZ*LHZ*KAMERA*SpurH.*\n21.490 €¹\nFinanzierung ab 228 € mtl.\nUnfallfrei • EZ 06/2024 • 23.800 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Mokka 1.2 Turbo 96kW Elegance AUT Fernlichtass.",
+      "price_raw": "20.990 €¹",
+      "first_registration": "07/2024",
+      "mileage_km": "21800",
+      "power_kw": "96",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka 1.2 Turbo 96kW Elegance AUT Fernlichtass.\n20.990 €¹\nFinanzierung ab 223 € mtl.\nUnfallfrei • EZ 07/2024 • 21.800 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Mokka 1.2 Turbo GS *SHZ*LHZ*KAMERA*SpurH.*",
+      "price_raw": "21.990 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "18950",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka 1.2 Turbo GS *SHZ*LHZ*KAMERA*SpurH.*\n21.990 €¹\nFinanzierung ab 234 € mtl.\nUnfallfrei • EZ 05/2024 • 18.950 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Smart EQ fortwo Coupe *SHZ*BT*TEMPOMAT*SpurH.*",
+      "price_raw": "11.990 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "42100",
+      "power_kw": "0",
+      "power_hp": "0",
+      "fuel_type": "Elektro",
+      "raw_text": "Smart EQ fortwo Coupe *SHZ*BT*TEMPOMAT*SpurH.*\n11.990 €¹\nFinanzierung ab 125 € mtl.\nUnfallfrei • EZ 06/2022 • 42.100 km • 0 kW (0 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Opel Corsa 1.2 Direct Injection Tur AUT Fernlichtass.",
+      "price_raw": "19.990 €¹",
+      "first_registration": "07/2024",
+      "mileage_km": "2700",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa 1.2 Direct Injection Tur AUT Fernlichtass.\n19.990 €¹\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 07/2024 • 2.700 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(30)"
+    },
+    {
+      "title": "Ford Transit Courier",
+      "price_raw": "6.639 € (Netto)¹",
+      "first_registration": "09/2016",
+      "mileage_km": "92500",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Transit Courier\n6.639 € (Netto)¹\n7.900 € (Brutto)\nFinanzierung ab 84 € mtl.\nKastenwagen • EZ 09/2016 • 92.500 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Ford Transit Custom DynLicht Fernlichtass. Kam. Navi",
+      "price_raw": "21.000 € (Netto)¹",
+      "first_registration": "02/2023",
+      "mileage_km": "44800",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Custom DynLicht Fernlichtass. Kam. Navi\n21.000 € (Netto)¹\n24.990 € (Brutto)\nFinanzierung ab 265 € mtl.\nKastenwagen • EZ 02/2023 • 44.800 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    },
+    {
+      "title": "Toyota Proace Max Meister L2H2 140PS Diesel *Gewerbe*",
+      "price_raw": "29.176 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "104",
+      "power_hp": "141",
+      "fuel_type": "Diesel",
+      "raw_text": "Toyota Proace Max Meister L2H2 140PS Diesel *Gewerbe*\n29.176 € (Netto)¹\n34.720 € (Brutto)\nFinanzierung ab 369 € mtl.\nNeufahrzeug • Kastenwagen • 104 kW (141 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": false
+  },
+  "confirmed_zero_listings": false
+}

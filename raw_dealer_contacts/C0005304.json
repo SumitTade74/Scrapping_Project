@@ -1,0 +1,72 @@
+{
+  "haendler_id": "C0005304",
+  "slug": "MRAAUTOMIFO",
+  "url": "https://home.mobile.de/MRAAUTOMIFO",
+  "deep_scraped": true,
+  "telephone": "+4901727685359",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 4,
+  "category_breakdown": {
+    "Pkw\n(4)": 4
+  },
+  "vehicle_count_found": 4,
+  "vehicles": [
+    {
+      "title": "Citroën C3 Picasso Exclusive",
+      "price_raw": "4.299 €",
+      "first_registration": "02/2011",
+      "mileage_km": "76363",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 Picasso Exclusive\n4.299 €\nFinanzierung ab 46 € mtl.\nEZ 02/2011 • 76.363 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "NEUOpel Combo D Kasten L1H1 2,2t",
+      "price_raw": "3.999 €",
+      "first_registration": "10/2012",
+      "mileage_km": "131185",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUOpel Combo D Kasten L1H1 2,2t\n3.999 €\nFinanzierung ab 43 € mtl.\nEZ 10/2012 • 131.185 km • 66 kW (90 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "Citroën DS5 SportChic",
+      "price_raw": "3.199 €",
+      "first_registration": "05/2011",
+      "mileage_km": "171420",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën DS5 SportChic\n3.199 €\nFinanzierung ab 34 € mtl.\nBeschädigt • Nicht fahrtauglich • EZ 05/2011 • 171.420 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "Volkswagen Touran Trendline",
+      "price_raw": "2.499 €",
+      "first_registration": "04/2008",
+      "mileage_km": "250578",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Touran Trendline\n2.499 €\nFinanzierung ab 47 € mtl.\nEZ 04/2008 • 250.578 km • 77 kW (105 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2572 967051900",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2572 967051900"
+    ],
+    "raw_modal_text": "MIFO AUTOHANDEL\nMRA Auto Mifo\nAdresse\nTauben Straße 40\nDE-48282 Emsdetten\nKontakt\nTel.: +49 (0)2572 967051900\nWir sprechen\nDeutsch\nBei mobile.de seit\n10 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

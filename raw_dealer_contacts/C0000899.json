@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0000899",
+  "slug": "AUTO2000ImportExportGmbHUnna",
+  "url": "https://home.mobile.de/AUTO2000ImportExportGmbHUnna",
+  "deep_scraped": true,
+  "telephone": "+4917630309321",
+  "rating_value": "4.6",
+  "review_count": "3",
+  "vehicle_count": 23,
+  "category_breakdown": {
+    "Pkw\n(23)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Audi A4 Avant 35 TFSI S-LINE/Matrix/Leder/14277netto",
+      "price_raw": "16.990 €¹",
+      "first_registration": "04/2021",
+      "mileage_km": "158300",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A4 Avant 35 TFSI S-LINE/Matrix/Leder/14277netto\n16.990 €¹\nFinanzierung ab 181 € mtl.\nUnfallfrei • EZ 04/2021 • 158.300 km • 110 kW (150 PS) • Benzin\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volvo V90 Cross Country D5 AWD/Leder/ACC/17395netto",
+      "price_raw": "20.700 €¹",
+      "first_registration": "03/2018",
+      "mileage_km": "143070",
+      "power_kw": "173",
+      "power_hp": "235",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo V90 Cross Country D5 AWD/Leder/ACC/17395netto\n20.700 €¹\nFinanzierung ab 220 € mtl.\nUnfallfrei • EZ 03/2018 • 143.070 km • 173 kW (235 PS) • Diesel\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Passat R-LINE 1.5TSI DSG/Leder/Matrix/13437netto",
+      "price_raw": "15.990 €¹",
+      "first_registration": "10/2020",
+      "mileage_km": "178900",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Passat R-LINE 1.5TSI DSG/Leder/Matrix/13437netto\n15.990 €¹\nFinanzierung ab 170 € mtl.\nUnfallfrei • EZ 10/2020 • 178.900 km • 110 kW (150 PS) • Benzin\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Golf VIII R-Line/ACC/Sportsitze/Kamera/12597nett",
+      "price_raw": "14.989 €¹",
+      "first_registration": "07/2021",
+      "mileage_km": "188500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII R-Line/ACC/Sportsitze/Kamera/12597nett\n14.989 €¹\nFinanzierung ab 159 € mtl.\nUnfallfrei • EZ 07/2021 • 188.500 km • 110 kW (150 PS) • Benzin\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Audi A3 Limousine 35 TFSI S-Tronic/Matrix/13269netto",
+      "price_raw": "15.790 €¹",
+      "first_registration": "11/2020",
+      "mileage_km": "184600",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 Limousine 35 TFSI S-Tronic/Matrix/13269netto\n15.790 €¹\nFinanzierung ab 165 € mtl.\nUnfallfrei • EZ 11/2020 • 184.600 km • 110 kW (150 PS) • Benzin\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen ID.4 Pro Performance 150kW 1st Max/HUD/18311nett",
+      "price_raw": "21.790 €¹",
+      "first_registration": "12/2020",
+      "mileage_km": "157200",
+      "power_kw": "150",
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen ID.4 Pro Performance 150kW 1st Max/HUD/18311nett\n21.790 €¹\nFinanzierung ab 227 € mtl.\nUnfallfrei • EZ 12/2020 • 157.200 km • 150 kW (204 PS) • Elektro\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen ID.7 Pro 210kW/HUD/Memory/Matrix/32353netto",
+      "price_raw": "38.500 €¹",
+      "first_registration": "01/2024",
+      "mileage_km": "39000",
+      "power_kw": "210",
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen ID.7 Pro 210kW/HUD/Memory/Matrix/32353netto\n38.500 €¹\nFinanzierung ab 401 € mtl.\nUnfallfrei • EZ 01/2024 • 39.000 km • 210 kW (286 PS) • Elektro\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "BMW iX3 M Sport/Facelift/SOH96,2%/ACC/Kam/23950netto",
+      "price_raw": "28.500 €¹",
+      "first_registration": "01/2023",
+      "mileage_km": "184600",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Elektro",
+      "raw_text": "BMW iX3 M Sport/Facelift/SOH96,2%/ACC/Kam/23950netto\n28.500 €¹\nFinanzierung ab 303 € mtl.\nUnfallfrei • EZ 01/2023 • 184.600 km • 210 kW (286 PS) • Elektro\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volvo V60 Cross Country B5 AWD/Leder/Kamera/15958netto",
+      "price_raw": "18.990 €¹",
+      "first_registration": "10/2020",
+      "mileage_km": "199000",
+      "power_kw": "184",
+      "power_hp": "250",
+      "fuel_type": "Benzin",
+      "raw_text": "Volvo V60 Cross Country B5 AWD/Leder/Kamera/15958netto\n18.990 €¹\nFinanzierung ab 198 € mtl.\nUnfallfrei • EZ 10/2020 • 199.000 km • 184 kW (250 PS) • Benzin\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Golf VIII 1.5 eTSI R-Line DSG/ACC/Kam/12597netto",
+      "price_raw": "14.990 €¹",
+      "first_registration": "06/2021",
+      "mileage_km": "232000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII 1.5 eTSI R-Line DSG/ACC/Kam/12597netto\n14.990 €¹\nFinanzierung ab 156 € mtl.\nUnfallfrei • EZ 06/2021 • 232.000 km • 96 kW (131 PS) • Benzin\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Seat Leon Sportstourer Style 1.5 TSi/ACC/LED/8992nett",
+      "price_raw": "10.700 €¹",
+      "first_registration": "10/2020",
+      "mileage_km": "200000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Leon Sportstourer Style 1.5 TSi/ACC/LED/8992nett\n10.700 €¹\nFinanzierung ab 112 € mtl.\nUnfallfrei • EZ 10/2020 • 200.000 km • 96 kW (131 PS) • Benzin\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Ford Mustang Mach-E/SOH92,5%/360°/B&O/16798netto",
+      "price_raw": "19.990 €¹",
+      "first_registration": "07/2021",
+      "mileage_km": "173400",
+      "power_kw": "198",
+      "power_hp": "269",
+      "fuel_type": "Elektro",
+      "raw_text": "Ford Mustang Mach-E/SOH92,5%/360°/B&O/16798netto\n19.990 €¹\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 07/2021 • 173.400 km • 198 kW (269 PS) • Elektro\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Audi A6 Avant 50TFSIe quattro S-Line/360°/ACC/18479ne",
+      "price_raw": "21.990 €¹",
+      "first_registration": "07/2021",
+      "mileage_km": "196500",
+      "power_kw": "220",
+      "power_hp": "299",
+      "fuel_type": "Hybrid",
+      "raw_text": "Audi A6 Avant 50TFSIe quattro S-Line/360°/ACC/18479ne\n21.990 €¹\nFinanzierung ab 234 € mtl.\nUnfallfrei • EZ 07/2021 • 196.500 km • 220 kW (299 PS) • Hybrid (Benzin/Elektro)\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volvo XC40 R Design P8 Electric AWD/Leder/17218netto",
+      "price_raw": "20.490 €¹",
+      "first_registration": "12/2020",
+      "mileage_km": "182000",
+      "power_kw": "300",
+      "power_hp": "408",
+      "fuel_type": "Electric",
+      "raw_text": "Volvo XC40 R Design P8 Electric AWD/Leder/17218netto\n20.490 €¹\nFinanzierung ab 218 € mtl.\nUnfallfrei • EZ 12/2020 • 182.000 km • 300 kW (408 PS) • Elektro\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Ford Mustang Mach-E 75kWh RWD/SOH92,5%/16798netto",
+      "price_raw": "19.990 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "180100",
+      "power_kw": "75",
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "Ford Mustang Mach-E 75kWh RWD/SOH92,5%/16798netto\n19.990 €¹\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 05/2021 • 180.100 km • 198 kW (269 PS) • Elektro\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Skoda Enyaq 60 Loft/SOH93,1%/Teilleder/ACC/14950netto",
+      "price_raw": "17.790 €¹",
+      "first_registration": "12/2021",
+      "mileage_km": "176900",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Elektro",
+      "raw_text": "Skoda Enyaq 60 Loft/SOH93,1%/Teilleder/ACC/14950netto\n17.790 €¹\nFinanzierung ab 189 € mtl.\nUnfallfrei • EZ 12/2021 • 176.900 km • 132 kW (179 PS) • Elektro\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Seat Leon Sportstourer FR 1.5 TSI/ACC/LED/8992netto",
+      "price_raw": "10.700 €¹",
+      "first_registration": "01/2021",
+      "mileage_km": "210800",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Leon Sportstourer FR 1.5 TSI/ACC/LED/8992netto\n10.700 €¹\nFinanzierung ab 114 € mtl.\nUnfallfrei • EZ 01/2021 • 210.800 km • 110 kW (150 PS) • Benzin\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen ID.5 ProPerformance 150 kW/SOH93%/Leder/16630net",
+      "price_raw": "19.790 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "198600",
+      "power_kw": "150",
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen ID.5 ProPerformance 150 kW/SOH93%/Leder/16630net\n19.790 €¹\nFinanzierung ab 210 € mtl.\nUnfallfrei • EZ 07/2023 • 198.600 km • 150 kW (204 PS) • Elektro\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volvo XC60 R-Design D4/Leder/Memory/15378netto",
+      "price_raw": "18.300 €¹",
+      "first_registration": "08/2018",
+      "mileage_km": "218700",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo XC60 R-Design D4/Leder/Memory/15378netto\n18.300 €¹\nFinanzierung ab 195 € mtl.\nUnfallfrei • EZ 08/2018 • 218.700 km • 140 kW (190 PS) • Diesel\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Passat Variant GTE Plug-In/Leder/LED/12597netto",
+      "price_raw": "14.990 €¹",
+      "first_registration": "07/2021",
+      "mileage_km": "217100",
+      "power_kw": "160",
+      "power_hp": "218",
+      "fuel_type": "Hybrid",
+      "raw_text": "Volkswagen Passat Variant GTE Plug-In/Leder/LED/12597netto\n14.990 €¹\nFinanzierung ab 159 € mtl.\nUnfallfrei • EZ 07/2021 • 217.100 km • 160 kW (218 PS) • Hybrid (Benzin/Elektro)\nWApp +49 176 3030 9321\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 (0)2308 478801721",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2308 478801721"
+    ],
+    "raw_modal_text": "AUTO2000 Import-Export GmbH\n4.6 Sterne\n(3)\nAUTO2000 Import-Export GmbH\nAdresse\nHemmerder Landwehr 40\nDE-59427 Unna\nKontakt\nTel.: +49 (0)2308 478801721\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0004104",
+  "slug": "HERZ-AUTOMOBILE",
+  "url": "https://home.mobile.de/HERZ-AUTOMOBILE",
+  "deep_scraped": true,
+  "telephone": "+49022429187888",
+  "rating_value": "5",
+  "review_count": "122",
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Concorde Centurion 1060 GI+Liner+Fiat 500 Garage+Vollaus.",
+      "price_raw": "389.000 €",
+      "first_registration": "02/2021",
+      "mileage_km": "36000",
+      "power_kw": "220",
+      "power_hp": "299",
+      "fuel_type": "Diesel",
+      "raw_text": "Concorde Centurion 1060 GI+Liner+Fiat 500 Garage+Vollaus.\n389.000 €\nIntegrierter • 10.755 mm • Bis 15.000 kg • EZ 02/2021 • 36.000 km • 220 kW (299 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2242 935409309",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2242 935409309"
+    ],
+    "raw_modal_text": "Herz-Automobile\n5 Sterne\n(122)\nHerz-Automobile\nAdresse\nPleistalstraße 31\nDE-53773 Hennef\nKontakt\nTel.: +49 (0)2242 935409309\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n18 Jahren\nInternet\nhttps://www.herz-automobile.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,116 @@
+{
+  "haendler_id": "C0002326",
+  "slug": "AutoteileCura",
+  "url": "https://home.mobile.de/AutoteileCura",
+  "deep_scraped": true,
+  "telephone": "+4920433722392",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 8,
+  "category_breakdown": {
+    "Pkw\n(8)": 8
+  },
+  "vehicle_count_found": 8,
+  "vehicles": [
+    {
+      "title": "Opel Corsa F Edition",
+      "price_raw": "7.900 €¹",
+      "first_registration": "12/2021",
+      "mileage_km": "127745",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa F Edition\n7.900 €¹\nFinanzierung ab 84 € mtl.\nUnfallfrei • EZ 12/2021 • 127.745 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Peugeot Partner Premium L1",
+      "price_raw": "10.800 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "136000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot Partner Premium L1\n10.800 €¹\nFinanzierung ab 115 € mtl.\nUnfallfrei • EZ 05/2021 • 136.000 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "NEUOpel Astra L Lim. 5-trg. Business Edition",
+      "price_raw": "12.900 €¹",
+      "first_registration": "09/2022",
+      "mileage_km": "130879",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUOpel Astra L Lim. 5-trg. Business Edition\n12.900 €¹\nFinanzierung ab 137 € mtl.\nUnfallfrei • EZ 09/2022 • 130.879 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Volkswagen Golf VII Variant Comfortline BMT",
+      "price_raw": "4.900 €",
+      "first_registration": "08/2013",
+      "mileage_km": "200000",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VII Variant Comfortline BMT\n4.900 €\nFinanzierung ab 52 € mtl.\nUnfallfrei • EZ 08/2013 • 200.000 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Peugeot Expert Kasten Premium L2 Avantage",
+      "price_raw": "13.100 €¹",
+      "first_registration": "10/2022",
+      "mileage_km": "155000",
+      "power_kw": "106",
+      "power_hp": "144",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot Expert Kasten Premium L2 Avantage\n13.100 €¹\nFinanzierung ab 137 € mtl.\nUnfallfrei • EZ 10/2022 • 155.000 km • 106 kW (144 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Peugeot 208 Style",
+      "price_raw": "7.999 €",
+      "first_registration": "10/2025",
+      "mileage_km": "1370",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 208 Style\n7.999 €\nFinanzierung ab 84 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 10/2025 • 1.370 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "NEURenault Kangoo Paris",
+      "price_raw": "3.899 €¹",
+      "first_registration": "07/2014",
+      "mileage_km": "221000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Diesel",
+      "raw_text": "NEURenault Kangoo Paris\n3.899 €¹\nFinanzierung ab 42 € mtl.\nReparierter Unfallschaden • EZ 07/2014 • 221.000 km • 66 kW (90 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Volkswagen Caddy Kombi",
+      "price_raw": "9.900 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "262000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Caddy Kombi\n9.900 €¹\nFinanzierung ab 105 € mtl.\nUnfallfrei • EZ 05/2021 • 262.000 km • 55 kW (75 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2043 921031826",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2043 921031826"
+    ],
+    "raw_modal_text": "Autoteile Cura\nAutomobile Cura\nWelcome to Autoteile Cura - Car Trade and Car Parts\nAdresse\nAm Wiesenbusch 30\nDE-45966 Gladbeck\nKontakt\nTel.: +49 (0)2043 921031826\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

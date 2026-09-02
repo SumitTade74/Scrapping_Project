@@ -1,0 +1,171 @@
+{
+  "haendler_id": "C0005703",
+  "slug": "PrimeCarsLoehne",
+  "url": "https://home.mobile.de/PrimeCarsLoehne",
+  "deep_scraped": true,
+  "telephone": "+4957329989650",
+  "rating_value": "5",
+  "review_count": "2",
+  "vehicle_count": 13,
+  "category_breakdown": {
+    "Pkw\n(13)": 13
+  },
+  "vehicle_count_found": 13,
+  "vehicles": [
+    {
+      "title": "Volkswagen Caddy Nfz Maxi Kasten EcoProfi BMT",
+      "price_raw": "13.999 €",
+      "first_registration": "12/2017",
+      "mileage_km": "109000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Caddy Nfz Maxi Kasten EcoProfi BMT\n13.999 €\nFinanzierung ab 149 € mtl.\nUnfallfrei • EZ 12/2017 • 109.000 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 350 d GLC Coupe 4Matic*AMG-LINE*JUNGESTERNE*",
+      "price_raw": "37.999 €",
+      "first_registration": "03/2019",
+      "mileage_km": "92800",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 350 d GLC Coupe 4Matic*AMG-LINE*JUNGESTERNE*\n37.999 €\nFinanzierung ab 403 € mtl.\nEZ 03/2019 • 92.800 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Audi A1 ambition*SCHECKHEFT*XENON*HU/AU*INSP NEU",
+      "price_raw": "7.249 €",
+      "first_registration": "03/2011",
+      "mileage_km": "120200",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A1 ambition*SCHECKHEFT*XENON*HU/AU*INSP NEU\n7.249 €\nFinanzierung ab 77 € mtl.\nEZ 03/2011 • 120.200 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Kia Picanto Platinum Edition*SCHECKHEFT*HU/AU NEU*",
+      "price_raw": "6.299 €",
+      "first_registration": "08/2014",
+      "mileage_km": "56000",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Picanto Platinum Edition*SCHECKHEFT*HU/AU NEU*\n6.299 €\nFinanzierung ab 67 € mtl.\nEZ 08/2014 • 56.000 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen Passat Variant Trendline*2.HAND*SCHECKHEFT*HU/AU",
+      "price_raw": "6.298 €",
+      "first_registration": "01/2011",
+      "mileage_km": "147954",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Passat Variant Trendline*2.HAND*SCHECKHEFT*HU/AU\n6.298 €\nFinanzierung ab 67 € mtl.\nUnfallfrei • EZ 01/2011 • 147.954 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Kia Soul Attract*HU/AU INSPEKTION NEU*1.HAND",
+      "price_raw": "4.299 €",
+      "first_registration": "06/2009",
+      "mileage_km": "110000",
+      "power_kw": "93",
+      "power_hp": "126",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Soul Attract*HU/AU INSPEKTION NEU*1.HAND\n4.299 €\nFinanzierung ab 46 € mtl.\nEZ 06/2009 • 110.000 km • 93 kW (126 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "MINI COOPER_S Clubman Cooper S",
+      "price_raw": "7.999 €",
+      "first_registration": "03/2014",
+      "mileage_km": "158789",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI COOPER_S Clubman Cooper S\n7.999 €\nFinanzierung ab 84 € mtl.\nEZ 03/2014 • 158.789 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Toyota Aygo AYGO Cool*HU/AU SERVICE NEU",
+      "price_raw": "2.999 €",
+      "first_registration": "12/2007",
+      "mileage_km": "135000",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Toyota Aygo AYGO Cool*HU/AU SERVICE NEU\n2.999 €\nFinanzierung ab 57 € mtl.\nEZ 12/2007 • 135.000 km • 50 kW (68 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Peugeot 107 Filou HU/AU*INSPEKTION NEU*1.HAND",
+      "price_raw": "2.799 €",
+      "first_registration": "08/2009",
+      "mileage_km": "164500",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 107 Filou HU/AU*INSPEKTION NEU*1.HAND\n2.799 €\nFinanzierung ab 53 € mtl.\nEZ 08/2009 • 164.500 km • 50 kW (68 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Ford Mustang",
+      "price_raw": "31.999 €",
+      "first_registration": "07/1968",
+      "mileage_km": "110000",
+      "power_kw": "185",
+      "power_hp": "252",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Mustang\n31.999 €\nFinanzierung ab 340 € mtl.\nEZ 07/1968 • 110.000 km • 185 kW (252 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen Golf VII Variant*Sound*Start-Stopp*",
+      "price_raw": "7.999 €",
+      "first_registration": "12/2017",
+      "mileage_km": "271000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VII Variant*Sound*Start-Stopp*\n7.999 €\nFinanzierung ab 85 € mtl.\nBeschädigt • EZ 12/2017 • 271.000 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Skoda Rapid Spaceback Ambition",
+      "price_raw": "4.499 €",
+      "first_registration": "07/2016",
+      "mileage_km": "228000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Rapid Spaceback Ambition\n4.499 €\nFinanzierung ab 48 € mtl.\nReparierter Unfallschaden • EZ 07/2016 • 228.000 km • 66 kW (90 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Audi TT Coupe S-LINE*HU/AU NEU",
+      "price_raw": "5.999 €",
+      "first_registration": "03/1999",
+      "mileage_km": "173600",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi TT Coupe S-LINE*HU/AU NEU\n5.999 €\nFinanzierung ab 64 € mtl.\nEZ 03/1999 • 173.600 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5732 680904112",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5732 680904112"
+    ],
+    "raw_modal_text": "Prime Cars Löhne\n5 Sterne\n(2)\nPrime Cars Löhne\nAdresse\nLübbeckerstraße 23b\nDE-32584 Löhne\nKontakt\nTel.: +49 (0)5732 680904112\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

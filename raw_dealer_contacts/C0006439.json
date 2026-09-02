@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0006439",
+  "slug": "ThomasMerzVermietungVerpachtung",
+  "url": "https://home.mobile.de/ThomasMerzVermietungVerpachtung",
+  "deep_scraped": true,
+  "telephone": "+4901725135585",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "BMW i3s 94AH Navi Prof. H&K Glasdach Driving As.Plus",
+      "price_raw": "23.800 €¹",
+      "first_registration": "04/2018",
+      "mileage_km": "37860",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Elektro",
+      "raw_text": "BMW i3s 94AH Navi Prof. H&K Glasdach Driving As.Plus\n23.800 €¹\nFinanzierung ab 248 € mtl.\nReparierter Unfallschaden • EZ 04/2018 • 37.860 km • 135 kW (184 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2162 547240620",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2162 547240620"
+    ],
+    "raw_modal_text": "THOMAS MERZ Vermietung & Verpachtung\nThomas Merz Vermietung & Verpachtung\nSchön, dass Sie sich bei uns umschauen! Wir bieten nur Fahrzeuge an, die wir selber auch kaufen und fahren würden!\nHerzlich Willkommen!\nAdresse\nVorster Straße 15\nDE-41748 Viersen\nKontakt\nTel.: +49 (0)2162 547240620\nWir sprechen\nDeutsch\nBei mobile.de seit\n3 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

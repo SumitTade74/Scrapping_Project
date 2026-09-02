@@ -1,0 +1,260 @@
+{
+  "haendler_id": "C0005293",
+  "slug": "MOUSSA",
+  "url": "https://home.mobile.de/MOUSSA",
+  "deep_scraped": true,
+  "telephone": "+491717416121",
+  "rating_value": "4.9",
+  "review_count": "49",
+  "vehicle_count": 24,
+  "category_breakdown": {
+    "Pkw\n(23)": 20,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz C 180 T CGI Avantgarde,Teilleder,Navi,LED,AHK",
+      "price_raw": "15.990 €",
+      "first_registration": "06/2016",
+      "mileage_km": "108900",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 T CGI Avantgarde,Teilleder,Navi,LED,AHK\n15.990 €\nFinanzierung ab 170 € mtl.\nUnfallfrei • EZ 06/2016 • 108.900 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "BMW 220i M Sport Active T.,Keyless go,Leder,1.Hand",
+      "price_raw": "16.950 €",
+      "first_registration": "10/2016",
+      "mileage_km": "63800",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 220i M Sport Active T.,Keyless go,Leder,1.Hand\n16.950 €\nFinanzierung ab 180 € mtl.\nUnfallfrei • EZ 10/2016 • 63.800 km • 141 kW (192 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "NEUBMW 218i Gran Tourer Adva.,Keyless,Kamera,Steptronic",
+      "price_raw": "16.750 €",
+      "first_registration": "04/2019",
+      "mileage_km": "68750",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 218i Gran Tourer Adva.,Keyless,Kamera,Steptronic\n16.750 €\nFinanzierung ab 178 € mtl.\nUnfallfrei • EZ 04/2019 • 68.750 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "BMW X1 sDrive 18 i, Unfall, Automatik, PDC, 1. Hand",
+      "price_raw": "7.950 €",
+      "first_registration": "09/2013",
+      "mileage_km": "104450",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X1 sDrive 18 i, Unfall, Automatik, PDC, 1. Hand\n7.950 €\nFinanzierung ab 85 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 09/2013 • 104.450 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "NEUBMW 116i Limo 3-trg. Kamera,Navi,Automatik",
+      "price_raw": "8.950 €",
+      "first_registration": "07/2013",
+      "mileage_km": "116970",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 116i Limo 3-trg. Kamera,Navi,Automatik\n8.950 €\nFinanzierung ab 95 € mtl.\nUnfallfrei • EZ 07/2013 • 116.970 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Audi Q5 3.0 TDI quattro,S-Line, AHK,Pano., Standhz.,",
+      "price_raw": "23.690 €",
+      "first_registration": "05/2016",
+      "mileage_km": "119650",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q5 3.0 TDI quattro,S-Line, AHK,Pano., Standhz.,\n23.690 €\nFinanzierung ab 252 € mtl.\nUnfallfrei • EZ 05/2016 • 119.650 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan 1.4 TSI 92kW ALLSTAR BMT,DSG,AHK",
+      "price_raw": "9.950 €",
+      "first_registration": "09/2016",
+      "mileage_km": "49600",
+      "power_kw": "92",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Sportsvan 1.4 TSI 92kW ALLSTAR BMT,DSG,AHK\n9.950 €\nFinanzierung ab 106 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 09/2016 • 49.600 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Golf VII Lim. GTD 2.0tdi DSG, Motorschaden",
+      "price_raw": "9.950 €",
+      "first_registration": "12/2015",
+      "mileage_km": "130100",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VII Lim. GTD 2.0tdi DSG, Motorschaden\n9.950 €\nFinanzierung ab 106 € mtl.\nBeschädigt • Unfallfrei • Nicht fahrtauglich • EZ 12/2015 • 130.100 km • 135 kW (184 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "BMW X1 xDrive 20 d 4X4,Leder,Klimaau.,AHK,Automatik",
+      "price_raw": "13.950 €",
+      "first_registration": "04/2015",
+      "mileage_km": "136900",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X1 xDrive 20 d 4X4,Leder,Klimaau.,AHK,Automatik\n13.950 €\nFinanzierung ab 148 € mtl.\nUnfallfrei • EZ 04/2015 • 136.900 km • 135 kW (184 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Golf Plus VI Team,Steuerkette,Inspektion &HU Neu",
+      "price_raw": "8.950 €",
+      "first_registration": "09/2010",
+      "mileage_km": "35200",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Plus VI Team,Steuerkette,Inspektion &HU Neu\n8.950 €\nFinanzierung ab 95 € mtl.\nUnfallfrei • EZ 09/2010 • 35.200 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Audi A4 Avant 35 TFSI,Navi,LED,PDC v&h",
+      "price_raw": "18.950 €",
+      "first_registration": "07/2023",
+      "mileage_km": "36100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A4 Avant 35 TFSI,Navi,LED,PDC v&h\n18.950 €\nFinanzierung ab 201 € mtl.\nReparierter Unfallschaden • EZ 07/2023 • 36.100 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Beetle Lim. 2.0 TDI, Design, Bi-Xenon, DSG",
+      "price_raw": "9.990 €",
+      "first_registration": "08/2012",
+      "mileage_km": "149850",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Beetle Lim. 2.0 TDI, Design, Bi-Xenon, DSG\n9.990 €\nFinanzierung ab 106 € mtl.\nUnfallfrei • EZ 08/2012 • 149.850 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Opel Astra K Sports Tourer, Automatik,Motorschaden",
+      "price_raw": "8.750 €",
+      "first_registration": "04/2022",
+      "mileage_km": "86950",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Astra K Sports Tourer, Automatik,Motorschaden\n8.750 €\nFinanzierung ab 93 € mtl.\nBeschädigt • Unfallfrei • Nicht fahrtauglich • EZ 04/2022 • 86.950 km • 90 kW (122 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Toyota Auris Executive 1.6, Leder,Keyless go, Xenon,PDC",
+      "price_raw": "6.950 €",
+      "first_registration": "06/2009",
+      "mileage_km": "118300",
+      "power_kw": "97",
+      "power_hp": "132",
+      "fuel_type": "Benzin",
+      "raw_text": "Toyota Auris Executive 1.6, Leder,Keyless go, Xenon,PDC\n6.950 €\nFinanzierung ab 74 € mtl.\nUnfallfrei • EZ 06/2009 • 118.300 km • 97 kW (132 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Opel Corsa D 1.2 Active, Klimaautomatik,Sitzheizung",
+      "price_raw": "3.750 €",
+      "first_registration": "01/2014",
+      "mileage_km": "145100",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa D 1.2 Active, Klimaautomatik,Sitzheizung\n3.750 €\nFinanzierung ab 40 € mtl.\nUnfallfrei • EZ 01/2014 • 145.100 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen T5 2.0 tdi Multivan Highline TURBOSCHADEN",
+      "price_raw": "13.900 €",
+      "first_registration": "02/2013",
+      "mileage_km": "166100",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T5 2.0 tdi Multivan Highline TURBOSCHADEN\n13.900 €\nFinanzierung ab 148 € mtl.\nBeschädigt • Unfallfrei • EZ 02/2013 • 166.100 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Sharan Highline 1.4,AHK,Standheizung,PDC v&h",
+      "price_raw": "6.950 €",
+      "first_registration": "08/2011",
+      "mileage_km": "169750",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Sharan Highline 1.4,AHK,Standheizung,PDC v&h\n6.950 €\nFinanzierung ab 73 € mtl.\nBeschädigt • Unfallfrei • EZ 08/2011 • 169.750 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Mercedes-Benz GLK 220 CDI 4x4,Pan.AHK,getriebe macht geräusche",
+      "price_raw": "8.750 €",
+      "first_registration": "08/2011",
+      "mileage_km": "175750",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLK 220 CDI 4x4,Pan.AHK,getriebe macht geräusche\n8.750 €\nFinanzierung ab 93 € mtl.\nBeschädigt • Unfallfrei • EZ 08/2011 • 175.750 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Seat Mii Chic 1.0 5-Türig, Klima, SHZ, PDC, 1. Hand",
+      "price_raw": "9.990 €",
+      "first_registration": "07/2018",
+      "mileage_km": "13300",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Mii Chic 1.0 5-Türig, Klima, SHZ, PDC, 1. Hand\n9.990 €\nFinanzierung ab 106 € mtl.\nUnfallfrei • EZ 07/2018 • 13.300 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Mercedes-Benz C 350 CGI Limo.,Leder,Xenon,PDC,e.GSD",
+      "price_raw": "8.950 €",
+      "first_registration": "11/2009",
+      "mileage_km": "199850",
+      "power_kw": "215",
+      "power_hp": "292",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 350 CGI Limo.,Leder,Xenon,PDC,e.GSD\n8.950 €\nFinanzierung ab 95 € mtl.\nUnfallfrei • EZ 11/2009 • 199.850 km • 215 kW (292 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Mercedes-Benz 207 Pritsche Dreiseitenkipper, AHK",
+      "price_raw": "4.950 €",
+      "first_registration": "09/1988",
+      "mileage_km": "150000",
+      "power_kw": "53",
+      "power_hp": "72",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 207 Pritsche Dreiseitenkipper, AHK\n4.950 €\nFinanzierung ab 53 € mtl.\nKipper • EZ 09/1988 • 150.000 km • 53 kW (72 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2371 547106005",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2371 547106005"
+    ],
+    "raw_modal_text": "Moussa´s Automobile\n4.9 Sterne\n(49)\nMoussa´s Automobile\n\nGebrauchtwagenhändler\n\nANKAUF - VERKAUF - FINANZIERUNG - VERMITTLUNG\n\nAdresse\nTreppenstrasse 22-26\nDE-58638 Iserlohn\nKontakt\nTel.: +49 (0)2371 547106005\nWir sprechen\nDeutsch, English, العربية\nBei mobile.de seit\n24 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

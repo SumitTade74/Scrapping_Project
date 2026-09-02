@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0002671",
+  "slug": "BKALLESKLARDETMOLDGMBH",
+  "url": "https://home.mobile.de/BKALLESKLARDETMOLDGMBH",
+  "deep_scraped": true,
+  "telephone": "+4952314673070",
+  "rating_value": "4.1",
+  "review_count": "257",
+  "vehicle_count": 268,
+  "category_breakdown": {
+    "Pkw\n(268)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "BMW 320i Tou M Sport LC+ H/K PA+ St+GO AHK Pano 18\"",
+      "price_raw": "27.450 €",
+      "first_registration": "02/2021",
+      "mileage_km": "102000",
+      "power_kw": "136",
+      "power_hp": "185",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 320i Tou M Sport LC+ H/K PA+ St+GO AHK Pano 18\"\n27.450 €\nFinanzierung ab 292 € mtl.\nEZ 02/2021 • 102.000 km • 136 kW (185 PS) • Benzin\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "BMW X2 sDrive 20i M Sport Navi+ HUD HIFI DAB AHK 18\"",
+      "price_raw": "22.450 €",
+      "first_registration": "12/2020",
+      "mileage_km": "91900",
+      "power_kw": "131",
+      "power_hp": "178",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X2 sDrive 20i M Sport Navi+ HUD HIFI DAB AHK 18\"\n22.450 €\nFinanzierung ab 239 € mtl.\nEZ 12/2020 • 91.900 km • 131 kW (178 PS) • Benzin\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "Mercedes-Benz Mercedes Benz GLC 350d 4Matic Navi LED RFK AHK",
+      "price_raw": "28.850 €¹",
+      "first_registration": "03/2019",
+      "mileage_km": "104000",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Mercedes Benz GLC 350d 4Matic Navi LED RFK AHK\n28.850 €¹\nFinanzierung ab 306 € mtl.\nEZ 03/2019 • 104.000 km • 190 kW (258 PS) • Diesel\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "BMW 118i M Sport LC-Prof HUD LED PDC Sitzh Pano 17\"",
+      "price_raw": "19.990 €",
+      "first_registration": "05/2020",
+      "mileage_km": "76000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118i M Sport LC-Prof HUD LED PDC Sitzh Pano 17\"\n19.990 €\nFinanzierung ab 212 € mtl.\nEZ 05/2020 • 76.000 km • 103 kW (140 PS) • Benzin\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "BMW 430i Coupé M Sport Pro LCProf HIFI RFK",
+      "price_raw": "38.450 €",
+      "first_registration": "03/2022",
+      "mileage_km": "76999",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 430i Coupé M Sport Pro LCProf HIFI RFK\n38.450 €\nFinanzierung ab 408 € mtl.\nEZ 03/2022 • 76.999 km • 180 kW (245 PS) • Benzin\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "BMW M440i xDrive Gran Coupé HUD H/K PA+ GSD AHK 19\"",
+      "price_raw": "40.990 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "115500",
+      "power_kw": "275",
+      "power_hp": "374",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M440i xDrive Gran Coupé HUD H/K PA+ GSD AHK 19\"\n40.990 €¹\nFinanzierung ab 435 € mtl.\nEZ 03/2022 • 115.500 km • 275 kW (374 PS) • Benzin\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "BMW X3 xDrive30d M SPORT H/K,LivePro,HUD,AdapLED,AHK",
+      "price_raw": "34.650 €",
+      "first_registration": "08/2020",
+      "mileage_km": "93037",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X3 xDrive30d M SPORT H/K,LivePro,HUD,AdapLED,AHK\n34.650 €\nFinanzierung ab 368 € mtl.\nEZ 08/2020 • 93.037 km • 195 kW (265 PS) • Diesel\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "BMW 218d Cabrio",
+      "price_raw": "16.449 €",
+      "first_registration": "11/2016",
+      "mileage_km": "90200",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 218d Cabrio\n16.449 €\nFinanzierung ab 175 € mtl.\nEZ 11/2016 • 90.200 km • 110 kW (150 PS) • Diesel\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "BMW 320d A",
+      "price_raw": "18.450 €",
+      "first_registration": "12/2016",
+      "mileage_km": "115000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 320d A\n18.450 €\nFinanzierung ab 196 € mtl.\nEZ 12/2016 • 115.000 km • 140 kW (190 PS) • Diesel\nBMW Navi Prof\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 200d 4Matic Garmin DAB SHZ RFK LED AHK 18\"",
+      "price_raw": "24.850 €",
+      "first_registration": "02/2019",
+      "mileage_km": "126999",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 200d 4Matic Garmin DAB SHZ RFK LED AHK 18\"\n24.850 €\nFinanzierung ab 264 € mtl.\nEZ 02/2019 • 126.999 km • 125 kW (170 PS) • Diesel\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "BMW X3 xDrive 20d xLine NaviB HIFI RFK AHK St+Go 19\"",
+      "price_raw": "27.950 €",
+      "first_registration": "08/2019",
+      "mileage_km": "63500",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X3 xDrive 20d xLine NaviB HIFI RFK AHK St+Go 19\"\n27.950 €\nFinanzierung ab 297 € mtl.\nEZ 08/2019 • 63.500 km • 140 kW (190 PS) • Diesel\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "BMW X4 M40d HUD H/K DAB DA+ Stdhz Pano adLED 21\"",
+      "price_raw": "39.650 €",
+      "first_registration": "04/2021",
+      "mileage_km": "111200",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X4 M40d HUD H/K DAB DA+ Stdhz Pano adLED 21\"\n39.650 €\nFinanzierung ab 421 € mtl.\nEZ 04/2021 • 111.200 km • 250 kW (340 PS) • Diesel\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "BMW M235i xDrive GC LC-Prof HUD H/K DAB Pano 19\"",
+      "price_raw": "33.450 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "64200",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M235i xDrive GC LC-Prof HUD H/K DAB Pano 19\"\n33.450 €¹\nFinanzierung ab 355 € mtl.\nEZ 04/2023 • 64.200 km • 225 kW (306 PS) • Benzin\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "BMW 118i M Sport LC+ DAB LED PDC Sitzh Lenkradhz 18\"",
+      "price_raw": "20.850 €",
+      "first_registration": "07/2020",
+      "mileage_km": "50800",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118i M Sport LC+ DAB LED PDC Sitzh Lenkradhz 18\"\n20.850 €\nFinanzierung ab 222 € mtl.\nEZ 07/2020 • 50.800 km • 103 kW (140 PS) • Benzin\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "NEUBMW 118i A",
+      "price_raw": "14.990 €",
+      "first_registration": "02/2018",
+      "mileage_km": "137200",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 118i A\n14.990 €\nFinanzierung ab 159 € mtl.\nEZ 02/2018 • 137.200 km • 100 kW (136 PS) • Benzin\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "NEUBMW 118i",
+      "price_raw": "18.450 €¹",
+      "first_registration": "08/2022",
+      "mileage_km": "68999",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 118i\n18.450 €¹\nFinanzierung ab 196 € mtl.\nEZ 08/2022 • 68.999 km • 100 kW (136 PS) • Benzin\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "Porsche Macan S Navi DAB 360°Shz LED Pano Memory 18\"",
+      "price_raw": "41.850 €",
+      "first_registration": "02/2020",
+      "mileage_km": "77800",
+      "power_kw": "260",
+      "power_hp": "354",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Macan S Navi DAB 360°Shz LED Pano Memory 18\"\n41.850 €\nFinanzierung ab 444 € mtl.\nEZ 02/2020 • 77.800 km • 260 kW (354 PS) • Benzin\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "BMW 218d Advantage Navi HIFI DAB SHZ DA+ AHK 16\"",
+      "price_raw": "17.450 €¹",
+      "first_registration": "06/2021",
+      "mileage_km": "92500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 218d Advantage Navi HIFI DAB SHZ DA+ AHK 16\"\n17.450 €¹\nFinanzierung ab 185 € mtl.\nEZ 06/2021 • 92.500 km • 110 kW (150 PS) • Diesel\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "BMW M340d xDrive LC-Prof HUD DAB LED RFK GSD 19\"",
+      "price_raw": "42.450 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "77755",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW M340d xDrive LC-Prof HUD DAB LED RFK GSD 19\"\n42.450 €¹\nFinanzierung ab 451 € mtl.\nEZ 03/2022 • 77.755 km • 250 kW (340 PS) • Diesel\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    },
+    {
+      "title": "BMW X2 sDrive 18d Advant.+ Navi DAB PDC Sitzh 18\"",
+      "price_raw": "20.450 €¹",
+      "first_registration": "10/2021",
+      "mileage_km": "76999",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X2 sDrive 18d Advant.+ Navi DAB PDC Sitzh 18\"\n20.450 €¹\nFinanzierung ab 217 € mtl.\nEZ 10/2021 • 76.999 km • 110 kW (150 PS) • Diesel\nNavi\nKontakt\nParken",
+      "category_label": "Pkw\n(268)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5231 500813557",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5231 500813557"
+    ],
+    "raw_modal_text": "WELLER Premium GmbH - BMW & MINI Vertragshändler\n4.1 Sterne\n(257)\nAdresse\nWindmeierweg 12\nDE-32758 Detmold\nKontakt\nTel.: +49 (0)5231 500813557\nWir sprechen\nDeutsch\nBei mobile.de seit\n19 Jahren\nInternet\nhttps://wellergruppe.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

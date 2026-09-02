@@ -1,0 +1,118 @@
+{
+  "haendler_id": "C0000319",
+  "slug": "AE-AUTOMOBILE-NORDHORN",
+  "url": "https://home.mobile.de/AE-AUTOMOBILE-NORDHORN",
+  "deep_scraped": true,
+  "telephone": "+491627034829",
+  "rating_value": "4.5",
+  "review_count": "52",
+  "vehicle_count": 8,
+  "category_breakdown": {
+    "Sattelzugmaschine (SZM)\n(4)": 4,
+    "Pkw\n(2)": 2,
+    "Lkw über 7,5 t\n(2)": 2
+  },
+  "vehicle_count_found": 8,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz Actros 1845 LS nRL MEGA BigSpace",
+      "price_raw": "36.900 € (Netto)¹",
+      "first_registration": "05/2021",
+      "mileage_km": "595156",
+      "power_kw": "330",
+      "power_hp": "449",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Actros 1845 LS nRL MEGA BigSpace\n36.900 € (Netto)¹\n43.911 € (Brutto)\nVolumen-SZM • Bis 18.000 kg • EZ 05/2021 • 595.156 km • 330 kW (449 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(4)"
+    },
+    {
+      "title": "Mercedes-Benz Actros 1843 LS GigaSpace MirrorCam Multimedia",
+      "price_raw": "36.900 € (Netto)¹",
+      "first_registration": "01/2021",
+      "mileage_km": "429463",
+      "power_kw": "315",
+      "power_hp": "428",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Actros 1843 LS GigaSpace MirrorCam Multimedia\n36.900 € (Netto)¹\n43.911 € (Brutto)\nStandard-SZM • Bis 18.000 kg • EZ 01/2021 • 429.463 km • 315 kW (428 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(4)"
+    },
+    {
+      "title": "Mercedes-Benz Actros 1843 LS GigaSpace MirrorCam Multimedia",
+      "price_raw": "36.900 € (Netto)¹",
+      "first_registration": "01/2021",
+      "mileage_km": "460397",
+      "power_kw": "315",
+      "power_hp": "428",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Actros 1843 LS GigaSpace MirrorCam Multimedia\n36.900 € (Netto)¹\n43.911 € (Brutto)\nStandard-SZM • Bis 18.000 kg • EZ 01/2021 • 460.397 km • 315 kW (428 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(4)"
+    },
+    {
+      "title": "Mercedes-Benz Actros 1843 LS GigaSpace MirrorCam Multimedia",
+      "price_raw": "36.900 € (Netto)¹",
+      "first_registration": "01/2021",
+      "mileage_km": "440911",
+      "power_kw": "315",
+      "power_hp": "428",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Actros 1843 LS GigaSpace MirrorCam Multimedia\n36.900 € (Netto)¹\n43.911 € (Brutto)\nStandard-SZM • Bis 18.000 kg • EZ 01/2021 • 440.911 km • 315 kW (428 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(4)"
+    },
+    {
+      "title": "Mercedes-Benz GLB 220 d 4Matic",
+      "price_raw": "24.900 €¹",
+      "first_registration": "10/2022",
+      "mileage_km": "159796",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLB 220 d 4Matic\n24.900 €¹\nFinanzierung ab 264 € mtl.\nEZ 10/2022 • 159.796 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Mercedes-Benz E 220 D Avantgarde",
+      "price_raw": "17.900 €¹",
+      "first_registration": "11/2017",
+      "mileage_km": "251764",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 220 D Avantgarde\n17.900 €¹\nFinanzierung ab 190 € mtl.\nEZ 11/2017 • 251.764 km • 143 kW (194 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Scania R 450 Topline Fahrgestell ACC RETARDER LENKACHSE",
+      "price_raw": "18.900 € (Netto)¹",
+      "first_registration": "11/2015",
+      "mileage_km": "810117",
+      "power_kw": "331",
+      "power_hp": "450",
+      "fuel_type": "Diesel",
+      "raw_text": "Scania R 450 Topline Fahrgestell ACC RETARDER LENKACHSE\n18.900 € (Netto)¹\n22.491 € (Brutto)\nFahrgestell • Bis 26.000 kg • EZ 11/2015 • 810.117 km • 331 kW (450 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(2)"
+    },
+    {
+      "title": "MAN TGX 18.440 XXL BDF Retarder Standklima",
+      "price_raw": "8.900 € (Netto)¹",
+      "first_registration": "09/2014",
+      "mileage_km": "939771",
+      "power_kw": "324",
+      "power_hp": "441",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN TGX 18.440 XXL BDF Retarder Standklima\n8.900 € (Netto)¹\n10.591 € (Brutto)\nWechselfahrgestell • Bis 18.000 kg • EZ 09/2014 • 939.771 km • 324 kW (441 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5921 827909614",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5921 827909614"
+    ],
+    "raw_modal_text": "AE-Automobile\n4.5 Sterne\n(52)\nAE-Automobile\nAdresse\nBarbarastr. 11\nDE-48529 Nordhorn\nKontakt\nTel.: +49 (0)5921 827909614\nWir sprechen\nDeutsch, العربية, English\nBei mobile.de seit\n16 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

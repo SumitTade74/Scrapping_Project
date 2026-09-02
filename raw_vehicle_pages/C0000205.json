@@ -1,0 +1,185 @@
+{
+  "haendler_id": "C0000205",
+  "slug": "AUTOLINEESSEN",
+  "url": "https://home.mobile.de/AUTOLINEESSEN",
+  "contact": {
+    "telephone": "+491633333481",
+    "rating_value": null,
+    "review_count": null
+  },
+  "category_breakdown": {
+    "default": {
+      "found": 15,
+      "stated": null
+    }
+  },
+  "vehicle_count_found": 15,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "Peugeot 207 1.6*KLIMA*PDC*STEUERKETTE\\TÜV NEU",
+      "price_raw": "3.990 €",
+      "first_registration": "07/2011",
+      "mileage_km": "100000",
+      "power_kw": "88",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 207 1.6*KLIMA*PDC*STEUERKETTE\\TÜV NEU\n3.990 €\nFinanzierung ab 43 € mtl.\nUnfallfrei • EZ 07/2011 • 100.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Hyundai i30 CW 1.6*KLIMA*SHZ*PDC*AHK*TÜV NEU",
+      "price_raw": "4.590 €",
+      "first_registration": "05/2012",
+      "mileage_km": "116452",
+      "power_kw": "66",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Hyundai i30 CW 1.6*KLIMA*SHZ*PDC*AHK*TÜV NEU\n4.590 €\nFinanzierung ab 49 € mtl.\nUnfallfrei • EZ 05/2012 • 116.452 km • 66 kW (90 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Fiat Grande Punto 1.4*KLIMA*TÜV NEU",
+      "price_raw": "3.290 €",
+      "first_registration": "02/2009",
+      "mileage_km": "103492",
+      "power_kw": "57",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat Grande Punto 1.4*KLIMA*TÜV NEU\n3.290 €\nFinanzierung ab 35 € mtl.\nUnfallfrei • EZ 02/2009 • 103.492 km • 57 kW (77 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Skoda Fabia Classic 1.2*KLIMA*NAVI*PDC*TÜV NEU",
+      "price_raw": "3.890 €",
+      "first_registration": "03/2009",
+      "mileage_km": "134752",
+      "power_kw": "44",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia Classic 1.2*KLIMA*NAVI*PDC*TÜV NEU\n3.890 €\nFinanzierung ab 42 € mtl.\nUnfallfrei • EZ 03/2009 • 134.752 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Opel Agila B Edition*AUTOMATIK*KLIMA*TÜV NEU",
+      "price_raw": "4.690 €",
+      "first_registration": "02/2009",
+      "mileage_km": "146021",
+      "power_kw": "63",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Agila B Edition*AUTOMATIK*KLIMA*TÜV NEU\n4.690 €\nFinanzierung ab 50 € mtl.\nEZ 02/2009 • 146.021 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Opel Meriva Edition 1.6*KLIMA*2-HD*TÜV NEU",
+      "price_raw": "2.790 €",
+      "first_registration": "09/2005",
+      "mileage_km": "132550",
+      "power_kw": "74",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Meriva Edition 1.6*KLIMA*2-HD*TÜV NEU\n2.790 €\nFinanzierung ab 53 € mtl.\nEZ 09/2005 • 132.550 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "NEUOpel Corsa D Edition *FAHRRADTRÄGER*KLIMA*TÜV NEU",
+      "price_raw": "2.790 €",
+      "first_registration": "01/2009",
+      "mileage_km": "158805",
+      "power_kw": "59",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "NEUOpel Corsa D Edition *FAHRRADTRÄGER*KLIMA*TÜV NEU\n2.790 €\nFinanzierung ab 53 € mtl.\nUnfallfrei • EZ 01/2009 • 158.805 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Smart ForFour 1.3*KLIMA*PANO*TÜV NEU",
+      "price_raw": "3.000 €",
+      "first_registration": "01/2005",
+      "mileage_km": "138982",
+      "power_kw": "70",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Smart ForFour 1.3*KLIMA*PANO*TÜV NEU\n3.000 €\nFinanzierung ab 32 € mtl.\nEZ 01/2005 • 138.982 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Renault Modus Authentique*KLIMA*TÜV NEU",
+      "price_raw": "2.290 €",
+      "first_registration": "10/2005",
+      "mileage_km": "144611",
+      "power_kw": "55",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Modus Authentique*KLIMA*TÜV NEU\n2.290 €\nFinanzierung ab 44 € mtl.\nEZ 10/2005 • 144.611 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Opel Corsa D 1.2*KLIMA*TÜV NEU",
+      "price_raw": "2.390 €",
+      "first_registration": "12/2007",
+      "mileage_km": "163830",
+      "power_kw": "59",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa D 1.2*KLIMA*TÜV NEU\n2.390 €\nFinanzierung ab 45 € mtl.\nEZ 12/2007 • 163.830 km • 59 kW (80 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz B 170*KLIMA*AHK*TÜV NEU",
+      "price_raw": "3.000 €",
+      "first_registration": "11/2005",
+      "mileage_km": "182173",
+      "power_kw": "85",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 170*KLIMA*AHK*TÜV NEU\n3.000 €\nFinanzierung ab 32 € mtl.\nEZ 11/2005 • 182.173 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Opel Meriva 1.6*KLIMA*TÜV NEU",
+      "price_raw": "2.790 €",
+      "first_registration": "04/2004",
+      "mileage_km": "142225",
+      "power_kw": "74",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Meriva 1.6*KLIMA*TÜV NEU\n2.790 €\nFinanzierung ab 53 € mtl.\nUnfallfrei • EZ 04/2004 • 142.225 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Volkswagen Golf V 1.4*KLIMA* TÜV NEU",
+      "price_raw": "2.490 €",
+      "first_registration": "07/2004",
+      "mileage_km": "186127",
+      "power_kw": "55",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf V 1.4*KLIMA* TÜV NEU\n2.490 €\nFinanzierung ab 47 € mtl.\nEZ 07/2004 • 186.127 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Renault Grand Modus*KLIMA*1-HD*TÜV NEU",
+      "price_raw": "2.390 €",
+      "first_registration": "05/2009",
+      "mileage_km": "190317",
+      "power_kw": "55",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Grand Modus*KLIMA*1-HD*TÜV NEU\n2.390 €\nFinanzierung ab 45 € mtl.\nEZ 05/2009 • 190.317 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "NEUOpel Meriva B 1.4*AHK*PDC*KLIMA*SHZ*LPG/BENZIN*TÜV NE",
+      "price_raw": "3.000 €",
+      "first_registration": "07/2013",
+      "mileage_km": "205326",
+      "power_kw": "88",
+      "power_hp": null,
+      "fuel_type": "LPG",
+      "raw_text": "NEUOpel Meriva B 1.4*AHK*PDC*KLIMA*SHZ*LPG/BENZIN*TÜV NE\n3.000 €\nFinanzierung ab 32 € mtl.\nEZ 07/2013 • 205.326 km • 88 kW (120 PS) • Autogas (LPG)\nKontakt\nParken",
+      "category_label": "default"
+    }
+  ]
+}

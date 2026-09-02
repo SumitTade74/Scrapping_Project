@@ -1,0 +1,29 @@
+{
+  "haendler_id": "C0002212",
+  "slug": "AUTOPETERSOHG",
+  "url": "https://home.mobile.de/AUTOPETERSOHG",
+  "deep_scraped": true,
+  "telephone": "+49028226621",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 02822 6621",
+    "mobile_phone": "+49 0173 9527479",
+    "fax": "+49 02822 51655",
+    "all_numbers_found": [
+      "+49 02822 6621",
+      "+49 0173 9527479",
+      "+49 02822 51655"
+    ],
+    "raw_modal_text": "Peters OHG Kfz. Meisterbetrieb\nPeters OHG\nAdresse\nAm Löwentor 11\nDE-46446 Emmerich\nKontakt\nTel.: +49 02822 6621\nMobil: +49 0173 9527479\nFax: +49 02822 51655\nWir sprechen\nDeutsch\nBei mobile.de seit\n19 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

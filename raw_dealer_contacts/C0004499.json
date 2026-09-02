@@ -1,0 +1,260 @@
+{
+  "haendler_id": "C0004499",
+  "slug": "KERKHOFFS-AUTOMOBILE-AACHEN",
+  "url": "https://home.mobile.de/KERKHOFFS-AUTOMOBILE-AACHEN",
+  "deep_scraped": true,
+  "telephone": "+492419973000",
+  "rating_value": "5",
+  "review_count": "50",
+  "vehicle_count": 23,
+  "category_breakdown": {
+    "Pkw\n(22)": 20,
+    "Motorrad\n(1)": 1
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "BMW X2 xDrive 25 d Advantage Plus Aut.EU6d*LED*NAVI*",
+      "price_raw": "20.990 €",
+      "first_registration": "05/2020",
+      "mileage_km": "125000",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X2 xDrive 25 d Advantage Plus Aut.EU6d*LED*NAVI*\n20.990 €\nFinanzierung ab 195 € mtl.\nUnfallfrei • EZ 05/2020 • 125.000 km • 170 kW (231 PS) • Diesel\nLED*NAVI*4x4*ALU 20\"\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "MINI Clubman JCW All4 Aut.*PANO*LEDER HELL*19\"*CAM*",
+      "price_raw": "27.990 €",
+      "first_registration": "10/2020",
+      "mileage_km": "84000",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI Clubman JCW All4 Aut.*PANO*LEDER HELL*19\"*CAM*\n27.990 €\nFinanzierung ab 260 € mtl.\nUnfallfrei • EZ 10/2020 • 84.000 km • 225 kW (306 PS) • Benzin\nLEDER hell*PANO*19\"\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volkswagen T-Roc Move 1.5 DSG Aut.*AHK",
+      "price_raw": "24.990 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "58000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc Move 1.5 DSG Aut.*AHK\n24.990 €¹\nFinanzierung ab 232 € mtl.\nUnfallfrei • EZ 06/2024 • 58.000 km • 110 kW (150 PS) • Benzin\nAHK*LED* CAM*SHZ*\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volkswagen T-Roc Move 1.5 DSG Aut.*LED*CAM*SHZ*DIGITAL*",
+      "price_raw": "24.490 €",
+      "first_registration": "06/2024",
+      "mileage_km": "58000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc Move 1.5 DSG Aut.*LED*CAM*SHZ*DIGITAL*\n24.490 €\nFinanzierung ab 227 € mtl.\nUnfallfrei • EZ 06/2024 • 58.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volvo XC90 Inscription B5 AWD Aut.*1.-HD*AHK*SITZKLIMA",
+      "price_raw": "39.990 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "91000",
+      "power_kw": "173",
+      "power_hp": "235",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo XC90 Inscription B5 AWD Aut.*1.-HD*AHK*SITZKLIMA\n39.990 €¹\nFinanzierung ab 371 € mtl.\nEZ 05/2021 • 91.000 km • 173 kW (235 PS) • Diesel\n1.-HD*AHK*SITZKLIMA*\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volvo XC60 R Design B4 Aut.EU6d*PANO*360°*H+K*HUD*",
+      "price_raw": "31.990 €¹",
+      "first_registration": "06/2021",
+      "mileage_km": "81000",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo XC60 R Design B4 Aut.EU6d*PANO*360°*H+K*HUD*\n31.990 €¹\nFinanzierung ab 297 € mtl.\nUnfallfrei • EZ 06/2021 • 81.000 km • 145 kW (197 PS) • Diesel\nPANO*360° CAM*HUD*H+K\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volvo XC60 R Design B4(D) Aut.EU6d*GOOGLE*ACC-TEMP*",
+      "price_raw": "32.990 €¹",
+      "first_registration": "09/2021",
+      "mileage_km": "75000",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo XC60 R Design B4(D) Aut.EU6d*GOOGLE*ACC-TEMP*\n32.990 €¹\nFinanzierung ab 306 € mtl.\nUnfallfrei • EZ 09/2021 • 75.000 km • 145 kW (197 PS) • Diesel\nGOOGLE*ACC-TEMP*CAM\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volkswagen T-Roc Move 1.5 DSG Aut.*AHK*LED*CAM*SHZ*DIGITAL*",
+      "price_raw": "25.990 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "40000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc Move 1.5 DSG Aut.*AHK*LED*CAM*SHZ*DIGITAL*\n25.990 €¹\nFinanzierung ab 241 € mtl.\nUnfallfrei • EZ 06/2024 • 40.000 km • 110 kW (150 PS) • Benzin\nAHK*LED* CAM*SHZ*\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volvo V60 Plus Bright B4 Aut.EU6d*LEDER*GOOGLE*BLIS*",
+      "price_raw": "28.990 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "53000",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Benzin",
+      "raw_text": "Volvo V60 Plus Bright B4 Aut.EU6d*LEDER*GOOGLE*BLIS*\n28.990 €¹\nFinanzierung ab 269 € mtl.\nUnfallfrei • EZ 06/2022 • 53.000 km • 145 kW (197 PS) • Benzin\nLEDER*GOOGLE*BLIS*ACC*\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volvo XC90 Ultimate Bright B5 AWD Aut.*7-Si.*PANO*360°",
+      "price_raw": "42.990 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "107000",
+      "power_kw": "173",
+      "power_hp": "235",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo XC90 Ultimate Bright B5 AWD Aut.*7-Si.*PANO*360°\n42.990 €¹\nFinanzierung ab 399 € mtl.\nUnfallfrei • EZ 02/2023 • 107.000 km • 173 kW (235 PS) • Diesel\nunfallfrei*AHK*360°CAM\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volvo XC60 Plus Dark B4 Aut.*LEDER hell*",
+      "price_raw": "34.990 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "50000",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Benzin",
+      "raw_text": "Volvo XC60 Plus Dark B4 Aut.*LEDER hell*\n34.990 €¹\nFinanzierung ab 325 € mtl.\nUnfallfrei • EZ 06/2023 • 50.000 km • 145 kW (197 PS) • Benzin\nLEDER hell*4xSHZ*CAM*\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Fiat Ducato 2,3 TD 9-Sitzer* el.Rampe*2xKlima*AHK*",
+      "price_raw": "19.990 €¹",
+      "first_registration": "05/2014",
+      "mileage_km": "44000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Fiat Ducato 2,3 TD 9-Sitzer* el.Rampe*2xKlima*AHK*\n19.990 €¹\nFinanzierung ab 186 € mtl.\nUnfallfrei • EZ 05/2014 • 44.000 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volvo XC60 Plus Dark B4 Aut.LEDER hell*GOOGLE*CAM*",
+      "price_raw": "36.490 €¹",
+      "first_registration": "10/2023",
+      "mileage_km": "38000",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Benzin",
+      "raw_text": "Volvo XC60 Plus Dark B4 Aut.LEDER hell*GOOGLE*CAM*\n36.490 €¹\nFinanzierung ab 338 € mtl.\nUnfallfrei • EZ 10/2023 • 38.000 km • 145 kW (197 PS) • Benzin\nLEDER hell*GOOGLE*CAM\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "MINI John Cooper Works 2.0 Essential Trim Aut.PANO*",
+      "price_raw": "29.990 €¹",
+      "first_registration": "11/2023",
+      "mileage_km": "38000",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI John Cooper Works 2.0 Essential Trim Aut.PANO*\n29.990 €¹\nFinanzierung ab 278 € mtl.\nUnfallfrei • EZ 11/2023 • 38.000 km • 170 kW (231 PS) • Benzin\nPANO*HUD*18\"*ACC\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "MINI Cooper S Resolute Edition 2.0 Aut.*NAVI*LED*SHZ",
+      "price_raw": "26.990 €¹",
+      "first_registration": "11/2023",
+      "mileage_km": "37000",
+      "power_kw": "131",
+      "power_hp": "178",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI Cooper S Resolute Edition 2.0 Aut.*NAVI*LED*SHZ\n26.990 €¹\nFinanzierung ab 250 € mtl.\nUnfallfrei • EZ 11/2023 • 37.000 km • 131 kW (178 PS) • Benzin\nUnfallfrei*NAVI*LED*\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volvo C40 Ultimate Pure Electric Autom. *PANO*360°CAM*",
+      "price_raw": "30.990 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "54000",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Electric",
+      "raw_text": "Volvo C40 Ultimate Pure Electric Autom. *PANO*360°CAM*\n30.990 €¹\nFinanzierung ab 288 € mtl.\nUnfallfrei • EZ 03/2023 • 54.000 km • 170 kW (231 PS) • Elektro\nPANO*360°*ACC-TEMP*\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volvo XC40 Ultra Black Edition B3 Aut.*PANO*360°CAM*",
+      "price_raw": "37.490 €",
+      "first_registration": "04/2025",
+      "mileage_km": "29000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Volvo XC40 Ultra Black Edition B3 Aut.*PANO*360°CAM*\n37.490 €\nFinanzierung ab 348 € mtl.\nUnfallfrei • EZ 04/2025 • 29.000 km • 120 kW (163 PS) • Benzin\nPANO*360°CAM*PIXEL-LED\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "BMW 218 Gran Coupé F74 M-SPORT PRO Aut.*NP 58.570,--",
+      "price_raw": "36.990 €¹",
+      "first_registration": "09/2025",
+      "mileage_km": "18000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 218 Gran Coupé F74 M-SPORT PRO Aut.*NP 58.570,--\n36.990 €¹\nFinanzierung ab 343 € mtl.\nUnfallfrei • EZ 09/2025 • 18.000 km • 110 kW (150 PS) • Diesel\nNP 58.570*HUD*unfallf.\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Opel Corsa GS Line Turbo Aut.*NAVI*LED*SHZ*CAM*ALLWE*",
+      "price_raw": "16.790 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "23000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa GS Line Turbo Aut.*NAVI*LED*SHZ*CAM*ALLWE*\n16.790 €¹\nFinanzierung ab 156 € mtl.\nUnfallfrei • EZ 05/2024 • 23.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Volvo XC60 T6 AWD Core Hybrid Aut.*PANO*LEDER*STHZ*CAM",
+      "price_raw": "38.990 €¹",
+      "first_registration": "10/2023",
+      "mileage_km": "45000",
+      "power_kw": "292",
+      "power_hp": "397",
+      "fuel_type": "Hybrid",
+      "raw_text": "Volvo XC60 T6 AWD Core Hybrid Aut.*PANO*LEDER*STHZ*CAM\n38.990 €¹\nFinanzierung ab 362 € mtl.\nUnfallfrei • EZ 10/2023 • 45.000 km • 292 kW (397 PS) • Hybrid (Benzin/Elektro)\n1.-HD*HYBRID*PANO*STHZ\nKontakt\nParken",
+      "category_label": "Pkw\n(22)"
+    },
+    {
+      "title": "Harley-Davidson Road Glide CVO ST 25th Anniversary",
+      "price_raw": "52.990 €",
+      "first_registration": "03/2025",
+      "mileage_km": "1000",
+      "power_kw": "94",
+      "power_hp": "128",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Road Glide CVO ST 25th Anniversary\n52.990 €\nFinanzierung ab 562 € mtl.\nChopper/Cruiser • EZ 03/2025 • 1.000 km • 94 kW (128 PS) • 1.977 cm³ • Benzin\nNeuzustand, Garantie\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)241 9809778666",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)241 9809778666"
+    ],
+    "raw_modal_text": "Frank Kerkhoffs Automobile GmbH\n5 Sterne\n(50)\nFrank Kerkhoffs Automobile\n\nGebrauchtwagenhändler\n\nAdresse\nFeldchen 2 (Am Prager Ring)\nDE-52070 Aachen\nKontakt\nTel.: +49 (0)241 9809778666\nWir sprechen\nDeutsch, English, Français\nBei mobile.de seit\n25 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,116 @@
+{
+  "haendler_id": "C0006872",
+  "slug": "ZWEIRAD-THERMER",
+  "url": "https://home.mobile.de/ZWEIRAD-THERMER",
+  "deep_scraped": true,
+  "telephone": "+490224162570",
+  "rating_value": "5",
+  "review_count": "90",
+  "vehicle_count": 8,
+  "category_breakdown": {
+    "Motorrad\n(8)": 8
+  },
+  "vehicle_count_found": 8,
+  "vehicles": [
+    {
+      "title": "Hyosung GV 125S Aquilia, sehr guter Zustand, nur 531 km",
+      "price_raw": "3.199 €",
+      "first_registration": "07/2021",
+      "mileage_km": "531",
+      "power_kw": "10",
+      "power_hp": "14",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyosung GV 125S Aquilia, sehr guter Zustand, nur 531 km\n3.199 €\nFinanzierung ab 34 € mtl.\nChopper/Cruiser • EZ 07/2021 • 531 km • 10 kW (14 PS) • 125 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    },
+    {
+      "title": "TGB BLADE 620 Lo, 2026,Vertragshdl.Rein/Sieg ,4Ja.Ga",
+      "price_raw": "8.499 €",
+      "first_registration": "03/2026",
+      "mileage_km": "5",
+      "power_kw": "26",
+      "power_hp": "35",
+      "fuel_type": "Benzin",
+      "raw_text": "TGB BLADE 620 Lo, 2026,Vertragshdl.Rein/Sieg ,4Ja.Ga\n8.499 €\nFinanzierung ab 87 € mtl.\nVerfügbarkeit: In 4 Wochen ab Bestellung verfügbar\nQuad • EZ 03/2026 • 5 km • 26 kW (35 PS) • 561 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    },
+    {
+      "title": "TGB Blade 560 Servolenkung, 2026, Travelbonus 1000€",
+      "price_raw": "7.299 €",
+      "first_registration": "03/2026",
+      "mileage_km": "5",
+      "power_kw": "23",
+      "power_hp": "31",
+      "fuel_type": "Benzin",
+      "raw_text": "TGB Blade 560 Servolenkung, 2026, Travelbonus 1000€\n7.299 €\nFinanzierung ab 75 € mtl.\nVerfügbarkeit: In 4 Wochen ab Bestellung verfügbar\nQuad • EZ 03/2026 • 5 km • 23 kW (31 PS) • 560 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    },
+    {
+      "title": "Suzuki VZ 800 M 800, viel Zubehör, Gewährleistung,",
+      "price_raw": "5.499 €",
+      "first_registration": "04/2010",
+      "mileage_km": "11631",
+      "power_kw": "39",
+      "power_hp": "53",
+      "fuel_type": null,
+      "raw_text": "Suzuki VZ 800 M 800, viel Zubehör, Gewährleistung,\n5.499 €\nFinanzierung ab 59 € mtl.\nChopper/Cruiser • EZ 04/2010 • 11.631 km • 39 kW (53 PS) • 805 cm³\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    },
+    {
+      "title": "Kymco CV3 575 ccm, € 5+, Probefahrt o. mieten, Versand",
+      "price_raw": "13.999 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "38",
+      "power_hp": "52",
+      "fuel_type": "Benzin",
+      "raw_text": "Kymco CV3 575 ccm, € 5+, Probefahrt o. mieten, Versand\n13.999 €\nFinanzierung ab 149 € mtl.\nNeufahrzeug • Roller/Scooter • 38 kW (52 PS) • 575 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    },
+    {
+      "title": "TGB BLADE 1000 L, Vertragshdl.Köln/Rein/Sieg,Westerw",
+      "price_raw": "11.999 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Benzin",
+      "raw_text": "TGB BLADE 1000 L, Vertragshdl.Köln/Rein/Sieg,Westerw\n11.999 €\nFinanzierung ab 123 € mtl.\nNeufahrzeug • Quad • 62 kW (84 PS) • 1.000 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    },
+    {
+      "title": "SYM CRUISYM 400i E5+, neues Modell, jetzt bestellen,",
+      "price_raw": "5.699 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "25",
+      "power_hp": "34",
+      "fuel_type": "Benzin",
+      "raw_text": "SYM CRUISYM 400i E5+, neues Modell, jetzt bestellen,\n5.699 €\nFinanzierung ab 61 € mtl.\nNeufahrzeug • Roller/Scooter • 25 kW (34 PS) • 399 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    },
+    {
+      "title": "SYM NH-R 125 i, jetzt mieten u. Probefahren, Versand",
+      "price_raw": "3.199 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "11",
+      "power_hp": "15",
+      "fuel_type": null,
+      "raw_text": "SYM NH-R 125 i, jetzt mieten u. Probefahren, Versand\n3.199 €\nFinanzierung ab 34 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 11 kW (15 PS) • 125 cm³\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2241 123968861",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2241 123968861"
+    ],
+    "raw_modal_text": "Zweirad und Zubehör Shop Jochen Thermer\n5 Sterne\n(90)\nZweirad und Zubehör Shop Jochen Thermer\nAdresse\nBachstrasse 11\nDE-53721 Siegburg\nKontakt\nTel.: +49 (0)2241 123968861\nWir sprechen\nDeutsch, Español, العربية, English\nBei mobile.de seit\n22 Jahren\nInternet\nhttps://www.thermer.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

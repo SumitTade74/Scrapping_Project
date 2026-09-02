@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0006163",
+  "slug": "SENGERMUENSTERGMBH",
+  "url": "https://home.mobile.de/SENGERMUENSTERGMBH",
+  "deep_scraped": true,
+  "telephone": "+49597179134137",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 46,
+  "category_breakdown": {
+    "Pkw\n(46)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Volkswagen T-Cross 1.0 TSI R-Line OPF DSG Travel Assist",
+      "price_raw": "38.925 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nVolkswagen T-Cross 1.0 TSI R-Line OPF DSG Travel Assist\n38.925 €¹\nFinanzierung ab 373 € mtl.\nNeuwagen • 85 kW (116 PS) • Benzin\n5,9 l/100km (komb.) • 134 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen Golf GTI 2.0 TSI DSG Matrix DCC Kamera Harman",
+      "price_raw": "35.490 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "23000",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf GTI 2.0 TSI DSG Matrix DCC Kamera Harman\n35.490 €¹\nFinanzierung ab 340 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 11/2025 • 23.000 km • 195 kW (265 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen Passat Variant 2.0TDI R-Line DSG AHK Matrix Pano",
+      "price_raw": "39.490 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "21000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Passat Variant 2.0TDI R-Line DSG AHK Matrix Pano\n39.490 €¹\nFinanzierung ab 378 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 10/2025 • 21.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen T-Roc 1.5 eTSI R-Line Black Style Matrix Kamera",
+      "price_raw": "34.290 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "6000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc 1.5 eTSI R-Line Black Style Matrix Kamera\n34.290 €¹\nFinanzierung ab 329 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 01/2026 • 6.000 km • 110 kW (150 PS) • Benzin\n5,7 l/100km (komb.) • 130 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen T-Cross 1.0 TSI ENERGY DSG ACC LED Kamera Sitzh.",
+      "price_raw": "22.680 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "5500",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross 1.0 TSI ENERGY DSG ACC LED Kamera Sitzh.\n22.680 €¹\nFinanzierung ab 218 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 12/2025 • 5.500 km • 85 kW (116 PS) • Benzin\n5,8 l/100km (komb.) • 131 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen T-Roc 1.5 eTSI R-Line DSG Standhzg HuD Kamera",
+      "price_raw": "44.290 €¹",
+      "first_registration": "04/2026",
+      "mileage_km": "4500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc 1.5 eTSI R-Line DSG Standhzg HuD Kamera\n44.290 €¹\nFinanzierung ab 424 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 04/2026 • 4.500 km • 110 kW (150 PS) • Benzin\n5,8 l/100km (komb.) • 131 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen Taigo 1.0 TSI ENERGY ACC LED Car-Play Sitzheiz.",
+      "price_raw": "19.880 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "4000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo 1.0 TSI ENERGY ACC LED Car-Play Sitzheiz.\n19.880 €¹\nFinanzierung ab 191 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 12/2025 • 4.000 km • 70 kW (95 PS) • Benzin\n5,4 l/100km (komb.) • 123 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen T-Roc Cabriolet 1.5 TSI R-Line AHK DCC Standheiz",
+      "price_raw": "41.890 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "2500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc Cabriolet 1.5 TSI R-Line AHK DCC Standheiz\n41.890 €¹\nFinanzierung ab 401 € mtl.\nVerfügbarkeit: Ab 07.11.2026\nUnfallfrei • Vorführfahrzeug • EZ 05/2026 • 2.500 km • 110 kW (150 PS) • Benzin\n6,3 l/100km (komb.) • 144 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen T-Cross 1.0 TSI ENERGY DSG ACC Navi Kamera",
+      "price_raw": "26.980 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "2000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross 1.0 TSI ENERGY DSG ACC Navi Kamera\n26.980 €¹\nFinanzierung ab 259 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 06/2026 • 2.000 km • 85 kW (116 PS) • Benzin\n5,7 l/100km (komb.) • 130 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen Polo 1.0 TSI EDITION 50\"Harlekin\" DSG ACC Matrix",
+      "price_raw": "26.490 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "1500",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo 1.0 TSI EDITION 50\"Harlekin\" DSG ACC Matrix\n26.490 €¹\nFinanzierung ab 254 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 05/2026 • 1.500 km • 85 kW (116 PS) • Benzin\n5,6 l/100km (komb.) • 128 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen T-Cross 1.0 TSI ENERGY DSG AHK Travel Assist LED",
+      "price_raw": "25.370 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "1500",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross 1.0 TSI ENERGY DSG AHK Travel Assist LED\n25.370 €¹\nFinanzierung ab 243 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 06/2026 • 1.500 km • 85 kW (116 PS) • Benzin\n5,8 l/100km (komb.) • 132 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Variant 2.0 TDI ENERGY DSG AHK Kamera",
+      "price_raw": "37.880 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "2000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VIII Variant 2.0 TDI ENERGY DSG AHK Kamera\n37.880 €¹\nFinanzierung ab 363 € mtl.\nVerfügbarkeit: Ab 27.11.2026\nUnfallfrei • Vorführfahrzeug • EZ 05/2026 • 2.000 km • 110 kW (150 PS) • Diesel\n4,6 l/100km (komb.) • 122 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen Tayron 2.0 TDI 4M R-Line DSG AHK Pano Leder HuD",
+      "price_raw": "56.480 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "17500",
+      "power_kw": "142",
+      "power_hp": "193",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tayron 2.0 TDI 4M R-Line DSG AHK Pano Leder HuD\n56.480 €¹\nFinanzierung ab 541 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 11/2025 • 17.500 km • 142 kW (193 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen Tayron 2.0 TDI 4M R-Line DSG AHK Pano Matrix HuD",
+      "price_raw": "52.890 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "9000",
+      "power_kw": "142",
+      "power_hp": "193",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tayron 2.0 TDI 4M R-Line DSG AHK Pano Matrix HuD\n52.890 €¹\nFinanzierung ab 507 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 10/2025 • 9.000 km • 142 kW (193 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen Passat Variant 1.5 eHybrid R-Line Pano HuD DCC",
+      "price_raw": "53.990 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "20000",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Hybrid",
+      "raw_text": "Volkswagen Passat Variant 1.5 eHybrid R-Line Pano HuD DCC\n53.990 €¹\nFinanzierung ab 517 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 01/2026 • 20.000 km • 200 kW (272 PS) • Hybrid (Benzin/Elektro)\n18,3 kWh/100km + 0,5 l/100km (gew. komb.), 6,0 l/100km (entladen, komb.) • 10 g CO₂/km (gew. komb.) • CO₂-Klasse B (gew. komb.), E (entladen, komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen Tayron 2.0 TDI 4M R-Line DCC Standh. 7-Sitze",
+      "price_raw": "55.990 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "500",
+      "power_kw": "142",
+      "power_hp": "193",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tayron 2.0 TDI 4M R-Line DCC Standh. 7-Sitze\n55.990 €¹\nFinanzierung ab 536 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 05/2026 • 500 km • 142 kW (193 PS) • Diesel\n6,7 l/100km (komb.) • 175 g CO₂/km (komb.) • CO₂-Klasse F (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen Golf VIII GTE 1.5 eHybrid AHK DCC Pano Leder HUD",
+      "price_raw": "49.490 €¹",
+      "first_registration": "07/2026",
+      "mileage_km": "1500",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Hybrid",
+      "raw_text": "Volkswagen Golf VIII GTE 1.5 eHybrid AHK DCC Pano Leder HUD\n49.490 €¹\nFinanzierung ab 474 € mtl.\nVerfügbarkeit: Ab 07.01.2027\nUnfallfrei • Vorführfahrzeug • EZ 07/2026 • 1.500 km • 200 kW (272 PS) • Hybrid (Benzin/Elektro)\n17,5 kWh/100km + 0,4 l/100km (gew. komb.), 5,4 l/100km (entladen, komb.) • 8 g CO₂/km (gew. komb.) • CO₂-Klasse B (gew. komb.), D (entladen, komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen ID.7 Tourer Pro S Kamera Travel Assist Navi HuD",
+      "price_raw": "59.480 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "14000",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen ID.7 Tourer Pro S Kamera Travel Assist Navi HuD\n59.480 €¹\nFinanzierung ab 570 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 02/2026 • 14.000 km • 210 kW (286 PS) • Elektro\n15,5 kWh/100km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen ID.3 Neo Style AHK Pano HuD Navi 360°Kamera",
+      "price_raw": "48.980 €¹",
+      "first_registration": "07/2026",
+      "mileage_km": "1500",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen ID.3 Neo Style AHK Pano HuD Navi 360°Kamera\n48.980 €¹\nFinanzierung ab 469 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 07/2026 • 1.500 km • 170 kW (231 PS) • Elektro\n15,1 kWh/100km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen Tayron 1.5 eHybrid R-Line Leder Kamera LED HuD",
+      "price_raw": "58.490 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "7500",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Hybrid",
+      "raw_text": "Volkswagen Tayron 1.5 eHybrid R-Line Leder Kamera LED HuD\n58.490 €¹\nFinanzierung ab 560 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 02/2026 • 7.500 km • 200 kW (272 PS) • Hybrid (Benzin/Elektro)\n19,6 kWh/100km + 0,5 l/100km (gew. komb.), 6,0 l/100km (entladen, komb.) • 11 g CO₂/km (gew. komb.) • CO₂-Klasse B (gew. komb.), E (entladen, komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    },
+    {
+      "title": "Volkswagen ID.7 Tourer Pro S AHK Matrix Pano HuD 360°Kam",
+      "price_raw": "62.490 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "1500",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen ID.7 Tourer Pro S AHK Matrix Pano HuD 360°Kam\n62.490 €¹\nFinanzierung ab 598 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 06/2026 • 1.500 km • 210 kW (286 PS) • Elektro\n17,5 kWh/100km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(46)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)251 2979556863",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)251 2979556863"
+    ],
+    "raw_modal_text": "SENGER Münster GmbH, Volkswagen\nSenger Münster GmbH\nWillkommen bei Ihrem Händler für Volkswagen in Münster\n\nAls Ihr zuverlässiger Autohändler im Münsterland bieten wir Neuwagen, Gebrauchtwagen und Jahreswagen der Marke Volkswagen. Wir sind Teil der Unternehmensgruppe Senger mit über 35 Standorten und gehören damit zu einer der größten Automobilhandelsgruppen in Deutschland. Bei mehr als 15 Marken in den Bundesländern Nordrhein-Westfalen, Niedersachsen, Schleswig-Holstein, Hessen sowie Berlin ist bestimmt das passende Fahrzeug für Sie dabei.\n\nDie Senger Münster GmbH als Teil der Senger Gruppe bietet Neuwagen und Gebrauchtwagen der Marke Volkswagen. Wir beraten Sie gerne telefonisch oder in unserem Autohaus in Münster.\n\nIhr Partner für umfassenden Service und Dienstleistungen\nSprechen Sie uns an, wir sind für Sie da!\nFinden Sie bei uns den passenden Service für ihr Fahrzeug\n\n24/7 Schlüsselübergabe\n\nUVV Prüfung\n\nÖl-Service\n\nReparatur- und Zubehörfinanzierung\n\nKarosserie- und Lack-Service\n\nRäderwechsel & Einlagerung\n\nUnfallschadeninstandsetzung\n\nKlimaanlagenservice\n\nGlasreparatur\n\nElektroladesäule\n\nFahrzeugsicherheitscheck\n\nAbschleppdienst\n\nHU/AU\n\nWartung & Inspektion\n\nErsatzmobilität\n\nVerkauf von VW Neuwagen\n\nAdresse\nHammer Str. 139-143\nDE-48153 Münster\nKontakt\nTel.: +49 (0)251 2979556863\nWir sprechen\nDeutsch, Español, Français, English, Italiano\nBei mobile.de seit\n9 Jahren\nInternet\nhttps://www.senger-mobility.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0006537",
+  "slug": "TUMBRINK",
+  "url": "https://home.mobile.de/TUMBRINK",
+  "deep_scraped": true,
+  "telephone": "+490545993030",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 29,
+  "category_breakdown": {
+    "Pkw\n(29)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf MOVE TDI Navi Kamera GJR ACC",
+      "price_raw": "29.980 €¹",
+      "first_registration": "12/2023",
+      "mileage_km": "8000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nVolkswagen Golf MOVE TDI Navi Kamera GJR ACC\n29.980 €¹\nFinanzierung ab 318 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 12/2023 • 8.000 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen T-Cross Style TSI DSG Navi Kamera ACC",
+      "price_raw": "18.980 €",
+      "first_registration": "06/2019",
+      "mileage_km": "51700",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross Style TSI DSG Navi Kamera ACC\n18.980 €\nFinanzierung ab 198 € mtl.\nUnfallfrei • EZ 06/2019 • 51.700 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen T-Roc Sport TSI DSG Navi Kamera el. Klappe ACC",
+      "price_raw": "23.980 €",
+      "first_registration": "05/2021",
+      "mileage_km": "39800",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc Sport TSI DSG Navi Kamera el. Klappe ACC\n23.980 €\nFinanzierung ab 255 € mtl.\nUnfallfrei • EZ 05/2021 • 39.800 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen T-Roc Style TSI Navi el. Heckklappe",
+      "price_raw": "20.980 €¹",
+      "first_registration": "04/2021",
+      "mileage_km": "40100",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc Style TSI Navi el. Heckklappe\n20.980 €¹\nFinanzierung ab 219 € mtl.\nUnfallfrei • EZ 04/2021 • 40.100 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen T-Cross Style TSI Navi ACC Kamera AppConnect",
+      "price_raw": "19.450 €¹",
+      "first_registration": "12/2021",
+      "mileage_km": "40200",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross Style TSI Navi ACC Kamera AppConnect\n19.450 €¹\nFinanzierung ab 203 € mtl.\nUnfallfrei • EZ 12/2021 • 40.200 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen T-Cross United TSI GJR APP Parkpilot SHZ Garanti",
+      "price_raw": "19.980 €¹",
+      "first_registration": "09/2020",
+      "mileage_km": "24000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross United TSI GJR APP Parkpilot SHZ Garanti\n19.980 €¹\nFinanzierung ab 208 € mtl.\nUnfallfrei • EZ 09/2020 • 24.000 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen T-Roc Life TSI Navi Kamera ACC SHZ AppConnect",
+      "price_raw": "22.650 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "29900",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc Life TSI Navi Kamera ACC SHZ AppConnect\n22.650 €¹\nFinanzierung ab 236 € mtl.\nUnfallfrei • EZ 12/2022 • 29.900 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Touran Highline TSI DSG AHK Navi Kamera ACC",
+      "price_raw": "31.980 €",
+      "first_registration": "03/2022",
+      "mileage_km": "16250",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran Highline TSI DSG AHK Navi Kamera ACC\n31.980 €\nFinanzierung ab 333 € mtl.\nUnfallfrei • EZ 03/2022 • 16.250 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Polo Life PDC LED SHZ AppConnect Garantie",
+      "price_raw": "21.980 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "18000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo Life PDC LED SHZ AppConnect Garantie\n21.980 €¹\nFinanzierung ab 234 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 05/2024 • 18.000 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen T-Cross Life TSI DSG Navi SHZ Garantie",
+      "price_raw": "24.980 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "15000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross Life TSI DSG Navi SHZ Garantie\n24.980 €¹\nFinanzierung ab 265 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 06/2024 • 15.000 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Golf MOVE TDI Navi Kamera GJR ACC",
+      "price_raw": "29.980 €¹",
+      "first_registration": "12/2023",
+      "mileage_km": "8000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf MOVE TDI Navi Kamera GJR ACC\n29.980 €¹\nFinanzierung ab 318 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 12/2023 • 8.000 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Taigo Life TSI Navi PDC ACC",
+      "price_raw": "19.980 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "13700",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo Life TSI Navi PDC ACC\n19.980 €¹\nFinanzierung ab 208 € mtl.\nUnfallfrei • Jahreswagen • EZ 02/2025 • 13.700 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Multivan Langversion Style LÜ DSG Leder AHK el.K",
+      "price_raw": "54.980 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "28500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Multivan Langversion Style LÜ DSG Leder AHK el.K\n54.980 €¹\nFinanzierung ab 572 € mtl.\nUnfallfrei • EZ 03/2025 • 28.500 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen T-Roc R-Line TSI DSG AHK el. Klappe Navi",
+      "price_raw": "39.980 €¹",
+      "first_registration": "10/2024",
+      "mileage_km": "20",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc R-Line TSI DSG AHK el. Klappe Navi\n39.980 €¹\nFinanzierung ab 416 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 10/2024 • 20 km • 110 kW (150 PS) • Benzin\n6,3 l/100km (komb.) • 144 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen ID.3 Pro Performance IQ-Light Keyless Kamera ACC",
+      "price_raw": "33.980 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "19500",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen ID.3 Pro Performance IQ-Light Keyless Kamera ACC\n33.980 €¹\nFinanzierung ab 354 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 12/2022 • 19.500 km • 150 kW (204 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Taigo Goal TSI AHK ACC AppConnect",
+      "price_raw": "23.980 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "50",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo Goal TSI AHK ACC AppConnect\n23.980 €¹\nFinanzierung ab 250 € mtl.\nUnfallfrei • Tageszulassung • EZ 11/2024 • 50 km • 70 kW (95 PS) • Benzin\n5,8 l/100km (komb.) • 130 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen T-Roc Style TSI DSG AHK Navi Kamera el.Heckklapp",
+      "price_raw": "34.980 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "20",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc Style TSI DSG AHK Navi Kamera el.Heckklapp\n34.980 €¹\nFinanzierung ab 364 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 07/2025 • 20 km • 110 kW (150 PS) • Benzin\n6,0 l/100km (komb.) • 137 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen T-Cross Life TSI DSG Kamera ACC Keyless",
+      "price_raw": "27.980 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "30",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross Life TSI DSG Kamera ACC Keyless\n27.980 €¹\nFinanzierung ab 297 € mtl.\nUnfallfrei • Tageszulassung • EZ 03/2026 • 30 km • 85 kW (116 PS) • Benzin\n5,8 l/100km (komb.) • 132 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen T-Cross R-Line DSG AHK Matrix Kamera Garantiever",
+      "price_raw": "31.450 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "20",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross R-Line DSG AHK Matrix Kamera Garantiever\n31.450 €¹\nFinanzierung ab 327 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2026 • 20 km • 85 kW (116 PS) • Benzin\n5,9 l/100km (komb.) • 134 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Taigo R-Line TSI DSG AHK Matrix ACC",
+      "price_raw": "29.980 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "20",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo R-Line TSI DSG AHK Matrix ACC\n29.980 €¹\nFinanzierung ab 312 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2026 • 20 km • 85 kW (116 PS) • Benzin\n5,7 l/100km (komb.) • 130 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen T-Cross R-Line TSI Navi ACC Matrix Kamera Garant",
+      "price_raw": "28.980 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "15",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross R-Line TSI Navi ACC Matrix Kamera Garant\n28.980 €¹\nFinanzierung ab 302 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2026 • 15 km • 85 kW (116 PS) • Benzin\n5,7 l/100km (komb.) • 129 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5459 586984487",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5459 586984487"
+    ],
+    "raw_modal_text": "Autohaus Tumbrink GmbH\nAutohaus Tumbrink\n\nIhr Volkswagen Partner in Hörstel\n\nAdresse\nRheiner Str. 7\nDE-48477 Hörstel\nKontakt\nTel.: +49 (0)5459 586984487\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n25 Jahren\nInternet\nhttps://www.autohaus-tumbrink.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,127 @@
+{
+  "haendler_id": "C0004581",
+  "slug": "KFZMAKLERESSER",
+  "url": "https://home.mobile.de/KFZMAKLERESSER",
+  "deep_scraped": true,
+  "telephone": "+4924619860539",
+  "rating_value": "4.9",
+  "review_count": "70",
+  "vehicle_count": 8,
+  "category_breakdown": {
+    "Pkw\n(8)": 9
+  },
+  "vehicle_count_found": 9,
+  "vehicles": [
+    {
+      "title": "Land Rover Defender 110 V8 Carpathian Edition *1.Hand*",
+      "price_raw": "87.990 €¹",
+      "first_registration": "08/2023",
+      "mileage_km": "56000",
+      "power_kw": "386",
+      "power_hp": "525",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nLand Rover Defender 110 V8 Carpathian Edition *1.Hand*\n87.990 €¹\nFinanzierung ab 707 € mtl.\nUnfallfrei • EZ 08/2023 • 56.000 km • 386 kW (525 PS) • Benzin\nLR-Garantie - 08.2028\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz GLB 200 *AMG*R-Kamera*Burmester*LED*MBUX*",
+      "price_raw": "30.990 €",
+      "first_registration": "03/2021",
+      "mileage_km": "78000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLB 200 *AMG*R-Kamera*Burmester*LED*MBUX*\n30.990 €\nFinanzierung ab 249 € mtl.\nEZ 03/2021 • 78.000 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz S 350 d 4Matic BlueTec*AMG*Scheckheft*Burmester*",
+      "price_raw": "32.990 €",
+      "first_registration": "06/2014",
+      "mileage_km": "132000",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz S 350 d 4Matic BlueTec*AMG*Scheckheft*Burmester*\n32.990 €\nFinanzierung ab 265 € mtl.\nUnfallfrei • EZ 06/2014 • 132.000 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz GLA 200 *Navi*8-fach*Xenon*SHZ*",
+      "price_raw": "19.990 €",
+      "first_registration": "06/2015",
+      "mileage_km": "35000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLA 200 *Navi*8-fach*Xenon*SHZ*\n19.990 €\nFinanzierung ab 161 € mtl.\nUnfallfrei • EZ 06/2015 • 35.000 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz E 350 T-Modell BlueTec 4Matic*AMG*Pano*Leder*",
+      "price_raw": "17.490 €",
+      "first_registration": "07/2014",
+      "mileage_km": "167000",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 350 T-Modell BlueTec 4Matic*AMG*Pano*Leder*\n17.490 €\nFinanzierung ab 141 € mtl.\nEZ 07/2014 • 167.000 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Land Rover Defender 90 X-Dynamic HSE",
+      "price_raw": "56.990 €",
+      "first_registration": "02/2021",
+      "mileage_km": "37000",
+      "power_kw": "221",
+      "power_hp": "300",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Defender 90 X-Dynamic HSE\n56.990 €\nFinanzierung ab 458 € mtl.\nUnfallfrei • EZ 02/2021 • 37.000 km • 221 kW (300 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Volkswagen T7 Multivan Style lang*1.Hand*ACC*h/k-Sounds.*",
+      "price_raw": "56.900 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "9000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T7 Multivan Style lang*1.Hand*ACC*h/k-Sounds.*\n56.900 €¹\nFinanzierung ab 457 € mtl.\nEZ 02/2025 • 9.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Land Rover Defender 110 V8 Carpathian Edition *1.Hand*",
+      "price_raw": "87.990 €¹",
+      "first_registration": "08/2023",
+      "mileage_km": "56000",
+      "power_kw": "386",
+      "power_hp": "525",
+      "fuel_type": "Benzin",
+      "raw_text": "Land Rover Defender 110 V8 Carpathian Edition *1.Hand*\n87.990 €¹\nFinanzierung ab 707 € mtl.\nUnfallfrei • EZ 08/2023 • 56.000 km • 386 kW (525 PS) • Benzin\nLR-Garantie - 08.2028\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz G 400 CDI Station*Scheckheftgpflegt.*Stand-Hzg.*",
+      "price_raw": "34.990 €",
+      "first_registration": "10/2001",
+      "mileage_km": "171000",
+      "power_kw": "184",
+      "power_hp": "250",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz G 400 CDI Station*Scheckheftgpflegt.*Stand-Hzg.*\n34.990 €\nFinanzierung ab 364 € mtl.\nEZ 10/2001 • 171.000 km • 184 kW (250 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2461 916005403",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2461 916005403"
+    ],
+    "raw_modal_text": "KFZ Makler Esser\n4.9 Sterne\n(70)\nKFZ Makler Esser\nAdresse\nGrüner Weg 8\nDE-52428 Jülich\nKontakt\nTel.: +49 (0)2461 916005403\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n7 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

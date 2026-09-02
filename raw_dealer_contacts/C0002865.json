@@ -1,0 +1,226 @@
+{
+  "haendler_id": "C0002865",
+  "slug": "CAMPINGSALONZIMMERMANNGMBH",
+  "url": "https://home.mobile.de/CAMPINGSALONZIMMERMANNGMBH",
+  "deep_scraped": true,
+  "telephone": "+49232576937",
+  "rating_value": "5",
+  "review_count": "24",
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(18)": 18
+  },
+  "vehicle_count_found": 18,
+  "vehicles": [
+    {
+      "title": "NEUHobby Excellent Edition 540 UL",
+      "price_raw": "28.490 €",
+      "first_registration": "02/2025",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "NEUHobby Excellent Edition 540 UL\n28.490 €\nFinanzierung ab 303 € mtl.\nWohnwagen • 7.300 mm • Bis 1.550 kg • EZ 02/2025\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Bürstner Premio Life 480TS",
+      "price_raw": "22.900 €",
+      "first_registration": "10/2025",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Bürstner Premio Life 480TS\n22.900 €\nFinanzierung ab 243 € mtl.\nWohnwagen • 7.080 mm • Bis 1.200 kg • EZ 10/2025\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Hobby Excellent Edition 495 UL Modell 2027 *NEU*",
+      "price_raw": "33.848 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hobby Excellent Edition 495 UL Modell 2027 *NEU*\n33.848 €¹\nFinanzierung ab 293 € mtl.\nNeufahrzeug • Wohnwagen • 7.130 mm • Bis 1.800 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Fendt Bianco Selection 465 SFB Modell 2027*ZINSAKTION*",
+      "price_raw": "33.041 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Fendt Bianco Selection 465 SFB Modell 2027*ZINSAKTION*\n33.041 €¹\nFinanzierung ab 286 € mtl.\nNeufahrzeug • Wohnwagen • 7.030 mm • Bis 1.500 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Fendt Apero Activ 465 GE Modell 2027 *ZINSAKTION*",
+      "price_raw": "35.667 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Fendt Apero Activ 465 GE Modell 2027 *ZINSAKTION*\n35.667 €¹\nFinanzierung ab 309 € mtl.\nNeufahrzeug • Wohnwagen • 7.030 mm • Bis 1.600 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Fendt Bianco Selection 495 SG Finanzierungsaktion",
+      "price_raw": "31.490 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Fendt Bianco Selection 495 SG Finanzierungsaktion\n31.490 €¹\nFinanzierung ab 273 € mtl.\nNeufahrzeug • Wohnwagen • 7.220 mm • Bis 2.000 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Hobby Excellent Edition 540 WLU Modell 2026",
+      "price_raw": "31.290 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hobby Excellent Edition 540 WLU Modell 2026\n31.290 €¹\nFinanzierung ab 271 € mtl.\nNeufahrzeug • Wohnwagen • 7.310 mm • Bis 2.000 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Hobby De Luxe 460 UFe Modell 2027 *NEU*",
+      "price_raw": "29.038 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hobby De Luxe 460 UFe Modell 2027 *NEU*\n29.038 €¹\nFinanzierung ab 252 € mtl.\nNeufahrzeug • Wohnwagen • 6.640 mm • Bis 1.500 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Fendt Tendenza 515 SG Modell 2027 *ZINSAKTION*",
+      "price_raw": "39.523 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Fendt Tendenza 515 SG Modell 2027 *ZINSAKTION*\n39.523 €¹\nFinanzierung ab 342 € mtl.\nNeufahrzeug • Wohnwagen • 7.510 mm • Bis 1.700 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Hobby Excellent 540 WFU Modell 2025",
+      "price_raw": "28.890 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hobby Excellent 540 WFU Modell 2025\n28.890 €¹\nFinanzierung ab 250 € mtl.\nNeufahrzeug • Wohnwagen • 7.280 mm • Bis 2.000 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Hobby De Luxe 540 KMFe Modell 2026",
+      "price_raw": "28.500 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hobby De Luxe 540 KMFe Modell 2026\n28.500 €¹\nFinanzierung ab 247 € mtl.\nNeufahrzeug • Wohnwagen • 7.450 mm • Bis 1.800 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Hobby Excellent Edition 490 KMF *Modell 26*1800kg*7*",
+      "price_raw": "28.000 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hobby Excellent Edition 490 KMF *Modell 26*1800kg*7*\n28.000 €¹\nFinanzierung ab 243 € mtl.\nNeufahrzeug • Wohnwagen • 6.900 mm • Bis 1.800 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "NEUHobby De Luxe 460 SFf Modell 2026 *7Touch*1500kg*",
+      "price_raw": "27.590 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "NEUHobby De Luxe 460 SFf Modell 2026 *7Touch*1500kg*\n27.590 €¹\nFinanzierung ab 239 € mtl.\nNeufahrzeug • Wohnwagen • 6.770 mm • Bis 1.500 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Hobby De Luxe 400 SFe Modell 2026 *1500kg*TV*",
+      "price_raw": "24.549 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hobby De Luxe 400 SFe Modell 2026 *1500kg*TV*\n24.549 €¹\nFinanzierung ab 213 € mtl.\nNeufahrzeug • Wohnwagen • 5.980 mm • Bis 1.500 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Hobby OnTour 390 SF *Modell 26*Bugfenster*",
+      "price_raw": "21.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hobby OnTour 390 SF *Modell 26*Bugfenster*\n21.990 €¹\nFinanzierung ab 191 € mtl.\nNeufahrzeug • Wohnwagen • 5.800 mm • Bis 1.500 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Hobby OnTour Van 600 FT 2026 / Automatik / Neues Bad",
+      "price_raw": "71.490 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Hobby OnTour Van 600 FT 2026 / Automatik / Neues Bad\n71.490 €¹\nFinanzierung ab 618 € mtl.\nNeufahrzeug • Kastenwagen • 5.990 mm • Bis 3.500 kg • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Hobby Maxia T 740 WE Modell 2026/ Automatik / Heckbad",
+      "price_raw": "85.480 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Hobby Maxia T 740 WE Modell 2026/ Automatik / Heckbad\n85.480 €¹\nFinanzierung ab 739 € mtl.\nNeufahrzeug • Teilintegrierter • 7.410 mm • Bis 4.400 kg • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    },
+    {
+      "title": "Hobby Maxia T 710 GE Modell 2026 / Automatik",
+      "price_raw": "85.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Hobby Maxia T 710 GE Modell 2026 / Automatik\n85.990 €¹\nFinanzierung ab 744 € mtl.\nNeufahrzeug • Teilintegrierter • 7.150 mm • Bis 4.400 kg • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(18)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2325 699806606",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2325 699806606"
+    ],
+    "raw_modal_text": "Campingsalon ZimmerMann GmbH\n5 Sterne\n(24)\nCampingsalon Zimmermann GmbH\n\nIhr Camping-Spezialist mitten im Ruhrgebiet. Seit über 50 Jahren am Markt legen wir besonderen Wert auf Service und stehen Ihnen mit Rat und Tat zur Verfügung .\n\nHobby Vertragshändler seit über 54 Jahren\n\nBeachy Vertragshändler\n\nFendt Vertragshändler\n\nNext Vertragshändler\n\nFachwerkstatt\n\nZubehör\n\nIhr starker Partner rund ums Camping. Fair und zuverlässig, denn Camping verbindet.\n\n\n\n\nWir freuen uns auf Sie :)\n\nWir bei ZimmerMann sind ein familiäres Unternehmen, das besonderen Wert auf Service legt. Camping ist eine Lebenseinstellung und soll Spaß machen, genau dafür stehen wir seit über 50 Jahren mit unseren Namen. Wir bieten einen Rundum-Service. Zubehör, Zelte, Ersatzteile, Gas, Neu- und Gebrauchtwagen, sowie eine Fachwerkstatt, die alle Arbeiten für Sie durchführen kann.\n\n\n\n\nWir freuen uns auf Sie :)\n\nAdresse\nResser Str. 53\nDE-44653 Herne\nKontakt\nTel.: +49 (0)2325 699806606\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n18 Jahren\nInternet\nhttps://www.campingzimmermann.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

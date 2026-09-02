@@ -1,0 +1,227 @@
+{
+  "haendler_id": "C0004603",
+  "slug": "KFZServiceWiengartenMichaelWiengarten",
+  "url": "https://home.mobile.de/KFZServiceWiengartenMichaelWiengarten",
+  "deep_scraped": true,
+  "telephone": "+4925834727",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 10,
+  "category_breakdown": {
+    "Pkw\n(9)": 9,
+    "Motorrad\n(1)": 9
+  },
+  "vehicle_count_found": 18,
+  "vehicles": [
+    {
+      "title": "Renault Captur 1.3 TCe 130 Limited GPF (EURO 6d-TEMP) 1.",
+      "price_raw": "9.900 €¹",
+      "first_registration": "03/2019",
+      "mileage_km": "136000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Captur 1.3 TCe 130 Limited GPF (EURO 6d-TEMP) 1.\n9.900 €¹\nFinanzierung ab 89 € mtl.\nEZ 03/2019 • 136.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Renault Clio Clio TCe 130 EDC GPF INTENS INTENS",
+      "price_raw": "11.500 €",
+      "first_registration": "06/2020",
+      "mileage_km": "134000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio Clio TCe 130 EDC GPF INTENS INTENS\n11.500 €\nFinanzierung ab 103 € mtl.\nEZ 06/2020 • 134.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Dacia Jogger 1.0 TCe 100 ECO-G Extreme+ (EU6d) 7-Spl.",
+      "price_raw": "19.500 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "43500",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": null,
+      "raw_text": "Dacia Jogger 1.0 TCe 100 ECO-G Extreme+ (EU6d) 7-Spl.\n19.500 €¹\nFinanzierung ab 174 € mtl.\nUnfallfrei • EZ 04/2023 • 43.500 km • 74 kW (101 PS)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Opel Corsa F 1.2 Turbo GS (EURO 6d) 1.2 Turbo GS",
+      "price_raw": "19.800 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "20",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa F 1.2 Turbo GS (EURO 6d) 1.2 Turbo GS\n19.800 €¹\nFinanzierung ab 177 € mtl.\nUnfallfrei • Tageszulassung • EZ 07/2025 • 20 km • 74 kW (101 PS) • Benzin\n5,7 l/100km (komb.) • 128 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Renault Captur Captur TCe Mild Hybrid 140 TECHNO Mild Hy",
+      "price_raw": "24.500 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "20",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Hybrid",
+      "raw_text": "Renault Captur Captur TCe Mild Hybrid 140 TECHNO Mild Hy\n24.500 €¹\nFinanzierung ab 219 € mtl.\nUnfallfrei • Tageszulassung • EZ 03/2026 • 20 km • 103 kW (140 PS) • Benzin\n5,8 l/100km (komb.) • 132 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "BAIC Beijing X75",
+      "price_raw": "31.500 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Benzin",
+      "raw_text": "BAIC Beijing X75\n31.500 €¹\nFinanzierung ab 281 € mtl.\nNeuwagen • 130 kW (177 PS) • Benzin\n8,4 l/100km (komb.) • 190 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Andere Bestune B70 Panorama - Keyless - 360Grad Kamera",
+      "price_raw": "29.995 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "160",
+      "power_hp": "218",
+      "fuel_type": "Benzin",
+      "raw_text": "Andere Bestune B70 Panorama - Keyless - 360Grad Kamera\n29.995 €¹\nFinanzierung ab 267 € mtl.\nNeuwagen • 160 kW (218 PS) • Benzin\n7,9 l/100km (komb.) • 227 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Andere FAW Bestune T77 Pro",
+      "price_raw": "26.995 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Andere FAW Bestune T77 Pro\n26.995 €¹\nFinanzierung ab 241 € mtl.\nVerfügbarkeit: In 4 Wochen ab Bestellung verfügbar\nNeuwagen • 118 kW (160 PS) • Benzin\n7,1 l/100km (komb.) • 167 g CO₂/km (komb.) • CO₂-Klasse F (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "BAW 212",
+      "price_raw": "42.900 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "122",
+      "power_hp": "166",
+      "fuel_type": "Diesel",
+      "raw_text": "BAW 212\n42.900 €¹\nFinanzierung ab 382 € mtl.\nVerfügbarkeit: In 3 Monaten ab Bestellung verfügbar\nNeuwagen • 122 kW (166 PS) • Diesel\n8,5 l/100km (komb.) • 244 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Renault Captur 1.3 TCe 130 Limited GPF (EURO 6d-TEMP) 1.",
+      "price_raw": "9.900 €¹",
+      "first_registration": "03/2019",
+      "mileage_km": "136000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Captur 1.3 TCe 130 Limited GPF (EURO 6d-TEMP) 1.\n9.900 €¹\nFinanzierung ab 89 € mtl.\nEZ 03/2019 • 136.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Renault Clio Clio TCe 130 EDC GPF INTENS INTENS",
+      "price_raw": "11.500 €",
+      "first_registration": "06/2020",
+      "mileage_km": "134000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio Clio TCe 130 EDC GPF INTENS INTENS\n11.500 €\nFinanzierung ab 103 € mtl.\nEZ 06/2020 • 134.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Dacia Jogger 1.0 TCe 100 ECO-G Extreme+ (EU6d) 7-Spl.",
+      "price_raw": "19.500 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "43500",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": null,
+      "raw_text": "Dacia Jogger 1.0 TCe 100 ECO-G Extreme+ (EU6d) 7-Spl.\n19.500 €¹\nFinanzierung ab 174 € mtl.\nUnfallfrei • EZ 04/2023 • 43.500 km • 74 kW (101 PS)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Opel Corsa F 1.2 Turbo GS (EURO 6d) 1.2 Turbo GS",
+      "price_raw": "19.800 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "20",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa F 1.2 Turbo GS (EURO 6d) 1.2 Turbo GS\n19.800 €¹\nFinanzierung ab 177 € mtl.\nUnfallfrei • Tageszulassung • EZ 07/2025 • 20 km • 74 kW (101 PS) • Benzin\n5,7 l/100km (komb.) • 128 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Renault Captur Captur TCe Mild Hybrid 140 TECHNO Mild Hy",
+      "price_raw": "24.500 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "20",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Hybrid",
+      "raw_text": "Renault Captur Captur TCe Mild Hybrid 140 TECHNO Mild Hy\n24.500 €¹\nFinanzierung ab 219 € mtl.\nUnfallfrei • Tageszulassung • EZ 03/2026 • 20 km • 103 kW (140 PS) • Benzin\n5,8 l/100km (komb.) • 132 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "BAIC Beijing X75",
+      "price_raw": "31.500 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Benzin",
+      "raw_text": "BAIC Beijing X75\n31.500 €¹\nFinanzierung ab 281 € mtl.\nNeuwagen • 130 kW (177 PS) • Benzin\n8,4 l/100km (komb.) • 190 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Andere Bestune B70 Panorama - Keyless - 360Grad Kamera",
+      "price_raw": "29.995 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "160",
+      "power_hp": "218",
+      "fuel_type": "Benzin",
+      "raw_text": "Andere Bestune B70 Panorama - Keyless - 360Grad Kamera\n29.995 €¹\nFinanzierung ab 267 € mtl.\nNeuwagen • 160 kW (218 PS) • Benzin\n7,9 l/100km (komb.) • 227 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Andere FAW Bestune T77 Pro",
+      "price_raw": "26.995 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Andere FAW Bestune T77 Pro\n26.995 €¹\nFinanzierung ab 241 € mtl.\nVerfügbarkeit: In 4 Wochen ab Bestellung verfügbar\nNeuwagen • 118 kW (160 PS) • Benzin\n7,1 l/100km (komb.) • 167 g CO₂/km (komb.) • CO₂-Klasse F (komb.)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "BAW 212",
+      "price_raw": "42.900 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "122",
+      "power_hp": "166",
+      "fuel_type": "Diesel",
+      "raw_text": "BAW 212\n42.900 €¹\nFinanzierung ab 382 € mtl.\nVerfügbarkeit: In 3 Monaten ab Bestellung verfügbar\nNeuwagen • 122 kW (166 PS) • Diesel\n8,5 l/100km (komb.) • 244 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2583 989001156",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2583 989001156"
+    ],
+    "raw_modal_text": "KFZ-Service Wiengarten, Michael Wiengarten\nKFZ-Service Wiengarten, Michael Wiengarten\nAdresse\nRobert-Linnemann-Str. 3\nDE-48336 Sassenberg\nKontakt\nTel.: +49 (0)2583 989001156\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

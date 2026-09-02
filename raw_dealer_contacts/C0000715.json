@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0000715",
+  "slug": "ASAUTOMOBILEGROUP",
+  "url": "https://home.mobile.de/ASAUTOMOBILEGROUP",
+  "deep_scraped": true,
+  "telephone": "+4905219679860203",
+  "rating_value": "4.8",
+  "review_count": "36",
+  "vehicle_count": 47,
+  "category_breakdown": {
+    "Pkw\n(47)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Nissan Qashqai Acenta 2.HAND/STANDHEIZUNG/AUTOMATIK",
+      "price_raw": "11.990 €",
+      "first_registration": "11/2015",
+      "mileage_km": "92200",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Qashqai Acenta 2.HAND/STANDHEIZUNG/AUTOMATIK\n11.990 €\nFinanzierung ab 128 € mtl.\nUnfallfrei • EZ 11/2015 • 92.200 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Opel Grandland (X) Inno. NAVI/SHZ/LHZ/RFK/19\"ALU/KEYL",
+      "price_raw": "11.990 €",
+      "first_registration": "12/2017",
+      "mileage_km": "108200",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Grandland (X) Inno. NAVI/SHZ/LHZ/RFK/19\"ALU/KEYL\n11.990 €\nFinanzierung ab 128 € mtl.\nUnfallfrei • EZ 12/2017 • 108.200 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Opel Mokka X Innovation AT/NAVI/SHZ/LHZ/RFK/LED/18\"",
+      "price_raw": "13.490 €",
+      "first_registration": "09/2017",
+      "mileage_km": "72100",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka X Innovation AT/NAVI/SHZ/LHZ/RFK/LED/18\"\n13.490 €\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 09/2017 • 72.100 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Opel Insignia B ST GSi 4x4 BLACK/RECARO/FLEXRIDE/20\"",
+      "price_raw": "24.990 €",
+      "first_registration": "04/2019",
+      "mileage_km": "93100",
+      "power_kw": "154",
+      "power_hp": "209",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Insignia B ST GSi 4x4 BLACK/RECARO/FLEXRIDE/20\"\n24.990 €\nFinanzierung ab 265 € mtl.\nUnfallfrei • EZ 04/2019 • 93.100 km • 154 kW (209 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Hyundai Tucson N Line 4WD Mild-Hybrid AT/NAVI/SHZ/LED",
+      "price_raw": "19.990 €",
+      "first_registration": "12/2019",
+      "mileage_km": "95700",
+      "power_kw": "136",
+      "power_hp": "185",
+      "fuel_type": "Hybrid",
+      "raw_text": "Hyundai Tucson N Line 4WD Mild-Hybrid AT/NAVI/SHZ/LED\n19.990 €\nFinanzierung ab 212 € mtl.\nReparierter Unfallschaden • EZ 12/2019 • 95.700 km • 136 kW (185 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Opel Astra K 5-trg. Edition NAVI/SHZ/LHZ/PDC/GJR",
+      "price_raw": "11.900 €",
+      "first_registration": "08/2021",
+      "mileage_km": "84500",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra K 5-trg. Edition NAVI/SHZ/LHZ/PDC/GJR\n11.900 €\nFinanzierung ab 127 € mtl.\nUnfallfrei • EZ 08/2021 • 84.500 km • 107 kW (145 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Renault Clio IV Dynamique NAVI/2.HAND/SCHECKHEFT",
+      "price_raw": "4.990 €",
+      "first_registration": "08/2015",
+      "mileage_km": "117313",
+      "power_kw": "54",
+      "power_hp": "73",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio IV Dynamique NAVI/2.HAND/SCHECKHEFT\n4.990 €\nFinanzierung ab 53 € mtl.\nUnfallfrei • EZ 08/2015 • 117.313 km • 54 kW (73 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Opel Adam Open Air EL.FALTD/INTELLI/2.HAND/SCHECKHEFT",
+      "price_raw": "9.990 €",
+      "first_registration": "02/2018",
+      "mileage_km": "54500",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Adam Open Air EL.FALTD/INTELLI/2.HAND/SCHECKHEFT\n9.990 €\nFinanzierung ab 106 € mtl.\nUnfallfrei • EZ 02/2018 • 54.500 km • 64 kW (87 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Opel Astra K ST Edition 1,6 CDTI NAVI/LED/AGR/PDC/GJR",
+      "price_raw": "10.490 €¹",
+      "first_registration": "02/2019",
+      "mileage_km": "87600",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Astra K ST Edition 1,6 CDTI NAVI/LED/AGR/PDC/GJR\n10.490 €¹\nFinanzierung ab 110 € mtl.\nReparierter Unfallschaden • EZ 02/2019 • 87.600 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Opel Insignia B Lim. Dynamic AHK/NAVI/SHZ/LHZ/RFK/LED",
+      "price_raw": "12.490 €",
+      "first_registration": "12/2018",
+      "mileage_km": "111700",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Insignia B Lim. Dynamic AHK/NAVI/SHZ/LHZ/RFK/LED\n12.490 €\nFinanzierung ab 133 € mtl.\nUnfallfrei • EZ 12/2018 • 111.700 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Skoda Fabia Ambition AUTOMATIK/SHZ/RFK/NAVI/GJR",
+      "price_raw": "14.990 €",
+      "first_registration": "05/2021",
+      "mileage_km": "53500",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia Ambition AUTOMATIK/SHZ/RFK/NAVI/GJR\n14.990 €\nFinanzierung ab 159 € mtl.\nUnfallfrei • EZ 05/2021 • 53.500 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Fiat 500 Lounge 1,0 MILD-HYBRID NAVI/KLIMA/DAB",
+      "price_raw": "10.990 €",
+      "first_registration": "06/2020",
+      "mileage_km": "47700",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "HYBRID",
+      "raw_text": "Fiat 500 Lounge 1,0 MILD-HYBRID NAVI/KLIMA/DAB\n10.990 €\nFinanzierung ab 117 € mtl.\nUnfallfrei • EZ 06/2020 • 47.700 km • 52 kW (71 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Opel Grandland GS NAVI/LED/RFK/SHZ/LHZ/EL-HECKKLAPPE",
+      "price_raw": "19.990 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "45900",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Grandland GS NAVI/LED/RFK/SHZ/LHZ/EL-HECKKLAPPE\n19.990 €¹\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 03/2024 • 45.900 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Opel Mokka GS AUTOM/ACC/10\"NAVI-PRO/MASSAGE/ALCANTARA",
+      "price_raw": "20.990 €¹",
+      "first_registration": "11/2023",
+      "mileage_km": "39050",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka GS AUTOM/ACC/10\"NAVI-PRO/MASSAGE/ALCANTARA\n20.990 €¹\nFinanzierung ab 223 € mtl.\nUnfallfrei • EZ 11/2023 • 39.050 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Opel Corsa D Satellite 2.HAND/SCHECKHEFT/TÜV 01/2027",
+      "price_raw": "2.490 €",
+      "first_registration": "09/2011",
+      "mileage_km": "144150",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa D Satellite 2.HAND/SCHECKHEFT/TÜV 01/2027\n2.490 €\nFinanzierung ab 47 € mtl.\nUnfallfrei • EZ 09/2011 • 144.150 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Opel Grandland Mild-Hybrid GS EL-HECKKL/PANO/SHZ/LHZ",
+      "price_raw": "26.990 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "31800",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Hybrid",
+      "raw_text": "Opel Grandland Mild-Hybrid GS EL-HECKKL/PANO/SHZ/LHZ\n26.990 €¹\nFinanzierung ab 287 € mtl.\nUnfallfrei • EZ 06/2024 • 31.800 km • 107 kW (145 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Opel Adam 1,4 Open Air El.FALTD/2.HAND/INTELLI/SHZ/LH",
+      "price_raw": "5.990 €",
+      "first_registration": "09/2017",
+      "mileage_km": "164500",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Adam 1,4 Open Air El.FALTD/2.HAND/INTELLI/SHZ/LH\n5.990 €\nFinanzierung ab 64 € mtl.\nUnfallfrei • EZ 09/2017 • 164.500 km • 64 kW (87 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Opel Astra L Edition PDC/LED/ALU/WKR/VKSA",
+      "price_raw": "15.990 €",
+      "first_registration": "03/2022",
+      "mileage_km": "22600",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra L Edition PDC/LED/ALU/WKR/VKSA\n15.990 €\nFinanzierung ab 170 € mtl.\nUnfallfrei • EZ 03/2022 • 22.600 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Opel Grandland GS Mild-Hybrid AT/PANO/EL-HECKKL/FOCAL",
+      "price_raw": "27.990 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "28500",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Hybrid",
+      "raw_text": "Opel Grandland GS Mild-Hybrid AT/PANO/EL-HECKKL/FOCAL\n27.990 €¹\nFinanzierung ab 297 € mtl.\nUnfallfrei • EZ 02/2025 • 28.500 km • 107 kW (145 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    },
+    {
+      "title": "Opel Grandland GS Mild-Hybrid GS EL-HECKKL/PANO/360°R",
+      "price_raw": "27.990 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "28200",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Hybrid",
+      "raw_text": "Opel Grandland GS Mild-Hybrid GS EL-HECKKL/PANO/360°R\n27.990 €¹\nFinanzierung ab 297 € mtl.\nUnfallfrei • EZ 03/2025 • 28.200 km • 107 kW (145 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(47)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)521 1639655249",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)521 1639655249"
+    ],
+    "raw_modal_text": "AS-Automobile Opel Vertragspartner\n4.8 Sterne\n(36)\nAS-Automobile Opel Vertragspartner\n\nHerzlich Willkommen bei Opel AS-Automobile.Gerne unterbreiten wir ihnen ein individuelles Finanzierungsangebot, auf Wunsch mit oder ohne Anzahlung.Damit Sie ein Fahrzeug im Bestzustand übernehmen können, schützen wir unsere Bestände vor unnötiger Laufleistung. Eine Probefahrt ermöglichen wir Ihnen daher gerne nach einem ersten Kennenlernen und Klärung der Kaufmodalitäten.Irrtum, Änderung & Zwischenverkauf vorbehalten!\n\nAdresse\nHerforder Straße 84\nDE-33602 Bielefeld\nKontakt\nTel.: +49 (0)521 1639655249\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n6 Jahren\nInternet\nhttps://www.as-automobile.com/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

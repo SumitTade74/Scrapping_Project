@@ -1,0 +1,119 @@
+{
+  "haendler_id": "C0003487",
+  "slug": "EUREGIOTRUCKSGMBH",
+  "url": "https://home.mobile.de/EUREGIOTRUCKSGMBH",
+  "deep_scraped": true,
+  "telephone": "+491719948981",
+  "rating_value": "4.5",
+  "review_count": "19",
+  "vehicle_count": 8,
+  "category_breakdown": {
+    "Auflieger\n(3)": 3,
+    "Sattelzugmaschine (SZM)\n(2)": 2,
+    "Transporter oder Lkw bis 7,5 t\n(2)": 2,
+    "Lkw über 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 8,
+  "vehicles": [
+    {
+      "title": "Schmitz Cargobull 3-achs Tautliner /VARIOS/ Liftachse/Hubdach",
+      "price_raw": "6.650 € (Netto)¹",
+      "first_registration": "06/2012",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Schmitz Cargobull 3-achs Tautliner /VARIOS/ Liftachse/Hubdach\n6.650 € (Netto)¹\n7.914 € (Brutto)\nPritsche + Plane • Bis 39.000 kg • EZ 06/2012\nKontakt\nParken",
+      "category_label": "Auflieger\n(3)"
+    },
+    {
+      "title": "Meusburger MPG3 Tieflader/Plane/Coil/verbreiterbar/Lenkachs",
+      "price_raw": "12.750 € (Netto)¹",
+      "first_registration": "05/2000",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Meusburger MPG3 Tieflader/Plane/Coil/verbreiterbar/Lenkachs\n12.750 € (Netto)¹\n15.172 € (Brutto)\nTieflader • Bis 41.500 kg • EZ 05/2000\nKontakt\nParken",
+      "category_label": "Auflieger\n(3)"
+    },
+    {
+      "title": "Hendricks Chemietank L4BH/28.000l/isoliert/Heizung/",
+      "price_raw": "13.500 € (Netto)¹",
+      "first_registration": "07/1995",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hendricks Chemietank L4BH/28.000l/isoliert/Heizung/\n13.500 € (Netto)¹\n16.065 € (Brutto)\nTankaufbau • EZ 07/1995\nKontakt\nParken",
+      "category_label": "Auflieger\n(3)"
+    },
+    {
+      "title": "Volvo FH540 Globetrotter/ADR/Kompressor/Tankhydr.",
+      "price_raw": "40.999 € (Netto)¹",
+      "first_registration": "07/2019",
+      "mileage_km": "590450",
+      "power_kw": "405",
+      "power_hp": "551",
+      "fuel_type": null,
+      "raw_text": "Volvo FH540 Globetrotter/ADR/Kompressor/Tankhydr.\n40.999 € (Netto)¹\n48.789 € (Brutto)\nGefahrgut • Bis 20.500 kg • EZ 07/2019 • 590.450 km • 405 kW (551 PS)\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(2)"
+    },
+    {
+      "title": "DAF XF480 SSC Lowliner",
+      "price_raw": "21.500 € (Netto)¹",
+      "first_registration": "06/2019",
+      "mileage_km": "626000",
+      "power_kw": "355",
+      "power_hp": "483",
+      "fuel_type": null,
+      "raw_text": "DAF XF480 SSC Lowliner\n21.500 € (Netto)¹\n25.585 € (Brutto)\nVolumen-SZM • Bis 19.000 kg • EZ 06/2019 • 626.000 km • 355 kW (483 PS)\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(2)"
+    },
+    {
+      "title": "Iveco Daily 72C18 Kühlkoffer/Themo King/Hebebühne",
+      "price_raw": "15.750 € (Netto)¹",
+      "first_registration": "08/2019",
+      "mileage_km": "428000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": null,
+      "raw_text": "Iveco Daily 72C18 Kühlkoffer/Themo King/Hebebühne\n15.750 € (Netto)¹\n18.742 € (Brutto)\nFinanzierung ab 199 € mtl.\nKühlkoffer • EZ 08/2019 • 428.000 km • 132 kW (179 PS)\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    },
+    {
+      "title": "Peugeot Expert Kasten Asphalt L3",
+      "price_raw": "10.350 € (Netto)¹",
+      "first_registration": "02/2021",
+      "mileage_km": "169000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot Expert Kasten Asphalt L3\n10.350 € (Netto)¹\n12.316 € (Brutto)\nKastenwagen lang • EZ 02/2021 • 169.000 km • 90 kW (122 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    },
+    {
+      "title": "MAN TGS 35.460/8x4-4 Stahl-Thermomulde /Lenk-Lift",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": "03/2017",
+      "mileage_km": "525000",
+      "power_kw": "338",
+      "power_hp": "460",
+      "fuel_type": null,
+      "raw_text": "MAN TGS 35.460/8x4-4 Stahl-Thermomulde /Lenk-Lift\nPreis auf Anfrage\nKipper • Bis 35.500 kg • EZ 03/2017 • 525.000 km • 338 kW (460 PS)\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2405 645634620",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2405 645634620"
+    ],
+    "raw_modal_text": "Euregio-Trucks GmbH\n4.5 Sterne\n(19)\nEuregio-Trucks GmbH\nAnkauf und Verkauf von Nutzfahrzeugen aller Art auch große Partien!!! Ab sofort Finanzierung oder Leasing durch unsere Finanzpartnern möglich!\n\nAnkauf und Verkauf von Nutzfahrzeugen aller Art auch große Partien!!!\n\nAb sofort Finanzierung oder Leasing durch unsere Finanzpartnern möglich!\n\nAdresse\nLindenerstr. 48\nDE-52146 Würselen\nKontakt\nTel.: +49 (0)2405 645634620\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n26 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

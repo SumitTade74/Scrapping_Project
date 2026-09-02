@@ -1,0 +1,171 @@
+{
+  "haendler_id": "C0004516",
+  "slug": "KFZAGENTUR",
+  "url": "https://home.mobile.de/KFZAGENTUR",
+  "deep_scraped": true,
+  "telephone": "+491723943189",
+  "rating_value": "5",
+  "review_count": "15",
+  "vehicle_count": 13,
+  "category_breakdown": {
+    "Pkw\n(13)": 13
+  },
+  "vehicle_count_found": 13,
+  "vehicles": [
+    {
+      "title": "NEUBMW X3 XDrive 3.0I Automatikgetriebe Panoramadach",
+      "price_raw": "6.900 €",
+      "first_registration": "12/2009",
+      "mileage_km": "153921",
+      "power_kw": "200",
+      "power_hp": "272",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW X3 XDrive 3.0I Automatikgetriebe Panoramadach\n6.900 €\nFinanzierung ab 74 € mtl.\nEZ 12/2009 • 153.921 km • 200 kW (272 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Ford Transit FT 300 L TÜV Neu (Rollstuhl mit Rampe)",
+      "price_raw": "9.470 €",
+      "first_registration": "01/2011",
+      "mileage_km": "118841",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit FT 300 L TÜV Neu (Rollstuhl mit Rampe)\n9.470 €\nFinanzierung ab 101 € mtl.\nEZ 01/2011 • 118.841 km • 63 kW (86 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Opel Antara Cosmo 4x4 AHK Schiebedach TÜV Neu",
+      "price_raw": "5.450 €",
+      "first_registration": "12/2012",
+      "mileage_km": "140722",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Antara Cosmo 4x4 AHK Schiebedach TÜV Neu\n5.450 €\nFinanzierung ab 58 € mtl.\nEZ 12/2012 • 140.722 km • 135 kW (184 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Volkswagen Golf VII Lim. Comfortline BMT TÜV Neu",
+      "price_raw": "5.490 €",
+      "first_registration": "11/2012",
+      "mileage_km": "199899",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VII Lim. Comfortline BMT TÜV Neu\n5.490 €\nFinanzierung ab 59 € mtl.\nEZ 11/2012 • 199.899 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Nissan Note Visia Isofix TÜV Neu KLiMA",
+      "price_raw": "2.900 €",
+      "first_registration": "02/2007",
+      "mileage_km": "142712",
+      "power_kw": "65",
+      "power_hp": "88",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Note Visia Isofix TÜV Neu KLiMA\n2.900 €\nFinanzierung ab 55 € mtl.\nEZ 02/2007 • 142.712 km • 65 kW (88 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Mercedes-Benz A 210 Evolution Automatik Klima TÜV Neu",
+      "price_raw": "2.900 €",
+      "first_registration": "01/2003",
+      "mileage_km": "148071",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 210 Evolution Automatik Klima TÜV Neu\n2.900 €\nFinanzierung ab 55 € mtl.\nEZ 01/2003 • 148.071 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Cadillac Escalade GMT800 6.0 V8Schiebedach AHK Allrad",
+      "price_raw": "12.900 €",
+      "first_registration": "09/2004",
+      "mileage_km": "155289",
+      "power_kw": "257",
+      "power_hp": "349",
+      "fuel_type": "Benzin",
+      "raw_text": "Cadillac Escalade GMT800 6.0 V8Schiebedach AHK Allrad\n12.900 €\nFinanzierung ab 137 € mtl.\nEZ 09/2004 • 155.289 km • 257 kW (349 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Peugeot 308 SW Premium Panoramadach Klima TÜV Neu",
+      "price_raw": "2.750 €",
+      "first_registration": "04/2010",
+      "mileage_km": "192986",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 308 SW Premium Panoramadach Klima TÜV Neu\n2.750 €\nFinanzierung ab 52 € mtl.\nEZ 04/2010 • 192.986 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Audi TT Roadster 1.8T 110KW turbo",
+      "price_raw": "3.950 €",
+      "first_registration": "06/2002",
+      "mileage_km": "174669",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi TT Roadster 1.8T 110KW turbo\n3.950 €\nFinanzierung ab 42 € mtl.\nEZ 06/2002 • 174.669 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "BMW 118 1 Limousine 5-trg. 118 d Automatik",
+      "price_raw": "6.400 €",
+      "first_registration": "02/2014",
+      "mileage_km": "290366",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 118 1 Limousine 5-trg. 118 d Automatik\n6.400 €\nFinanzierung ab 68 € mtl.\nEZ 02/2014 • 290.366 km • 105 kW (143 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "BMW 330xi X Drive 3.0 R6, 234PS - M-Paket TÜV Neu",
+      "price_raw": "7.900 €",
+      "first_registration": "07/2008",
+      "mileage_km": "263204",
+      "power_kw": "172",
+      "power_hp": "234",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 330xi X Drive 3.0 R6, 234PS - M-Paket TÜV Neu\n7.900 €\nFinanzierung ab 84 € mtl.\nEZ 07/2008 • 263.204 km • 172 kW (234 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "Renault Trafic TÜV Neu H-Kennzeichen nur 32777km",
+      "price_raw": "8.900 €",
+      "first_registration": "06/1993",
+      "mileage_km": "32777",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Trafic TÜV Neu H-Kennzeichen nur 32777km\n8.900 €\nFinanzierung ab 95 € mtl.\nEZ 06/1993 • 32.772 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    },
+    {
+      "title": "NEUBMW 750 i Leder Automatik Anhängerkupplung",
+      "price_raw": "7.900 €",
+      "first_registration": "07/2006",
+      "mileage_km": "297343",
+      "power_kw": "270",
+      "power_hp": "367",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 750 i Leder Automatik Anhängerkupplung\n7.900 €\nFinanzierung ab 84 € mtl.\nEZ 07/2006 • 297.343 km • 270 kW (367 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(13)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2251 772425922",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2251 772425922"
+    ],
+    "raw_modal_text": "kfz Agentur\n5 Sterne\n(15)\nkfz Agentur\nAdresse\nFrauenberger Str. 187\nDE-53879 Euskirchen\nKontakt\nTel.: +49 (0)2251 772425922\nWir sprechen\nDeutsch\nBei mobile.de seit\n6 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,72 @@
+{
+  "haendler_id": "C0002359",
+  "slug": "AutoweltAhrtal",
+  "url": "https://home.mobile.de/AutoweltAhrtal",
+  "deep_scraped": true,
+  "telephone": "+491792922890",
+  "rating_value": "4.9",
+  "review_count": "38",
+  "vehicle_count": 4,
+  "category_breakdown": {
+    "Pkw\n(4)": 4
+  },
+  "vehicle_count_found": 4,
+  "vehicles": [
+    {
+      "title": "NEUOpel Insignia A Sports Tourer*NAVI*AUTOMATIK*TÜV NEU*",
+      "price_raw": "6.899 €",
+      "first_registration": "10/2012",
+      "mileage_km": "168200",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUOpel Insignia A Sports Tourer*NAVI*AUTOMATIK*TÜV NEU*\n6.899 €\nFinanzierung ab 74 € mtl.\nUnfallfrei • EZ 10/2012 • 168.200 km • 143 kW (194 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "NEUMercedes-Benz E 280*AUTOMATIK*LICHTSENSOR*REGENSENSOR*TEMPOMAT",
+      "price_raw": "5.680 €",
+      "first_registration": "09/2005",
+      "mileage_km": "226848",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUMercedes-Benz E 280*AUTOMATIK*LICHTSENSOR*REGENSENSOR*TEMPOMAT\n5.680 €\nFinanzierung ab 60 € mtl.\nUnfallfrei • EZ 09/2005 • 226.848 km • 170 kW (231 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "NEUToyota Yaris Cool*1. HAND*TOP GEPFLEGT*BLUETOOTH*USB",
+      "price_raw": "3.390 €",
+      "first_registration": "02/2009",
+      "mileage_km": "219000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUToyota Yaris Cool*1. HAND*TOP GEPFLEGT*BLUETOOTH*USB\n3.390 €\nFinanzierung ab 36 € mtl.\nUnfallfrei • EZ 02/2009 • 219.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "NEUVolvo C30 D2 Kinetic*TÜV NEU*NEUER SERVICE*NEUER DPF",
+      "price_raw": "3.390 €",
+      "first_registration": "09/2010",
+      "mileage_km": "313472",
+      "power_kw": "84",
+      "power_hp": "114",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUVolvo C30 D2 Kinetic*TÜV NEU*NEUER SERVICE*NEUER DPF\n3.390 €\nFinanzierung ab 36 € mtl.\nUnfallfrei • EZ 09/2010 • 313.472 km • 84 kW (114 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2641 370950104",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2641 370950104"
+    ],
+    "raw_modal_text": "Autowelt Ahrtal\n4.9 Sterne\n(38)\nAutowelt Ahrtal\n\"Herzlich Willkommen bei der Autowelt Ahrtal im Bad Neuenahr-Ahrweiler\nFolgende Dienstleistungen bieten wir für Sie an:\n\n. An- und Verkauf von Fahrzeugen aller Art\n\n. An- Und Verkauf von Reifen\n\n. Ölwechsels inkl. Ölfilter\n\n. Reifenwechsel inkl. Luftdruck\n\n. Lackschaden Reparatur & Instandsetzung von Unfallfahrzeugen\n\n. Zulassung inkl. verfügbares Wunschkennzeichen\n\n. Zustellung Ihres Fahrzeugs im Kreis 200 Km\n\n. Abholung am Hauptbahnhof Bad Neuenahr-Ahrweiler . An- und Abmeldung\n\n. Professionelle Fahrzeugaufbereitung mit Politur\n\n. Günstige Finanzierung auch ohne Anzahlung\n\n\n\n\nAdresse\nSebastianstr 60\nDE-53474 Bad Neuenahr Ahrweiler\nKontakt\nTel.: +49 (0)2641 370950104\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

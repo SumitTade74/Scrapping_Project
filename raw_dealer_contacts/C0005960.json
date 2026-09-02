@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0005960",
+  "slug": "RSEGmbH",
+  "url": "https://home.mobile.de/RSEGmbH",
+  "deep_scraped": true,
+  "telephone": "+4921192324314",
+  "rating_value": "5",
+  "review_count": "137",
+  "vehicle_count": 38,
+  "category_breakdown": {
+    "Motorrad\n(38)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Harley-Davidson FLHXSE Street Glide CVO 117-Kesstech-Wilbers-TOP",
+      "price_raw": "27.890 €",
+      "first_registration": "12/2020",
+      "mileage_km": "45334",
+      "power_kw": "78",
+      "power_hp": "106",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FLHXSE Street Glide CVO 117-Kesstech-Wilbers-TOP\n27.890 €\nFinanzierung ab 315 € mtl.\nMotorrad • EZ 12/2020 • 45.334 km • 78 kW (106 PS) • 1.923 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson FLHXS Street Glide 107*J&H*beheizte Griffe*",
+      "price_raw": "22.890 €",
+      "first_registration": "10/2016",
+      "mileage_km": "27750",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FLHXS Street Glide 107*J&H*beheizte Griffe*\n22.890 €\nFinanzierung ab 259 € mtl.\nMotorrad • EZ 10/2016 • 27.750 km • 66 kW (90 PS) • 1.765 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson FXSB Breakout 103 Twin Cam Custom *J&H*TOP*",
+      "price_raw": "22.890 €",
+      "first_registration": "06/2017",
+      "mileage_km": "17700",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FXSB Breakout 103 Twin Cam Custom *J&H*TOP*\n22.890 €\nFinanzierung ab 259 € mtl.\nMotorrad • EZ 06/2017 • 17.700 km • 55 kW (75 PS) • 1.690 cm³ • Benzin\nBundesweite Lieferung\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson FLHXS*Street Glide Special 114*SE-Auspuff*",
+      "price_raw": "28.890 €",
+      "first_registration": "03/2021",
+      "mileage_km": "18771",
+      "power_kw": "69",
+      "power_hp": "94",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FLHXS*Street Glide Special 114*SE-Auspuff*\n28.890 €\nFinanzierung ab 326 € mtl.\nMotorrad • EZ 03/2021 • 18.771 km • 69 kW (94 PS) • 1.868 cm³ • Benzin\nBundesweite Lieferung\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson FLFB 114 - Mad Boy - Custom-J&H-1.*Pully-TOP!",
+      "price_raw": "41.890 €",
+      "first_registration": "10/2019",
+      "mileage_km": "9300",
+      "power_kw": "69",
+      "power_hp": "94",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FLFB 114 - Mad Boy - Custom-J&H-1.*Pully-TOP!\n41.890 €\nFinanzierung ab 473 € mtl.\nChopper/Cruiser • EZ 10/2019 • 9.300 km • 69 kW (94 PS) • 1.868 cm³ • Benzin\nBundesweite Lieferung\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson FXFBS Fat Bob 114 -Jekill&Hyde-LED Blinker-TOP",
+      "price_raw": "21.890 €¹",
+      "first_registration": "04/2021",
+      "mileage_km": "13900",
+      "power_kw": "69",
+      "power_hp": "94",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FXFBS Fat Bob 114 -Jekill&Hyde-LED Blinker-TOP\n21.890 €¹\nFinanzierung ab 247 € mtl.\nMotorrad • EZ 04/2021 • 13.900 km • 69 kW (94 PS) • 1.868 cm³ • Benzin\nBundesweite Lieferung\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson FLHTKSE CVO Limited 117 *J&H*WILBERS*TOP*",
+      "price_raw": "37.990 €",
+      "first_registration": "09/2021",
+      "mileage_km": "10500",
+      "power_kw": "78",
+      "power_hp": "106",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FLHTKSE CVO Limited 117 *J&H*WILBERS*TOP*\n37.990 €\nFinanzierung ab 429 € mtl.\nMotorrad • EZ 09/2021 • 10.500 km • 78 kW (106 PS) • 1.923 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson XL883N Iron 883 *TOP*Mini-Ape*",
+      "price_raw": "12.890 €",
+      "first_registration": "10/2020",
+      "mileage_km": "12850",
+      "power_kw": "39",
+      "power_hp": "53",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson XL883N Iron 883 *TOP*Mini-Ape*\n12.890 €\nFinanzierung ab 146 € mtl.\nMotorrad • EZ 10/2020 • 12.850 km • 39 kW (53 PS) • 883 cm³ • Benzin\nBundesweite Lieferung\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson FLHXST Street Glide ST 117*Kesstech*APE*TOP!-!",
+      "price_raw": "33.890 €",
+      "first_registration": "03/2022",
+      "mileage_km": "5900",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FLHXST Street Glide ST 117*Kesstech*APE*TOP!-!\n33.890 €\nFinanzierung ab 383 € mtl.\nMotorrad • EZ 03/2022 • 5.900 km • 77 kW (105 PS) • 1.923 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson XL883N-Iron -883-Sportster-Taschen-TOP!",
+      "price_raw": "10.990 €",
+      "first_registration": "06/2017",
+      "mileage_km": "5060",
+      "power_kw": "39",
+      "power_hp": "53",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson XL883N-Iron -883-Sportster-Taschen-TOP!\n10.990 €\nFinanzierung ab 124 € mtl.\nMotorrad • EZ 06/2017 • 5.060 km • 39 kW (53 PS) • 883 cm³ • Benzin\nBundesweite Lieferung\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Andere La Muerta*Highnecker*Harley-Davidson Motor*J&H",
+      "price_raw": "54.890 €",
+      "first_registration": "04/2022",
+      "mileage_km": "12816",
+      "power_kw": "69",
+      "power_hp": "94",
+      "fuel_type": "Benzin",
+      "raw_text": "Andere La Muerta*Highnecker*Harley-Davidson Motor*J&H\n54.890 €\nFinanzierung ab 620 € mtl.\nMotorrad • EZ 04/2022 • 12.816 km • 69 kW (94 PS) • 1.868 cm³ • Benzin\nHarley-Davidson Motor\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson FLHRXS Road King Special 114-Jekill-Hyde-TOP!",
+      "price_raw": "25.890 €",
+      "first_registration": "04/2023",
+      "mileage_km": "2500",
+      "power_kw": "69",
+      "power_hp": "94",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FLHRXS Road King Special 114-Jekill-Hyde-TOP!\n25.890 €\nFinanzierung ab 293 € mtl.\nMotorrad • EZ 04/2023 • 2.500 km • 69 kW (94 PS) • 1.868 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson FLHX Street Glide 117-Jekill&Hyde-1.Hand*TOP!!",
+      "price_raw": "33.890 €",
+      "first_registration": "08/2024",
+      "mileage_km": "6788",
+      "power_kw": "79",
+      "power_hp": "107",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FLHX Street Glide 117-Jekill&Hyde-1.Hand*TOP!!\n33.890 €\nFinanzierung ab 383 € mtl.\nMotorrad • EZ 08/2024 • 6.788 km • 79 kW (107 PS) • 1.923 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson FXLRS Low Rider S 117 *J&H*1.Hand*TOP*",
+      "price_raw": "25.890 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "2050",
+      "power_kw": "78",
+      "power_hp": "106",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FXLRS Low Rider S 117 *J&H*1.Hand*TOP*\n25.890 €¹\nFinanzierung ab 293 € mtl.\nMotorrad • EZ 05/2024 • 2.050 km • 78 kW (106 PS) • 1.923 cm³ • Benzin\nBundesweite Lieferung\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson FLH Electra-Glide Revival 114 Highway King-TOP!",
+      "price_raw": "37.890 €",
+      "first_registration": "04/2024",
+      "mileage_km": "150",
+      "power_kw": "69",
+      "power_hp": "94",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FLH Electra-Glide Revival 114 Highway King-TOP!\n37.890 €\nFinanzierung ab 428 € mtl.\nMotorrad • EZ 04/2024 • 150 km • 69 kW (94 PS) • 1.868 cm³ • Benzin\nBundesweite Lieferung\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson FLHXSE Street Glide 121 CVO-Jekill&Hyde-TOP!",
+      "price_raw": "46.890 €",
+      "first_registration": "03/2024",
+      "mileage_km": "370",
+      "power_kw": "86",
+      "power_hp": "117",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FLHXSE Street Glide 121 CVO-Jekill&Hyde-TOP!\n46.890 €\nFinanzierung ab 529 € mtl.\nMotorrad • EZ 03/2024 • 370 km • 86 kW (117 PS) • 1.977 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson FXBBS Street Bob 114-Jekill&Hyde-TOP!Saddleman!",
+      "price_raw": "20.490 €",
+      "first_registration": "11/2024",
+      "mileage_km": "950",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FXBBS Street Bob 114-Jekill&Hyde-TOP!Saddleman!\n20.490 €\nFinanzierung ab 232 € mtl.\nMotorrad • EZ 11/2024 • 950 km • 70 kW (95 PS) • 1.868 cm³ • Benzin\nBundesweite Lieferung\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson FLHXSE Street Glide CVO*121*1.Hand*Ape*683Km!",
+      "price_raw": "44.890 €",
+      "first_registration": "03/2025",
+      "mileage_km": "683",
+      "power_kw": "86",
+      "power_hp": "117",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FLHXSE Street Glide CVO*121*1.Hand*Ape*683Km!\n44.890 €\nFinanzierung ab 507 € mtl.\nMotorrad • EZ 03/2025 • 683 km • 86 kW (117 PS) • 1.923 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson FLTRXSE*Road Glide CVO 121*MY2025*Jekill*1.Hand",
+      "price_raw": "48.890 €",
+      "first_registration": "07/2025",
+      "mileage_km": "1410",
+      "power_kw": "86",
+      "power_hp": "117",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FLTRXSE*Road Glide CVO 121*MY2025*Jekill*1.Hand\n48.890 €\nFinanzierung ab 552 € mtl.\nMotorrad • EZ 07/2025 • 1.410 km • 86 kW (117 PS) • 1.977 cm³ • Benzin\nBundesweite Lieferung\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    },
+    {
+      "title": "Harley-Davidson RA1250SE Pan America CVO MY 2025*1.Hand*TOP!",
+      "price_raw": "25.890 €",
+      "first_registration": "04/2026",
+      "mileage_km": "390",
+      "power_kw": "112",
+      "power_hp": "152",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson RA1250SE Pan America CVO MY 2025*1.Hand*TOP!\n25.890 €\nFinanzierung ab 293 € mtl.\nMotorrad • EZ 04/2026 • 390 km • 112 kW (152 PS) • 1.252 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(38)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)211 5380324824",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)211 5380324824"
+    ],
+    "raw_modal_text": "Harley-Davidson Düsseldorf - RSE GmbH\n5 Sterne\n(137)\nHarley-Davidson Düsseldorf\nHerzlich Willkommen auf der offiziellen Harley-Davidson Düsseldorf Mobile Hompage\nHerzlich Willkommen im Harley-Davidson Düsseldorf Store. Bei uns werden dir folgende Leistungen geboten.\nUnser Store:\n\nProbefahrt\n\nVermietung\n\nInzahlungnahme\n\nFinanzierung\n\nCustomizing\n\nUnser Service:\n\nDirekte Werkstattanbindung\n\nExpress Service\n\nSpecial Lackierungen\n\nAbnahme durch TÜV-Rheinland im Haus\n\nKomplett-Service: Wartung, Reparatur, Umbauten\n\nAuch am Samstag für Sie da\n\nGroßes Ersatzteillager\n\nAdresse\nHeesenstraße 70\nDE-40549 Düsseldorf\nKontakt\nTel.: +49 (0)211 5380324824\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n9 Jahren\nInternet\nhttps://h-d-duesseldorf.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

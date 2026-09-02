@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0001392",
+  "slug": "AUTOHAUSBECKERTIEMANNGMBHCOKG",
+  "url": "https://home.mobile.de/AUTOHAUSBECKERTIEMANNGMBHCOKG",
+  "deep_scraped": true,
+  "telephone": "+49542395150",
+  "rating_value": "4.8",
+  "review_count": "36",
+  "vehicle_count": 82,
+  "category_breakdown": {
+    "Pkw\n(82)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "BMW 320i Touring M Sport AHK DrivAss ACC ParkAss",
+      "price_raw": "35.498 €",
+      "first_registration": "05/2023",
+      "mileage_km": "65030",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 320i Touring M Sport AHK DrivAss ACC ParkAss\n35.498 €\nFinanzierung ab 377 € mtl.\nUnfallfrei • EZ 05/2023 • 65.030 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW X2 sDrive18i LED ParkAss. Navi RFK SHZ Tempomat",
+      "price_raw": "21.998 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "61456",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X2 sDrive18i LED ParkAss. Navi RFK SHZ Tempomat\n21.998 €¹\nFinanzierung ab 234 € mtl.\nUnfallfrei • EZ 04/2022 • 61.456 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW M235i xDrive Gran Coupé M Sport Pro HUD DrivAss",
+      "price_raw": "34.888 €",
+      "first_registration": "01/2024",
+      "mileage_km": "71729",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M235i xDrive Gran Coupé M Sport Pro HUD DrivAss\n34.888 €\nFinanzierung ab 370 € mtl.\nUnfallfrei • EZ 01/2024 • 71.729 km • 225 kW (306 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW 520d Touring HUD AHK DrivAss ParkAss 4xKlima",
+      "price_raw": "29.498 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "88588",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 520d Touring HUD AHK DrivAss ParkAss 4xKlima\n29.498 €¹\nFinanzierung ab 313 € mtl.\nUnfallfrei • EZ 07/2022 • 88.588 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW X3 xDrive20d M Sport Laser AHK Pano DrivAss ACC",
+      "price_raw": "36.908 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "87885",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X3 xDrive20d M Sport Laser AHK Pano DrivAss ACC\n36.908 €¹\nFinanzierung ab 392 € mtl.\nReparierter Unfallschaden • EZ 12/2022 • 87.885 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW X5 xDrive30d xLine AHK Pano ACC ParkAss. HiFi Ad",
+      "price_raw": "41.788 €¹",
+      "first_registration": "10/2021",
+      "mileage_km": "117289",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X5 xDrive30d xLine AHK Pano ACC ParkAss. HiFi Ad\n41.788 €¹\nFinanzierung ab 444 € mtl.\nUnfallfrei • EZ 10/2021 • 117.289 km • 210 kW (286 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW X3 xDrive30d DrivAss. ParkAss. HiFi-Sound Sports",
+      "price_raw": "37.888 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "89588",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X3 xDrive30d DrivAss. ParkAss. HiFi-Sound Sports\n37.888 €¹\nFinanzierung ab 402 € mtl.\nUnfallfrei • EZ 04/2023 • 89.588 km • 210 kW (286 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW 318d Touring DrivAss ACC ParkAss Adapt.-LED",
+      "price_raw": "25.778 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "97865",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 318d Touring DrivAss ACC ParkAss Adapt.-LED\n25.778 €¹\nFinanzierung ab 274 € mtl.\nUnfallfrei • EZ 03/2023 • 97.865 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW X1 xDrive20d M Sport Head-Up DrivAss+ ParkAss+ A",
+      "price_raw": "34.508 €¹",
+      "first_registration": "10/2023",
+      "mileage_km": "78154",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X1 xDrive20d M Sport Head-Up DrivAss+ ParkAss+ A\n34.508 €¹\nFinanzierung ab 366 € mtl.\nUnfallfrei • EZ 10/2023 • 78.154 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW 520d Touring Luxury Line Leder DrivAss Prof. Par",
+      "price_raw": "27.468 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "123744",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 520d Touring Luxury Line Leder DrivAss Prof. Par\n27.468 €¹\nFinanzierung ab 292 € mtl.\nUnfallfrei • EZ 07/2022 • 123.744 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW X3 M40d Pano Head-Up DrivAss. ParkAss. Laserlich",
+      "price_raw": "45.908 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "111758",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X3 M40d Pano Head-Up DrivAss. ParkAss. Laserlich\n45.908 €¹\nFinanzierung ab 487 € mtl.\nUnfallfrei • EZ 03/2023 • 111.758 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW 320d xDrive Touring Widscreen DrivAss ACC SHZ PD",
+      "price_raw": "25.498 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "123088",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 320d xDrive Touring Widscreen DrivAss ACC SHZ PD\n25.498 €¹\nFinanzierung ab 271 € mtl.\nUnfallfrei • EZ 11/2022 • 123.088 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "Land Rover Discovery 5 SE SD4 AHK Leder 7-Sitzer Adapt. LED",
+      "price_raw": "25.888 €",
+      "first_registration": "04/2018",
+      "mileage_km": "102990",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Discovery 5 SE SD4 AHK Leder 7-Sitzer Adapt. LED\n25.888 €\nFinanzierung ab 275 € mtl.\nUnfallfrei • EZ 04/2018 • 102.990 km • 177 kW (241 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW 330d Touring M-Sport AHK DrivAss ACC ParkAss",
+      "price_raw": "39.908 €",
+      "first_registration": "07/2023",
+      "mileage_km": "60346",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 330d Touring M-Sport AHK DrivAss ACC ParkAss\n39.908 €\nFinanzierung ab 424 € mtl.\nUnfallfrei • EZ 07/2023 • 60.346 km • 210 kW (286 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW 320d Touring DrivAss ACC ParkAss Adapt.-LED",
+      "price_raw": "28.598 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "58463",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 320d Touring DrivAss ACC ParkAss Adapt.-LED\n28.598 €¹\nFinanzierung ab 304 € mtl.\nEZ 05/2023 • 58.463 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW 530e Lim. Leder HUD Laser 4xKlima DrivAss ParkAs",
+      "price_raw": "25.798 €¹",
+      "first_registration": "07/2021",
+      "mileage_km": "117352",
+      "power_kw": "215",
+      "power_hp": "292",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW 530e Lim. Leder HUD Laser 4xKlima DrivAss ParkAs\n25.798 €¹\nFinanzierung ab 274 € mtl.\nEZ 07/2021 • 117.352 km • 215 kW (292 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW 530e xDrive Touring M-Sport AHK Pano HUD DrivAss",
+      "price_raw": "31.508 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "114249",
+      "power_kw": "215",
+      "power_hp": "292",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW 530e xDrive Touring M-Sport AHK Pano HUD DrivAss\n31.508 €¹\nFinanzierung ab 328 € mtl.\nUnfallfrei • EZ 04/2022 • 114.249 km • 215 kW (292 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW Z4 M40i M-Sport Head-Up DrivAss. ACC ParkAss. Ad",
+      "price_raw": "48.798 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "35824",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW Z4 M40i M-Sport Head-Up DrivAss. ACC ParkAss. Ad\n48.798 €¹\nFinanzierung ab 518 € mtl.\nUnfallfrei • EZ 05/2023 • 35.824 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "BMW X3 xDrive30e M Sport AHK HUD ParkAss LED SHZ",
+      "price_raw": "36.798 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "64781",
+      "power_kw": "215",
+      "power_hp": "292",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW X3 xDrive30e M Sport AHK HUD ParkAss LED SHZ\n36.798 €¹\nFinanzierung ab 391 € mtl.\nEZ 06/2022 • 64.781 km • 215 kW (292 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    },
+    {
+      "title": "MINI Cooper Autom. LED DrivAss. ParkAss",
+      "price_raw": "18.998 €¹",
+      "first_registration": "08/2023",
+      "mileage_km": "75437",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI Cooper Autom. LED DrivAss. ParkAss\n18.998 €¹\nFinanzierung ab 202 € mtl.\nLeasing ab 224 € mtl.\nUnfallfrei • EZ 08/2023 • 75.437 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(82)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5423 959004242",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5423 959004242"
+    ],
+    "raw_modal_text": "Autohaus Becker-Tiemann GmbH & Co.KG\n4.8 Sterne\n(36)\nAutohaus Becker-Tiemann GmbH & Co.KG\nWir heißen Sie herzlich Willkommen an unserem Standort in Versmold.\n\nWir sind:\n\nBMW Vertragshändler\n\nMINI Service\n\n19x für Sie in Ostwestfalen und südlichen Niedersachsen. Mit über 2.000 Neu- und Gebrauchtwagen im Bestand, sind wir Ihr zuverlässiger Partner für BMW, MINI und für BMW, Triumph und Ducati Motorräder sowie für INEOS Grenadier. Unser ausgezeichnetes Werkstatt-Team bietet Ihnen hervorragenden Service. Original BMW Zubehör und Lifestyle Artikel können Sie ebenfalls an allen Standorten erwerben.\n\nRund um die Marken BMW und MINI bieten wir Ihnen ein breites Portfolio an Leistungen. Überzeugen Sie sich selbst !\nBMW und MINI\n\nBMW Automobile\n\nBMW Individual\n\nBMW Service\n\nBMW Teile\n\nBMW Zubehör\n\nBMW Lifestyle\n\nBMW Financial Services\n\nBMW Gebrauchte Automobile\n\nBMW i Automobile\n\nBMW i Services\n\nBMW i Teile\n\nBMW i Zubehör\n\nBMW i Gebrauchte Automobile\n\nMINI Service\n\nMINI Teile\n\nMINI Zubehör\n\nMINI Collection\n\nMINI Gebrauchte Automobile\n\nUnsere Dienstleistungen\n\nInzahlungnahme aller Fabrikate**\n\n**Beim Kauf eines Fahrzeugs erstellen wir Ihnen ein attraktives Angebot für Ihren Gebrauchtwagen – unabhängig von Marke, Modell oder Alter.\n\nDen ermittelten Wert Ihres bisherigen Fahrzeugs können Sie anschließend bequem als Anzahlung für Ihre Finanzierung nutzen.\n\nMehr Service :\n\nLieferservice\n\nAuf Wunsch liefern wir Ihr Fahrzeug pünktlich und bequem direkt zu Ihnen nach Hause. Dabei setzen wir seit vielen Jahren auf die Zusammenarbeit mit zuverlässigen und erfahrenen Partnern.\n\nAdresse\nRothenfelder Str. 55\nDE-33775 Versmold\nKontakt\nTel.: +49 (0)5423 959004242\nWir sprechen\nDeutsch, Türkçe, English, Nederlands, Polski\nBei mobile.de seit\n2 Jahren\nInternet\nhttps://www.becker-tiemann.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

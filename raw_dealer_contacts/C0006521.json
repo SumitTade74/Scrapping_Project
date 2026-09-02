@@ -1,0 +1,51 @@
+{
+  "haendler_id": "C0006521",
+  "slug": "TruckcenterLangenfeldNutzfahrzeugeAG",
+  "url": "https://home.mobile.de/TruckcenterLangenfeldNutzfahrzeugeAG",
+  "deep_scraped": true,
+  "telephone": "+492173904500",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Auflieger\n(1)": 1,
+    "Lkw über 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Schmitz Cargobull SCS24/L Curtainsider TC9970",
+      "price_raw": "7.850 € (Netto)¹",
+      "first_registration": "05/2018",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Schmitz Cargobull SCS24/L Curtainsider TC9970\n7.850 € (Netto)¹\n9.342 € (Brutto)\nPritsche + Plane • Bis 39.000 kg • EZ 05/2018\nKontakt\nParken",
+      "category_label": "Auflieger\n(1)"
+    },
+    {
+      "title": "Schmitz Cargobull SCS24/L Curtainsider TC9970",
+      "price_raw": "7.850 € (Netto)¹",
+      "first_registration": "05/2018",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Schmitz Cargobull SCS24/L Curtainsider TC9970\n7.850 € (Netto)¹\n9.342 € (Brutto)\nPritsche + Plane • Bis 39.000 kg • EZ 05/2018\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2173 2651409",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2173 2651409"
+    ],
+    "raw_modal_text": "Truckcenter Langenfeld Nutzfahrzeuge AG\nTruckcenter Langenfeld Nutzfahrzeuge AG\nAdresse\nIndustriestrasse 16\nDE-40764 Langenfeld\nKontakt\nTel.: +49 (0)2173 2651409\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

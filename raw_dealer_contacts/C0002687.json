@@ -1,0 +1,127 @@
+{
+  "haendler_id": "C0002687",
+  "slug": "BLD",
+  "url": "https://home.mobile.de/BLD",
+  "deep_scraped": true,
+  "telephone": "+491723139035",
+  "rating_value": "4.9",
+  "review_count": "19",
+  "vehicle_count": 9,
+  "category_breakdown": {
+    "Pkw\n(9)": 9
+  },
+  "vehicle_count_found": 9,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz A 180*NAVI*LED*T.LEDER*KLIMA*PDC*SHZ*SPORTPAKET*",
+      "price_raw": "10.490 €",
+      "first_registration": "07/2016",
+      "mileage_km": "131467",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 180*NAVI*LED*T.LEDER*KLIMA*PDC*SHZ*SPORTPAKET*\n10.490 €\nFinanzierung ab 112 € mtl.\nUnfallfrei • EZ 07/2016 • 131.467 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Ford Fiesta*ST-LINE*NAVI*B&O*K.AUTO*PDC*TMAT*SHZ*LHZ*",
+      "price_raw": "9.990 €",
+      "first_registration": "06/2019",
+      "mileage_km": "94545",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta*ST-LINE*NAVI*B&O*K.AUTO*PDC*TMAT*SHZ*LHZ*\n9.990 €\nFinanzierung ab 106 € mtl.\nUnfallfrei • EZ 06/2019 • 94.545 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Kia Venga 1.4*K.AUTO*SHZ*PDC*KEYLESS*BTH*MFL*NSW*ALU",
+      "price_raw": "5.990 €",
+      "first_registration": "10/2014",
+      "mileage_km": "94513",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Venga 1.4*K.AUTO*SHZ*PDC*KEYLESS*BTH*MFL*NSW*ALU\n5.990 €\nFinanzierung ab 64 € mtl.\nUnfallfrei • EZ 10/2014 • 94.513 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Kia RIO SPIRIT*KLIMAAUTO*LED*PDC*LHZ*BTH*USB/AUX*",
+      "price_raw": "3.500 €",
+      "first_registration": "03/2013",
+      "mileage_km": "114253",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia RIO SPIRIT*KLIMAAUTO*LED*PDC*LHZ*BTH*USB/AUX*\n4.090 €\n3.500 €\nFinanzierung ab 38 € mtl.\nEZ 03/2013 • 114.253 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Ford Focus ST-LINE*NAVI*LED*KAM*PDC*P.ASSIST*SHZ*ACC*",
+      "price_raw": "7.990 €",
+      "first_registration": "03/2019",
+      "mileage_km": "158402",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus ST-LINE*NAVI*LED*KAM*PDC*P.ASSIST*SHZ*ACC*\n7.990 €\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 03/2019 • 158.402 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen Sportsvan VII Sound*BMT*NAVI*PDC*SHZ*C.PLAY*ACC*",
+      "price_raw": "7.990 €",
+      "first_registration": "02/2017",
+      "mileage_km": "179934",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Sportsvan VII Sound*BMT*NAVI*PDC*SHZ*C.PLAY*ACC*\n7.990 €\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 02/2017 • 179.934 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen Sportsvan VII Sound*BMT*NAVI*PDC*SHZ*C.PLAY*ACC*",
+      "price_raw": "7.990 €",
+      "first_registration": "02/2017",
+      "mileage_km": "179934",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Sportsvan VII Sound*BMT*NAVI*PDC*SHZ*C.PLAY*ACC*\n7.990 €\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 02/2017 • 179.934 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "Volkswagen Golf Plus V Tour Edition*K.AUTO*S.DACH*SHZ*MFL*",
+      "price_raw": "2.490 €",
+      "first_registration": "08/2007",
+      "mileage_km": "204057",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Plus V Tour Edition*K.AUTO*S.DACH*SHZ*MFL*\n2.490 €\nFinanzierung ab 47 € mtl.\nEZ 08/2007 • 204.057 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    },
+    {
+      "title": "BMW 318d Touring*NAVI*PDC*K.AUTO*BTH*NSW*ALU*MFL*",
+      "price_raw": "1.990 €",
+      "first_registration": "10/2009",
+      "mileage_km": "344363",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 318d Touring*NAVI*PDC*K.AUTO*BTH*NSW*ALU*MFL*\n1.990 €\nFinanzierung ab 38 € mtl.\nEZ 10/2009 • 344.363 km • 105 kW (143 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(9)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2421 480703807",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2421 480703807"
+    ],
+    "raw_modal_text": "BLD Automobile\n4.9 Sterne\n(19)\nIhre Mobilität ist unsere Leidenschaft\nAdresse\nVeldenerstr. 1a\nDE-52349 Düren\nKontakt\nTel.: +49 (0)2421 480703807\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n1 Jahr\nInternet\nhttps://www.bld-auto.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

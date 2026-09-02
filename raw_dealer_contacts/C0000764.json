@@ -1,0 +1,83 @@
+{
+  "haendler_id": "C0000764",
+  "slug": "ATWgmbH",
+  "url": "https://home.mobile.de/ATWgmbH",
+  "deep_scraped": true,
+  "telephone": "+491732477799",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Pkw\n(5)": 5
+  },
+  "vehicle_count_found": 5,
+  "vehicles": [
+    {
+      "title": "Seat Leon ST Style",
+      "price_raw": "8.990 €",
+      "first_registration": "12/2016",
+      "mileage_km": "104300",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Leon ST Style\n8.990 €\nFinanzierung ab 96 € mtl.\nUnfallfrei • EZ 12/2016 • 104.300 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Volvo XC 40 Momentum AWD Ganzjahresreifen AHK",
+      "price_raw": "19.990 €",
+      "first_registration": "04/2018",
+      "mileage_km": "116750",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo XC 40 Momentum AWD Ganzjahresreifen AHK\n19.990 €\nFinanzierung ab 212 € mtl.\nEZ 04/2018 • 116.750 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Ford Puma ST-Line X Pano el. Heckklappe Kamera",
+      "price_raw": "19.990 €",
+      "first_registration": "01/2024",
+      "mileage_km": "31200",
+      "power_kw": "114",
+      "power_hp": "155",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Puma ST-Line X Pano el. Heckklappe Kamera\n19.990 €\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 01/2024 • 31.200 km • 114 kW (155 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Volkswagen Touran TSI 150 Automatik Comfortline 7. Sitzer",
+      "price_raw": "38.990 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran TSI 150 Automatik Comfortline 7. Sitzer\n38.990 €¹\nFinanzierung ab 414 € mtl.\nNeuwagen • 110 kW (150 PS) • Benzin\n6,5 l/100km (komb.) • 148 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "NEUVolvo XC40 Core B3 163 PS Automatik elektr. Heckklappe",
+      "price_raw": "33.990 €",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUVolvo XC40 Core B3 163 PS Automatik elektr. Heckklappe\n33.990 €\nFinanzierung ab 361 € mtl.\nVerfügbarkeit: In 4 Wochen ab Bestellung verfügbar\nNeuwagen • 120 kW (163 PS) • Benzin\n6,6 l/100km (komb.) • 150 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2202 942800914",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2202 942800914"
+    ],
+    "raw_modal_text": "A-T-W gmbH\nA-T-W GmbH\nKFZ-Innungsbetrieb - bei uns erwartet Sie Qualität aus Meisterhand und eine kompetente freundliche Beratung.\n\n1993 erhielt ich vor der Handwerkskammer Flensburg meinen KFZ-Meisterbrief. Im April 2005 wagte ich dann den Schritt in die Selbständigkeit und gründete die jetzige Firma A-T-W GmbH. Der Autohandel läuft heute fast 90 % über das Internet. Dadurch habe ich mich im März 2012 entschlossen in Bergisch Gladbach bei Köln eine Zweigniederlassung zu eröffnen.\n\nMit Besten Grüßen Ulli Dreseen\n\nIn Bergisch Gladbach ist Herr Udo Falkenberg,\n\nals zertifizierter Automobilverkäufer Ihr Ansprechpartner.\n\nEU-Neuwagen, Jahreswagen und gute Gebrauchtwagen mit Garantie, Finanzierung und Inzahlungnahme m\nWir freuen uns auf Ihren Besuch und nehmen uns gerne Zeit für Sie. Bitte sprechen Sie vorher, einen Termin mit uns ab.\nAdresse\nOdenthaler Straße 256\nDE-51467 Bergisch Gladbach\nKontakt\nTel.: +49 (0)2202 942800914\nWir sprechen\nDeutsch\nBei mobile.de seit\n5 Monaten\nInternet\nhttps://www.atw.sh/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

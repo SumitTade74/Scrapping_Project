@@ -1,0 +1,293 @@
+{
+  "haendler_id": "C0004702",
+  "slug": "KOHL-MOTORRAD",
+  "url": "https://home.mobile.de/KOHL-MOTORRAD",
+  "deep_scraped": true,
+  "telephone": "+49241936888192",
+  "rating_value": "4.7",
+  "review_count": "403",
+  "vehicle_count": 217,
+  "category_breakdown": {
+    "Motorrad\n(215)": 21,
+    "Pkw\n(2)": 3
+  },
+  "vehicle_count_found": 24,
+  "vehicles": [
+    {
+      "title": "BMW F 800 GS Triple Black + 2 Pakete + Sitzbank extr",
+      "price_raw": "10.950 €¹",
+      "first_registration": "07/2024",
+      "mileage_km": "7044",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nBMW F 800 GS Triple Black + 2 Pakete + Sitzbank extr\n10.950 €¹\nFinanzierung ab 117 € mtl.\nEnduro/Reiseenduro • EZ 07/2024 • 7.044 km • 64 kW (87 PS) • 895 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "Harley-Davidson Road King FLHR",
+      "price_raw": "14.900 €",
+      "first_registration": "05/2016",
+      "mileage_km": "55235",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Road King FLHR\n14.900 €\nFinanzierung ab 155 € mtl.\nTourer • EZ 05/2016 • 55.235 km • 64 kW (87 PS) • 1.690 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW K 1600 GT Style Sport + Option 719 + Topcase",
+      "price_raw": "16.950 €",
+      "first_registration": "02/2019",
+      "mileage_km": "21584",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW K 1600 GT Style Sport + Option 719 + Topcase\n16.950 €\nFinanzierung ab 180 € mtl.\nTourer • EZ 02/2019 • 21.584 km • 118 kW (160 PS) • 1.649 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW R 1250 GS 4 Pakete + Motorschutzbügel",
+      "price_raw": "16.950 €",
+      "first_registration": "02/2022",
+      "mileage_km": "28437",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 GS 4 Pakete + Motorschutzbügel\n16.950 €\nFinanzierung ab 180 € mtl.\nEnduro/Reiseenduro • EZ 02/2022 • 28.437 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW S 1000 XR Sport + 2 Pakete + Koffersatz + Sports",
+      "price_raw": "16.450 €",
+      "first_registration": "09/2021",
+      "mileage_km": "24479",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW S 1000 XR Sport + 2 Pakete + Koffersatz + Sports\n16.450 €\nFinanzierung ab 171 € mtl.\nSporttourer • EZ 09/2021 • 24.479 km • 121 kW (165 PS) • 999 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW R 1250 R Style Exclusive + 3 Pakete + Sonderzube",
+      "price_raw": "11.750 €",
+      "first_registration": "08/2021",
+      "mileage_km": "27790",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 R Style Exclusive + 3 Pakete + Sonderzube\n11.750 €\nFinanzierung ab 123 € mtl.\nNaked Bike • EZ 08/2021 • 27.790 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW R 1200 GS Adventure 3 Pakete + Alu Topcase",
+      "price_raw": "14.950 €",
+      "first_registration": "04/2018",
+      "mileage_km": "13296",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1200 GS Adventure 3 Pakete + Alu Topcase\n14.950 €\nFinanzierung ab 159 € mtl.\nEnduro/Reiseenduro • EZ 04/2018 • 13.296 km • 92 kW (125 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW F 800 GS 2 Pakete + ESA + Variokoffer",
+      "price_raw": "7.450 €",
+      "first_registration": "03/2018",
+      "mileage_km": "20101",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW F 800 GS 2 Pakete + ESA + Variokoffer\n7.450 €\nFinanzierung ab 79 € mtl.\nEnduro/Reiseenduro • EZ 03/2018 • 20.101 km • 63 kW (86 PS) • 798 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW K 1600 GT 3 Pakete + Option 719 Blueplanet metal",
+      "price_raw": "17.450 €",
+      "first_registration": "04/2020",
+      "mileage_km": "11465",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW K 1600 GT 3 Pakete + Option 719 Blueplanet metal\n17.450 €\nFinanzierung ab 185 € mtl.\nTourer • EZ 04/2020 • 11.465 km • 118 kW (160 PS) • 1.649 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW R 1250 RT 2 Pakete + Aktive Geschwindigkeitsrege",
+      "price_raw": "17.450 €",
+      "first_registration": "02/2021",
+      "mileage_km": "9886",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 RT 2 Pakete + Aktive Geschwindigkeitsrege\n17.450 €\nFinanzierung ab 182 € mtl.\nTourer • EZ 02/2021 • 9.886 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW R 1250 GS Adventure 3 Pakete + Sportschalldämpfe",
+      "price_raw": "17.950 €",
+      "first_registration": "04/2019",
+      "mileage_km": "3361",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 GS Adventure 3 Pakete + Sportschalldämpfe\n17.950 €\nFinanzierung ab 191 € mtl.\nEnduro/Reiseenduro • EZ 04/2019 • 3.361 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW R 1250 R Style Exclusive + Pakete + Windschild",
+      "price_raw": "11.950 €",
+      "first_registration": "04/2022",
+      "mileage_km": "18063",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 R Style Exclusive + Pakete + Windschild\n11.950 €\nFinanzierung ab 125 € mtl.\nNaked Bike • EZ 04/2022 • 18.063 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW R 1250 RS 3 Pakete + Sitzbank niedrig",
+      "price_raw": "12.950 €",
+      "first_registration": "02/2021",
+      "mileage_km": "10512",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 RS 3 Pakete + Sitzbank niedrig\n12.950 €\nFinanzierung ab 135 € mtl.\nSporttourer • EZ 02/2021 • 10.512 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW R 1250 RS Style Sport + Option 719 Rad Sport + L",
+      "price_raw": "14.450 €",
+      "first_registration": "12/2021",
+      "mileage_km": "9775",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 RS Style Sport + Option 719 Rad Sport + L\n14.450 €\nFinanzierung ab 151 € mtl.\nSporttourer • EZ 12/2021 • 9.775 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW K 1600 B Comfort + Touren Paket + Radio",
+      "price_raw": "17.450 €¹",
+      "first_registration": "02/2022",
+      "mileage_km": "4658",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW K 1600 B Comfort + Touren Paket + Radio\n17.450 €¹\nFinanzierung ab 182 € mtl.\nTourer • EZ 02/2022 • 4.658 km • 118 kW (160 PS) • 1.649 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW S 1000 XR 2 Pakete +Zusatzscheinwerfer + Notruf",
+      "price_raw": "16.450 €",
+      "first_registration": "03/2022",
+      "mileage_km": "3766",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW S 1000 XR 2 Pakete +Zusatzscheinwerfer + Notruf\n16.450 €\nFinanzierung ab 171 € mtl.\nSporttourer • EZ 03/2022 • 3.766 km • 121 kW (165 PS) • 999 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW S 1000 R Style Sport + 3 Pakete",
+      "price_raw": "14.250 €",
+      "first_registration": "04/2022",
+      "mileage_km": "5153",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW S 1000 R Style Sport + 3 Pakete\n14.250 €\nFinanzierung ab 152 € mtl.\nSportler/Supersportler • EZ 04/2022 • 5.153 km • 121 kW (165 PS) • 999 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW K 1600 GTL Vollaustattung",
+      "price_raw": "22.650 €",
+      "first_registration": "10/2023",
+      "mileage_km": "6012",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW K 1600 GTL Vollaustattung\n22.650 €\nFinanzierung ab 236 € mtl.\nTourer • EZ 10/2023 • 6.012 km • 118 kW (160 PS) • 1.649 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "Harley-Davidson Fat Boy FLFBS 114 seitliches Kennzeichen",
+      "price_raw": "20.690 €",
+      "first_registration": "07/2018",
+      "mileage_km": "10701",
+      "power_kw": "69",
+      "power_hp": "94",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Fat Boy FLFBS 114 seitliches Kennzeichen\n20.690 €\nFinanzierung ab 220 € mtl.\nChopper/Cruiser • EZ 07/2018 • 10.701 km • 69 kW (94 PS) • 1.868 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "BMW R 1300 GS 4 Pakete",
+      "price_raw": "19.990 €",
+      "first_registration": "01/2024",
+      "mileage_km": "7251",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1300 GS 4 Pakete\n19.990 €\nFinanzierung ab 208 € mtl.\nEnduro/Reiseenduro • EZ 01/2024 • 7.251 km • 107 kW (145 PS) • 1.300 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "Harley-Davidson Street Glide Special FLHXS mit Lenkerumbau TOP",
+      "price_raw": "20.450 €",
+      "first_registration": "08/2017",
+      "mileage_km": "7709",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Street Glide Special FLHXS mit Lenkerumbau TOP\n20.450 €\nFinanzierung ab 213 € mtl.\nTourer • EZ 08/2017 • 7.709 km • 66 kW (90 PS) • 1.745 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(215)"
+    },
+    {
+      "title": "Vespa GTS 310 80th pastellgrün",
+      "price_raw": "7.950 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "18",
+      "power_hp": "24",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nVespa GTS 310 80th pastellgrün\n7.950 €¹\nFinanzierung ab 83 € mtl.\nNeufahrzeug • Roller/Scooter • 18 kW (24 PS) • 310 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "BMW M440i xDrive Gran Coupe By AC Schnitzer",
+      "price_raw": "71.950 €¹",
+      "first_registration": "01/2026",
+      "mileage_km": "19779",
+      "power_kw": "280",
+      "power_hp": "381",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M440i xDrive Gran Coupe By AC Schnitzer\n71.950 €¹\nFinanzierung ab 763 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 01/2026 • 19.779 km • 280 kW (381 PS) • Benzin\n8,7 l/100km (komb.) • 198 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Geely Starray EM-i 1.5 PHEV EM-i Max+",
+      "price_raw": "37.380 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "193",
+      "power_hp": "262",
+      "fuel_type": "Hybrid",
+      "raw_text": "Geely Starray EM-i 1.5 PHEV EM-i Max+\n37.380 €¹\nFinanzierung ab 397 € mtl.\nNeuwagen • 193 kW (262 PS) • Hybrid (Benzin/Elektro)\n14,7 kWh/100km + 2,4 l/100km (gew. komb.), 6,2 l/100km (entladen, komb.) • 54 g CO₂/km (gew. komb.) • CO₂-Klasse B (gew. komb.), E (entladen, komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)241 9809400563",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)241 9809400563"
+    ],
+    "raw_modal_text": "Kohl automobile GmbH, Kohl Motorrad\n4.7 Sterne\n(403)\nKohl automobile GmbH, KOHL Motorrad\nWillkommen!\n\nHerzlich Willkommen bei Kohl Motorrad. Ihrem kompetenten BMW Motorrad, Aprilia, Vespa und Harley-Davidson Vertragshändler. Bei uns finden Sie ständig über 200 gebrauchte & geprüfte Premium Motorräder. Wir freuen uns auf Ihren Besuch!\n\nUnsere kompetenten Verkaufsberater helfen Ihnen gerne dabei, Ihr Traummotorrad zu finden. Wir bieten Ihnen einen umfangreichen Service, der weit über die Beratung hinausgeht. Auf Wunsch liefern wir Ihr Motorrad bis vor die Haustür, bauen es um und statten Sie auch noch in unseren hervorragend ausgestatteten Bekleidungs- und Zubehörstores von Kopf bis Fuß aus.\n\nUnsere Services und Dienstleistungen im Überblick:\n\nBMW, Aprilia, Vespa und Harley-Davidson Verkauf\n\nBMW, Aprilia, Vespa und Harley-Davidson Vertragswerkstatt\n\nTouratech-West Mega Store\n\nWunderlich Premium Partner Store\n\nBMW Ride & Style Mega Store\n\nWilbers LDC Testcenter\n\nGroße Auswahl an Helmen, Motorradbekleidung und Zubehör\n\nPremium Partner Shoei, Klim, Schuberth, Sena, Stadler, daytona, AC Schnitzer, Dr. Jekill & Mr. Hyde, John Doe, Remus\n\nFahrzeugumbauten\n\nHol- und Bring Service\n\nMotorradvermietung\n\nAdresse\nNeuenhofstrasse 160\nDE-52078 Aachen\nKontakt\nTel.: +49 (0)241 9809400563\nWir sprechen\nDeutsch, Türkçe, English, Nederlands\nBei mobile.de seit\n25 Jahren\nInternet\nhttps://www.kohl.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

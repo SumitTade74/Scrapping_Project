@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0004925",
+  "slug": "MAAUTOMOBILEEssen",
+  "url": "https://home.mobile.de/MAAUTOMOBILEEssen",
+  "deep_scraped": true,
+  "telephone": "+491639558063",
+  "rating_value": "4.6",
+  "review_count": "6",
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Porsche Panamera Turbo S*DEUTSCHES AUTO*1 HAND*",
+      "price_raw": "45.000 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "250000",
+      "power_kw": "463",
+      "power_hp": "630",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Panamera Turbo S*DEUTSCHES AUTO*1 HAND*\n45.000 €¹\nFinanzierung ab 478 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 07/2023 • 250.000 km • 463 kW (630 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)201 8907625103",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)201 8907625103"
+    ],
+    "raw_modal_text": "MA AUTOMOBILE\n4.6 Sterne\n(6)\nMA AUTOMOBILE\nKFZ-AN und VERKAUF\nAdresse\nWickenburgstr 28\nDE-45147 Essen\nKontakt\nTel.: +49 (0)201 8907625103\nWir sprechen\nDeutsch, Türkçe, العربية, English, Italiano, Nederlands\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

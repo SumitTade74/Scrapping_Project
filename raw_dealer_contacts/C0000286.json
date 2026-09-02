@@ -1,0 +1,239 @@
+{
+  "haendler_id": "C0000286",
+  "slug": "ABURASHEDNUTZFAHRZEUGHANDEL",
+  "url": "https://home.mobile.de/ABURASHEDNUTZFAHRZEUGHANDEL",
+  "deep_scraped": true,
+  "telephone": "+491638927478",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 19,
+  "category_breakdown": {
+    "Sattelzugmaschine (SZM)\n(7)": 7,
+    "Lkw über 7,5 t\n(7)": 7,
+    "Auflieger\n(5)": 5
+  },
+  "vehicle_count_found": 19,
+  "vehicles": [
+    {
+      "title": "NEUMercedes-Benz 1846",
+      "price_raw": "22.900 € (Netto)¹",
+      "first_registration": "05/2018",
+      "mileage_km": "967550",
+      "power_kw": "335",
+      "power_hp": "455",
+      "fuel_type": null,
+      "raw_text": "NEUMercedes-Benz 1846\n22.900 € (Netto)¹\n27.251 € (Brutto)\nStandard-SZM • EZ 05/2018 • 967.550 km • 335 kW (455 PS)\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(7)"
+    },
+    {
+      "title": "MAN TGX 18.480 FSA / 4x2 BLS",
+      "price_raw": "15.900 € (Netto)¹",
+      "first_registration": "09/2016",
+      "mileage_km": "729000",
+      "power_kw": "353",
+      "power_hp": "480",
+      "fuel_type": "Diesel",
+      "raw_text": "MAN TGX 18.480 FSA / 4x2 BLS\n15.900 € (Netto)¹\n18.921 € (Brutto)\nStandard-SZM • Bis 18.000 kg • EZ 09/2016 • 729.000 km • 353 kW (480 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(7)"
+    },
+    {
+      "title": "DAF H4 EN3",
+      "price_raw": "21.900 € (Netto)¹",
+      "first_registration": "06/2020",
+      "mileage_km": "702716",
+      "power_kw": "355",
+      "power_hp": "483",
+      "fuel_type": null,
+      "raw_text": "DAF H4 EN3\n21.900 € (Netto)¹\n26.061 € (Brutto)\nStandard-SZM • EZ 06/2020 • 702.716 km • 355 kW (483 PS)\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(7)"
+    },
+    {
+      "title": "Mercedes-Benz Actros 4 2-Achser BM 963 1842 OM471 4x2 SZM",
+      "price_raw": "15.900 € (Netto)¹",
+      "first_registration": "02/2016",
+      "mileage_km": "630000",
+      "power_kw": "310",
+      "power_hp": "421",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Actros 4 2-Achser BM 963 1842 OM471 4x2 SZM\n15.900 € (Netto)¹\n18.921 € (Brutto)\nStandard-SZM • Bis 18.000 kg • EZ 02/2016 • 630.000 km • 310 kW (421 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(7)"
+    },
+    {
+      "title": "Mercedes-Benz Actros Gigaspace 4 3-Achser 2653",
+      "price_raw": "47.900 € (Netto)¹",
+      "first_registration": "04/2019",
+      "mileage_km": "576531",
+      "power_kw": "390",
+      "power_hp": "530",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Actros Gigaspace 4 3-Achser 2653\n47.900 € (Netto)¹\n57.001 € (Brutto)\nSchwerlast • Bis 26.000 kg • EZ 04/2019 • 576.531 km • 390 kW (530 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(7)"
+    },
+    {
+      "title": "Mercedes-Benz Actros 4 3-Achser BM 963 2648 wie 2548",
+      "price_raw": "24.500 € (Netto)¹",
+      "first_registration": "05/2013",
+      "mileage_km": "968000",
+      "power_kw": "350",
+      "power_hp": "476",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Actros 4 3-Achser BM 963 2648 wie 2548\n24.500 € (Netto)¹\n29.155 € (Brutto)\nStandard-SZM • Bis 26.000 kg • EZ 05/2013 • 968.000 km • 350 kW (476 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(7)"
+    },
+    {
+      "title": "Mercedes-Benz 1848",
+      "price_raw": "25.900 € (Netto)¹",
+      "first_registration": "05/2017",
+      "mileage_km": "860000",
+      "power_kw": "350",
+      "power_hp": "476",
+      "fuel_type": null,
+      "raw_text": "Mercedes-Benz 1848\n25.900 € (Netto)¹\n30.821 € (Brutto)\nStandard-SZM • EZ 05/2017 • 860.000 km • 350 kW (476 PS)\nKontakt\nParken",
+      "category_label": "Sattelzugmaschine (SZM)\n(7)"
+    },
+    {
+      "title": "Mercedes-Benz Actros 2/3 6-Zyl. 2-Achser BM 930/2/4 1844 OM 5",
+      "price_raw": "26.900 € (Netto)¹",
+      "first_registration": "07/2005",
+      "mileage_km": "941500",
+      "power_kw": "320",
+      "power_hp": "435",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Actros 2/3 6-Zyl. 2-Achser BM 930/2/4 1844 OM 5\n26.900 € (Netto)¹\n32.011 € (Brutto)\nDreiseitenkipper • Bis 18.000 kg • EZ 07/2005 • 941.500 km • 320 kW (435 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(7)"
+    },
+    {
+      "title": "Mercedes-Benz Actros 2/3 6-Zyl. 3-Achser 2546 3 Kupplungpedal",
+      "price_raw": "25.900 € (Netto)¹",
+      "first_registration": "01/2004",
+      "mileage_km": "560000",
+      "power_kw": "335",
+      "power_hp": "455",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Actros 2/3 6-Zyl. 3-Achser 2546 3 Kupplungpedal\n25.900 € (Netto)¹\n30.821 € (Brutto)\nAbrollkipper • Bis 25.000 kg • EZ 01/2004 • 560.000 km • 335 kW (455 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(7)"
+    },
+    {
+      "title": "Mercedes-Benz Actros 2/3 6-Zyl. 3-Achser 2644 OM 501 LA",
+      "price_raw": "30.900 € (Netto)¹",
+      "first_registration": "05/2004",
+      "mileage_km": "628843",
+      "power_kw": "320",
+      "power_hp": "435",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Actros 2/3 6-Zyl. 3-Achser 2644 OM 501 LA\n30.900 € (Netto)¹\n36.771 € (Brutto)\nAbrollkipper • Bis 26.000 kg • EZ 05/2004 • 628.843 km • 320 kW (435 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(7)"
+    },
+    {
+      "title": "Mercedes-Benz Actros 4 3-Achser BM 963 2548wie 2648",
+      "price_raw": "29.900 € (Netto)¹",
+      "first_registration": "03/2017",
+      "mileage_km": "909300",
+      "power_kw": "350",
+      "power_hp": "476",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Actros 4 3-Achser BM 963 2548wie 2648\n29.900 € (Netto)¹\n35.581 € (Brutto)\nAutotransporter • Bis 25.000 kg • EZ 03/2017 • 909.300 km • 350 kW (476 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(7)"
+    },
+    {
+      "title": "Mercedes-Benz Atego 3 4x2 BM 967 7XX/816 OM934 4x2 Fg",
+      "price_raw": "13.900 € (Netto)¹",
+      "first_registration": "01/2016",
+      "mileage_km": "453798",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Atego 3 4x2 BM 967 7XX/816 OM934 4x2 Fg\n13.900 € (Netto)¹\n16.541 € (Brutto)\nKoffer • Bis 7.490 kg • EZ 01/2016 • 453.798 km • 115 kW (156 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(7)"
+    },
+    {
+      "title": "Mercedes-Benz 2532 wie 2541 wie 2544",
+      "price_raw": "25.900 € (Netto)¹",
+      "first_registration": "08/2007",
+      "mileage_km": "490000",
+      "power_kw": "300",
+      "power_hp": "408",
+      "fuel_type": null,
+      "raw_text": "Mercedes-Benz 2532 wie 2541 wie 2544\n25.900 € (Netto)¹\n30.821 € (Brutto)\nTankwagen • EZ 08/2007 • 490.000 km • 300 kW (408 PS)\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(7)"
+    },
+    {
+      "title": "MAN TGA 24.400 wie 25.400 wie 26.400",
+      "price_raw": "20.900 € (Netto)¹",
+      "first_registration": "06/2007",
+      "mileage_km": "238400",
+      "power_kw": "294",
+      "power_hp": "400",
+      "fuel_type": null,
+      "raw_text": "MAN TGA 24.400 wie 25.400 wie 26.400\n20.900 € (Netto)¹\n24.871 € (Brutto)\nAutotransporter • EZ 06/2007 • 238.400 km • 294 kW (400 PS)\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(7)"
+    },
+    {
+      "title": "Andere Mau 100 Mueller Andernach",
+      "price_raw": "15.900 € (Netto)¹",
+      "first_registration": "12/2010",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere Mau 100 Mueller Andernach\n15.900 € (Netto)¹\n18.921 € (Brutto)\nKipper • Bis 35.000 kg • EZ 12/2010\nKontakt\nParken",
+      "category_label": "Auflieger\n(5)"
+    },
+    {
+      "title": "Andere PS1",
+      "price_raw": "9.900 € (Netto)¹",
+      "first_registration": "03/2007",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere PS1\n9.900 € (Netto)¹\n11.781 € (Brutto)\nTieflader • Bis 20.800 kg • EZ 03/2007\nKontakt\nParken",
+      "category_label": "Auflieger\n(5)"
+    },
+    {
+      "title": "Schmitz Cargobull SKI 24 SL 8.2",
+      "price_raw": "12.400 € (Netto)¹",
+      "first_registration": "07/2012",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Schmitz Cargobull SKI 24 SL 8.2\n12.400 € (Netto)¹\n14.756 € (Brutto)\nKipper • EZ 07/2012\nKontakt\nParken",
+      "category_label": "Auflieger\n(5)"
+    },
+    {
+      "title": "Schmitz Cargobull SPR ,SCS 24/L- 13",
+      "price_raw": "4.900 € (Netto)¹",
+      "first_registration": "01/2007",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Schmitz Cargobull SPR ,SCS 24/L- 13\n4.900 € (Netto)¹\n5.831 € (Brutto)\nPlattform • EZ 01/2007\nKontakt\nParken",
+      "category_label": "Auflieger\n(5)"
+    },
+    {
+      "title": "Schmitz Cargobull SGF S3",
+      "price_raw": "16.900 € (Netto)¹",
+      "first_registration": "03/2018",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Schmitz Cargobull SGF S3\n16.900 € (Netto)¹\n20.111 € (Brutto)\nKipper • EZ 03/2018\nKontakt\nParken",
+      "category_label": "Auflieger\n(5)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2525 959000100",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2525 959000100"
+    ],
+    "raw_modal_text": "Abu Rashed Nutzfahrzeughandel\nAbu Rashed Nutzfahrzeughandel\nAdresse\nSudhoferweg 66 c\nDE-59269 Beckum\nKontakt\nTel.: +49 (0)2525 959000100\nWir sprechen\nDeutsch\nBei mobile.de seit\n5 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

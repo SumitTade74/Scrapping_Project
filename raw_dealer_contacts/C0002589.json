@@ -1,0 +1,27 @@
+{
+  "haendler_id": "C0002589",
+  "slug": "BehringerGbR",
+  "url": "https://home.mobile.de/BehringerGbR",
+  "deep_scraped": true,
+  "telephone": "+49284242471",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 2842 42471",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 2842 42471"
+    ],
+    "raw_modal_text": "Behringer GbR\nBehringer GbR\nAdresse\nFriedrichstr. 100\nDE-47475 Kamp-Lintfort\nKontakt\nTel.: +49 2842 42471\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

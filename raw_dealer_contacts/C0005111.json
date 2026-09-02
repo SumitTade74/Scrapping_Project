@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0005111",
+  "slug": "MhdMaherAlShaikhRajabRajabAutohandel",
+  "url": "https://home.mobile.de/MhdMaherAlShaikhRajabRajabAutohandel",
+  "deep_scraped": true,
+  "telephone": "+491779101167",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf 1.4 TSI 92kW BMT LOUNGE",
+      "price_raw": "15.900 €",
+      "first_registration": "01/2016",
+      "mileage_km": "110000",
+      "power_kw": "92",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf 1.4 TSI 92kW BMT LOUNGE\n15.900 €\nFinanzierung ab 166 € mtl.\nUnfallfrei • EZ 01/2016 • 110.000 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Volkswagen Golf 1.4 TSI Highline",
+      "price_raw": "8.999 €",
+      "first_registration": "07/2010",
+      "mileage_km": "165000",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf 1.4 TSI Highline\n8.999 €\nFinanzierung ab 96 € mtl.\nUnfallfrei • EZ 07/2010 • 165.000 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Volkswagen Scirocco 1.4 TSI",
+      "price_raw": "6.490 €",
+      "first_registration": "09/2010",
+      "mileage_km": "160000",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Scirocco 1.4 TSI\n6.490 €\nFinanzierung ab 69 € mtl.\nUnfallfrei • EZ 09/2010 • 160.000 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2361 957374403",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2361 957374403"
+    ],
+    "raw_modal_text": "Mhd Maher Al Shaikh Rajab \"Rajab Autohandel\"\nMhd Maher Al Shaikh Rajab \"Rajab Autohandel\"\nAdresse\nGeschwister-Scholl-Straße 6\nDE-45661 45661 Recklinghausen\nKontakt\nTel.: +49 (0)2361 957374403\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Monat\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

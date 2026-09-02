@@ -1,0 +1,171 @@
+{
+  "haendler_id": "C0003003",
+  "slug": "CCMCARAVANCENTERMEERBUSCHGMBH",
+  "url": "https://home.mobile.de/CCMCARAVANCENTERMEERBUSCHGMBH",
+  "deep_scraped": true,
+  "telephone": "+49215950231",
+  "rating_value": "5",
+  "review_count": "17",
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(12)": 13
+  },
+  "vehicle_count_found": 13,
+  "vehicles": [
+    {
+      "title": "Chausson 627 Titanium Line 4,1t Hubbett,Artic,Look,Drive",
+      "price_raw": "73.000 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nChausson 627 Titanium Line 4,1t Hubbett,Artic,Look,Drive\n76.999 €\n73.000 €¹\nFinanzierung ab 774 € mtl.\nNeufahrzeug • Teilintegrierter • 6.990 mm • Bis 4.100 kg • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(12)"
+    },
+    {
+      "title": "Joa Camp 70 T Mod. 25 Automatik, 140 PS",
+      "price_raw": "57.999 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": "10000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Joa Camp 70 T Mod. 25 Automatik, 140 PS\n57.999 €¹\nFinanzierung ab 615 € mtl.\nVerfügbarkeit: Ab 30.10.2026\nTeilintegrierter • 6.990 mm • Bis 3.500 kg • EZ 04/2025 • 10.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(12)"
+    },
+    {
+      "title": "Chausson 627 Titanium Line Ford ab Oktober",
+      "price_raw": "68.700 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "20000",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Chausson 627 Titanium Line Ford ab Oktober\n68.700 €¹\nFinanzierung ab 729 € mtl.\nVerfügbarkeit: Ab 31.10.2026\nTeilintegrierter • 6.990 mm • Bis 3.500 kg • EZ 03/2026 • 20.000 km • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(12)"
+    },
+    {
+      "title": "Chausson 640 Fiat Ultimate M 26 Artic ab Oktober",
+      "price_raw": "68.000 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "15000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Chausson 640 Fiat Ultimate M 26 Artic ab Oktober\n68.000 €¹\nFinanzierung ab 721 € mtl.\nVerfügbarkeit: Ab 31.10.2026\nTeilintegrierter • 6.990 mm • Bis 3.500 kg • EZ 03/2026 • 15.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(12)"
+    },
+    {
+      "title": "Sterckeman 470 PE Easy Mod.24 Artic Klima Safety aus Vermie",
+      "price_raw": "18.500 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Sterckeman 470 PE Easy Mod.24 Artic Klima Safety aus Vermie\n18.500 €¹\nFinanzierung ab 193 € mtl.\nVerfügbarkeit: Ab 30.09.2026\nWohnwagen • 6.400 mm • Bis 1.300 kg • EZ 11/2024\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(12)"
+    },
+    {
+      "title": "Sterckeman Easy 462LJ Mod 26 Klima, Smart, Look",
+      "price_raw": "23.999 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Sterckeman Easy 462LJ Mod 26 Klima, Smart, Look\n24.999 €\n23.999 €¹\nFinanzierung ab 250 € mtl.\nNeufahrzeug • Wohnwagen • 6.650 mm • Bis 1.300 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(12)"
+    },
+    {
+      "title": "Chausson 630 Titanium Line Ford M26 Artic",
+      "price_raw": "69.000 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "0",
+      "power_hp": "0",
+      "fuel_type": "Diesel",
+      "raw_text": "Chausson 630 Titanium Line Ford M26 Artic\n69.000 €¹\nFinanzierung ab 732 € mtl.\nNeufahrzeug • Teilintegrierter • 6.990 mm • Bis 3.500 kg • 0 kW (0 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(12)"
+    },
+    {
+      "title": "Chausson 627 Titanium Line 4,1t Hubbett,Artic,Look,Drive",
+      "price_raw": "73.000 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Chausson 627 Titanium Line 4,1t Hubbett,Artic,Look,Drive\n76.999 €\n73.000 €¹\nFinanzierung ab 774 € mtl.\nNeufahrzeug • Teilintegrierter • 6.990 mm • Bis 4.100 kg • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(12)"
+    },
+    {
+      "title": "Chausson 650 Titanium Line VOLL wie 640 nur 6,39m lang",
+      "price_raw": "74.500 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Chausson 650 Titanium Line VOLL wie 640 nur 6,39m lang\n76.999 €\n74.500 €¹\nFinanzierung ab 775 € mtl.\nNeufahrzeug • Teilintegrierter • 6.390 mm • Bis 3.500 kg • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(12)"
+    },
+    {
+      "title": "Pilote PACIFIC EVIDENCE P720U Rundsitzgruppe",
+      "price_raw": "74.999 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Pilote PACIFIC EVIDENCE P720U Rundsitzgruppe\n78.000 €\n74.999 €¹\nFinanzierung ab 796 € mtl.\nNeufahrzeug • Teilintegrierter • 7.250 mm • Bis 3.500 kg • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(12)"
+    },
+    {
+      "title": "Pilote PACIFIC EVIDENCE P690D",
+      "price_raw": "74.999 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Pilote PACIFIC EVIDENCE P690D\n78.900 €\n74.999 €¹\nFinanzierung ab 796 € mtl.\nNeufahrzeug • Teilintegrierter • 6.990 mm • Bis 3.500 kg • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(12)"
+    },
+    {
+      "title": "Pilote PACIFIC EXPRESS P690GJ TV, Wifi,Safety,EPB,Solar",
+      "price_raw": "83.999 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": null,
+      "raw_text": "Pilote PACIFIC EXPRESS P690GJ TV, Wifi,Safety,EPB,Solar\n83.999 €¹\nFinanzierung ab 874 € mtl.\nNeufahrzeug • Teilintegrierter • 6.990 mm • Bis 3.500 kg • 103 kW (140 PS)\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(12)"
+    },
+    {
+      "title": "Chausson X640 Exclusive Line Fiat M27 Artic",
+      "price_raw": "87.500 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": null,
+      "raw_text": "Chausson X640 Exclusive Line Fiat M27 Artic\n87.500 €\nFinanzierung ab 928 € mtl.\nNeufahrzeug • Teilintegrierter • 6.550 mm • Bis 3.500 kg • 103 kW (140 PS)\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(12)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2159 821951113",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2159 821951113"
+    ],
+    "raw_modal_text": "CCM Caravan Center Meerbusch GmbH\n5 Sterne\n(17)\nCCM Caravan Center Meerbusch GmbH\nAdresse\nFritz-Wendt Str. 11\nDE-40670 Meerbusch\nKontakt\nTel.: +49 (0)2159 821951113\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n7 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

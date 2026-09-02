@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0004893",
+  "slug": "LTCAutomobile",
+  "url": "https://home.mobile.de/LTCAutomobile",
+  "deep_scraped": true,
+  "telephone": "+4915206304928",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Ford Focus Turnier Cool & Connect",
+      "price_raw": "12.490 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "107767",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Focus Turnier Cool & Connect\n12.490 €¹\nFinanzierung ab 133 € mtl.\nUnfallfrei • EZ 06/2022 • 107.767 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)208 2077992401",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)208 2077992401"
+    ],
+    "raw_modal_text": "LTC Automobile\nLTC Automobile\nAdresse\nNikolaus-Groß-Straße 9\nDE-46119 Oberhausen\nKontakt\nTel.: +49 (0)208 2077992401\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,360 @@
+{
+  "haendler_id": "C0001949",
+  "slug": "AUTOMOBILE-KAYA",
+  "url": "https://home.mobile.de/AUTOMOBILE-KAYA",
+  "deep_scraped": true,
+  "telephone": "+49208405191",
+  "rating_value": "5",
+  "review_count": "167",
+  "vehicle_count": 38,
+  "category_breakdown": {
+    "Pkw\n(28)": 20,
+    "Transporter oder Lkw bis 7,5 t\n(8)": 8,
+    "Wohnmobil oder -wagen\n(2)": 2
+  },
+  "vehicle_count_found": 30,
+  "vehicles": [
+    {
+      "title": "BMW X1 xDrive 20d/Sport/HUD/MEM/H&K/PANO",
+      "price_raw": "13.990 €",
+      "first_registration": "03/2017",
+      "mileage_km": "115000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X1 xDrive 20d/Sport/HUD/MEM/H&K/PANO\n13.990 €\nFinanzierung ab 141 € mtl.\nEZ 03/2017 • 115.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Audi S7 Sportback 4.0 TFSI Quattro 21\" LUFT*MATR*ACC",
+      "price_raw": "32.950 €",
+      "first_registration": "05/2017",
+      "mileage_km": "150000",
+      "power_kw": "331",
+      "power_hp": "450",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi S7 Sportback 4.0 TFSI Quattro 21\" LUFT*MATR*ACC\n32.950 €\nFinanzierung ab 333 € mtl.\nEZ 05/2017 • 150.000 km • 331 kW (450 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Abarth 595 Competizione CABRIO+XENON+ESTETICO+BREMBO",
+      "price_raw": "11.490 €¹",
+      "first_registration": "11/2015",
+      "mileage_km": "113000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Abarth 595 Competizione CABRIO+XENON+ESTETICO+BREMBO\n11.490 €¹\nFinanzierung ab 116 € mtl.\nEZ 11/2015 • 113.000 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 350de Coupe HUD/Multibeam/360°/AMG line",
+      "price_raw": "50.990 €¹",
+      "first_registration": "01/2021",
+      "mileage_km": "139000",
+      "power_kw": "235",
+      "power_hp": "320",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLE 350de Coupe HUD/Multibeam/360°/AMG line\n50.990 €¹\nFinanzierung ab 514 € mtl.\nUnfallfrei • EZ 01/2021 • 139.000 km • 235 kW (320 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Jeep Compass Limited 4WD*PANO*ACC*BEATS*LEDER*MEM*XEN",
+      "price_raw": "12.990 €",
+      "first_registration": "04/2018",
+      "mileage_km": "117000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "Jeep Compass Limited 4WD*PANO*ACC*BEATS*LEDER*MEM*XEN\n12.990 €\nFinanzierung ab 131 € mtl.\nEZ 04/2018 • 117.000 km • 125 kW (170 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Peugeot 2008 Allure Leder/Navi/Panorama/ GT line",
+      "price_raw": "9.499 €",
+      "first_registration": "10/2016",
+      "mileage_km": "113000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 2008 Allure Leder/Navi/Panorama/ GT line\n9.499 €\nFinanzierung ab 96 € mtl.\nUnfallfrei • EZ 10/2016 • 113.000 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Mercedes-Benz GLB 220 d Progressive Leder/Navi/LED/Panorama",
+      "price_raw": "24.999 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "148790",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLB 220 d Progressive Leder/Navi/LED/Panorama\n24.999 €¹\nFinanzierung ab 252 € mtl.\nUnfallfrei • EZ 04/2022 • 148.790 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Skoda Superb Combi L&K Leder/Kamera/Panorama/GARANTIE",
+      "price_raw": "27.700 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "62000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Superb Combi L&K Leder/Kamera/Panorama/GARANTIE\n27.700 €¹\nFinanzierung ab 280 € mtl.\nEZ 05/2023 • 62.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Audi A5 Cabriolet Navi/Kamera/HeadUp/Virtual/2x Sline",
+      "price_raw": "18.999 €",
+      "first_registration": "03/2017",
+      "mileage_km": "155000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A5 Cabriolet Navi/Kamera/HeadUp/Virtual/2x Sline\n18.999 €\nFinanzierung ab 192 € mtl.\nEZ 03/2017 • 155.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Opel Mokka Innovation 4x4 Leder/Navi/Kamera/1.Hand",
+      "price_raw": "7.499 €",
+      "first_registration": "02/2013",
+      "mileage_km": "125000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka Innovation 4x4 Leder/Navi/Kamera/1.Hand\n7.499 €\nFinanzierung ab 76 € mtl.\nEZ 02/2013 • 125.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Mercedes-Benz S 400 4M HEADUP/360°/BURMESTER/PANO/AMG line",
+      "price_raw": "59.980 €",
+      "first_registration": "05/2021",
+      "mileage_km": "150000",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz S 400 4M HEADUP/360°/BURMESTER/PANO/AMG line\n59.980 €\nFinanzierung ab 605 € mtl.\nEZ 05/2021 • 150.000 km • 243 kW (330 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 350de Coupe HUD/Multibeam/360°/AMG line",
+      "price_raw": "50.990 €¹",
+      "first_registration": "01/2021",
+      "mileage_km": "139000",
+      "power_kw": "235",
+      "power_hp": "320",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz GLE 350de Coupe HUD/Multibeam/360°/AMG line\n50.990 €¹\nFinanzierung ab 514 € mtl.\nUnfallfrei • EZ 01/2021 • 139.000 km • 235 kW (320 PS) • Hybrid (Diesel/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "NEUBMW 530 d HeadUp/Kamera/Leder/M Sportpaket",
+      "price_raw": "29.999 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "165000",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUBMW 530 d HeadUp/Kamera/Leder/M Sportpaket\n29.999 €¹\nFinanzierung ab 303 € mtl.\nUnfallfrei • EZ 04/2022 • 165.000 km • 210 kW (286 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Opel Corsa F Elegance LED*DIGITALTACHO*CAM*PDC*SHZ",
+      "price_raw": "11.990 €",
+      "first_registration": "08/2020",
+      "mileage_km": "38000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa F Elegance LED*DIGITALTACHO*CAM*PDC*SHZ\n11.990 €\nFinanzierung ab 121 € mtl.\nEZ 08/2020 • 38.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Skoda Fabia Soleil 1.0 MPI Klimaautom/PDC/Alu",
+      "price_raw": "4.490 €",
+      "first_registration": "06/2019",
+      "mileage_km": "43000",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia Soleil 1.0 MPI Klimaautom/PDC/Alu\n4.490 €\nFinanzierung ab 46 € mtl.\nBeschädigt • EZ 06/2019 • 43.000 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Mercedes-Benz B 200d Style Leder/Navi/1.Hand",
+      "price_raw": "12.999 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "187000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz B 200d Style Leder/Navi/1.Hand\n12.999 €¹\nFinanzierung ab 132 € mtl.\nEZ 05/2021 • 187.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Peugeot 308 SW Hybrid 225 GT Line/Kamera/Leder/Navi/Pano",
+      "price_raw": "16.990 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "126701",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Hybrid",
+      "raw_text": "Peugeot 308 SW Hybrid 225 GT Line/Kamera/Leder/Navi/Pano\n16.990 €¹\nFinanzierung ab 172 € mtl.\nEZ 04/2023 • 126.701 km • 165 kW (224 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan Navi+LED Xenon,ACC,TOP",
+      "price_raw": "8.800 €",
+      "first_registration": "08/2017",
+      "mileage_km": "209000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Sportsvan Navi+LED Xenon,ACC,TOP\n8.800 €\nFinanzierung ab 89 € mtl.\nEZ 08/2017 • 209.000 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Mercedes-Benz ML 350 CDI B-Tec 4M Luft/Leder/Navi/Kamera/SPORT",
+      "price_raw": "8.490 €",
+      "first_registration": "03/2012",
+      "mileage_km": "212000",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz ML 350 CDI B-Tec 4M Luft/Leder/Navi/Kamera/SPORT\n8.490 €\nFinanzierung ab 86 € mtl.\nBeschädigt • Nicht fahrtauglich • EZ 03/2012 • 212.000 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter II 316 CDI Klima/Navi/Automatik/9-Sitze",
+      "price_raw": "22.999 €¹",
+      "first_registration": "02/2018",
+      "mileage_km": "248970",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter II 316 CDI Klima/Navi/Automatik/9-Sitze\n22.999 €¹\nFinanzierung ab 232 € mtl.\nEZ 02/2018 • 248.970 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Volkswagen Crafter Motor NEU 2023 15t Euro Rechnung",
+      "price_raw": "19.327 € (Netto)¹",
+      "first_registration": "11/2011",
+      "mileage_km": "430000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter Motor NEU 2023 15t Euro Rechnung\n19.327 € (Netto)¹\n22.999 € (Brutto)\nFinanzierung ab 244 € mtl.\nAbschleppwagen • EZ 11/2011 • 430.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Citroën Jumpy HDi 90 L2 H1 Kasten 2.Hd/Motor NEU",
+      "price_raw": "4.874 € (Netto)¹",
+      "first_registration": "04/2016",
+      "mileage_km": "245000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën Jumpy HDi 90 L2 H1 Kasten 2.Hd/Motor NEU\n4.874 € (Netto)¹\n5.800 € (Brutto)\nFinanzierung ab 62 € mtl.\nKastenwagen lang • EZ 04/2016 • 245.000 km • 66 kW (90 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Citroën Jumpy HDi 90 L2 H1 Kasten 2.Hd/Motor NEU",
+      "price_raw": "4.874 € (Netto)¹",
+      "first_registration": "04/2016",
+      "mileage_km": "245000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën Jumpy HDi 90 L2 H1 Kasten 2.Hd/Motor NEU\n4.874 € (Netto)¹\n5.800 € (Brutto)\nFinanzierung ab 62 € mtl.\nKastenwagen • EZ 04/2016 • 245.000 km • 66 kW (90 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz Sprinter II 316 CDI Automatik/Klima/Navi/9-Sitze",
+      "price_raw": "19.327 € (Netto)¹",
+      "first_registration": "02/2018",
+      "mileage_km": "248980",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Sprinter II 316 CDI Automatik/Klima/Navi/9-Sitze\n19.327 € (Netto)¹\n22.999 € (Brutto)\nFinanzierung ab 244 € mtl.\nKombi, Kleinbus bis 9 Sitze • EZ 02/2018 • 248.980 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Nissan Interstar 2.0D L2 H2 Klima/Navi/Kamera",
+      "price_raw": "17.646 € (Netto)¹",
+      "first_registration": "03/2025",
+      "mileage_km": "92000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Nissan Interstar 2.0D L2 H2 Klima/Navi/Kamera\n17.646 € (Netto)¹\n20.999 € (Brutto)\nFinanzierung ab 223 € mtl.\nKastenwagen • EZ 03/2025 • 92.000 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Nissan Interstar 2.0D L2 H2 Klima/Navi/Kamera",
+      "price_raw": "17.646 € (Netto)¹",
+      "first_registration": "03/2025",
+      "mileage_km": "92000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Nissan Interstar 2.0D L2 H2 Klima/Navi/Kamera\n17.646 € (Netto)¹\n20.999 € (Brutto)\nFinanzierung ab 223 € mtl.\nKastenwagen hoch + lang • EZ 03/2025 • 92.000 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Opel Vivaro B Kasten L1H1 2,8t KLIMA/AHK/Schränke",
+      "price_raw": "6.999 €",
+      "first_registration": "04/2018",
+      "mileage_km": "143000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Vivaro B Kasten L1H1 2,8t KLIMA/AHK/Schränke\n6.999 €\nFinanzierung ab 75 € mtl.\nKastenwagen • EZ 04/2018 • 143.000 km • 92 kW (125 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Algema Crafter Motor NEU 2023 15t Euro Rechnung",
+      "price_raw": "19.327 € (Netto)¹",
+      "first_registration": "11/2011",
+      "mileage_km": "430000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Algema Crafter Motor NEU 2023 15t Euro Rechnung\n19.327 € (Netto)¹\n22.999 € (Brutto)\nFinanzierung ab 244 € mtl.\nAbschleppwagen • EZ 11/2011 • 430.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Challenger Ducato 2,3liter 160PS AUTOMATIK+KLIMA+KAMERA",
+      "price_raw": "40.999 €",
+      "first_registration": "07/2020",
+      "mileage_km": "80000",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Diesel",
+      "raw_text": "Challenger Ducato 2,3liter 160PS AUTOMATIK+KLIMA+KAMERA\n40.999 €\nFinanzierung ab 435 € mtl.\nTeilintegrierter • 5.967 mm • Bis 3.500 kg • EZ 07/2020 • 80.000 km • 118 kW (160 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(2)"
+    },
+    {
+      "title": "Dethleffs Globevan SAT/MARKISE/KLIMA/1.HAND",
+      "price_raw": "20.999 €",
+      "first_registration": "09/2007",
+      "mileage_km": "216000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Dethleffs Globevan SAT/MARKISE/KLIMA/1.HAND\n20.999 €\nFinanzierung ab 223 € mtl.\nTeilintegrierter • 5.956 mm • Bis 3.500 kg • EZ 09/2007 • 216.000 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)208 78012037",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)208 78012037"
+    ],
+    "raw_modal_text": "KAYA Handels GmbH\n5 Sterne\n(167)\nKAYA Handels GmbH\nAn-und Verkauf von Fahrzeugen jeglicher art\n\nÖffnungszeiten Montag-Freitag von 9°° Uhr bis 18°° Uhr\n\nSamstag´s 10°° Uhr bis 16°° Uhr\n\nAn-und Verkauf\nOb Jahreswagen, Nutzfahrzeug, Premium Fahrzeuge, Lifestyle-, Mittelklasse-, bis hin zum Kleinwagen, schauen Sie einfach bei unserem Standort vorbei, wir beraten Sie gerne!\nAdresse\nHeidestrasse 1\nDE-45476 Mülheim a.d. Ruhr\nKontakt\nTel.: +49 (0)208 78012037\nWir sprechen\nDeutsch, English, Türkçe\nBei mobile.de seit\n24 Jahren\nInternet\nhttps://www.automobile-kaya.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,51 @@
+{
+  "haendler_id": "C0002228",
+  "slug": "AutoprofiMartinLindner",
+  "url": "https://home.mobile.de/AutoprofiMartinLindner",
+  "deep_scraped": true,
+  "telephone": "+4923279192644",
+  "rating_value": "5",
+  "review_count": "57",
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(1)": 1,
+    "Motorrad\n(1)": 1
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "BMW X6 xDrive35d 340PS Soft-Close AHK FINANZ.AB149,-",
+      "price_raw": "15.555 €",
+      "first_registration": "03/2010",
+      "mileage_km": "169000",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X6 xDrive35d 340PS Soft-Close AHK FINANZ.AB149,-\n15.555 €\nFinanzierung ab 165 € mtl.\nUnfallfrei • EZ 03/2010 • 169.000 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    },
+    {
+      "title": "BMW X6 xDrive35d 340PS Soft-Close AHK FINANZ.AB149,-",
+      "price_raw": "15.555 €",
+      "first_registration": "03/2010",
+      "mileage_km": "169000",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X6 xDrive35d 340PS Soft-Close AHK FINANZ.AB149,-\n15.555 €\nFinanzierung ab 165 € mtl.\nUnfallfrei • EZ 03/2010 • 169.000 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)201 8907434417",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)201 8907434417"
+    ],
+    "raw_modal_text": "Autoprofi Martin Lindner\n5 Sterne\n(57)\nAutoprofi Martin Lindner\nAdresse\nWeststraße 176\nDE-44866 Bochum\nKontakt\nTel.: +49 (0)201 8907434417\nWir sprechen\nDeutsch\nBei mobile.de seit\n11 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

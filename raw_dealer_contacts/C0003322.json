@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0003322",
+  "slug": "DUEMOReisemobileGmbHCoKGDuemoCaravans",
+  "url": "https://home.mobile.de/DUEMOReisemobileGmbHCoKGDuemoCaravans",
+  "deep_scraped": true,
+  "telephone": "+49259094360900",
+  "rating_value": "4.3",
+  "review_count": "16",
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(133)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Adria Alpina 753UP*Volle Hütte*Händler bevorzugt*",
+      "price_raw": "43.900 €",
+      "first_registration": "03/2022",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Alpina 753UP*Volle Hütte*Händler bevorzugt*\n43.900 €\nFinanzierung ab 466 € mtl.\nWohnwagen • 9.520 mm • Bis 2.500 kg • EZ 03/2022\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Hobby Prestige 560 WLU*Klima*Mover*",
+      "price_raw": "28.900 €",
+      "first_registration": "11/2023",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hobby Prestige 560 WLU*Klima*Mover*\n28.900 €\nFinanzierung ab 307 € mtl.\nVerfügbarkeit: In 6 Wochen ab Bestellung verfügbar\nWohnwagen • 7.510 mm • Bis 2.000 kg • EZ 11/2023\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Bürstner Averso Plus 500 TS*Mover*Radträger*EX-Miete*",
+      "price_raw": "28.499 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Bürstner Averso Plus 500 TS*Mover*Radträger*EX-Miete*\n28.499 €¹\nFinanzierung ab 303 € mtl.\nVerfügbarkeit: In 2 Monaten ab Bestellung verfügbar\nWohnwagen • 7.270 mm • Bis 1.800 kg • EZ 03/2025\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Tabbert PUCCINI 655 EL*XT4*ALDE*KLIMA*",
+      "price_raw": "52.900 €",
+      "first_registration": "02/2024",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Tabbert PUCCINI 655 EL*XT4*ALDE*KLIMA*\n52.900 €\nFinanzierung ab 561 € mtl.\nVerfügbarkeit: In 6 Wochen ab Bestellung verfügbar\nWohnwagen • 8.640 mm • Bis 2.760 kg • EZ 02/2024\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Adria Alpina 663 UK*Klima*XT4*LTE 5G Router*",
+      "price_raw": "54.490 €",
+      "first_registration": "07/2025",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Alpina 663 UK*Klima*XT4*LTE 5G Router*\n54.490 €\nFinanzierung ab 578 € mtl.\nWohnwagen • 8.700 mm • Bis 2.500 kg • EZ 07/2025\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "HYMER / ERIBA / HYMERCAR S 700",
+      "price_raw": "19.999 €",
+      "first_registration": "03/1988",
+      "mileage_km": "247000",
+      "power_kw": "65",
+      "power_hp": "88",
+      "fuel_type": "Diesel",
+      "raw_text": "HYMER / ERIBA / HYMERCAR S 700\n19.999 €\nFinanzierung ab 213 € mtl.\nIntegrierter • 7.210 mm • Bis 4.600 kg • EZ 03/1988 • 247.000 km • 65 kW (88 PS) • Diesel\nHYMER S 700 Barversion\nH- Kennzeichen\nDometic Klimaanlage\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Fendt Diamant 590 TF*Klima*Mover*Händler bevorzugt*",
+      "price_raw": "9.200 €",
+      "first_registration": "04/2004",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Fendt Diamant 590 TF*Klima*Mover*Händler bevorzugt*\n9.200 €\nFinanzierung ab 98 € mtl.\nWohnwagen • 7.800 mm • Bis 2.000 kg • EZ 04/2004\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Adria Adora 532 UL*Combi6E**MJ2027*ab Dez 26*",
+      "price_raw": "34.290 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Adora 532 UL*Combi6E**MJ2027*ab Dez 26*\n34.290 €¹\nFinanzierung ab 364 € mtl.\nNeufahrzeug • Wohnwagen • 7.380 mm • Bis 1.900 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Adria Adora 573PT*FuBo*Umriss*2027MJ*ab Nov 26*",
+      "price_raw": "34.390 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Adora 573PT*FuBo*Umriss*2027MJ*ab Nov 26*\n34.390 €¹\nFinanzierung ab 365 € mtl.\nNeufahrzeug • Wohnwagen • 7.700 mm • Bis 2.000 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Adria Adora 532 UL*Combi6E*Backofen*ATC*ab August*",
+      "price_raw": "34.490 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Adora 532 UL*Combi6E*Backofen*ATC*ab August*\n34.490 €¹\nFinanzierung ab 366 € mtl.\nNeufahrzeug • Wohnwagen • 7.380 mm • Bis 1.900 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Dethleffs Camper Summer Edition 510 LE *ab Sofort*2026",
+      "price_raw": "33.599 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Dethleffs Camper Summer Edition 510 LE *ab Sofort*2026\n33.599 €¹\nFinanzierung ab 357 € mtl.\nNeufahrzeug • Wohnwagen • 7.620 mm • Bis 1.800 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Adria Adora 572 UT*ALDE*Umriss*MJ2026*ab August*",
+      "price_raw": "33.490 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Adora 572 UT*ALDE*Umriss*MJ2026*ab August*\n33.490 €¹\nFinanzierung ab 356 € mtl.\nNeufahrzeug • Wohnwagen • 7.700 mm • Bis 1.900 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Andere Across Arena 780 CDL*3-Zimmer*Klima*",
+      "price_raw": "33.333 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere Across Arena 780 CDL*3-Zimmer*Klima*\n33.333 €¹\nFinanzierung ab 354 € mtl.\nNeufahrzeug • Wohnwagen • 9.040 mm • Bis 2.000 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Adria Adora 613HT*Alde*ATC*2026MJ*ab Juli/August*",
+      "price_raw": "35.290 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Adora 613HT*Alde*ATC*2026MJ*ab Juli/August*\n35.290 €¹\nFinanzierung ab 375 € mtl.\nNeufahrzeug • Wohnwagen • 8.200 mm • Bis 2.000 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Dethleffs Camper Summer Edition 560 FMK *Sofort*",
+      "price_raw": "32.799 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Dethleffs Camper Summer Edition 560 FMK *Sofort*\n32.799 €¹\nFinanzierung ab 348 € mtl.\nVerfügbarkeit: In 6 Wochen ab Bestellung verfügbar\nNeufahrzeug • Wohnwagen • 8.180 mm • Bis 2.000 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Adria Adora 522 UP*Combi6E*Umriss*MJ2027*ab Nov 26*",
+      "price_raw": "32.790 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Adora 522 UP*Combi6E*Umriss*MJ2027*ab Nov 26*\n32.790 €¹\nFinanzierung ab 348 € mtl.\nNeufahrzeug • Wohnwagen • 7.210 mm • Bis 1.900 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Dethleffs Nomad 490 EST*Sonderpreis*",
+      "price_raw": "35.999 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Dethleffs Nomad 490 EST*Sonderpreis*\n35.999 €¹\nFinanzierung ab 382 € mtl.\nNeufahrzeug • Wohnwagen • 7.330 mm • Bis 1.800 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Adria Adora 572 UT*Fudbod.*Umriss*MJ2027*ab Dez26*",
+      "price_raw": "32.399 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Adora 572 UT*Fudbod.*Umriss*MJ2027*ab Dez26*\n32.399 €¹\nFinanzierung ab 344 € mtl.\nNeufahrzeug • Wohnwagen • 7.700 mm • Bis 1.900 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Adria Adora 572 UT*Combi6E.*Klima*MJ2027*ab Dez26*",
+      "price_raw": "36.190 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Adria Adora 572 UT*Combi6E.*Klima*MJ2027*ab Dez26*\n36.190 €¹\nFinanzierung ab 384 € mtl.\nNeufahrzeug • Wohnwagen • 7.700 mm • Bis 1.900 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    },
+    {
+      "title": "Dethleffs Camper Summer Edition 530 DR *Sofort*",
+      "price_raw": "32.190 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Dethleffs Camper Summer Edition 530 DR *Sofort*\n32.190 €¹\nFinanzierung ab 342 € mtl.\nVerfügbarkeit: In 6 Wochen ab Bestellung verfügbar\nNeufahrzeug • Wohnwagen • 7.800 mm • Bis 2.000 kg\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(133)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2590 211900508",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2590 211900508"
+    ],
+    "raw_modal_text": "DÜMO Reisemobile GmbH & Co. KG. - Dümo Caravans\n4.3 Sterne\n(16)\nDÜMO Reisemobile GmbH & Co. KG. - Dümo Caravans\nAdresse\nGausepatt 58\nDE-48249 Dülmen\nKontakt\nTel.: +49 (0)2590 211900508\nWir sprechen\nDeutsch\nBei mobile.de seit\n3 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

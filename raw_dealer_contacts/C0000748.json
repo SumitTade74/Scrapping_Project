@@ -1,0 +1,160 @@
+{
+  "haendler_id": "C0000748",
+  "slug": "ATCARSGMBH",
+  "url": "https://home.mobile.de/ATCARSGMBH",
+  "deep_scraped": true,
+  "telephone": "+4922528397620",
+  "rating_value": "4.9",
+  "review_count": "63",
+  "vehicle_count": 12,
+  "category_breakdown": {
+    "Pkw\n(12)": 12
+  },
+  "vehicle_count_found": 12,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz A 220/LED Scheinwerfer/Sitzheizung/Navi/Kamera",
+      "price_raw": "19.990 €",
+      "first_registration": "11/2018",
+      "mileage_km": "83564",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 220/LED Scheinwerfer/Sitzheizung/Navi/Kamera\n19.990 €\nFinanzierung ab 192 € mtl.\nUnfallfrei • EZ 11/2018 • 83.564 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz B 200/2. Hand/Lückenlos SH/AHK/Sitzheizung/LED/",
+      "price_raw": "15.990 €",
+      "first_registration": "02/2016",
+      "mileage_km": "77500",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 200/2. Hand/Lückenlos SH/AHK/Sitzheizung/LED/\n15.990 €\nFinanzierung ab 154 € mtl.\nUnfallfrei • EZ 02/2016 • 77.500 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volkswagen Caddy BMT/1. Hand/Lückenlos SH/Sitzheizung/LED",
+      "price_raw": "17.990 €",
+      "first_registration": "08/2016",
+      "mileage_km": "95941",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Caddy BMT/1. Hand/Lückenlos SH/Sitzheizung/LED\n17.990 €\nFinanzierung ab 173 € mtl.\nUnfallfrei • EZ 08/2016 • 95.941 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volkswagen Polo V Life/DSG/Sitzheizung/Tempomat/PDC hi.",
+      "price_raw": "10.490 €",
+      "first_registration": "05/2014",
+      "mileage_km": "82160",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo V Life/DSG/Sitzheizung/Tempomat/PDC hi.\n10.490 €\nFinanzierung ab 101 € mtl.\nUnfallfrei • EZ 05/2014 • 82.160 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Volkswagen Polo/1. Hand/Sitzheizung/Navi/Lückenlos SH/Klima",
+      "price_raw": "12.490 €",
+      "first_registration": "11/2014",
+      "mileage_km": "61786",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo/1. Hand/Sitzheizung/Navi/Lückenlos SH/Klima\n12.490 €\nFinanzierung ab 120 € mtl.\nUnfallfrei • EZ 11/2014 • 61.786 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Seat Ateca Xcellence/1. Hand/Lückenlos SH/Leder/LED",
+      "price_raw": "16.990 €",
+      "first_registration": "09/2017",
+      "mileage_km": "91384",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Ateca Xcellence/1. Hand/Lückenlos SH/Leder/LED\n16.990 €\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 09/2017 • 91.384 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Suzuki Vitara 1.4S 4x4/1.Hand/All Grip/Apple CarPlay/SH",
+      "price_raw": "15.990 €",
+      "first_registration": "11/2016",
+      "mileage_km": "66300",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Suzuki Vitara 1.4S 4x4/1.Hand/All Grip/Apple CarPlay/SH\n15.990 €\nFinanzierung ab 154 € mtl.\nUnfallfrei • EZ 11/2016 • 66.300 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Skoda Fabia Kombi/AHK/NAVI/Sitzheizung/Tempomat/Klima",
+      "price_raw": "10.990 €",
+      "first_registration": "01/2017",
+      "mileage_km": "127900",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia Kombi/AHK/NAVI/Sitzheizung/Tempomat/Klima\n10.990 €\nFinanzierung ab 106 € mtl.\nUnfallfrei • EZ 01/2017 • 127.900 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Mercedes-Benz C 230/Avantgarde/Sitzheizung/PDC/Tempomat/Klima",
+      "price_raw": "8.490 €",
+      "first_registration": "08/2006",
+      "mileage_km": "84190",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 230/Avantgarde/Sitzheizung/PDC/Tempomat/Klima\n8.490 €\nFinanzierung ab 154 € mtl.\nUnfallfrei • EZ 08/2006 • 84.190 km • 150 kW (204 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Ford Transit 350 L3 /9-Sitzer/AHK/1. Hand/Sitzheizung",
+      "price_raw": "19.450 €",
+      "first_registration": "10/2017",
+      "mileage_km": "124980",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit 350 L3 /9-Sitzer/AHK/1. Hand/Sitzheizung\n19.450 €\nFinanzierung ab 187 € mtl.\nUnfallfrei • EZ 10/2017 • 124.980 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Ford Kuga Titanium/2.Hand/Lückenlos SH/AHK/Tempomat",
+      "price_raw": "12.990 €",
+      "first_registration": "08/2016",
+      "mileage_km": "120406",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Kuga Titanium/2.Hand/Lückenlos SH/AHK/Tempomat\n12.990 €\nFinanzierung ab 125 € mtl.\nUnfallfrei • EZ 08/2016 • 120.406 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Fiat 500C Dolcevita/1. Hand/HYBRID/Apple CarPlay/PDC",
+      "price_raw": "14.800 €",
+      "first_registration": "09/2022",
+      "mileage_km": "8414",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "HYBRID",
+      "raw_text": "Fiat 500C Dolcevita/1. Hand/HYBRID/Apple CarPlay/PDC\n14.800 €\nFinanzierung ab 142 € mtl.\nUnfallfrei • EZ 09/2022 • 8.414 km • 51 kW (69 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2252 953810306",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2252 953810306"
+    ],
+    "raw_modal_text": "A&T Cars GmbH\n4.9 Sterne\n(63)\nA&T Cars GmbH\nAdresse\nVilla Rustica 3\nDE-53909 Zülpich\nKontakt\nTel.: +49 (0)2252 953810306\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n5 Jahren\nInternet\nhttps://www.atcars-zuelpich.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

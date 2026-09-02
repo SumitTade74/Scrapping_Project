@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0005588",
+  "slug": "PATRICKMUELLER",
+  "url": "https://home.mobile.de/PATRICKMUELLER",
+  "deep_scraped": true,
+  "telephone": "+4905219384646",
+  "rating_value": "5",
+  "review_count": "77",
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(2)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Ford Transit Custom Trend L1H2 HOCH Xenon + Standhzg",
+      "price_raw": "9.999 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "367900",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nFord Transit Custom Trend L1H2 HOCH Xenon + Standhzg\n9.999 €¹\nFinanzierung ab 104 € mtl.\nBeschädigt • Unfallfrei • Nicht fahrtauglich • EZ 03/2022 • 367.900 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Ford Transit Custom L1H1 Trend Flügeltür+NAVI+SORTIMO",
+      "price_raw": "18.500 €¹",
+      "first_registration": "08/2022",
+      "mileage_km": "84000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Custom L1H1 Trend Flügeltür+NAVI+SORTIMO\n18.500 €¹\nFinanzierung ab 197 € mtl.\nUnfallfrei • EZ 08/2022 • 84.000 km • 77 kW (105 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Ford Transit Custom Trend L1H2 HOCH Xenon + Standhzg",
+      "price_raw": "9.999 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "367900",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Custom Trend L1H2 HOCH Xenon + Standhzg\n9.999 €¹\nFinanzierung ab 104 € mtl.\nBeschädigt • Unfallfrei • Nicht fahrtauglich • EZ 03/2022 • 367.900 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)521 9456449114",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)521 9456449114"
+    ],
+    "raw_modal_text": "Patrick Müller Automobilhandel\n5 Sterne\n(77)\nPatrick Müller Automobilhandel\nSeit mehr als 25 Jahren Ihr Partner für Neuwagen und Gebrauchtwagen!\n\nHerzlich willkommen bei Patrick Müller Automobilhandel, Ihrem Partner für Neuwagen und Gebrauchtwagen!\n\n\n\n\nBitte beachten Sie, dass wir keine geregelten Öffnungszeiten haben und das die meisten Fahrzeuge in unserer nicht einsehbaren, verschlossenen und alarmgesicherten Fahrzeughalle parken!\n\nSollten Sie Interesse an einem unserer Fahrzeuge haben, bitten wir um vorherige telefonische Terminvereinbarung.\n\n\n\n\nVielen Dank für Ihr Verständnis.\n\n**\n\n**\n\nAdresse\nBrönninghauser Straße 35 a\nDE-33729 Bielefeld\nKontakt\nTel.: +49 (0)521 9456449114\nWir sprechen\nEnglish, Deutsch\nBei mobile.de seit\n19 Jahren\nInternet\nhttps://www.mueller-automobilhandel.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

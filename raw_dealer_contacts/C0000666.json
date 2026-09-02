@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0000666",
+  "slug": "APEXAUTOUG",
+  "url": "https://home.mobile.de/APEXAUTOUG",
+  "deep_scraped": true,
+  "telephone": "+4925057548992",
+  "rating_value": "4.9",
+  "review_count": "12",
+  "vehicle_count": 35,
+  "category_breakdown": {
+    "Pkw\n(35)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Volkswagen Touran 1.4 TSI Comfortline NAVI AHK PDC Auto...",
+      "price_raw": "21.599 €",
+      "first_registration": "04/2018",
+      "mileage_km": "79142",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran 1.4 TSI Comfortline NAVI AHK PDC Auto...\n21.599 €\nFinanzierung ab 147 € mtl.\nUnfallfrei • EZ 04/2018 • 79.142 km • 110 kW (150 PS) • Benzin\nAHK schwenkbar\nGarantie\nKamera\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Volkswagen T-Roc Cabriolet 1.5 TSI R-Line beats Audio A...",
+      "price_raw": "24.999 €¹",
+      "first_registration": "11/2021",
+      "mileage_km": "72160",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc Cabriolet 1.5 TSI R-Line beats Audio A...\n24.999 €¹\nFinanzierung ab 170 € mtl.\nUnfallfrei • EZ 11/2021 • 72.160 km • 110 kW (150 PS) • Benzin\nAHK / ACC / TOTW / Par\nAssist / RFK / LED / S\nHZ / beats Audio\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Audi A4 Avant 35 2.0 TFSI S-Tronic Navi | LED Sitz...",
+      "price_raw": "24.999 €",
+      "first_registration": "02/2021",
+      "mileage_km": "51034",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A4 Avant 35 2.0 TFSI S-Tronic Navi | LED Sitz...\n24.999 €\nFinanzierung ab 170 € mtl.\nUnfallfrei • EZ 02/2021 • 51.034 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Volkswagen Arteon Shooting Brake 2.0 TSI R-Line DSG elek...",
+      "price_raw": "29.899 €¹",
+      "first_registration": "10/2023",
+      "mileage_km": "69013",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Arteon Shooting Brake 2.0 TSI R-Line DSG elek...\n29.899 €¹\nFinanzierung ab 203 € mtl.\nUnfallfrei • EZ 10/2023 • 69.013 km • 140 kW (190 PS) • Benzin\nLED / el.HKL / PDC /\nAlcantara / Massage\nACC / DIG-PIT / NAV /\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Renault Espace 1.6 dCi 160 Initiale Paris Vollausstat...",
+      "price_raw": "18.999 €",
+      "first_registration": "03/2017",
+      "mileage_km": "89700",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Espace 1.6 dCi 160 Initiale Paris Vollausstat...\n18.999 €\nFinanzierung ab 129 € mtl.\nUnfallfrei • EZ 03/2017 • 89.700 km • 118 kW (160 PS) • Diesel\nInitiale Paris\nGarantie\nVollausstattung\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Toyota Proace Verso 2.0 D-4D L1 Team D AHK beide. Tü...",
+      "price_raw": "29.999 €",
+      "first_registration": "01/2019",
+      "mileage_km": "111436",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Toyota Proace Verso 2.0 D-4D L1 Team D AHK beide. Tü...\n29.999 €\nFinanzierung ab 204 € mtl.\nUnfallfrei • EZ 01/2019 • 111.436 km • 130 kW (177 PS) • Diesel\nTOYOTA RELAX GARANTIE\nAHK Winterpaket\nTEAM D Navi Head Up\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Ford Fiesta 1.1 Cool&Connect Kamera PDC APP 63 kW ...",
+      "price_raw": "8.900 €",
+      "first_registration": "06/2019",
+      "mileage_km": "107000",
+      "power_kw": "63",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta 1.1 Cool&Connect Kamera PDC APP 63 kW ...\n8.900 €\nFinanzierung ab 61 € mtl.\nUnfallfrei • EZ 06/2019 • 107.000 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Fiat 500 1.2 8V Lounge 51 kW (69 PS), Autom. 5-Gang",
+      "price_raw": "10.999 €¹",
+      "first_registration": "03/2018",
+      "mileage_km": "59500",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat 500 1.2 8V Lounge 51 kW (69 PS), Autom. 5-Gang\n10.999 €¹\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 03/2018 • 59.500 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Seat Ateca 2.0 TSI FR 4Drive Allrad Winterpaket AC...",
+      "price_raw": "27.290 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "56007",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Ateca 2.0 TSI FR 4Drive Allrad Winterpaket AC...\n27.290 €¹\nFinanzierung ab 185 € mtl.\nUnfallfrei • EZ 06/2022 • 56.007 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Ssangyong Tivoli 1.6 e-XDi Crystal 4x2 85 kW (116 PS), ...",
+      "price_raw": "10.999 €",
+      "first_registration": "03/2018",
+      "mileage_km": "107366",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Ssangyong Tivoli 1.6 e-XDi Crystal 4x2 85 kW (116 PS), ...\n10.999 €\nFinanzierung ab 75 € mtl.\nEZ 03/2018 • 107.366 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Skoda Superb Combi 2.0 TDI Premium Edition Leder Me...",
+      "price_raw": "24.490 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "99320",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Superb Combi 2.0 TDI Premium Edition Leder Me...\n24.490 €¹\nFinanzierung ab 166 € mtl.\nUnfallfrei • EZ 11/2022 • 99.320 km • 110 kW (150 PS) • Diesel\nPremium Edition\nLeder Memory\nACC NAVI AHK\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan VII 1.6 TDI Comfortline PDC K...",
+      "price_raw": "10.999 €",
+      "first_registration": "11/2014",
+      "mileage_km": "151000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf Sportsvan VII 1.6 TDI Comfortline PDC K...\n10.999 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 11/2014 • 151.000 km • 81 kW (110 PS) • Diesel\nAHK\nScheckheftgepflegt\nTÜV Neu\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Volkswagen Tiguan Allspace 1.5 TSI ACT Life OPF AHK PDC ...",
+      "price_raw": "30.699 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "35239",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Allspace 1.5 TSI ACT Life OPF AHK PDC ...\n30.699 €¹\nFinanzierung ab 208 € mtl.\nUnfallfrei • Jahreswagen • EZ 03/2025 • 35.239 km • 110 kW (150 PS) • Benzin\nGARANTIE VW\nAHK schwenkbar\n7 Sitzer\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Audi Q3 35 1.5 TFSI S LINE Leder Kamera elektr. AH...",
+      "price_raw": "38.999 €",
+      "first_registration": "12/2023",
+      "mileage_km": "11803",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi Q3 35 1.5 TFSI S LINE Leder Kamera elektr. AH...\n38.999 €\nFinanzierung ab 264 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 12/2023 • 11.803 km • 110 kW (150 PS) • Benzin\nAdvanced S LINE\nAHK schwenkbar\nLEDER elektr. Sitze\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Opel Astra L 1.6 Turbo Hybrid Elegance HK / ACC TO...",
+      "price_raw": "19.999 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "68953",
+      "power_kw": "133",
+      "power_hp": "181",
+      "fuel_type": "Hybrid",
+      "raw_text": "Opel Astra L 1.6 Turbo Hybrid Elegance HK / ACC TO...\n19.999 €¹\nFinanzierung ab 136 € mtl.\nUnfallfrei • EZ 02/2023 • 68.953 km • 133 kW (181 PS) • Hybrid (Benzin/Elektro)\nAHK / ACC / TOTW / NAV\npro / RFK / PDC / S\nGarantie\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Abarth 500 1.4 T-Jet 16V 595 beats Audio 121 kW (165...",
+      "price_raw": "22.999 €",
+      "first_registration": "01/2023",
+      "mileage_km": "14853",
+      "power_kw": "121",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Abarth 500 1.4 T-Jet 16V 595 beats Audio 121 kW (165...\n22.999 €\nFinanzierung ab 156 € mtl.\nUnfallfrei • EZ 01/2023 • 14.853 km • 121 kW (165 PS) • Benzin\nABARTH 595 beats Audio\nSPORT PAKET\nPAKET STYLE\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Ssangyong REXTON W 2.2 e-XDi Sapphire 4x4 Allrad Vollau...",
+      "price_raw": "12.490 €",
+      "first_registration": "01/2016",
+      "mileage_km": "179342",
+      "power_kw": "131",
+      "power_hp": "178",
+      "fuel_type": "Diesel",
+      "raw_text": "Ssangyong REXTON W 2.2 e-XDi Sapphire 4x4 Allrad Vollau...\n12.490 €\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 01/2016 • 179.342 km • 131 kW (178 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Mercedes-Benz SL 500 170 kW (231 PS), Automatik, Heckantrieb",
+      "price_raw": "59.999 €",
+      "first_registration": "07/1985",
+      "mileage_km": "70102",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": null,
+      "raw_text": "Mercedes-Benz SL 500 170 kW (231 PS), Automatik, Heckantrieb\n59.999 €\nFinanzierung ab 637 € mtl.\nUnfallfrei • EZ 07/1985 • 70.102 km • 170 kW (231 PS)\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "Land Rover Defender 90 Td 5 E Schalt. 5-Gang, Allrad",
+      "price_raw": "34.999 €",
+      "first_registration": "05/2005",
+      "mileage_km": "214000",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Defender 90 Td 5 E Schalt. 5-Gang, Allrad\n34.999 €\nFinanzierung ab 364 € mtl.\nUnfallfrei • EZ 05/2005 • 214.000 km • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    },
+    {
+      "title": "BAW 212 Offroad Full 4*4 Preis vor Anpassung VORL...",
+      "price_raw": "40.890 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "122",
+      "power_hp": "166",
+      "fuel_type": "Diesel",
+      "raw_text": "BAW 212 Offroad Full 4*4 Preis vor Anpassung VORL...\n40.890 €¹\nFinanzierung ab 365 € mtl.\nNeuwagen • 122 kW (166 PS) • Diesel\n8,5 l/100km (komb.) • 244 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nPREIS VOR ANPASSUNG\nDIE LETZTEN ZUM ALTEN\nPREIS VORLAUF FAHRZEUG\nKontakt\nParken",
+      "category_label": "Pkw\n(35)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2505 639806464",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2505 639806464"
+    ],
+    "raw_modal_text": "APEX AUTO GmbH | dabag Altenberge\n4.9 Sterne\n(12)\nAPEX AUTO GmbH\nIhr neues Auto fair gekauft und komplett begleitet\n\nWillkommen bei APEX AUTOHAUS – Ihrem verlässlichen Partner für hochwertige Neuwagen, Gebrauchtwagen und maßgeschneiderte B2B-Dienstleistungen für Händler! Mit Standorten in Walldorf und Altenberge bieten wir Ihnen nicht nur eine breite Auswahl an Fahrzeugen, sondern auch erstklassigen Service und umfassende Expertise im Automobilbereich.\n\nBei APEX AUTOHAUS steht der Kunde im Mittelpunkt. Wir setzen auf Transparenz, Vertrauen und einen exzellenten Service. Unser Ziel ist es, Ihnen ein rundum zufriedenstellendes Kauferlebnis zu bieten – vom ersten Beratungsgespräch bis zur Übergabe Ihres neuen Fahrzeugs und darüber hinaus. Besuchen Sie uns an unseren Standorten in Walldorf und Altenberge und erleben Sie unser breites Angebot an Fahrzeugen und Dienstleistungen. \n\nAPEX AUTO GMBH, WALLDORF & ALTENBERGE Ihr neues Autofair gekauft und komplett begleitet\nWillkommen bei APEX – Ihrem B2B-Fahrzeughändler für EU-Neuwagen und Reimporte aus ganz Europa. Wir bieten Ihnen eine erstklassige Auswahl an Jahreswagen, Werksdienstwagen und DEMO-Fahrzeugen zu unschlagbaren Preisen und mit Full-Service Abwicklung.\nIhr neues Autofair gekauft und komplett begleitet EU-Neuwagen, Jahreswagen und junge Gebrauchtwagen\n\nAPEX AUTO GMBH, WALLDORF & ALTENBERGE\n\nIhr neues Autofair gekauft und komplett begleitet\n\nEU-Neuwagen, Jahreswagen und junge Gebrauchtwagen, transparent geprüft und sofort verfügbar. Für Privat- und Geschäftskunden, mit Rundum-Service inklusive Finanzierung, Inzahlungnahme, Zulassung und mindestens 24 Monate Garantie.\n\nFinanzierung\n\nFinanzierung\n\nFlexible Lösungen für Ihren Fahrzeugkauf. Transparent, fair und auf Ihren Bedarf abgestimmt.\n\nInzahlungnahme\n\nInzahlungnahme\n\nWir bewerten Ihr Fahrzeug professionell und bieten Ihnen einen marktgerechten Preis.\n\nProbefahrt\n\nProbefahrt\n\nErleben Sie Ihr Wunschfahrzeug live und überzeugen Sie sich selbst vom Fahrgefühl.\n\nAdresse\nAm Landwehrbach 6\nDE-48341 Altenberge\nKontakt\nTel.: +49 (0)2505 639806464\nWir sprechen\nDeutsch, English, Nederlands, Polski\nBei mobile.de seit\n1 Jahr\nInternet\nhttps://www.apex-autohaus.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

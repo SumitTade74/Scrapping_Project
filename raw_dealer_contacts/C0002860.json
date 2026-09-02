@@ -1,0 +1,29 @@
+{
+  "haendler_id": "C0002860",
+  "slug": "CAMPINGCENTRUMMUENSTER",
+  "url": "https://home.mobile.de/CAMPINGCENTRUMMUENSTER",
+  "deep_scraped": true,
+  "telephone": "+490251327395",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 0251 327395",
+    "mobile_phone": "+49 0176 10521554",
+    "fax": "+49 0251 328525",
+    "all_numbers_found": [
+      "+49 0251 327395",
+      "+49 0176 10521554",
+      "+49 0251 328525"
+    ],
+    "raw_modal_text": "Camping Centrum Münster\nCamping Centrum Münster\nAdresse\nGildenstraße 15\nDE-48157 Münster\nKontakt\nTel.: +49 0251 327395\nMobil: +49 0176 10521554\nFax: +49 0251 328525\nWir sprechen\nDeutsch\nBei mobile.de seit\n19 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

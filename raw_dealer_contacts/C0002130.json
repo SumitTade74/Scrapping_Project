@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0002130",
+  "slug": "AUTOMOBILHANDELKAISERGEUBGBR",
+  "url": "https://home.mobile.de/AUTOMOBILHANDELKAISERGEUBGBR",
+  "deep_scraped": true,
+  "telephone": "+4922277878",
+  "rating_value": "4.9",
+  "review_count": "52",
+  "vehicle_count": 34,
+  "category_breakdown": {
+    "Pkw\n(34)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "NEUMercedes-Benz GLA 200 *AMG-Line*",
+      "price_raw": "14.950 €",
+      "first_registration": "10/2016",
+      "mileage_km": "92058",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUMercedes-Benz GLA 200 *AMG-Line*\n14.950 €\nFinanzierung ab 114 € mtl.\nEZ 10/2016 • 92.058 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz GLA 200 *Lederausstattung*LED-Scheinwerfer*",
+      "price_raw": "19.950 €",
+      "first_registration": "04/2019",
+      "mileage_km": "70092",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLA 200 *Lederausstattung*LED-Scheinwerfer*\n19.950 €\nFinanzierung ab 152 € mtl.\nUnfallfrei • EZ 04/2019 • 70.092 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUBMW 318 3 Touring i",
+      "price_raw": "12.950 €",
+      "first_registration": "10/2015",
+      "mileage_km": "93014",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 318 3 Touring i\n12.950 €\nFinanzierung ab 99 € mtl.\nUnfallfrei • EZ 10/2015 • 93.014 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "NEUVolkswagen Golf VIII Lim. Life *Panoramadach*",
+      "price_raw": "14.950 €",
+      "first_registration": "12/2020",
+      "mileage_km": "88947",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUVolkswagen Golf VIII Lim. Life *Panoramadach*\n14.950 €\nFinanzierung ab 114 € mtl.\nUnfallfrei • EZ 12/2020 • 88.947 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Audi A6 Avant 45 TDI quattro sport",
+      "price_raw": "31.950 €",
+      "first_registration": "09/2019",
+      "mileage_km": "82557",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A6 Avant 45 TDI quattro sport\n31.950 €\nFinanzierung ab 243 € mtl.\nUnfallfrei • EZ 09/2019 • 82.557 km • 170 kW (231 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan VII Comfortline",
+      "price_raw": "16.950 €",
+      "first_registration": "01/2018",
+      "mileage_km": "58739",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Sportsvan VII Comfortline\n16.950 €\nFinanzierung ab 129 € mtl.\nUnfallfrei • EZ 01/2018 • 58.739 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Audi Q2 quattro *S-Line*Pano*AHK*LED*",
+      "price_raw": "21.450 €",
+      "first_registration": "04/2018",
+      "mileage_km": "90169",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q2 quattro *S-Line*Pano*AHK*LED*\n21.450 €\nFinanzierung ab 163 € mtl.\nEZ 04/2018 • 90.169 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Volkswagen Touran Sound 1.2 *Navigation*",
+      "price_raw": "17.950 €",
+      "first_registration": "07/2017",
+      "mileage_km": "47300",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran Sound 1.2 *Navigation*\n17.950 €\nFinanzierung ab 137 € mtl.\nUnfallfrei • EZ 07/2017 • 47.300 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Volkswagen up! street *Sondermodell*",
+      "price_raw": "9.950 €",
+      "first_registration": "03/2015",
+      "mileage_km": "42900",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen up! street *Sondermodell*\n9.950 €\nFinanzierung ab 76 € mtl.\nUnfallfrei • EZ 03/2015 • 42.900 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Kia Stonic Spirit *Automatik*",
+      "price_raw": "14.950 €",
+      "first_registration": "05/2019",
+      "mileage_km": "72092",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Stonic Spirit *Automatik*\n14.950 €\nFinanzierung ab 114 € mtl.\nUnfallfrei • EZ 05/2019 • 72.092 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Skoda Citigo Monte Carlo *1.Hand*",
+      "price_raw": "9.950 €¹",
+      "first_registration": "10/2014",
+      "mileage_km": "73726",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Citigo Monte Carlo *1.Hand*\n9.950 €¹\nFinanzierung ab 76 € mtl.\nUnfallfrei • EZ 10/2014 • 73.726 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Mercedes-Benz B 180 *Sportpaket*Navigation*",
+      "price_raw": "13.950 €",
+      "first_registration": "05/2013",
+      "mileage_km": "27658",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 180 *Sportpaket*Navigation*\n13.950 €\nFinanzierung ab 106 € mtl.\nUnfallfrei • EZ 05/2013 • 27.658 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Hyundai Kona Advantage *Navigation*",
+      "price_raw": "14.950 €",
+      "first_registration": "12/2020",
+      "mileage_km": "69007",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai Kona Advantage *Navigation*\n14.950 €\nFinanzierung ab 114 € mtl.\nUnfallfrei • EZ 12/2020 • 69.007 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Fiat 500 S *Sportausstattung*",
+      "price_raw": "9.950 €",
+      "first_registration": "08/2014",
+      "mileage_km": "61263",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat 500 S *Sportausstattung*\n9.950 €\nFinanzierung ab 76 € mtl.\nUnfallfrei • EZ 08/2014 • 61.263 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Dacia Sandero II Stepway Prestige *Automatikgetriebe*",
+      "price_raw": "11.950 €",
+      "first_registration": "05/2016",
+      "mileage_km": "52992",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Sandero II Stepway Prestige *Automatikgetriebe*\n11.950 €\nFinanzierung ab 91 € mtl.\nUnfallfrei • EZ 05/2016 • 52.992 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Audi A1 Sportback 25 TFSI advanced *Werksgarantie 05/",
+      "price_raw": "18.950 €",
+      "first_registration": "05/2022",
+      "mileage_km": "36184",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A1 Sportback 25 TFSI advanced *Werksgarantie 05/\n18.950 €\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 05/2022 • 36.184 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Hyundai i30 Select",
+      "price_raw": "15.450 €",
+      "first_registration": "04/2022",
+      "mileage_km": "67060",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i30 Select\n15.450 €\nFinanzierung ab 118 € mtl.\nUnfallfrei • EZ 04/2022 • 67.060 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Suzuki Ignis",
+      "price_raw": "11.950 €",
+      "first_registration": "12/2019",
+      "mileage_km": "55509",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Suzuki Ignis\n11.950 €\nFinanzierung ab 91 € mtl.\nEZ 12/2019 • 55.509 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Nissan Qashqai Acenta *Navigation*",
+      "price_raw": "7.950 €",
+      "first_registration": "05/2014",
+      "mileage_km": "127596",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Qashqai Acenta *Navigation*\n7.950 €\nFinanzierung ab 61 € mtl.\nUnfallfrei • EZ 05/2014 • 127.596 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    },
+    {
+      "title": "Renault Twingo Limited *Automatikgetriebe*",
+      "price_raw": "12.950 €",
+      "first_registration": "07/2018",
+      "mileage_km": "32739",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Twingo Limited *Automatikgetriebe*\n12.950 €\nFinanzierung ab 99 € mtl.\nUnfallfrei • EZ 07/2018 • 32.739 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(34)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2227 808456111",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2227 808456111"
+    ],
+    "raw_modal_text": "Automobilhandel Karnott & Geub GbR\n4.9 Sterne\n(52)\nAutomobilhandel Karnott &Geub GbR\nAdresse\nBonn-Brühler-Straße 36-38\nDE-53332 Bornheim\nKontakt\nTel.: +49 (0)2227 808456111\nWir sprechen\nDeutsch\nBei mobile.de seit\n10 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

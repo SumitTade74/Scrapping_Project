@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0005292",
+  "slug": "MOTOTRENDWUPPERTAL",
+  "url": "https://home.mobile.de/MOTOTRENDWUPPERTAL",
+  "deep_scraped": true,
+  "telephone": "+490202450000",
+  "rating_value": "4",
+  "review_count": "6",
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Motorrad\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Italjet Dragster 700 Twin Limited Edition AUSVER",
+      "price_raw": "18.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Italjet Dragster 700 Twin Limited Edition AUSVER\n18.990 €¹\nFinanzierung ab 202 € mtl.\nNeufahrzeug • Roller/Scooter • 50 kW (68 PS) • 698 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(3)"
+    },
+    {
+      "title": "Benda LFC 700 E5+",
+      "price_raw": "10.490 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Benda LFC 700 E5+\n10.490 €¹\nFinanzierung ab 112 € mtl.\nNeufahrzeug • Chopper/Cruiser • 63 kW (86 PS) • 700 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(3)"
+    },
+    {
+      "title": "Royal Enfield Himalayan 450 E5+",
+      "price_raw": "5.990 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "29",
+      "power_hp": "39",
+      "fuel_type": "Benzin",
+      "raw_text": "Royal Enfield Himalayan 450 E5+\n5.990 €¹\nFinanzierung ab 64 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 29 kW (39 PS) • 450 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)202 9479512912",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)202 9479512912"
+    ],
+    "raw_modal_text": "Mototrend\n4 Sterne\n(6)\nMototrend\nAdresse\nHeckinghauser Str. 103-105\nDE-42289 Wuppertal\nKontakt\nTel.: +49 (0)202 9479512912\nWir sprechen\nDeutsch\nBei mobile.de seit\n8 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

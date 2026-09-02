@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0006708",
+  "slug": "WellnessCarCenter",
+  "url": "https://home.mobile.de/WellnessCarCenter",
+  "deep_scraped": true,
+  "telephone": "+4917631190443",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(2)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Audi A6 Avant 3.0 TDI clean diesel quattro",
+      "price_raw": "11.999 €",
+      "first_registration": "07/2015",
+      "mileage_km": "223052",
+      "power_kw": "160",
+      "power_hp": "218",
+      "fuel_type": "diesel",
+      "raw_text": "Unsere Empfehlung\nAudi A6 Avant 3.0 TDI clean diesel quattro\n11.999 €\nFinanzierung ab 128 € mtl.\nUnfallfrei • EZ 07/2015 • 223.052 km • 160 kW (218 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Opel Corsa 1.4 ecoFLEX INNOVATION S/S",
+      "price_raw": "2.999 €",
+      "first_registration": "11/2011",
+      "mileage_km": "131599",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa 1.4 ecoFLEX INNOVATION S/S\n2.999 €\nFinanzierung ab 57 € mtl.\nUnfallfrei • EZ 11/2011 • 131.599 km • 64 kW (87 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Audi A6 Avant 3.0 TDI clean diesel quattro",
+      "price_raw": "11.999 €",
+      "first_registration": "07/2015",
+      "mileage_km": "223052",
+      "power_kw": "160",
+      "power_hp": "218",
+      "fuel_type": "diesel",
+      "raw_text": "Audi A6 Avant 3.0 TDI clean diesel quattro\n11.999 €\nFinanzierung ab 128 € mtl.\nUnfallfrei • EZ 07/2015 • 223.052 km • 160 kW (218 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)231 9976703722",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)231 9976703722"
+    ],
+    "raw_modal_text": "Wellness Car Center\nWellness Car Center\nAdresse\nFreie-Vogel-Str. 15\nDE-44263 Dortmund\nKontakt\nTel.: +49 (0)231 9976703722\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0006212",
+  "slug": "SJPREMIUMCARS",
+  "url": "https://home.mobile.de/SJPREMIUMCARS",
+  "deep_scraped": true,
+  "telephone": "+4915775614100",
+  "rating_value": "4.8",
+  "review_count": "2",
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Skoda Octavia Combi Clever DSG SCHECKHEFT PDC AHK",
+      "price_raw": "7.950 €¹",
+      "first_registration": "05/2018",
+      "mileage_km": "234650",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Octavia Combi Clever DSG SCHECKHEFT PDC AHK\n7.950 €¹\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 05/2018 • 234.650 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)202 9479590412",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)202 9479590412"
+    ],
+    "raw_modal_text": "SJ-PremiumCars\n4.8 Sterne\n(2)\nSJ-PREMIUMCARS\nAdresse\nZollstraße 7a\nDE-42103 Wuppertal\nKontakt\nTel.: +49 (0)202 9479590412\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

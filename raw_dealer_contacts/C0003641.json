@@ -1,0 +1,193 @@
+{
+  "haendler_id": "C0003641",
+  "slug": "FELDEWERTH-GMBH",
+  "url": "https://home.mobile.de/FELDEWERTH-GMBH",
+  "deep_scraped": true,
+  "telephone": "+491601575006",
+  "rating_value": "4.8",
+  "review_count": "18",
+  "vehicle_count": 15,
+  "category_breakdown": {
+    "Pkw\n(15)": 15
+  },
+  "vehicle_count_found": 15,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf GTI GTI BMT/Start-Stopp",
+      "price_raw": "18.800 €",
+      "first_registration": "08/2017",
+      "mileage_km": "57400",
+      "power_kw": "169",
+      "power_hp": "230",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf GTI GTI BMT/Start-Stopp\n18.800 €\nFinanzierung ab 200 € mtl.\nUnfallfrei • EZ 08/2017 • 57.400 km • 169 kW (230 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Volkswagen Caddy Trendline BMT",
+      "price_raw": "20.000 €",
+      "first_registration": "07/2020",
+      "mileage_km": "67200",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Caddy Trendline BMT\n20.000 €\nFinanzierung ab 213 € mtl.\nUnfallfrei • EZ 07/2020 • 67.200 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Volkswagen Tiguan Life",
+      "price_raw": "23.500 €",
+      "first_registration": "03/2021",
+      "mileage_km": "54500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Life\n23.500 €\nFinanzierung ab 250 € mtl.\nUnfallfrei • EZ 03/2021 • 54.500 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Volkswagen Tiguan Highline BMT/Start-Stopp 4Motion",
+      "price_raw": "27.350 €",
+      "first_registration": "07/2020",
+      "mileage_km": "119500",
+      "power_kw": "176",
+      "power_hp": "239",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan Highline BMT/Start-Stopp 4Motion\n27.350 €\nFinanzierung ab 290 € mtl.\nUnfallfrei • EZ 07/2020 • 119.500 km • 176 kW (239 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Fiat Doblo Lounge (Kurzversion)",
+      "price_raw": "13.500 €",
+      "first_registration": "05/2019",
+      "mileage_km": "85609",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat Doblo Lounge (Kurzversion)\n13.500 €\nFinanzierung ab 144 € mtl.\nUnfallfrei • EZ 05/2019 • 85.609 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Ford Puma ST-Line",
+      "price_raw": "14.500 €",
+      "first_registration": "08/2020",
+      "mileage_km": "85400",
+      "power_kw": "114",
+      "power_hp": "155",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Puma ST-Line\n14.500 €\nFinanzierung ab 154 € mtl.\nUnfallfrei • EZ 08/2020 • 85.400 km • 114 kW (155 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Skoda Superb Style",
+      "price_raw": "22.500 €",
+      "first_registration": "03/2019",
+      "mileage_km": "95400",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Superb Style\n22.500 €\nFinanzierung ab 239 € mtl.\nUnfallfrei • EZ 03/2019 • 95.400 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Hyundai TUCSON Trend 2WD",
+      "price_raw": "17.500 €",
+      "first_registration": "03/2019",
+      "mileage_km": "46000",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai TUCSON Trend 2WD\n17.500 €\nFinanzierung ab 186 € mtl.\nUnfallfrei • EZ 03/2019 • 46.000 km • 130 kW (177 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Citroën Jumpy Club XL",
+      "price_raw": "16.000 €",
+      "first_registration": "06/2021",
+      "mileage_km": "95500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën Jumpy Club XL\n16.000 €\nFinanzierung ab 167 € mtl.\nUnfallfrei • EZ 06/2021 • 95.500 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Ford Focus Titanium",
+      "price_raw": "14.950 €",
+      "first_registration": "08/2020",
+      "mileage_km": "47780",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Titanium\n14.950 €\nFinanzierung ab 159 € mtl.\nUnfallfrei • EZ 08/2020 • 47.780 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Skoda Karoq Ambition",
+      "price_raw": "16.900 €",
+      "first_registration": "05/2021",
+      "mileage_km": "136400",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Karoq Ambition\n16.900 €\nFinanzierung ab 180 € mtl.\nUnfallfrei • EZ 05/2021 • 136.400 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Dacia Duster Journey",
+      "price_raw": "12.250 €",
+      "first_registration": "04/2023",
+      "mileage_km": "113258",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Duster Journey\n12.250 €\nFinanzierung ab 130 € mtl.\nUnfallfrei • EZ 04/2023 • 113.258 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Hyundai i20 N Line Mild-Hybrid",
+      "price_raw": "16.200 €",
+      "first_registration": "11/2022",
+      "mileage_km": "53000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Hybrid",
+      "raw_text": "Hyundai i20 N Line Mild-Hybrid\n16.200 €\nFinanzierung ab 172 € mtl.\nUnfallfrei • EZ 11/2022 • 53.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Ford S-Max Titanium",
+      "price_raw": "17.000 €",
+      "first_registration": "01/2020",
+      "mileage_km": "138000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford S-Max Titanium\n17.000 €\nFinanzierung ab 181 € mtl.\nUnfallfrei • EZ 01/2020 • 138.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    },
+    {
+      "title": "Cupra Formentor Basis",
+      "price_raw": "24.100 €",
+      "first_registration": "05/2023",
+      "mileage_km": "31700",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Cupra Formentor Basis\n24.100 €\nFinanzierung ab 256 € mtl.\nUnfallfrei • EZ 05/2023 • 31.700 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(15)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2923 431982830",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2923 431982830"
+    ],
+    "raw_modal_text": "Autohaus Feldewerth GmbH\n4.8 Sterne\n(18)\nAutohaus Feldewerth GmbH\n\nwww.feldewerth.de\n\nFirma Feldewerth\n.\nÜber uns:\n\n**Die Firma Feldewerth kann auf eine über 85 Jahre alte Geschichte zurück blicken. In dieser Zeit sind wir ständig gewachsen um unseren Kunden jeden Wunsch erfüllen können. Eine ausführlichere und bebilderte Beschreibung finden sie auf unserer Internet-Homepage.\n\n**\n\nUnser Service:\n\nAbgastest\n\nAutoelektrik\n\nAutozubehör\n\nDEKRA Siegel\n\nErsatzteileverkauf\n\nErsatzwagen\n\nFahrwerksumbauten\n\nGutachten bei Unfallfahrzeugen\n\nHauptuntersuchung*\n\nKarosserie\n\nKlimaanlagenservice\n\nLackiererei\n\nLackierung, Kunststoffbeschichtungen\n\nMeisterwerkstatt\n\nReifenservice\n\nReifenverkauf\n\nTankstelle\n\nTankstellenshop\n\nWaschanlage\n\nWerkstatt\n\nZulassungsservice\n\nUnfallinstandsetzung\n\nInspektion\n\nReifenlagerung\n\nFinanzierungen\n\nAdresse\nDiestedderstrasse 64\nDE-59510 Lippetal-Herzfeld\nKontakt\nTel.: +49 (0)2923 431982830\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n23 Jahren\nInternet\nhttps://www.feldewerth.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

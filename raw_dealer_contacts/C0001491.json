@@ -1,0 +1,271 @@
+{
+  "haendler_id": "C0001491",
+  "slug": "AUTOHAUSFRENZELRANGGMBHEHEMALSAUTOHAUSTILLMANN",
+  "url": "https://home.mobile.de/AUTOHAUSFRENZELRANGGMBHEHEMALSAUTOHAUSTILLMANN",
+  "deep_scraped": true,
+  "telephone": "+4921574303",
+  "rating_value": "5",
+  "review_count": "211",
+  "vehicle_count": 42,
+  "category_breakdown": {
+    "Pkw\n(40)": 20,
+    "Anhänger\n(2)": 2
+  },
+  "vehicle_count_found": 22,
+  "vehicles": [
+    {
+      "title": "BMW M235 i Cabrio *Navi*Xenon*SHZ*Tempomat*PDC*Klima",
+      "price_raw": "24.990 €",
+      "first_registration": "04/2015",
+      "mileage_km": "97500",
+      "power_kw": "240",
+      "power_hp": "326",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M235 i Cabrio *Navi*Xenon*SHZ*Tempomat*PDC*Klima\n24.990 €\nFinanzierung ab 219 € mtl.\nUnfallfrei • EZ 04/2015 • 97.500 km • 240 kW (326 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "Mercedes-Benz E 250 Coupe *Navi*SHZ*AHK*LED*Front*PDC*Tempomat",
+      "price_raw": "22.790 €",
+      "first_registration": "05/2016",
+      "mileage_km": "78800",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 250 Coupe *Navi*SHZ*AHK*LED*Front*PDC*Tempomat\n22.790 €\nFinanzierung ab 191 € mtl.\nEZ 05/2016 • 78.800 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "BMW 118i *LED*Schiebedach*Kamera*H&K*Lenkradhz*Navi*",
+      "price_raw": "15.490 €",
+      "first_registration": "09/2016",
+      "mileage_km": "66900",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118i *LED*Schiebedach*Kamera*H&K*Lenkradhz*Navi*\n15.490 €\nFinanzierung ab 130 € mtl.\nEZ 09/2016 • 66.900 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "Volkswagen Golf VII BMT *Schiebedach*Xenon*SHZ*Kamera*Klima",
+      "price_raw": "14.990 €",
+      "first_registration": "03/2016",
+      "mileage_km": "54500",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VII BMT *Schiebedach*Xenon*SHZ*Kamera*Klima\n14.990 €\nFinanzierung ab 126 € mtl.\nUnfallfrei • EZ 03/2016 • 54.500 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "Volkswagen Polo VI Highline *Navi*Front*SHZ*PDC*DigiCock*",
+      "price_raw": "15.950 €",
+      "first_registration": "07/2019",
+      "mileage_km": "53500",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo VI Highline *Navi*Front*SHZ*PDC*DigiCock*\n15.950 €\nFinanzierung ab 134 € mtl.\nEZ 07/2019 • 53.500 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Variant Style DSG *Head Up*Alcantara*",
+      "price_raw": "23.890 €",
+      "first_registration": "09/2022",
+      "mileage_km": "65800",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VIII Variant Style DSG *Head Up*Alcantara*\n23.890 €\nFinanzierung ab 200 € mtl.\nUnfallfrei • EZ 09/2022 • 65.800 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "NEUSeat Arona FR *Navi*APP*Allwetter*PDC*Tempomat*SHZ*",
+      "price_raw": "14.990 €",
+      "first_registration": "10/2018",
+      "mileage_km": "92000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUSeat Arona FR *Navi*APP*Allwetter*PDC*Tempomat*SHZ*\n14.990 €\nFinanzierung ab 126 € mtl.\nUnfallfrei • EZ 10/2018 • 92.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "BMW 530d Touring xDrive *AHK*Pano*360*Lane*ACC*HUD*",
+      "price_raw": "24.490 €",
+      "first_registration": "07/2019",
+      "mileage_km": "138500",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 530d Touring xDrive *AHK*Pano*360*Lane*ACC*HUD*\n24.490 €\nFinanzierung ab 205 € mtl.\nUnfallfrei • EZ 07/2019 • 138.500 km • 195 kW (265 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "MINI Mini One *LED*Navi*Alu*Sitzheizung*Sportsitze*",
+      "price_raw": "14.999 €",
+      "first_registration": "03/2019",
+      "mileage_km": "71500",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI Mini One *LED*Navi*Alu*Sitzheizung*Sportsitze*\n14.999 €\nFinanzierung ab 126 € mtl.\nUnfallfrei • EZ 03/2019 • 71.500 km • 75 kW (102 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "Volkswagen up! *Navi*SHZ*Klima*Bluetooth*CD*",
+      "price_raw": "9.299 €",
+      "first_registration": "06/2016",
+      "mileage_km": "40600",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen up! *Navi*SHZ*Klima*Bluetooth*CD*\n9.299 €\nFinanzierung ab 78 € mtl.\nEZ 06/2016 • 40.600 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "MINI Cabrio Cooper S *Sitzheizung*Klimaautom.*PDC*",
+      "price_raw": "11.490 €",
+      "first_registration": "06/2013",
+      "mileage_km": "97500",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI Cabrio Cooper S *Sitzheizung*Klimaautom.*PDC*\n11.490 €\nFinanzierung ab 178 € mtl.\nUnfallfrei • EZ 06/2013 • 97.500 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "Nissan Qashqai Tekna *Navi*Panodach*SHZ*Scheibe heizbar",
+      "price_raw": "10.490 €",
+      "first_registration": "08/2014",
+      "mileage_km": "77500",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Qashqai Tekna *Navi*Panodach*SHZ*Scheibe heizbar\n10.490 €\nFinanzierung ab 92 € mtl.\nEZ 08/2014 • 77.500 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "Volkswagen T-Cross Active DSG *LED*Navi*ACC*Garantie*App*",
+      "price_raw": "22.499 €",
+      "first_registration": "06/2022",
+      "mileage_km": "39000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross Active DSG *LED*Navi*ACC*Garantie*App*\n22.499 €\nFinanzierung ab 189 € mtl.\nUnfallfrei • EZ 06/2022 • 39.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "Skoda Karoq Style DSG *Navi*AHK*WSS heiz.*Kamera*PDC*",
+      "price_raw": "19.999 €",
+      "first_registration": "06/2019",
+      "mileage_km": "77000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Karoq Style DSG *Navi*AHK*WSS heiz.*Kamera*PDC*\n19.999 €\nFinanzierung ab 168 € mtl.\nReparierter Unfallschaden • EZ 06/2019 • 77.000 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "Volkswagen Move up! *Sitzheizung*PDC*Tempomat*Nebel*",
+      "price_raw": "8.850 €",
+      "first_registration": "06/2016",
+      "mileage_km": "30600",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Move up! *Sitzheizung*PDC*Tempomat*Nebel*\n8.850 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 06/2016 • 30.600 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "MINI Cooper S 5-trg. *JCW Paket*Kamera*Allwetter*Pano",
+      "price_raw": "14.999 €",
+      "first_registration": "09/2017",
+      "mileage_km": "135700",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI Cooper S 5-trg. *JCW Paket*Kamera*Allwetter*Pano\n14.999 €\nFinanzierung ab 126 € mtl.\nEZ 09/2017 • 135.700 km • 141 kW (192 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "Alfa Romeo Stelvio Q4 *Pano*Navi*Kamera*Blind*SHZ*Front*",
+      "price_raw": "21.990 €",
+      "first_registration": "04/2019",
+      "mileage_km": "120000",
+      "power_kw": "154",
+      "power_hp": "209",
+      "fuel_type": "Diesel",
+      "raw_text": "Alfa Romeo Stelvio Q4 *Pano*Navi*Kamera*Blind*SHZ*Front*\n21.990 €\nFinanzierung ab 184 € mtl.\nEZ 04/2019 • 120.000 km • 154 kW (209 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "Opel Corsa D Energy *Tempomat*Klima*",
+      "price_raw": "4.999 €",
+      "first_registration": "02/2015",
+      "mileage_km": "118000",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa D Energy *Tempomat*Klima*\n4.999 €\nFinanzierung ab 44 € mtl.\nReparierter Unfallschaden • EZ 02/2015 • 118.000 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "Volkswagen T-Cross Life DSG *Navi*PDC*Sitzheizung*LED*",
+      "price_raw": "19.890 €",
+      "first_registration": "02/2022",
+      "mileage_km": "31700",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross Life DSG *Navi*PDC*Sitzheizung*LED*\n19.890 €\nFinanzierung ab 167 € mtl.\nUnfallfrei • EZ 02/2022 • 31.700 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "Fiat 500 *Klimaautomatik*PDC*Bluetooth*Allwetter*CD*",
+      "price_raw": "8.990 €",
+      "first_registration": "06/2015",
+      "mileage_km": "55200",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat 500 *Klimaautomatik*PDC*Bluetooth*Allwetter*CD*\n8.990 €\nFinanzierung ab 79 € mtl.\nEZ 06/2015 • 55.200 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(40)"
+    },
+    {
+      "title": "Andere Imbiss - Wagen Nutzfahrzeug",
+      "price_raw": "30.000 € (Netto)¹",
+      "first_registration": "05/1989",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere Imbiss - Wagen Nutzfahrzeug\n30.000 € (Netto)¹\n35.700 € (Brutto)\nAndere Anhänger • Bis 8.900 kg • EZ 05/1989\nKontakt\nParken",
+      "category_label": "Anhänger\n(2)"
+    },
+    {
+      "title": "Spier AG 2/50",
+      "price_raw": "2.521 € (Netto)¹",
+      "first_registration": "04/1992",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Spier AG 2/50\n2.521 € (Netto)¹\n3.000 € (Brutto)\nAndere Anhänger • Bis 8.200 kg • EZ 04/1992\nKontakt\nParken",
+      "category_label": "Anhänger\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2157 894911849",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2157 894911849"
+    ],
+    "raw_modal_text": "Frenzel & Rang GmbH\n5 Sterne\n(211)\nFrenzel & Rang Ihr Autohaus mit Karosseriebau & Lackiererei ...einfach gut !\nIhr freundlicher VOLKSWAGEN - AUDI - SKODA - SEAT- OPEL Fachhändler & Werkstatt alles aus einer Hand!\n\nMit nahezu 40 Jahren Berufserfahrung bieten unsere 15 Mitarbeiter Ihnen größtmögliche Kompetenz, seriöses Fachwissen und Beratung für den Service sowie die Reparatur Ihres Fahrzeuges. Gerne stehen wir mit Rat und Tat bei allen Fragen um Ihr Fahrzeug zur Verfügung. Unsere Gebrauchtwagen durchlaufen unsere Werkstatt und werden nur in einwandfreiem Zustand verkauft.           Für uns steht Kundenzufriedenheit an erster Stelle.\n\nAutohaus Frenzel & Rang  ...einfach gut !\n\nWir bieten probefahren, Garantie und Finanzierung ab 5,99 % gerne an. Fragen Sie uns...\n\nBei uns ist Ihr Fahrzeug in guten Händen\nAllerneueste Technik und höchste Qualitätsansprüche fordern geschulte und hochqualifizierte Mitarbeiter. Seit vielen Jahren sind wir hier an unserem Standort in Nettetal Kaldenkirchen tätig. Wir sind bezeichnenderweise Spezialisten für alle anfallenden Reparatur- und Servicearbeiten an nahezu allen Fahrzeugen. Durch unseren eigenen Großhandel und die Online Anbindung zu Bosch KSM werden wir dreimal täglich mit Ersatzteilen beliefert.\nServiceüberblick\n\nWir sind Bosch Bremsenpartner.\n\nWir sind Webasto Stützpunkt für den kompletten Heizungsbereich\n\nWir sind Autoglas Stützpunkt\n\nWir sind DAT Schadens Stützpunkt\n\nWir sind Gutmann Meßtechnik Stützpunkt\n\nWir sind Reifen-Stützpunkt\n\nWir sind geprüfter Abgas-Untersuchungs-Stützpunkt\n\nWir bieten Hauptuntersuchung im Hause.\n\nWir sind ausbildender Meisterbetrieb\n\nAdresse\nPoststraße 72\nDE-41334 Nettetal\nKontakt\nTel.: +49 (0)2157 894911849\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n15 Jahren\nInternet\nhttps://www.frenzel-rang.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

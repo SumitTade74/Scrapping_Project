@@ -1,0 +1,83 @@
+{
+  "haendler_id": "C0002015",
+  "slug": "AUTOMOBILEFARHAT",
+  "url": "https://home.mobile.de/AUTOMOBILEFARHAT",
+  "deep_scraped": true,
+  "telephone": "+491714014808",
+  "rating_value": "5",
+  "review_count": "1",
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Pkw\n(5)": 5
+  },
+  "vehicle_count_found": 5,
+  "vehicles": [
+    {
+      "title": "NEUCitroën C3 Exclusive",
+      "price_raw": "4.190 €",
+      "first_registration": "05/2011",
+      "mileage_km": "168000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUCitroën C3 Exclusive\n4.190 €\nFinanzierung ab 45 € mtl.\nUnfallfrei • EZ 05/2011 • 168.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Volkswagen Golf 1.6 102 ps",
+      "price_raw": "2.890 €",
+      "first_registration": "01/2009",
+      "mileage_km": "208000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf 1.6 102 ps\n2.890 €\nFinanzierung ab 55 € mtl.\nUnfallfrei • EZ 01/2009 • 208.000 km • 75 kW (102 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Seat Leon FR",
+      "price_raw": "3.390 €",
+      "first_registration": "01/2011",
+      "mileage_km": "190000",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Benzin",
+      "raw_text": "Seat Leon FR\n3.390 €\nFinanzierung ab 36 € mtl.\nUnfallfrei • EZ 01/2011 • 190.000 km • 155 kW (211 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "BMW 318 3 Touring 318 i",
+      "price_raw": "1.590 €",
+      "first_registration": "09/2009",
+      "mileage_km": "249000",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 318 3 Touring 318 i\n1.590 €\nFinanzierung ab 30 € mtl.\nUnfallfrei • EZ 09/2009 • 249.000 km • 105 kW (143 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "Audi A6 Allroad quattro 4.2 FSI Motor ruckelt",
+      "price_raw": "2.390 €",
+      "first_registration": "09/2006",
+      "mileage_km": "220000",
+      "power_kw": "257",
+      "power_hp": "349",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A6 Allroad quattro 4.2 FSI Motor ruckelt\n2.390 €\nFinanzierung ab 45 € mtl.\nUnfallfrei • EZ 09/2006 • 220.000 km • 257 kW (349 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2336 428292607",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2336 428292607"
+    ],
+    "raw_modal_text": "Automobile Farhat\n5 Sterne\n(1)\nAutomobile Farhat\nAdresse\nHattinger Straße 14\nDE-58332 Schwelm\nKontakt\nTel.: +49 (0)2336 428292607\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

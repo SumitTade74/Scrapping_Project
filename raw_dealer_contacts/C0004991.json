@@ -1,0 +1,138 @@
+{
+  "haendler_id": "C0004991",
+  "slug": "MaschinenhandelSiemens",
+  "url": "https://home.mobile.de/MaschinenhandelSiemens",
+  "deep_scraped": true,
+  "telephone": "+4901708658645",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 10,
+  "category_breakdown": {
+    "Baumaschine\n(10)": 10
+  },
+  "vehicle_count_found": 10,
+  "vehicles": [
+    {
+      "title": "Neuson 6001 Dumper",
+      "price_raw": "10.250 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Neuson 6001 Dumper\n10.250 € (Netto)¹\n12.198 € (Brutto)\nRadlader • BJ 2008 • 1.817 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(10)"
+    },
+    {
+      "title": "Takeuchi TB 228",
+      "price_raw": "16.500 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Takeuchi TB 228\n16.500 € (Netto)¹\n19.635 € (Brutto)\nMini-/Kompaktbagger • BJ 2015 • 5.073 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(10)"
+    },
+    {
+      "title": "CAT 236",
+      "price_raw": "7.500 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "CAT 236\n7.500 € (Netto)¹\n8.925 € (Brutto)\nRadlader • BJ 2003 • 1.709 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(10)"
+    },
+    {
+      "title": "Kubota U20-3 EU verstellfahrwerk 3 x Löffel",
+      "price_raw": "15.000 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Kubota U20-3 EU verstellfahrwerk 3 x Löffel\n15.000 € (Netto)¹\n17.850 € (Brutto)\nMini-/Kompaktbagger • BJ 2014 • 4.130 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(10)"
+    },
+    {
+      "title": "Volvo L 25 B",
+      "price_raw": "12.250 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Volvo L 25 B\n12.250 € (Netto)¹\n14.578 € (Brutto)\nRadlader • BJ 2004 • 7.218 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(10)"
+    },
+    {
+      "title": "Neuson 3503 RD VDS Hydr. SWE",
+      "price_raw": "19.750 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Neuson 3503 RD VDS Hydr. SWE\n19.750 € (Netto)¹\n23.502 € (Brutto)\nMini-/Kompaktbagger • BJ 2018 • 2.458 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(10)"
+    },
+    {
+      "title": "Yanmar Vio 50 Schnellwechsler + 2 Löffel",
+      "price_raw": "18.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Yanmar Vio 50 Schnellwechsler + 2 Löffel\n18.900 € (Netto)¹\n22.491 € (Brutto)\nMini-/Kompaktbagger • BJ 2012 • 5.822 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(10)"
+    },
+    {
+      "title": "Yanmar Vio 75",
+      "price_raw": "15.000 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Yanmar Vio 75\n15.000 € (Netto)¹\n17.850 € (Brutto)\nMini-/Kompaktbagger • BJ 2007 • 6.964 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(10)"
+    },
+    {
+      "title": "CAT 305 E 2",
+      "price_raw": "29.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "CAT 305 E 2\n29.900 € (Netto)¹\n35.581 € (Brutto)\nMini-/Kompaktbagger • BJ 2019 • 3.862 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(10)"
+    },
+    {
+      "title": "JCB 406",
+      "price_raw": "14.000 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "JCB 406\n14.000 € (Netto)¹\n16.660 € (Brutto)\nRadlader • BJ 2007 • 6.000 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(10)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2582 368983505",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2582 368983505"
+    ],
+    "raw_modal_text": "S&S Maschinen GmbH\nS & S Maschinen GmbH\nAdresse\nPüning 19\nDE-48351 Everswinkel\nKontakt\nTel.: +49 (0)2582 368983505\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n10 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

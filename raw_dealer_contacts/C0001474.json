@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0001474",
+  "slug": "AutohausEssersGmbH",
+  "url": "https://home.mobile.de/AutohausEssersGmbH",
+  "deep_scraped": true,
+  "telephone": "+492151156333",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Motorrad\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Mash XRIDE 650 Classic",
+      "price_raw": "4.900 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "29",
+      "power_hp": "39",
+      "fuel_type": "Benzin",
+      "raw_text": "Mash XRIDE 650 Classic\n4.900 €\nFinanzierung ab 52 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 29 kW (39 PS) • 644 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(2)"
+    },
+    {
+      "title": "Mash XRIDE 125",
+      "price_raw": "2.900 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "11",
+      "power_hp": "15",
+      "fuel_type": "Benzin",
+      "raw_text": "Mash XRIDE 125\n2.900 €\nFinanzierung ab 55 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 11 kW (15 PS) • 125 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2151 893331306",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2151 893331306"
+    ],
+    "raw_modal_text": "Autohaus Essers GmbH\nAutohaus Essers GmbH\nAdresse\nBökendonk 7\nDE-47809 Krefeld\nKontakt\nTel.: +49 (0)2151 893331306\nWir sprechen\nDeutsch\nBei mobile.de seit\n4 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

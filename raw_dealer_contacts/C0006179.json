@@ -1,0 +1,94 @@
+{
+  "haendler_id": "C0006179",
+  "slug": "SFCarGmbH",
+  "url": "https://home.mobile.de/SFCarGmbH",
+  "deep_scraped": true,
+  "telephone": "+4917647779822",
+  "rating_value": "5",
+  "review_count": "4",
+  "vehicle_count": 6,
+  "category_breakdown": {
+    "Pkw\n(6)": 6
+  },
+  "vehicle_count_found": 6,
+  "vehicles": [
+    {
+      "title": "Hyundai i20 Select, Schekheft, 1st HAND",
+      "price_raw": "8.799 €",
+      "first_registration": "10/2018",
+      "mileage_km": "99173",
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i20 Select, Schekheft, 1st HAND\n8.799 €\nFinanzierung ab 72 € mtl.\nUnfallfrei • EZ 10/2018 • 99.173 km • 62 kW (84 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Opel Meriva B Innovatio, Scheckheftgepflegt, 8Fach",
+      "price_raw": "9.199 €",
+      "first_registration": "06/2014",
+      "mileage_km": "61680",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Meriva B Innovatio, Scheckheftgepflegt, 8Fach\n9.199 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 06/2014 • 61.680 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Skoda Superb Combi Style",
+      "price_raw": "20.250 €",
+      "first_registration": "04/2019",
+      "mileage_km": "121296",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Superb Combi Style\n20.250 €\nFinanzierung ab 165 € mtl.\nUnfallfrei • EZ 04/2019 • 121.296 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 C Limousine C 180 CGI BlueEfficiency",
+      "price_raw": "9.999 €",
+      "first_registration": "11/2011",
+      "mileage_km": "166668",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 C Limousine C 180 CGI BlueEfficiency\n9.999 €\nFinanzierung ab 82 € mtl.\nEZ 11/2011 • 166.668 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Chevrolet Captiva 2.2 D LT 2WD, 7Sitzer,8Fach",
+      "price_raw": "4.999 €",
+      "first_registration": "03/2013",
+      "mileage_km": "122429",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Chevrolet Captiva 2.2 D LT 2WD, 7Sitzer,8Fach\n4.999 €\nFinanzierung ab 41 € mtl.\nUnfallfrei • EZ 03/2013 • 122.429 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    },
+    {
+      "title": "Mercedes-Benz A 160 A A 160 CDI",
+      "price_raw": "5.499 €",
+      "first_registration": "12/2010",
+      "mileage_km": "160120",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz A 160 A A 160 CDI\n5.499 €\nFinanzierung ab 45 € mtl.\nUnfallfrei • EZ 12/2010 • 160.120 km • 60 kW (82 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(6)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)208 2077773420",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)208 2077773420"
+    ],
+    "raw_modal_text": "SF Car GmbH\n5 Sterne\n(4)\nSF Car GmbH\nAdresse\nBuschhausenerstr. 6\nDE-46049 Oberhausen\nKontakt\nTel.: +49 (0)208 2077773420\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,349 @@
+{
+  "haendler_id": "C0005390",
+  "slug": "NAGEL-KEMPEN",
+  "url": "https://home.mobile.de/NAGEL-KEMPEN",
+  "deep_scraped": true,
+  "telephone": "+492152209652",
+  "rating_value": "4.9",
+  "review_count": "138",
+  "vehicle_count": 109,
+  "category_breakdown": {
+    "Pkw\n(103)": 21,
+    "Transporter oder Lkw bis 7,5 t\n(5)": 6,
+    "Wohnmobil oder -wagen\n(1)": 2
+  },
+  "vehicle_count_found": 29,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz C 300 T de Avantgarde +DIGITAL-LIGHT+NAVI+360°+",
+      "price_raw": "47.850 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": "40869",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Hybrid",
+      "raw_text": "Unsere Empfehlung\nMercedes-Benz C 300 T de Avantgarde +DIGITAL-LIGHT+NAVI+360°+\n47.850 €¹\nFinanzierung ab 458 € mtl.\nUnfallfrei • EZ 04/2025 • 40.869 km • 145 kW (197 PS) • Hybrid (Diesel/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mercedes-Benz C 63 S T AMG +Driver's-P.+Perform.-Abga.+Sitze+",
+      "price_raw": "40.949 €",
+      "first_registration": "08/2015",
+      "mileage_km": "80600",
+      "power_kw": "375",
+      "power_hp": "510",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 63 S T AMG +Driver's-P.+Perform.-Abga.+Sitze+\n40.949 €\nFinanzierung ab 392 € mtl.\nUnfallfrei • EZ 08/2015 • 80.600 km • 375 kW (510 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 200 SB AMG +LED+NAVI+Totwinkel+Kamera+",
+      "price_raw": "20.486 €",
+      "first_registration": "08/2017",
+      "mileage_km": "87330",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLA 200 SB AMG +LED+NAVI+Totwinkel+Kamera+\n20.486 €\nFinanzierung ab 197 € mtl.\nUnfallfrei • EZ 08/2017 • 87.330 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 180 Urban +Xenon+NAVI+PARKTRONIC+Kamera+R-CD",
+      "price_raw": "16.886 €",
+      "first_registration": "11/2014",
+      "mileage_km": "78295",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLA 180 Urban +Xenon+NAVI+PARKTRONIC+Kamera+R-CD\n16.886 €\nFinanzierung ab 162 € mtl.\nEZ 11/2014 • 78.295 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mercedes-Benz GLA 200 Progressive +LED+NAVI+DAB+AHK+Navi/Klima",
+      "price_raw": "27.846 €",
+      "first_registration": "03/2021",
+      "mileage_km": "70653",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLA 200 Progressive +LED+NAVI+DAB+AHK+Navi/Klima\n27.846 €\nFinanzierung ab 267 € mtl.\nEZ 03/2021 • 70.653 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mercedes-Benz GLA 200 Urban +LED+NAVI+DAB+Panorama+SHZ+PTS",
+      "price_raw": "23.846 €",
+      "first_registration": "12/2019",
+      "mileage_km": "48094",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLA 200 Urban +LED+NAVI+DAB+Panorama+SHZ+PTS\n23.846 €\nFinanzierung ab 229 € mtl.\nUnfallfrei • EZ 12/2019 • 48.094 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mercedes-Benz V 300 d Edition Lang 4-Matic+AHK+Automatik+etc.",
+      "price_raw": "48.550 €¹",
+      "first_registration": "06/2020",
+      "mileage_km": "114950",
+      "power_kw": "176",
+      "power_hp": "239",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz V 300 d Edition Lang 4-Matic+AHK+Automatik+etc.\n48.550 €¹\nFinanzierung ab 465 € mtl.\nUnfallfrei • EZ 06/2020 • 114.950 km • 176 kW (239 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mercedes-Benz C 43 AMG 4M Coupe +DISTRONIC+COMAND+Multibeam+",
+      "price_raw": "45.886 €¹",
+      "first_registration": "04/2020",
+      "mileage_km": "44000",
+      "power_kw": "287",
+      "power_hp": "390",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 43 AMG 4M Coupe +DISTRONIC+COMAND+Multibeam+\n45.886 €¹\nFinanzierung ab 440 € mtl.\nEZ 04/2020 • 44.000 km • 287 kW (390 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mercedes-Benz A 250 AMG Limousine +Multibeam+NAVI+DISTRONIC+",
+      "price_raw": "33.429 €¹",
+      "first_registration": "12/2021",
+      "mileage_km": "45048",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 250 AMG Limousine +Multibeam+NAVI+DISTRONIC+\n33.429 €¹\nFinanzierung ab 320 € mtl.\nEZ 12/2021 • 45.048 km • 165 kW (224 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 300 e 4M AMG +LED+NAVI+DAB+AHK+DISTRONIC+",
+      "price_raw": "34.550 €¹",
+      "first_registration": "12/2021",
+      "mileage_km": "81459",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz GLC 300 e 4M AMG +LED+NAVI+DAB+AHK+DISTRONIC+\n34.550 €¹\nFinanzierung ab 331 € mtl.\nUnfallfrei • EZ 12/2021 • 81.459 km • 155 kW (211 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 200 4M Coupe AMG +LED+NAVI+DAB+AHK+DISTRONIC",
+      "price_raw": "42.550 €",
+      "first_registration": "03/2023",
+      "mileage_km": "37990",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 200 4M Coupe AMG +LED+NAVI+DAB+AHK+DISTRONIC\n42.550 €\nFinanzierung ab 408 € mtl.\nEZ 03/2023 • 37.990 km • 145 kW (197 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Renault Kadjar 1.3TCe 140 Black Edition +LED+NAVI+Kamera",
+      "price_raw": "16.450 €",
+      "first_registration": "05/2021",
+      "mileage_km": "65000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Kadjar 1.3TCe 140 Black Edition +LED+NAVI+Kamera\n16.450 €\nFinanzierung ab 158 € mtl.\nUnfallfrei • EZ 05/2021 • 65.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Ford Puma Titanium + Navi + GJR",
+      "price_raw": "13.750 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "95700",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Puma Titanium + Navi + GJR\n13.750 €¹\nFinanzierung ab 132 € mtl.\nUnfallfrei • EZ 11/2022 • 95.700 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 200 4M AMG Coupe +DIGITAL-LIGHT+NAVI+AHK+360",
+      "price_raw": "54.846 €",
+      "first_registration": "08/2023",
+      "mileage_km": "36203",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLC 200 4M AMG Coupe +DIGITAL-LIGHT+NAVI+AHK+360\n54.846 €\nFinanzierung ab 525 € mtl.\nEZ 08/2023 • 36.203 km • 150 kW (204 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Ford Kuga ST-Line 1.5l EcoBoost NAVI PDC RFK",
+      "price_raw": "22.490 €¹",
+      "first_registration": "04/2022",
+      "mileage_km": "48565",
+      "power_kw": "111",
+      "power_hp": "151",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Kuga ST-Line 1.5l EcoBoost NAVI PDC RFK\n22.490 €¹\nFinanzierung ab 216 € mtl.\nUnfallfrei • EZ 04/2022 • 48.565 km • 111 kW (151 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Renault Arkana 1.3 TCe 140 MHEV Equilibre +LED+CarPlay+",
+      "price_raw": "18.886 €",
+      "first_registration": "12/2023",
+      "mileage_km": "65083",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Arkana 1.3 TCe 140 MHEV Equilibre +LED+CarPlay+\n18.886 €\nFinanzierung ab 181 € mtl.\nUnfallfrei • EZ 12/2023 • 65.083 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mitsubishi Outlander 2.0 PHEV Top 4WD +LED+NAVI+ACC+AHK+",
+      "price_raw": "15.880 €",
+      "first_registration": "12/2016",
+      "mileage_km": "84957",
+      "power_kw": "89",
+      "power_hp": "121",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mitsubishi Outlander 2.0 PHEV Top 4WD +LED+NAVI+ACC+AHK+\n15.880 €\nFinanzierung ab 152 € mtl.\nEZ 12/2016 • 84.957 km • 89 kW (121 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mercedes-Benz E 200 T AMG +DIGITAL-LIGHT+NAVI+AHK+DISTRONIC+",
+      "price_raw": "45.880 €¹",
+      "first_registration": "07/2024",
+      "mileage_km": "20911",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 200 T AMG +DIGITAL-LIGHT+NAVI+AHK+DISTRONIC+\n45.880 €¹\nFinanzierung ab 440 € mtl.\nUnfallfrei • EZ 07/2024 • 20.911 km • 150 kW (204 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mercedes-Benz E 200 T AMG +LED+NAVI+DAB+DISTRONIC+Kamera+Pano.",
+      "price_raw": "48.850 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "28758",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 200 T AMG +LED+NAVI+DAB+DISTRONIC+Kamera+Pano.\n48.850 €¹\nFinanzierung ab 468 € mtl.\nUnfallfrei • Jahreswagen • EZ 10/2025 • 28.758 km • 150 kW (204 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 180 SB AMG +LED+NAVI+DAB+Keyless-Go+Kamera+",
+      "price_raw": "29.880 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "15158",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLA 180 SB AMG +LED+NAVI+DAB+Keyless-Go+Kamera+\n29.880 €¹\nFinanzierung ab 286 € mtl.\nUnfallfrei • EZ 12/2024 • 15.158 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Mercedes-Benz C 200 Avantgarde +LED+NAVI+DAB+Ambienteb.+360°+",
+      "price_raw": "35.849 €",
+      "first_registration": "05/2024",
+      "mileage_km": "7832",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 200 Avantgarde +LED+NAVI+DAB+Ambienteb.+360°+\n35.849 €\nFinanzierung ab 344 € mtl.\nUnfallfrei • EZ 05/2024 • 7.832 km • 150 kW (204 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(103)"
+    },
+    {
+      "title": "Ford Transit Custom Trend PHEV 320L1 ACC PDC",
+      "price_raw": "33.185 € (Netto)¹",
+      "first_registration": "12/2025",
+      "mileage_km": "50",
+      "power_kw": "171",
+      "power_hp": "232",
+      "fuel_type": "Hybrid",
+      "raw_text": "Unsere Empfehlung\nFord Transit Custom Trend PHEV 320L1 ACC PDC\n33.185 € (Netto)¹\n39.490 € (Brutto)\nFinanzierung ab 411 € mtl.\nTageszulassung • Kastenwagen • EZ 12/2025 • 50 km • 171 kW (232 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Ford Transit 350 L3H3 Kasten LKW Trend 2.0l 130PS VA",
+      "price_raw": "28.782 € (Netto)¹",
+      "first_registration": "06/2025",
+      "mileage_km": "49",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit 350 L3H3 Kasten LKW Trend 2.0l 130PS VA\n28.782 € (Netto)¹\n34.250 € (Brutto)\nFinanzierung ab 364 € mtl.\nTageszulassung • Kastenwagen • EZ 06/2025 • 49 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Ford Transit Custom Kombi 2.0l Ecoblue GJR STHZ RFK",
+      "price_raw": "42.008 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Custom Kombi 2.0l Ecoblue GJR STHZ RFK\n42.008 € (Netto)¹\n49.990 € (Brutto)\nFinanzierung ab 520 € mtl.\nNeufahrzeug • Kombi, Kleinbus bis 9 Sitze • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Ford Transit Custom Trend PHEV 320L1 ACC PDC",
+      "price_raw": "33.185 € (Netto)¹",
+      "first_registration": "12/2025",
+      "mileage_km": "50",
+      "power_kw": "171",
+      "power_hp": "232",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Transit Custom Trend PHEV 320L1 ACC PDC\n33.185 € (Netto)¹\n39.490 € (Brutto)\nFinanzierung ab 411 € mtl.\nTageszulassung • Kastenwagen • EZ 12/2025 • 50 km • 171 kW (232 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Ford Transit Custom DoKa 320L2 Navi LED PDC",
+      "price_raw": "31.084 € (Netto)¹",
+      "first_registration": "05/2026",
+      "mileage_km": "49",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Custom DoKa 320L2 Navi LED PDC\n31.084 € (Netto)¹\n36.990 € (Brutto)\nFinanzierung ab 385 € mtl.\nTageszulassung • Kastenwagen • EZ 05/2026 • 49 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Mercedes-Benz 114 CDI Lang +NAVI+Kamera+Klima+AHK+Holzboden",
+      "price_raw": "21.745 € (Netto)¹",
+      "first_registration": "10/2022",
+      "mileage_km": "122732",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz 114 CDI Lang +NAVI+Kamera+Klima+AHK+Holzboden\n21.745 € (Netto)¹\n25.876 € (Brutto)\nFinanzierung ab 275 € mtl.\nKastenwagen • EZ 10/2022 • 122.732 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Ford Transit Custom DoKa 320L2 Navi LED PDC",
+      "price_raw": "36.990 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "49",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nFord Transit Custom DoKa 320L2 Navi LED PDC\n36.990 €¹\nFinanzierung ab 354 € mtl.\nUnfallfrei • Tageszulassung • EZ 05/2026 • 49 km • 100 kW (136 PS) • Diesel\n7,4 l/100km (komb.) • 194 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    },
+    {
+      "title": "Ford Transit 2.0 TDCi Trend \"Big Nugget\" +Klima+TV+BC",
+      "price_raw": "46.786 €¹",
+      "first_registration": "10/2021",
+      "mileage_km": "44203",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit 2.0 TDCi Trend \"Big Nugget\" +Klima+TV+BC\n46.786 €¹\nFinanzierung ab 497 € mtl.\nKastenwagen • 5.981 mm • EZ 10/2021 • 44.203 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2152 994434408",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2152 994434408"
+    ],
+    "raw_modal_text": "Auto Nagel Kempen GmbH & Co. KG\n4.9 Sterne\n(138)\nAuto Nagel Kempen\nAutokauf ist Vertrauenssache: Wir sind namhafter MERCEDES-BENZ- und OPEL- Servicebetrieb, sowie FORD Servicebetrieb und Neuwagen Agent. Seit 1923 Ihr Partner rund um das Thema Automobil.\n\nIhr Autohaus in Kempen mit Sachverstand und Kompetenz.\n\n\n\n\nAuto Nagel in Kempen bietet Ihnen einen Rundum-Service von der Inspektion bis hin zur Reparatur. Auch Gebrauchtwagen und Zubehör finden Sie hier in großer Auswahl.\n\nIhr Ansprechpartner für Neu-und Jahreswagen in Kempen am Niederrhein. \n\n\n\n\nDienstleistungen & Services\nWir haben den Anspruch, in allen Belangen rund um die Mobilität, Ihr kompetenter Ansprechpartner zu sein. Es ist uns ein Anliegen, dass Sie sich in unserem Autohaus wohl fühlen und wir Ihnen einen Rundum-Service bieten können.\nFahrzeugangebot:\n\nMercedes-Benz Jahreswagen\n\nFord Neufahrzeuge\n\nFord Jahreswagen\n\nOpel Jahreswagen\n\nGebrauchtfahrzeuge aller Fabrikate\n\nÖffnungszeiten\n\n**\n\n**\n\nVerkauf\n\nMo-Fr: 08:00 Uhr - 18:00 Uhr\n\nSa: 09:00 Uhr - 12:00 Uhr\n\n\n\n\nService\n\nMo-Fr: 07:30 Uhr - 18:00 Uhr\n\nSa: 08:00 Uhr - 12:00 Uhr\n\n\n\n\n\n\n\nAnsprechpartner\n\n**\n\n**\n\nVerkauf Zentrale\n\nTel.: 0215/209652\n\n\n\n\nService (Zentrale)\n\nTel.: 0215/20960\n\n\n\n\n\n\n\n\n\n\n\n\n\nAdresse\nOtto-Schott-Strasse 7\nDE-47906 Kempen\nKontakt\nTel.: +49 (0)2152 994434408\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n24 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

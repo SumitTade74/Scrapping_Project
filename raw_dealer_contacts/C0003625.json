@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0003625",
+  "slug": "FAMEMOTORSBIELEFELD",
+  "url": "https://home.mobile.de/FAMEMOTORSBIELEFELD",
+  "deep_scraped": true,
+  "telephone": "+491739605072",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Audi A1 SPORTBACK /AUTOMATIK / DIESEL",
+      "price_raw": "9.599 €",
+      "first_registration": "04/2014",
+      "mileage_km": "132320",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "DIESEL",
+      "raw_text": "Audi A1 SPORTBACK /AUTOMATIK / DIESEL\n9.599 €\nFinanzierung ab 102 € mtl.\nUnfallfrei • EZ 04/2014 • 132.320 km • 66 kW (90 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Opel Astra H Lim. Edition Plus KLIMA / AUTOMATIK",
+      "price_raw": "3.299 €",
+      "first_registration": "05/2006",
+      "mileage_km": "176065",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra H Lim. Edition Plus KLIMA / AUTOMATIK\n3.299 €\nFinanzierung ab 35 € mtl.\nUnfallfrei • EZ 05/2006 • 176.065 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Audi A3 Sportback 2.0 TDI Ambition /AUTOMATIK",
+      "price_raw": "4.999 €",
+      "first_registration": "11/2004",
+      "mileage_km": "188000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A3 Sportback 2.0 TDI Ambition /AUTOMATIK\n4.999 €\nFinanzierung ab 54 € mtl.\nUnfallfrei • EZ 11/2004 • 188.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)521 7598831405",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)521 7598831405"
+    ],
+    "raw_modal_text": "FAME MOTORS BIELEFELD\nFAME MOTORS BIELEFELD\nAdresse\nAltenhagener Str. 246\nDE-33729 Bielefeld\nKontakt\nTel.: +49 (0)521 7598831405\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

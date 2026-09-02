@@ -1,0 +1,62 @@
+{
+  "haendler_id": "C0005916",
+  "slug": "ROGOWSKI",
+  "url": "https://home.mobile.de/ROGOWSKI",
+  "deep_scraped": true,
+  "telephone": "+49231736844",
+  "rating_value": "4.8",
+  "review_count": "324",
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Porsche Cayenne Diesel 3.0 LUFT.NAVI,XENON,LEDER,BOSE",
+      "price_raw": "23.990 €¹",
+      "first_registration": "09/2012",
+      "mileage_km": "95000",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Diesel",
+      "raw_text": "Porsche Cayenne Diesel 3.0 LUFT.NAVI,XENON,LEDER,BOSE\n23.990 €¹\nFinanzierung ab 255 € mtl.\nUnfallfrei • EZ 09/2012 • 95.000 km • 180 kW (245 PS) • Diesel\n1.Hand,Leder,Standh.\nLuftfederung,Porsche\nPanoramadach,Bose,\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Volkswagen Tiguan 2.0 TDI 142 kW 4Motion R-Line AHK DCC PDC",
+      "price_raw": "36.990 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "88000",
+      "power_kw": "142",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan 2.0 TDI 142 kW 4Motion R-Line AHK DCC PDC\n36.990 €¹\nFinanzierung ab 393 € mtl.\nUnfallfrei • EZ 05/2024 • 88.000 km • 142 kW (193 PS) • Diesel\nR Line Black Style\nDCC ACC PDC LED\nAHK Travel Assist\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Skoda Kodiaq 2.0 TDI 142 kW 4x4 Selection ACC PDC LED",
+      "price_raw": "35.990 €¹",
+      "first_registration": "08/2024",
+      "mileage_km": "75200",
+      "power_kw": "142",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Kodiaq 2.0 TDI 142 kW 4x4 Selection ACC PDC LED\n35.990 €¹\nFinanzierung ab 382 € mtl.\nUnfallfrei • EZ 08/2024 • 75.200 km • 142 kW (193 PS) • Diesel\nAHK.ACC,PDC,LED,Navi\nStandheizung,Family\nTravelAssist, Scheckh.\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)231 9976230432",
+    "mobile_phone": "0172-2316777",
+    "fax": null,
+    "all_numbers_found": [
+      "0172-2316777",
+      "+49 (0)231 9976230432"
+    ],
+    "raw_modal_text": "Automobile Rogowski Inhaber:Roger Rogowski\n4.8 Sterne\n(324)\nAutomobile Rogowski\nAnkauf-Verkauf-Vermittlung Dienstwagen Audi, Seat, Skoda und VW\n\nHerzlich Willkommen bei Automobile Rogowski\n\nWir sind ein erfahrenes langjähriges Unternehmen im Verkauf von VW Dienstwagen, welches sich dank der Erfahrung der Geschäftsleitung stetig und erfolgreich weiterentwickelt. Hierzu gehört u.a. unser Leitsatz \"Anders als alle Anderen\",\n\nWir setzen eigene Maßstäbe und erarbeiten optimale und zielgerichtete Lösungen!\n\nTäglich für Terminvereinbarungen von 08.00 Uhr bis 21.00 Uhr ist Herr Rogowski unter 0172/2316777 erreichbar\n\nHerzlich Willkommen bei Automobile Rogowski Familienbetrieb seit 1988 am Markt\n\n\n\n\nWir bieten Ihnen Dienstwagen,Jahres- und Gebrauchtwagen zu attraktiven Preisen an.**Unser Fahrzeugangebot besteht in der Regel aus Bestellfahrzeuge der Marken Audi,Volkswagen ,Seat und Skoda aus dem VW Konzern.\n\nVor Besichtung und Probefahrt der PKW ´s bitte einen Termin vereinbaren.Da nicht immer alle Fahrzeuge vor Ort sind.Terminabsprache mit Herrn Rogowski Handy 0172-2316777\n\nFahrzeugbesichtigung nach Terminvereinbarung auch außerhalb der Öffnungszeiten möglich\nÖffnungszeiten: Mo-Fr von 7.00 bis 18.00 Uhr Täglich für Terminvereinbarungen von 08.00 Uhr bis 21.00 Uhr ist Herr Rogowski unter 0172/2316777 erreichbar\nHierzu gehört u.a. unser Leitsatz \"Anders als alle Anderen\",\n\nAnkauf-Verkauf-Vermittlung-Finanzierung Bestellfahrzeuge aus dem VW Konzern.\n\nAdresse\nHeidkopf 4\nDE-44229 Dortmund\nKontakt\nTel.: +49 (0)231 9976230432\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n25 Jahren\nInternet\nhttps://www.auto-rogowski.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

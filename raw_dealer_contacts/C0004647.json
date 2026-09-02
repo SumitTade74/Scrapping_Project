@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0004647",
+  "slug": "KLASSISCHEFAHRZEUGEMARIOENGELS",
+  "url": "https://home.mobile.de/KLASSISCHEFAHRZEUGEMARIOENGELS",
+  "deep_scraped": true,
+  "telephone": "+491703475526",
+  "rating_value": "5",
+  "review_count": "198",
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Ford V8 Coupe, mit TÜV und H!",
+      "price_raw": "32.900 €",
+      "first_registration": "06/1935",
+      "mileage_km": "90193",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Ford V8 Coupe, mit TÜV und H!\n32.900 €\nFinanzierung ab 349 € mtl.\nOldtimer • EZ 06/1935 • 90.193 km • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Citroën ID 19 B, Motor überholt, top gepflegt!",
+      "price_raw": "27.900 €",
+      "first_registration": "04/1967",
+      "mileage_km": "85516",
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën ID 19 B, Motor überholt, top gepflegt!\n27.900 €\nFinanzierung ab 296 € mtl.\nOldtimer • EZ 04/1967 • 85.516 km • 62 kW (84 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Volkswagen VW Brezel Käfer Volkswagen Typ 11A \"Standard\"!",
+      "price_raw": "29.900 €",
+      "first_registration": "07/1951",
+      "mileage_km": "11500",
+      "power_kw": "25",
+      "power_hp": "34",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen VW Brezel Käfer Volkswagen Typ 11A \"Standard\"!\n29.900 €\nFinanzierung ab 317 € mtl.\nOldtimer • EZ 07/1951 • 11.500 km • 25 kW (34 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2274 903959933",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2274 903959933"
+    ],
+    "raw_modal_text": "Klassische Fahrzeuge Mario Engels GmbH\n5 Sterne\n(198)\nKlassische Fahrzeuge Mario Engels GmbH\n\nSehr geehrte Damen und Herren, wir sind ein inhabergeführtes Familienunternehmen seit 2009. Unser Kerngeschäft ist der Ankauf und Verkauf klassischer Automobile der 1920er bis 1980er Jahre. Profitieren Sie von unserer langjährigen Erfahrung im Handel mit diesen besonderen Fahrzeugen. Wir garantieren eine seriöse, diskrete und professionelle Geschäftsabwicklung.\n\nKontaktieren Sie uns gerne. Mario Engels\n\nWeitere Infos unter: https://www.oldtimer-engels.de/\n\nGerne ist nach vorheriger, telefonischer Terminabsprache eine unverbindliche Besichtigung unseres Fahrzeugbestands möglich. Unser Standort liegt verkehrsgünstig an der A61 & A4 in 30 Km Entfernung von Köln. Auch eine Abholung durch uns an den Flughäfen Köln-Bonn oder Düsseldorf ist möglich. Keine Haftung für Irrtümer und Tippfehler.\n\nAdresse\nJackerather Str. 3a\nDE-50189 Elsdorf\nKontakt\nTel.: +49 (0)2274 903959933\nWir sprechen\nDeutsch\nBei mobile.de seit\n16 Jahren\nInternet\nhttps://www.oldtimer-engels.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

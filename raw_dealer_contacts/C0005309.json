@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0005309",
+  "slug": "MRSERVICEGMBHCOKG",
+  "url": "https://home.mobile.de/MRSERVICEGMBHCOKG",
+  "deep_scraped": true,
+  "telephone": "+49029120252050",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 2,
+  "category_breakdown": {
+    "Pkw\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "Ford Transit Kombi L3 Rollstuhl-Rampe KMP/BTW Auto",
+      "price_raw": "56.500 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "50",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Kombi L3 Rollstuhl-Rampe KMP/BTW Auto\n56.500 €¹\nFinanzierung ab 599 € mtl.\nUnfallfrei • EZ 07/2025 • 50 km • 110 kW (150 PS) • Diesel\n6,0 l/100km (komb.) • 157 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKMP/BTW mit Rampe\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    },
+    {
+      "title": "Ford Transit Kombi L3 Rollstuhl-Lift KMP/BTW DIN Auto",
+      "price_raw": "58.900 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "50",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Kombi L3 Rollstuhl-Lift KMP/BTW DIN Auto\n58.900 €¹\nFinanzierung ab 625 € mtl.\nUnfallfrei • EZ 07/2025 • 50 km • 110 kW (150 PS) • Diesel\n6,0 l/100km (komb.) • 157 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKMP/BTW mit Lift (DIN)\nKontakt\nParken",
+      "category_label": "Pkw\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)291 13078537",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)291 13078537"
+    ],
+    "raw_modal_text": "MR Service GmbH & Co. KG\nMobilityReha\nAdresse\nIm Schwarzen Bruch 38\nDE-59872 Meschede\nKontakt\nTel.: +49 (0)291 13078537\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n6 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

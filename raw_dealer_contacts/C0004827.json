@@ -1,0 +1,328 @@
+{
+  "haendler_id": "C0004827",
+  "slug": "LENZ-U-LENZ",
+  "url": "https://home.mobile.de/LENZ-U-LENZ",
+  "deep_scraped": true,
+  "telephone": "+490208466096",
+  "rating_value": "4.2",
+  "review_count": "65",
+  "vehicle_count": 35,
+  "category_breakdown": {
+    "Pkw\n(31)": 21,
+    "Wohnmobil oder -wagen\n(2)": 3,
+    "Transporter oder Lkw bis 7,5 t\n(2)": 3
+  },
+  "vehicle_count_found": 27,
+  "vehicles": [
+    {
+      "title": "Opel Insignia Business Inno*I.HD*161TKM*Navi*SHZ*TÜV*",
+      "price_raw": "8.950 €¹",
+      "first_registration": "01/2020",
+      "mileage_km": "161000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nOpel Insignia Business Inno*I.HD*161TKM*Navi*SHZ*TÜV*\n8.950 €¹\nFinanzierung ab 73 € mtl.\nUnfallfrei • EZ 01/2020 • 161.000 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "BMW 216 i Adv*ll.HD*SHZ*139TKM*ALU*Allwetterr*TÜV28*",
+      "price_raw": "7.950 €",
+      "first_registration": "04/2017",
+      "mileage_km": "139621",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 216 i Adv*ll.HD*SHZ*139TKM*ALU*Allwetterr*TÜV28*\n7.950 €\nFinanzierung ab 65 € mtl.\nUnfallfrei • EZ 04/2017 • 139.621 km • 75 kW (102 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Opel Grandland (X)*II.HD*75TKM*Leder*NAVI*SHZ*19Zoll*",
+      "price_raw": "11.800 €",
+      "first_registration": "04/2020",
+      "mileage_km": "75000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Grandland (X)*II.HD*75TKM*Leder*NAVI*SHZ*19Zoll*\n11.800 €\nFinanzierung ab 97 € mtl.\nUnfallfrei • EZ 04/2020 • 75.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Peugeot 208 Allure*II.HD*104TKM*WR*ALU*SHZ*TÜV NEU*",
+      "price_raw": "4.950 €",
+      "first_registration": "08/2015",
+      "mileage_km": "104000",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 208 Allure*II.HD*104TKM*WR*ALU*SHZ*TÜV NEU*\n4.950 €\nFinanzierung ab 41 € mtl.\nUnfallfrei • EZ 08/2015 • 104.000 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Dacia Sandero II Stepway Prestige*2.HD*KAMERA*NAVI*",
+      "price_raw": "7.600 €",
+      "first_registration": "12/2019",
+      "mileage_km": "95044",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Sandero II Stepway Prestige*2.HD*KAMERA*NAVI*\n7.600 €\nFinanzierung ab 62 € mtl.\nUnfallfrei • EZ 12/2019 • 95.044 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Passat Comfort*I.HD*143TKM*ALU*WR*Scheckheft*TÜV",
+      "price_raw": "12.950 €¹",
+      "first_registration": "05/2018",
+      "mileage_km": "143000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Passat Comfort*I.HD*143TKM*ALU*WR*Scheckheft*TÜV\n12.950 €¹\nFinanzierung ab 106 € mtl.\nUnfallfrei • EZ 05/2018 • 143.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Opel Corsa D Active*2.HD*SHZ*17-ZOLL*STEUERKETTE NEU*",
+      "price_raw": "4.700 €",
+      "first_registration": "10/2013",
+      "mileage_km": "104135",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa D Active*2.HD*SHZ*17-ZOLL*STEUERKETTE NEU*\n4.700 €\nFinanzierung ab 39 € mtl.\nUnfallfrei • EZ 10/2013 • 104.135 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Skoda Citigo Ambition*II.HD*111TKM*Allwetterr*TÜV NEU*",
+      "price_raw": "3.450 €",
+      "first_registration": "03/2014",
+      "mileage_km": "111000",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Citigo Ambition*II.HD*111TKM*Allwetterr*TÜV NEU*\n3.450 €\nFinanzierung ab 29 € mtl.\nBeschädigt • Unfallfrei • EZ 03/2014 • 111.000 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Opel Adam Jam*I.HD*122TKM*SHZ*16Zoll*Navi*WR*TÜV*",
+      "price_raw": "5.950 €",
+      "first_registration": "07/2013",
+      "mileage_km": "122000",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Adam Jam*I.HD*122TKM*SHZ*16Zoll*Navi*WR*TÜV*\n5.950 €\nFinanzierung ab 49 € mtl.\nUnfallfrei • EZ 07/2013 • 122.000 km • 64 kW (87 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Ford Focus Turnier Edition*127TKM*SHZ*TÜV fällig*",
+      "price_raw": "2.200 €",
+      "first_registration": "05/2014",
+      "mileage_km": "127000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Edition*127TKM*SHZ*TÜV fällig*\n2.200 €\nFinanzierung ab 42 € mtl.\nBeschädigt • Unfallfrei • EZ 05/2014 • 127.000 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Volkswagen Passat Comf*I.HD*163TKM*ALU*WR*SHZ*Scheckh*TÜV*",
+      "price_raw": "12.450 €¹",
+      "first_registration": "05/2018",
+      "mileage_km": "163000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Passat Comf*I.HD*163TKM*ALU*WR*SHZ*Scheckh*TÜV*\n12.450 €¹\nFinanzierung ab 102 € mtl.\nUnfallfrei • EZ 05/2018 • 163.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Peugeot 2008 Active*2.HD*SHZ*KLIMA*PDC*EURO6*",
+      "price_raw": "5.700 €",
+      "first_registration": "08/2017",
+      "mileage_km": "146538",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 2008 Active*2.HD*SHZ*KLIMA*PDC*EURO6*\n5.700 €\nFinanzierung ab 47 € mtl.\nUnfallfrei • EZ 08/2017 • 146.538 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Peugeot 207 CC Platinum*127TKM*Scheckheft*ALU*Klimaauto*",
+      "price_raw": "2.222 €",
+      "first_registration": "06/2010",
+      "mileage_km": "127000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 207 CC Platinum*127TKM*Scheckheft*ALU*Klimaauto*\n2.222 €\nFinanzierung ab 42 € mtl.\nReparierter Unfallschaden • EZ 06/2010 • 127.000 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Opel Astra K*II.HD*140TKM*NAVI*WR*Scheckh*TÜV NEU*",
+      "price_raw": "7.700 €¹",
+      "first_registration": "12/2019",
+      "mileage_km": "140000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Astra K*II.HD*140TKM*NAVI*WR*Scheckh*TÜV NEU*\n7.700 €¹\nFinanzierung ab 63 € mtl.\nUnfallfrei • EZ 12/2019 • 140.000 km • 77 kW (105 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Seat Mii Chic*I.HD*98TKM*NAVI*ALU*Scheckh*TÜV 03/2027",
+      "price_raw": "4.450 €¹",
+      "first_registration": "11/2014",
+      "mileage_km": "98000",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Erdgas",
+      "raw_text": "Seat Mii Chic*I.HD*98TKM*NAVI*ALU*Scheckh*TÜV 03/2027\n4.450 €¹\nFinanzierung ab 37 € mtl.\nUnfallfrei • EZ 11/2014 • 98.000 km • 50 kW (68 PS) • Erdgas (CNG)\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Chevrolet Aveo LTZ*135TKM*SHZ*ALU*WR*EURO5*TÜV NEU*",
+      "price_raw": "3.450 €",
+      "first_registration": "03/2012",
+      "mileage_km": "135000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Diesel",
+      "raw_text": "Chevrolet Aveo LTZ*135TKM*SHZ*ALU*WR*EURO5*TÜV NEU*\n3.450 €\nFinanzierung ab 29 € mtl.\nUnfallfrei • EZ 03/2012 • 135.000 km • 70 kW (95 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Chevrolet Spark LT*LEDER*Klimaauto*SHZ*ALU*Getriebeschaden",
+      "price_raw": "1.199 €",
+      "first_registration": "08/2011",
+      "mileage_km": "147000",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Spark LT*LEDER*Klimaauto*SHZ*ALU*Getriebeschaden\n1.199 €\nFinanzierung ab 23 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 08/2011 • 147.000 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Opel Zafira C Business Edition*II.HD*155TKM*TÜV NEU*",
+      "price_raw": "7.950 €¹",
+      "first_registration": "07/2018",
+      "mileage_km": "155000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Zafira C Business Edition*II.HD*155TKM*TÜV NEU*\n7.950 €¹\nFinanzierung ab 65 € mtl.\nUnfallfrei • EZ 07/2018 • 155.000 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Hyundai i10 FIFA WM Edition*148TKM*ALU*Allwetter*TÜV NEU",
+      "price_raw": "2.450 €",
+      "first_registration": "07/2010",
+      "mileage_km": "148000",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 FIFA WM Edition*148TKM*ALU*Allwetter*TÜV NEU\n2.450 €\nFinanzierung ab 47 € mtl.\nUnfallfrei • EZ 07/2010 • 148.000 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Seat Mii Style Salsa*I.HD*66TKM*Allwetterr*TÜV NEU*",
+      "price_raw": "4.450 €¹",
+      "first_registration": "10/2013",
+      "mileage_km": "66000",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Erdgas",
+      "raw_text": "Seat Mii Style Salsa*I.HD*66TKM*Allwetterr*TÜV NEU*\n4.450 €¹\nFinanzierung ab 37 € mtl.\nUnfallfrei • EZ 10/2013 • 66.000 km • 50 kW (68 PS) • Erdgas (CNG)\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 T CGI*208TKM*NAVI*Teilleder*ALU*TÜV NEU*",
+      "price_raw": "8.900 €¹",
+      "first_registration": "04/2017",
+      "mileage_km": "208000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 T CGI*208TKM*NAVI*Teilleder*ALU*TÜV NEU*\n8.900 €¹\nFinanzierung ab 73 € mtl.\nUnfallfrei • EZ 04/2017 • 208.000 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(31)"
+    },
+    {
+      "title": "Peugeot 208 Allure*II.HD*104TKM*WR*ALU*SHZ*TÜV NEU*",
+      "price_raw": "4.950 €",
+      "first_registration": "08/2015",
+      "mileage_km": "104000",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nPeugeot 208 Allure*II.HD*104TKM*WR*ALU*SHZ*TÜV NEU*\n4.950 €\nFinanzierung ab 41 € mtl.\nUnfallfrei • EZ 08/2015 • 104.000 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(2)"
+    },
+    {
+      "title": "Chausson 630 Etape Line*1.HD*LITHIUM*500W SOLAR*GARANTIE",
+      "price_raw": "69.300 €",
+      "first_registration": "01/2026",
+      "mileage_km": "2417",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Chausson 630 Etape Line*1.HD*LITHIUM*500W SOLAR*GARANTIE\n69.300 €\nFinanzierung ab 735 € mtl.\nTeilintegrierter • 6.999 mm • Bis 4.100 kg • EZ 01/2026 • 2.417 km • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(2)"
+    },
+    {
+      "title": "Hobby Prestige 720 WQC*Mover*Klima*SAT*TV",
+      "price_raw": "31.900 €",
+      "first_registration": "05/2023",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hobby Prestige 720 WQC*Mover*Klima*SAT*TV\n31.900 €\nFinanzierung ab 339 € mtl.\nWohnwagen • 9.004 mm • Bis 2.500 kg • EZ 05/2023\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(2)"
+    },
+    {
+      "title": "Skoda Citigo Ambition*II.HD*111TKM*Allwetterr*TÜV NEU*",
+      "price_raw": "3.450 €",
+      "first_registration": "03/2014",
+      "mileage_km": "111000",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nSkoda Citigo Ambition*II.HD*111TKM*Allwetterr*TÜV NEU*\n3.450 €\nFinanzierung ab 29 € mtl.\nBeschädigt • Unfallfrei • EZ 03/2014 • 111.000 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    },
+    {
+      "title": "Opel Movano B L3H2 3,5t*I.HD*AHK*EURO6*TÜV 2027*",
+      "price_raw": "6.722 € (Netto)¹",
+      "first_registration": "10/2018",
+      "mileage_km": "280000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Movano B L3H2 3,5t*I.HD*AHK*EURO6*TÜV 2027*\n6.722 € (Netto)¹\n7.999 € (Brutto)\nFinanzierung ab 85 € mtl.\nKastenwagen hoch + lang • EZ 10/2018 • 280.000 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    },
+    {
+      "title": "Opel Combo E Cargo Edition*I.HD*110.TKM*DEFEKT*",
+      "price_raw": "4.202 € (Netto)¹",
+      "first_registration": "05/2021",
+      "mileage_km": "110000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Combo E Cargo Edition*I.HD*110.TKM*DEFEKT*\n4.202 € (Netto)¹\n5.000 € (Brutto)\nFinanzierung ab 54 € mtl.\nBeschädigt • Kastenwagen • EZ 05/2021 • 110.000 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)208 3067866478",
+    "mobile_phone": "0171-3259694",
+    "fax": null,
+    "all_numbers_found": [
+      "0171-3259694",
+      "+49 (0)208 3067866478"
+    ],
+    "raw_modal_text": "Autohaus Frank & Marcus Lenz GbR\n4.2 Sterne\n(65)\nFrank und Marcus Lenz GbR\nFunk 0171-3259694\n\nGebrauchtwagenhändler\n\nAdresse\nKölner Straße 3 - 7\nDE-45481 Mülheim\nKontakt\nTel.: +49 (0)208 3067866478\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n25 Jahren\nInternet\nhttps://www.lenz-automobile.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

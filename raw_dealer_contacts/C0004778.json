@@ -1,0 +1,282 @@
+{
+  "haendler_id": "C0004778",
+  "slug": "LACKAS",
+  "url": "https://home.mobile.de/LACKAS",
+  "deep_scraped": true,
+  "telephone": "+4920644696311",
+  "rating_value": "4.3",
+  "review_count": "375",
+  "vehicle_count": 117,
+  "category_breakdown": {
+    "Pkw\n(116)": 21,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 2
+  },
+  "vehicle_count_found": 23,
+  "vehicles": [
+    {
+      "title": "Toyota C-HR Hybrid FWD Active",
+      "price_raw": "29.690 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Hybrid",
+      "raw_text": "Unsere Empfehlung\nToyota C-HR Hybrid FWD Active\n29.690 €¹\nFinanzierung ab 257 € mtl.\nVerfügbarkeit: In 4 Monaten ab Bestellung verfügbar\nNeuwagen • 103 kW (140 PS) • Hybrid (Benzin/Elektro)\n4,7 l/100km (komb.) • 107 g CO₂/km (komb.) • CO₂-Klasse C (komb.)\nbis 15* Jahre Garantie\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan VII Comfortline *PDC*8-FACH*",
+      "price_raw": "11.950 €",
+      "first_registration": "02/2017",
+      "mileage_km": "55000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Sportsvan VII Comfortline *PDC*8-FACH*\n11.950 €\nFinanzierung ab 104 € mtl.\nUnfallfrei • EZ 02/2017 • 55.000 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Ford Fiesta Titanium *Kamera*SHZ*",
+      "price_raw": "7.950 €",
+      "first_registration": "06/2016",
+      "mileage_km": "79900",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Titanium *Kamera*SHZ*\n7.950 €\nFinanzierung ab 69 € mtl.\nUnfallfrei • EZ 06/2016 • 79.900 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Suzuki Ignis 1.2 Comfort+ *TÜV NEU*GARANTIE*1.Hand*",
+      "price_raw": "11.950 €",
+      "first_registration": "05/2018",
+      "mileage_km": "125000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Suzuki Ignis 1.2 Comfort+ *TÜV NEU*GARANTIE*1.Hand*\n11.950 €\nFinanzierung ab 104 € mtl.\nUnfallfrei • EZ 05/2018 • 125.000 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Mazda 2 1.5 SKYACTIV-G 90 M-Hybrid Homura",
+      "price_raw": "14.990 €",
+      "first_registration": "03/2022",
+      "mileage_km": "79000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mazda 2 1.5 SKYACTIV-G 90 M-Hybrid Homura\n14.990 €\nFinanzierung ab 130 € mtl.\nUnfallfrei • EZ 03/2022 • 79.000 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Toyota Yaris Hybrid Team D",
+      "price_raw": "16.490 €",
+      "first_registration": "07/2021",
+      "mileage_km": "64500",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Hybrid",
+      "raw_text": "Toyota Yaris Hybrid Team D\n16.490 €\nFinanzierung ab 143 € mtl.\nUnfallfrei • EZ 07/2021 • 64.500 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Hyundai i20 Select",
+      "price_raw": "9.950 €",
+      "first_registration": "09/2018",
+      "mileage_km": "56609",
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i20 Select\n9.950 €\nFinanzierung ab 86 € mtl.\nUnfallfrei • EZ 09/2018 • 56.609 km • 62 kW (84 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Peugeot Traveller 2.0 L3 Active S&S *SitzHz*Leder*",
+      "price_raw": "27.950 €",
+      "first_registration": "11/2020",
+      "mileage_km": "118055",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot Traveller 2.0 L3 Active S&S *SitzHz*Leder*\n27.950 €\nFinanzierung ab 242 € mtl.\nUnfallfrei • EZ 11/2020 • 118.055 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Renault Master 3,5t dCi 150 ENERGY L1H1",
+      "price_raw": "17.950 €¹",
+      "first_registration": "11/2019",
+      "mileage_km": "69303",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Master 3,5t dCi 150 ENERGY L1H1\n17.950 €¹\nFinanzierung ab 155 € mtl.\nUnfallfrei • EZ 11/2019 • 69.303 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Toyota Proace City L1 Meister *PDC*AHK*GARANTIE*",
+      "price_raw": "13.990 €",
+      "first_registration": "01/2022",
+      "mileage_km": "106373",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Toyota Proace City L1 Meister *PDC*AHK*GARANTIE*\n13.990 €\nFinanzierung ab 121 € mtl.\nUnfallfrei • EZ 01/2022 • 106.373 km • 75 kW (102 PS) • Diesel\nbis 15* Jahre Garantie\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Toyota Proace City City 1.5 D-4D L1 Meister S/S City",
+      "price_raw": "11.950 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "116000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Toyota Proace City City 1.5 D-4D L1 Meister S/S City\n11.950 €¹\nFinanzierung ab 104 € mtl.\nUnfallfrei • EZ 05/2021 • 116.000 km • 75 kW (102 PS) • Diesel\nbis 15* Jahre Garantie\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Fiat 500 Top gepflegt+Lounge Ausstattung",
+      "price_raw": "11.000 €",
+      "first_registration": "12/2019",
+      "mileage_km": "17939",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat 500 Top gepflegt+Lounge Ausstattung\n11.000 €\nFinanzierung ab 95 € mtl.\nUnfallfrei • EZ 12/2019 • 17.939 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Toyota Proace City Verso L1 Team Deut *GARANTIE*",
+      "price_raw": "25.950 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "33000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Toyota Proace City Verso L1 Team Deut *GARANTIE*\n25.950 €¹\nFinanzierung ab 225 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 06/2024 • 33.000 km • 96 kW (131 PS) • Diesel\nbis 15* Jahre Garantie\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Fiat Ducato Kasten 35 140 L2H2 *Klimaaut.*Kamera*",
+      "price_raw": "25.990 €",
+      "first_registration": "06/2023",
+      "mileage_km": "25000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Fiat Ducato Kasten 35 140 L2H2 *Klimaaut.*Kamera*\n25.990 €\nFinanzierung ab 225 € mtl.\nUnfallfrei • EZ 06/2023 • 25.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Toyota Yaris Cross Hybrid FWD Teamplayer *Winter-Pkt*",
+      "price_raw": "24.950 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "14362",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Hybrid",
+      "raw_text": "Toyota Yaris Cross Hybrid FWD Teamplayer *Winter-Pkt*\n24.950 €¹\nFinanzierung ab 216 € mtl.\nUnfallfrei • EZ 10/2025 • 14.362 km • 96 kW (131 PS) • Benzin\nbis 15* Jahre Garantie\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Lexus NX 450h 450h+ F Sport Bis zu 13 Jahre Garantie!",
+      "price_raw": "51.950 €¹",
+      "first_registration": "09/2024",
+      "mileage_km": "48695",
+      "power_kw": "136",
+      "power_hp": "185",
+      "fuel_type": "Hybrid",
+      "raw_text": "Lexus NX 450h 450h+ F Sport Bis zu 13 Jahre Garantie!\n51.950 €¹\nFinanzierung ab 449 € mtl.\nUnfallfrei • EZ 09/2024 • 48.695 km • 136 kW (185 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Toyota Yaris Cross Hybrid+Teamplay+Allwetter Winter-Pkt",
+      "price_raw": "25.250 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "9264",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Hybrid",
+      "raw_text": "Toyota Yaris Cross Hybrid+Teamplay+Allwetter Winter-Pkt\n25.250 €¹\nFinanzierung ab 218 € mtl.\nUnfallfrei • EZ 10/2025 • 9.264 km • 96 kW (131 PS) • Benzin\nbis 15* Jahre Garantie\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Toyota Yaris Cross Hybrid+Teamplay+Allwetter *Winter-Pk",
+      "price_raw": "25.450 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "6892",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Hybrid",
+      "raw_text": "Toyota Yaris Cross Hybrid+Teamplay+Allwetter *Winter-Pk\n25.450 €¹\nFinanzierung ab 220 € mtl.\nUnfallfrei • EZ 10/2025 • 6.892 km • 96 kW (131 PS) • Benzin\nbis 15* Jahre Garantie\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Toyota Yaris Cross Hybrid FWD Teamplayer *Winter-Pkt*",
+      "price_raw": "25.450 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "5765",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Hybrid",
+      "raw_text": "Toyota Yaris Cross Hybrid FWD Teamplayer *Winter-Pkt*\n25.450 €¹\nFinanzierung ab 220 € mtl.\nUnfallfrei • EZ 11/2025 • 5.765 km • 96 kW (131 PS) • Benzin\nbis 15* Jahre Garantie\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Toyota Yaris Cross Hybrid Teamplayer 15 Jahre Garantie",
+      "price_raw": "26.450 €",
+      "first_registration": "03/2026",
+      "mileage_km": "6950",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Hybrid",
+      "raw_text": "Toyota Yaris Cross Hybrid Teamplayer 15 Jahre Garantie\n26.450 €\nFinanzierung ab 229 € mtl.\nUnfallfrei • Jahreswagen • EZ 03/2026 • 6.950 km • 85 kW (116 PS) • Benzin\n5,2 l/100km (komb.) • 116 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nbis 15* Jahre Garantie\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Toyota Yaris Cross Hybrid FWD Teamplayer 15 Jahre Garan",
+      "price_raw": "26.450 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "6900",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Hybrid",
+      "raw_text": "Toyota Yaris Cross Hybrid FWD Teamplayer 15 Jahre Garan\n26.450 €¹\nFinanzierung ab 229 € mtl.\nUnfallfrei • Jahreswagen • EZ 03/2026 • 6.900 km • 85 kW (116 PS) • Benzin\n5,2 l/100km (komb.) • 116 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nbis 15* Jahre Garantie\nKontakt\nParken",
+      "category_label": "Pkw\n(116)"
+    },
+    {
+      "title": "Toyota Urban Cruiser 128 kW FWD Teamplayer",
+      "price_raw": "33.450 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "128",
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "Unsere Empfehlung\nToyota Urban Cruiser 128 kW FWD Teamplayer\n33.450 €¹\nFinanzierung ab 289 € mtl.\nVerfügbarkeit: In 2 Monaten ab Bestellung verfügbar\nNeuwagen • 128 kW (174 PS) • Elektro\n15,1 kWh/100km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nbis 15* Jahre Garantie\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    },
+    {
+      "title": "NEUToyota Proace Max Meister 35 L3H2 2.2 Diesel",
+      "price_raw": "30.580 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUToyota Proace Max Meister 35 L3H2 2.2 Diesel\n30.580 € (Netto)¹\n36.390 € (Brutto)\nFinanzierung ab 386 € mtl.\nNeufahrzeug • Kastenwagen hoch + lang • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2064 625913802",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2064 625913802"
+    ],
+    "raw_modal_text": "Lackas Rhein-Ruhr GmbH\n4.3 Sterne\n(375)\nLackas Rhein Ruhr GmbH\n\nHerzlich Willkommen bei Lackas Rhein-Ruhr GmbH in Dinslaken!\n\nLexus, Toyota oder FIAT Professional gesucht? Wir helfen Ihnen, ein passendes Auto zu finden!\n\nUnsere engagierten Mitarbeiter beraten Sie mit höchster Fachkompetenz: egal, ob Privat- oder Gewerbekunde, bei uns wird jeder fündig!\n\nSchön, dass Sie da sind!\nDas sind wir:\n\nSeit unserer Gründung 1963 und dem 60-jährigen Jubiläum in 2023 ist Lackas Rhein-Ruhr stolz, auch in Dinslaken vertreten zu sein. An 3 Standorten in 6 Autohäusern bieten wir als führendes Unternehmen eine breite Auswahl der herausragenden Marken Toyota, Lexus und Fiat Professional. Neben erstklassigen Serviceleistungen umfasst unser Angebot auch Finanzdienstleistungen und eigene Lagerkapazitäten.\n\nDas bieten wir Ihnen:\n\nDeutschlandweite Lieferung\n\nInzahlungnahme Ihres Fahrzeuges\n\nProfessionelle Beratung inklusive Probefahrt\n\nRiesiges Zubehör- und Serviceangebot\n\nHauptuntersuchung\n\nFahrzeugdesinfektion und - aufbereitung\n\nReifenwechsel\n\nauf Sie abgestimmte Finanzierungs-, Versicherungs- und Leasingverträge\n\nDas macht uns so besonders:\n\nKompetente Mitarbeiter, eine riesige Auswahl an Neu- und Gebrauchtwagen sowie ein rundum-sorglos-Service sind nur ein paar Gründe, weshalb Sie genau beim richtigen Händler sind!\n\nUnser Standort in Wesel vereint zudem Motorsport-Leidenschaft mit Markenkompetenz: Neben unserem zertifizierten Toyota GR Center sind wir stolzer Vertragshändler für Toyota und Lexus.\n\nNicht das Richtige dabei?\n\n...dann besuchen Sie uns gerne auf lackas.de oder an einem unserer Standorte. Gemeinsam finden wir Ihr Traumauto!\n\nAdresse\nAugustastrasse 227-229\nDE-46537 Dinslaken\nKontakt\nTel.: +49 (0)2064 625913802\nWir sprechen\nDeutsch, Türkçe, English, Русский, Polski\nBei mobile.de seit\n26 Jahren\nInternet\nhttps://www.lackas.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

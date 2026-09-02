@@ -1,0 +1,260 @@
+{
+  "haendler_id": "C0006031",
+  "slug": "SCARSKOELN",
+  "url": "https://home.mobile.de/SCARSKOELN",
+  "deep_scraped": true,
+  "telephone": "+49022715699676",
+  "rating_value": "4.8",
+  "review_count": "73",
+  "vehicle_count": 39,
+  "category_breakdown": {
+    "Pkw\n(38)": 20,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz CLA 200 Shooting Brake AMG*Pano*Spur*Night",
+      "price_raw": "17.390 €",
+      "first_registration": "05/2017",
+      "mileage_km": "105000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLA 200 Shooting Brake AMG*Pano*Spur*Night\n17.390 €\nFinanzierung ab 149 € mtl.\nUnfallfrei • EZ 05/2017 • 105.000 km • 115 kW (156 PS) • Benzin\nPano*Night*AMG\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Volkswagen Passat Lim. Highline*DAB*Alcantar*",
+      "price_raw": "14.790 €",
+      "first_registration": "10/2015",
+      "mileage_km": "93000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Passat Lim. Highline*DAB*Alcantar*\n14.790 €\nFinanzierung ab 127 € mtl.\nUnfallfrei • EZ 10/2015 • 93.000 km • 110 kW (150 PS) • Benzin\nAlcantar*Highline\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Audi A1 citycarver 30 TFSI S-Line*Navi*LED*",
+      "price_raw": "14.950 €",
+      "first_registration": "11/2019",
+      "mileage_km": "112000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A1 citycarver 30 TFSI S-Line*Navi*LED*\n14.950 €\nFinanzierung ab 128 € mtl.\nUnfallfrei • EZ 11/2019 • 112.000 km • 85 kW (116 PS) • Benzin\nNavi*S line Interieur*\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Mercedes-Benz GLB 200 d 4Matic*7.Sitzer*Navi*ACC*SPUR*",
+      "price_raw": "33.950 €¹",
+      "first_registration": "06/2021",
+      "mileage_km": "58500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLB 200 d 4Matic*7.Sitzer*Navi*ACC*SPUR*\n33.950 €¹\nFinanzierung ab 290 € mtl.\nUnfallfrei • EZ 06/2021 • 58.500 km • 110 kW (150 PS) • Diesel\nACC*SPUR*7.Sitzer*\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Mercedes-Benz G 350 d AMG*Exclusive P.*Standheiz.*",
+      "price_raw": "64.850 €",
+      "first_registration": "11/2016",
+      "mileage_km": "111000",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz G 350 d AMG*Exclusive P.*Standheiz.*\n64.850 €\nFinanzierung ab 554 € mtl.\nUnfallfrei • EZ 11/2016 • 111.000 km • 180 kW (245 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Audi A4 Lim. 30 TDI*Navi*Xenon*",
+      "price_raw": "16.950 €",
+      "first_registration": "03/2019",
+      "mileage_km": "122000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A4 Lim. 30 TDI*Navi*Xenon*\n16.950 €\nFinanzierung ab 145 € mtl.\nUnfallfrei • EZ 03/2019 • 122.000 km • 90 kW (122 PS) • Diesel\nNavi*Xenon*2.Hand\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Porsche Macan Sport Design P.*Pano*Luft*Spur*Bose",
+      "price_raw": "42.850 €",
+      "first_registration": "03/2020",
+      "mileage_km": "127900",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Macan Sport Design P.*Pano*Luft*Spur*Bose\n42.850 €\nFinanzierung ab 366 € mtl.\nUnfallfrei • EZ 03/2020 • 127.900 km • 180 kW (245 PS) • Benzin\nPano*Bose*Luft\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Nissan X-Trail Tekna*7.Sitzer*Navi*Leder*Spur*Pano*",
+      "price_raw": "18.950 €",
+      "first_registration": "11/2019",
+      "mileage_km": "107000",
+      "power_kw": "117",
+      "power_hp": "159",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan X-Trail Tekna*7.Sitzer*Navi*Leder*Spur*Pano*\n18.950 €\nFinanzierung ab 162 € mtl.\nEZ 11/2019 • 107.000 km • 117 kW (159 PS) • Benzin\nBose*Pano*7.Sitzer\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Hyundai Tucson Select 2WD*Apple Carplay*Spur*R.Kamera",
+      "price_raw": "19.950 €",
+      "first_registration": "04/2021",
+      "mileage_km": "94000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai Tucson Select 2WD*Apple Carplay*Spur*R.Kamera\n19.950 €\nFinanzierung ab 171 € mtl.\nUnfallfrei • EZ 04/2021 • 94.000 km • 110 kW (150 PS) • Benzin\nNavi*Spur*1.Hand\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat 500X Lounge*Navi*Spur*Pdc*1.Hand",
+      "price_raw": "9.190 €",
+      "first_registration": "03/2016",
+      "mileage_km": "105000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat 500X Lounge*Navi*Spur*Pdc*1.Hand\n9.190 €\nFinanzierung ab 79 € mtl.\nUnfallfrei • EZ 03/2016 • 105.000 km • 103 kW (140 PS) • Benzin\nNavi*Spur*Xenon\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Fiat Tipo Pop Kombi*Navi*PDC*Klimaauto*",
+      "price_raw": "9.690 €",
+      "first_registration": "11/2018",
+      "mileage_km": "93000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat Tipo Pop Kombi*Navi*PDC*Klimaauto*\n9.690 €\nFinanzierung ab 83 € mtl.\nUnfallfrei • EZ 11/2018 • 93.000 km • 70 kW (95 PS) • Benzin\nNavi*\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Nissan Juke 1.2 DIG-T N-CONNECTA*Navi*360°*",
+      "price_raw": "7.950 €",
+      "first_registration": "10/2015",
+      "mileage_km": "85000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Juke 1.2 DIG-T N-CONNECTA*Navi*360°*\n7.950 €\nFinanzierung ab 68 € mtl.\nUnfallfrei • EZ 10/2015 • 85.000 km • 85 kW (116 PS) • Benzin\nNavi*360°grad Kamera*\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Volkswagen Golf VII Lim. e-Golf*Navi*LED*",
+      "price_raw": "10.495 €",
+      "first_registration": "08/2014",
+      "mileage_km": "89000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen Golf VII Lim. e-Golf*Navi*LED*\n10.495 €\nFinanzierung ab 90 € mtl.\nUnfallfrei • EZ 08/2014 • 89.000 km • 85 kW (116 PS) • Elektro\nNavi*LED*\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Ford Puma ST-Line X*Navi*Pano*LED*ACC*",
+      "price_raw": "15.290 €",
+      "first_registration": "05/2020",
+      "mileage_km": "67000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Puma ST-Line X*Navi*Pano*LED*ACC*\n15.290 €\nFinanzierung ab 131 € mtl.\nUnfallfrei • EZ 05/2020 • 67.000 km • 92 kW (125 PS) • Benzin\nACC*Pano*LED*\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "BMW 225 xe Tourer Advantage*Navi*",
+      "price_raw": "15.490 €",
+      "first_registration": "07/2020",
+      "mileage_km": "89500",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW 225 xe Tourer Advantage*Navi*\n15.490 €\nFinanzierung ab 133 € mtl.\nUnfallfrei • EZ 07/2020 • 89.500 km • 165 kW (224 PS) • Hybrid (Benzin/Elektro)\nNavi*\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Porsche Panamera GTS Sport Turismo*Sport-Design.P*Pano",
+      "price_raw": "65.490 €",
+      "first_registration": "05/2019",
+      "mileage_km": "113000",
+      "power_kw": "338",
+      "power_hp": "460",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Panamera GTS Sport Turismo*Sport-Design.P*Pano\n65.490 €\nFinanzierung ab 560 € mtl.\nUnfallfrei • EZ 05/2019 • 113.000 km • 338 kW (460 PS) • Benzin\nSport-Design-Paket\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Hyundai i20 Passion*Spur*Sitzhei.*L.Heizung*PDC*",
+      "price_raw": "7.850 €",
+      "first_registration": "03/2017",
+      "mileage_km": "125000",
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i20 Passion*Spur*Sitzhei.*L.Heizung*PDC*\n7.850 €\nFinanzierung ab 68 € mtl.\nUnfallfrei • EZ 03/2017 • 125.000 km • 62 kW (84 PS) • Benzin\nSpur*L.Heiz*Sitzheiz*\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Audi A6 Avant 2.0 TDI ultra*Navi*R.Kamera*",
+      "price_raw": "14.490 €",
+      "first_registration": "08/2014",
+      "mileage_km": "149900",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A6 Avant 2.0 TDI ultra*Navi*R.Kamera*\n14.490 €\nFinanzierung ab 124 € mtl.\nEZ 08/2014 • 149.900 km • 140 kW (190 PS) • Diesel\nNavi*R.Kamera*\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Hyundai Kona Premium 2WD*Leder*Navi*HUD*",
+      "price_raw": "18.390 €",
+      "first_registration": "02/2020",
+      "mileage_km": "45000",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai Kona Premium 2WD*Leder*Navi*HUD*\n18.390 €\nFinanzierung ab 158 € mtl.\nUnfallfrei • EZ 02/2020 • 45.000 km • 130 kW (177 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Ford Puma ST-Line X*Pano*B&O*Navi*ACC*Spur*",
+      "price_raw": "16.290 €",
+      "first_registration": "06/2021",
+      "mileage_km": "54000",
+      "power_kw": "114",
+      "power_hp": "155",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Puma ST-Line X*Pano*B&O*Navi*ACC*Spur*\n16.290 €\nFinanzierung ab 140 € mtl.\nUnfallfrei • EZ 06/2021 • 54.000 km • 114 kW (155 PS) • Benzin\nB&O*Pano*ACC\nKontakt\nParken",
+      "category_label": "Pkw\n(38)"
+    },
+    {
+      "title": "Volkswagen T5 Transporter Kasten-Kombi Kasten",
+      "price_raw": "10.042 € (Netto)¹",
+      "first_registration": "07/2015",
+      "mileage_km": "158000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T5 Transporter Kasten-Kombi Kasten\n10.042 € (Netto)¹\n11.950 € (Brutto)\nFinanzierung ab 127 € mtl.\nKastenwagen • EZ 07/2015 • 158.000 km • 75 kW (102 PS) • Diesel\nNavi*Klima*PDC*\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2271 588966919",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2271 588966919"
+    ],
+    "raw_modal_text": "Autohaus S Cars\n4.8 Sterne\n(73)\nAutohaus S Cars\nIhr Automobile Partner für gepflegte Gebrauchtwagen\n\nÖffnungszeiten : Mo- Fr : 09:00 - 18:00 Sa : 10:00 - 16:00 Wir freuen uns auf Ihren besuch.\n\nAdresse\nWilly-Messerschmitt-Strasse 7\nDE-50126 Bergheim (bei Köln)\nKontakt\nTel.: +49 (0)2271 588966919\nWir sprechen\nDeutsch\nBei mobile.de seit\n17 Jahren\nInternet\nhttps://www.scars-koeln.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

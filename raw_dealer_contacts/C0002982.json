@@ -1,0 +1,29 @@
+{
+  "haendler_id": "C0002982",
+  "slug": "CARSTENMUELLERKFZSERVICE",
+  "url": "https://home.mobile.de/CARSTENMUELLERKFZSERVICE",
+  "deep_scraped": true,
+  "telephone": "+495731302403",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 5731 302403",
+    "mobile_phone": "+49 177 6664744",
+    "fax": "+49 5731 302405",
+    "all_numbers_found": [
+      "+49 5731 302403",
+      "+49 177 6664744",
+      "+49 5731 302405"
+    ],
+    "raw_modal_text": "Carsten Müller KFZ Service\nCarsten Müller KFZ Service\nInspektion , Autoglas, Gebrachtwagen\nHerzlich willkommen bei Müller KFZ Service\nAdresse\nWerster Str. 144\nDE-32549 Bad Oeynhausen\nKontakt\nTel.: +49 5731 302403\nTel. 2: +49 177 6664744\nMobil: +49 177 6664744\nFax: +49 5731 302405\nWir sprechen\nDeutsch\nBei mobile.de seit\n18 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

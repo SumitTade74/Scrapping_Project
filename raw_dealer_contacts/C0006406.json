@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0006406",
+  "slug": "TCG",
+  "url": "https://home.mobile.de/TCG",
+  "deep_scraped": true,
+  "telephone": "+4901723610199",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "NEUFord Mustang GT350 5.2 V8 TRACKPACK",
+      "price_raw": "58.000 €",
+      "first_registration": "12/2016",
+      "mileage_km": "38100",
+      "power_kw": "392",
+      "power_hp": "533",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFord Mustang GT350 5.2 V8 TRACKPACK\n58.000 €\nFinanzierung ab 615 € mtl.\nReparierter Unfallschaden • EZ 12/2016 • 38.100 km • 392 kW (533 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "NEUPorsche 991 S*1.Hd.*X51 316KW*PDCC*Chrono*Klappe*Deutsch",
+      "price_raw": "84.848 €",
+      "first_registration": "06/2013",
+      "mileage_km": "73200",
+      "power_kw": "316",
+      "power_hp": "430",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUPorsche 991 S*1.Hd.*X51 316KW*PDCC*Chrono*Klappe*Deutsch\n84.848 €\nFinanzierung ab 900 € mtl.\nUnfallfrei • EZ 06/2013 • 73.200 km • 316 kW (430 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "NEUFord Mustang GT350 5.2 V8 TRACKPACK/RECARO",
+      "price_raw": "59.890 €",
+      "first_registration": "07/2017",
+      "mileage_km": "22500",
+      "power_kw": "392",
+      "power_hp": "533",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFord Mustang GT350 5.2 V8 TRACKPACK/RECARO\n59.890 €\nFinanzierung ab 623 € mtl.\nReparierter Unfallschaden • EZ 07/2017 • 22.500 km • 392 kW (533 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5706 596003112",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5706 596003112"
+    ],
+    "raw_modal_text": "Frank Tellermann Automobile\nFrank Tellermann Exclusiv Automobile\nAdresse\nDriftenstrasse 51\nDE-32457 Porta Westfalica\nKontakt\nTel.: +49 (0)5706 596003112\nWir sprechen\nDeutsch\nBei mobile.de seit\n22 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

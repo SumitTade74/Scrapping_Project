@@ -1,0 +1,249 @@
+{
+  "haendler_id": "C0000867",
+  "slug": "AUTO-SCHUBERT-GLADBECK",
+  "url": "https://home.mobile.de/AUTO-SCHUBERT-GLADBECK",
+  "deep_scraped": true,
+  "telephone": "+492043483830",
+  "rating_value": "5",
+  "review_count": "55",
+  "vehicle_count": 29,
+  "category_breakdown": {
+    "Pkw\n(29)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf Sportsvan 1.5 TSI DSG IQ.DRIVE",
+      "price_raw": "15.900 €",
+      "first_registration": "05/2019",
+      "mileage_km": "98258",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Sportsvan 1.5 TSI DSG IQ.DRIVE\n15.900 €\nFinanzierung ab 169 € mtl.\nReparierter Unfallschaden • EZ 05/2019 • 98.258 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Golf VIII GTI 2.0 TSI DSG OPF",
+      "price_raw": "25.990 €¹",
+      "first_registration": "08/2022",
+      "mileage_km": "90512",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII GTI 2.0 TSI DSG OPF\n25.990 €¹\nFinanzierung ab 276 € mtl.\nUnfallfrei • EZ 08/2022 • 90.512 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Tiguan 2.0 TDI DSG 4Motion Elegance",
+      "price_raw": "26.990 €",
+      "first_registration": "10/2020",
+      "mileage_km": "97133",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan 2.0 TDI DSG 4Motion Elegance\n26.990 €\nFinanzierung ab 287 € mtl.\nEZ 10/2020 • 97.133 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Taigo 1.5 TSI DSG R-Line beats Audio",
+      "price_raw": "19.900 €¹",
+      "first_registration": "01/2022",
+      "mileage_km": "70948",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo 1.5 TSI DSG R-Line beats Audio\n19.900 €¹\nFinanzierung ab 211 € mtl.\nUnfallfrei • EZ 01/2022 • 70.948 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Audi A4 35 TFSI S-tronic advanced",
+      "price_raw": "20.890 €¹",
+      "first_registration": "08/2022",
+      "mileage_km": "126723",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A4 35 TFSI S-tronic advanced\n20.890 €¹\nFinanzierung ab 222 € mtl.\nUnfallfrei • EZ 08/2022 • 126.723 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Tiguan R 4Motion Performance Black Style",
+      "price_raw": "42.990 €¹",
+      "first_registration": "02/2024",
+      "mileage_km": "62558",
+      "power_kw": "235",
+      "power_hp": "320",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan R 4Motion Performance Black Style\n42.990 €¹\nFinanzierung ab 456 € mtl.\nEZ 02/2024 • 62.558 km • 235 kW (320 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Tiguan 1.5 TSI DSG Move",
+      "price_raw": "30.990 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "46838",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan 1.5 TSI DSG Move\n30.990 €¹\nFinanzierung ab 329 € mtl.\nEZ 04/2023 • 46.838 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Audi RS 3 Sportback 2.5 TFSI quattro S-tronic B&O",
+      "price_raw": "50.890 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "37532",
+      "power_kw": "294",
+      "power_hp": "400",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi RS 3 Sportback 2.5 TFSI quattro S-tronic B&O\n50.890 €¹\nFinanzierung ab 529 € mtl.\nUnfallfrei • EZ 04/2023 • 37.532 km • 294 kW (400 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Golf 1.5 eTSI OPF DSG Move",
+      "price_raw": "22.900 €",
+      "first_registration": "09/2023",
+      "mileage_km": "16631",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf 1.5 eTSI OPF DSG Move\n22.900 €\nFinanzierung ab 243 € mtl.\nUnfallfrei • EZ 09/2023 • 16.631 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Audi A3 Sportback 30 TFSI S-tronic advanced",
+      "price_raw": "27.350 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "15508",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 Sportback 30 TFSI S-tronic advanced\n27.350 €¹\nFinanzierung ab 285 € mtl.\nUnfallfrei • EZ 05/2023 • 15.508 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Golf 1.5 eTSI DSG R-Line Black Style",
+      "price_raw": "31.990 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "14731",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf 1.5 eTSI DSG R-Line Black Style\n31.990 €¹\nFinanzierung ab 340 € mtl.\nUnfallfrei • EZ 05/2025 • 14.731 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Golf Lim. 1.5 eTSI Life",
+      "price_raw": "24.900 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "9455",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf Lim. 1.5 eTSI Life\n24.900 €¹\nFinanzierung ab 264 € mtl.\nUnfallfrei • Jahreswagen • EZ 12/2024 • 9.455 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Golf 1.5 eTSI DSG Goal",
+      "price_raw": "27.790 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "7670",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf 1.5 eTSI DSG Goal\n27.790 €¹\nFinanzierung ab 295 € mtl.\nUnfallfrei • Jahreswagen • EZ 12/2024 • 7.670 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Taigo 1.0 TSI DSG Goal",
+      "price_raw": "22.350 €¹",
+      "first_registration": "08/2025",
+      "mileage_km": "17800",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Taigo 1.0 TSI DSG Goal\n22.350 €¹\nFinanzierung ab 233 € mtl.\nUnfallfrei • Jahreswagen • EZ 08/2025 • 17.800 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen T-Cross 1.0 TSI",
+      "price_raw": "19.990 €¹",
+      "first_registration": "08/2025",
+      "mileage_km": "15435",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross 1.0 TSI\n19.990 €¹\nFinanzierung ab 212 € mtl.\nUnfallfrei • Jahreswagen • EZ 08/2025 • 15.435 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen T-Cross 1.0 TSI DSG Life",
+      "price_raw": "24.350 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": "8581",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross 1.0 TSI DSG Life\n24.350 €¹\nFinanzierung ab 259 € mtl.\nUnfallfrei • Jahreswagen • EZ 04/2025 • 8.581 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Fiat 500 Dolcevita GSE Mild Hybrid",
+      "price_raw": "12.990 €",
+      "first_registration": "06/2024",
+      "mileage_km": "35207",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Hybrid",
+      "raw_text": "Fiat 500 Dolcevita GSE Mild Hybrid\n12.990 €\nFinanzierung ab 138 € mtl.\nUnfallfrei • EZ 06/2024 • 35.207 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Audi e-tron 55 quattro S-Line",
+      "price_raw": "47.900 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "30618",
+      "power_kw": "300",
+      "power_hp": "408",
+      "fuel_type": "Elektro",
+      "raw_text": "Audi e-tron 55 quattro S-Line\n47.900 €¹\nFinanzierung ab 508 € mtl.\nUnfallfrei • EZ 12/2022 • 30.618 km • 300 kW (408 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Tiguan 1.5 eTSI DSG Goal",
+      "price_raw": "38.900 €¹",
+      "first_registration": "09/2025",
+      "mileage_km": "6250",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan 1.5 eTSI DSG Goal\n38.900 €¹\nFinanzierung ab 413 € mtl.\nUnfallfrei • EZ 09/2025 • 6.250 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    },
+    {
+      "title": "Volkswagen Tayron 2.0 TDI 4Motion DSG R-Line",
+      "price_raw": "47.900 €¹",
+      "first_registration": "04/2025",
+      "mileage_km": "19382",
+      "power_kw": "142",
+      "power_hp": "193",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tayron 2.0 TDI 4Motion DSG R-Line\n47.900 €¹\nFinanzierung ab 508 € mtl.\nUnfallfrei • EZ 04/2025 • 19.382 km • 142 kW (193 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(29)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "0-24 45964",
+    "mobile_phone": null,
+    "fax": "02043 - 48 38 - 38",
+    "all_numbers_found": [
+      "0-24 45964",
+      "+49 (0)2043 921092321"
+    ],
+    "raw_modal_text": "Auto Schubert GmbH & Co. KG\n5 Sterne\n(55)\nAuto Schubert GmbH & Co. KG\nBahnhofstr. 20-24 45964 Gladbeck Fon: 02043 - 48 38 - 0 Fax: 02043 - 48 38 - 38\n\nWir bieten Ihnen:* Neuwagenverkauf VW / VW Nfz.\n\nGebrauchtwagenverkauf Audi / VW / VW Nfz.\n\nGebrauchtwagenbewertung\n\nExport\n\nNeuwagenanschlußgarantie\n\nGebrauchtwagengarantie\n\nInspektionen\n\nAudi-/VW Original-Zubehör\n\nProbefahrten\n\nTÜV + Abgasuntersuchung\n\nRäderwechsel\n\nRadeinlagerung\n\nVersicherungsservice Vollkasko/Teilkasko\n\nKaufpreisschutz\n\nGAP Absicherung\n\nWunschkennzeichen Reservierung\n\nHol & Bringservice\n\nSmart Repair\n\nMobilitätsgarantie\n\nGlasreparatur\n\nHerzlich Willkommen in unserem Familienunternehemen\nAdresse\nBahnhofstrasse 20-24\nDE-45964 Gladbeck\nKontakt\nTel.: +49 (0)2043 921092321\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n19 Jahren\nInternet\nhttps://www.autoschubert.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

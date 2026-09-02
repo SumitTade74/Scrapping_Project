@@ -1,0 +1,75 @@
+{
+  "haendler_id": "C0000391",
+  "slug": "CoCoTecGmbH",
+  "url": "https://home.mobile.de/CoCoTecGmbH",
+  "contact": {
+    "telephone": "+491701885557",
+    "rating_value": "5",
+    "review_count": "7"
+  },
+  "category_breakdown": {
+    "default": {
+      "found": 5,
+      "stated": null
+    }
+  },
+  "vehicle_count_found": 5,
+  "vehicle_count_stated": null,
+  "vehicles": [
+    {
+      "title": "MAN 38.1000 - Löschfahrzeug -Feuerwehr - 8 x 8",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": "12/2006",
+      "mileage_km": "40000",
+      "power_kw": "735",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "MAN 38.1000 - Löschfahrzeug -Feuerwehr - 8 x 8\nPreis auf Anfrage\nAndere Lkw über 7,5 t • Bis 44.000 kg • EZ 12/2006 • 40.000 km • 735 kW (999 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Mercedes-Benz Kehrblasgerät -Winterdienst-Airport-Flughafen",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": "05/2009",
+      "mileage_km": "14640",
+      "power_kw": "265",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Kehrblasgerät -Winterdienst-Airport-Flughafen\nPreis auf Anfrage\nAndere Lkw über 7,5 t • Bis 18.000 kg • EZ 05/2009 • 14.640 km • 265 kW (360 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "Andere FFLF Panther Flughafen Löschfahrzeug Airp",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": "06/2015",
+      "mileage_km": "16444",
+      "power_kw": "030",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Andere FFLF Panther Flughafen Löschfahrzeug Airp\nPreis auf Anfrage\nAndere Lkw über 7,5 t • Bis 52.000 kg • EZ 06/2015 • 16.444 km • 1.030 kW (1.400 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "MAN Flughafen Airport Feuerwehr",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": "01/2000",
+      "mileage_km": "46000",
+      "power_kw": "735",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "MAN Flughafen Airport Feuerwehr\nPreis auf Anfrage\nAndere Lkw über 7,5 t • Bis 40.000 kg • EZ 01/2000 • 46.000 km • 735 kW (999 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    },
+    {
+      "title": "MAN Rosenbauer , GFLF ,Panther 8x8 , SX 43.1000",
+      "price_raw": "Preis auf Anfrage",
+      "first_registration": "06/2008",
+      "mileage_km": "27600",
+      "power_kw": "735",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "MAN Rosenbauer , GFLF ,Panther 8x8 , SX 43.1000\nPreis auf Anfrage\nAndere Lkw über 7,5 t • Bis 320 kg • EZ 06/2008 • 27.600 km • 735 kW (999 PS) • Diesel\nKontakt\nParken",
+      "category_label": "default"
+    }
+  ]
+}

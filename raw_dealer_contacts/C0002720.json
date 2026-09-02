@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0002720",
+  "slug": "BMW-SCHMIDT-HAMM",
+  "url": "https://home.mobile.de/BMW-SCHMIDT-HAMM",
+  "deep_scraped": true,
+  "telephone": "+49238197098380",
+  "rating_value": "4.4",
+  "review_count": "342",
+  "vehicle_count": 169,
+  "category_breakdown": {
+    "Pkw\n(169)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "BMW X2 sDrive20i + GARANTIE-bis-05.2030",
+      "price_raw": "32.490 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "18005",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nBMW X2 sDrive20i + GARANTIE-bis-05.2030\n34.690 €\n32.490 €¹\nFinanzierung ab 345 € mtl.\nLeasing ab 311 € mtl.\nUnfallfrei • Jahreswagen • EZ 05/2025 • 18.005 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW 540i xDrive Touring Sport Line+GARANTIE-EXP.-19%",
+      "price_raw": "30.090 €¹",
+      "first_registration": "08/2018",
+      "mileage_km": "104003",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 540i xDrive Touring Sport Line+GARANTIE-EXP.-19%\n30.090 €¹\nFinanzierung ab 320 € mtl.\nUnfallfrei • EZ 08/2018 • 104.003 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW 640i A Gran Turismo M Sport + GARANTIE",
+      "price_raw": "28.490 €¹",
+      "first_registration": "10/2018",
+      "mileage_km": "113003",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 640i A Gran Turismo M Sport + GARANTIE\n28.490 €¹\nFinanzierung ab 303 € mtl.\nEZ 10/2018 • 113.003 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "NEUBMW 430i Coupe + GARANTIE",
+      "price_raw": "32.989 €",
+      "first_registration": "12/2020",
+      "mileage_km": "105003",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 430i Coupe + GARANTIE\n32.989 €\nFinanzierung ab 350 € mtl.\nUnfallfrei • EZ 12/2020 • 105.003 km • 190 kW (258 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW X3 xDrive30i ADVANTAGE + GARANTIE",
+      "price_raw": "26.190 €",
+      "first_registration": "06/2018",
+      "mileage_km": "64003",
+      "power_kw": "185",
+      "power_hp": "252",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X3 xDrive30i ADVANTAGE + GARANTIE\n26.890 €\n26.190 €\nFinanzierung ab 278 € mtl.\nEZ 06/2018 • 64.003 km • 185 kW (252 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW 118i Sport Line + GARANTIE",
+      "price_raw": "17.880 €",
+      "first_registration": "03/2019",
+      "mileage_km": "78003",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118i Sport Line + GARANTIE\n17.880 €\nFinanzierung ab 190 € mtl.\nUnfallfrei • EZ 03/2019 • 78.003 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW 420i Gran Coupe Sport Line + 2J-BPS.-GARANTIE",
+      "price_raw": "24.990 €",
+      "first_registration": "03/2021",
+      "mileage_km": "89995",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 420i Gran Coupe Sport Line + 2J-BPS.-GARANTIE\n24.990 €\nFinanzierung ab 265 € mtl.\nUnfallfrei • EZ 03/2021 • 89.995 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW 640i xDrive GT M Sport + 2Jahre-BPS.-GARANTIE",
+      "price_raw": "49.190 €¹",
+      "first_registration": "05/2020",
+      "mileage_km": "88005",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 640i xDrive GT M Sport + 2Jahre-BPS.-GARANTIE\n49.190 €¹\nFinanzierung ab 522 € mtl.\nEZ 05/2020 • 88.005 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW X2 xDrive20i M Sport + 2Jahre-BPS.-GARANTIE",
+      "price_raw": "24.990 €¹",
+      "first_registration": "08/2021",
+      "mileage_km": "96005",
+      "power_kw": "131",
+      "power_hp": "178",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X2 xDrive20i M Sport + 2Jahre-BPS.-GARANTIE\n26.390 €\n24.990 €¹\nFinanzierung ab 265 € mtl.\nEZ 08/2021 • 96.005 km • 131 kW (178 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "Mercedes-Benz E220 d Cabrio + GARANTIE",
+      "price_raw": "21.590 €¹",
+      "first_registration": "07/2016",
+      "mileage_km": "102003",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E220 d Cabrio + GARANTIE\n22.890 €\n21.590 €¹\nFinanzierung ab 229 € mtl.\nUnfallfrei • EZ 07/2016 • 102.003 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW X2 xDrive20i Advantage + 2Jahre-BPS.-GARANTIE",
+      "price_raw": "22.590 €¹",
+      "first_registration": "07/2021",
+      "mileage_km": "87005",
+      "power_kw": "131",
+      "power_hp": "178",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X2 xDrive20i Advantage + 2Jahre-BPS.-GARANTIE\n23.390 €\n22.590 €¹\nFinanzierung ab 240 € mtl.\nUnfallfrei • EZ 07/2021 • 87.005 km • 131 kW (178 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW X2 xDrive20i Advantage + GARANTIE",
+      "price_raw": "26.690 €",
+      "first_registration": "06/2020",
+      "mileage_km": "66003",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X2 xDrive20i Advantage + GARANTIE\n26.690 €\nFinanzierung ab 283 € mtl.\nEZ 06/2020 • 66.003 km • 141 kW (192 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW X3 xDrive20d M SPORT + 1.HAND",
+      "price_raw": "22.790 €",
+      "first_registration": "05/2017",
+      "mileage_km": "93001",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X3 xDrive20d M SPORT + 1.HAND\n22.790 €\nFinanzierung ab 242 € mtl.\nUnfallfrei • EZ 05/2017 • 93.001 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW 330i xDrive Luxury Line + 2Jahre-BPS.-GARANTIE",
+      "price_raw": "30.190 €¹",
+      "first_registration": "12/2021",
+      "mileage_km": "68005",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 330i xDrive Luxury Line + 2Jahre-BPS.-GARANTIE\n30.190 €¹\nFinanzierung ab 321 € mtl.\nEZ 12/2021 • 68.005 km • 190 kW (258 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW 218d Coupe M Sport + GARANTIE",
+      "price_raw": "20.790 €",
+      "first_registration": "06/2018",
+      "mileage_km": "92003",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 218d Coupe M Sport + GARANTIE\n20.790 €\nFinanzierung ab 221 € mtl.\nEZ 06/2018 • 92.003 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW 328i Gran Turismo Advantage + 1.HAND",
+      "price_raw": "19.690 €",
+      "first_registration": "09/2015",
+      "mileage_km": "53001",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 328i Gran Turismo Advantage + 1.HAND\n20.390 €\n19.690 €\nFinanzierung ab 209 € mtl.\nEZ 09/2015 • 53.001 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW 520d Touring + GARANTIE",
+      "price_raw": "24.089 €",
+      "first_registration": "11/2018",
+      "mileage_km": "76003",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 520d Touring + GARANTIE\n24.089 €\nFinanzierung ab 256 € mtl.\nUnfallfrei • EZ 11/2018 • 76.003 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW 218i AT Luxury Line + 2Jahre-BPS.-GARANTIE",
+      "price_raw": "23.790 €¹",
+      "first_registration": "04/2023",
+      "mileage_km": "81005",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 218i AT Luxury Line + 2Jahre-BPS.-GARANTIE\n23.790 €¹\nFinanzierung ab 253 € mtl.\nEZ 04/2023 • 81.005 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW X2 sDrive20i M Sport + GARANTIE",
+      "price_raw": "21.390 €",
+      "first_registration": "12/2018",
+      "mileage_km": "141003",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X2 sDrive20i M Sport + GARANTIE\n21.390 €\nFinanzierung ab 227 € mtl.\nEZ 12/2018 • 141.003 km • 141 kW (192 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW X2 sDrive20d M Sport + 2Jahre-BPS.-GARANTIE",
+      "price_raw": "25.590 €¹",
+      "first_registration": "10/2021",
+      "mileage_km": "89005",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X2 sDrive20d M Sport + 2Jahre-BPS.-GARANTIE\n28.290 €\n25.590 €¹\nFinanzierung ab 272 € mtl.\nEZ 10/2021 • 89.005 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    },
+    {
+      "title": "BMW 120i Sport Line + GARANTIE",
+      "price_raw": "20.790 €",
+      "first_registration": "06/2018",
+      "mileage_km": "43003",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 120i Sport Line + GARANTIE\n20.790 €\nFinanzierung ab 221 € mtl.\nEZ 06/2018 • 43.003 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(169)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2381 995191283",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2381 995191283"
+    ],
+    "raw_modal_text": "Erwin Schmidt GmbH & Co.KG - BMW & MINI Vertragshändler\n4.4 Sterne\n(342)\nAutohaus Erwin Schmidt GmbH & Co.KG - BMW & MINI Vertragshändler\nHerzlich Willkommen an unserem neuen BMW & MINI Standort in Hamm! - NEU eröffnet seit dem 16.01.2010\n\nWir haben ständig über 500 Fahrzeuge im Angebot...\n\n\n\n\nUnser gesamtes Fahrzeugangebot von allen Standorten, finden Sie unter www.autowelt-schmidt.de !\n\nUnsere weiteren Standorte:  Lünen - Werne - Soest\n\n44534 Lünen - Cappenberger Str. 25b - Tel: 02306 / 705 300\n\n59368 Werne - Fürstenhof 50 - Tel: 02389 / 40 20 86\n\n59494 Soest - Senator-Schwartz-Ring 27 - Tel: 02921 / 962 50\n\n\n\n\nWir freuen uns auf Sie und laden Sie herzlich ein uns zu besuchen!\n\n\n\n\nIhr neuer, exklusiver BMW & MINI Partner für HAMM und Umgebung!\n\n\n\n\nNEU eröffnet  seit  Januar 2010...\n\nEin Auszug unserer exklusiven Leistungen für Sie...\nWarum von Schmidt und nicht von freien Händlern!\n\nInzahlungnahmeangebot Ihres jetzigen Fahrzeuges\n\nzusätzliche Garantie (mehr als die gesetzliche Gewährleistung)\n\nBMW Finanzdienstleitungen (Finanzierung & Leasing)\n\nProbefahrt\n\nBMW Service / Werkstatt\n\nBMW Versicherung\n\ngeprüfte Fahrzeuge (72 Punkte Check - BMW Premium Selection)\n\nTeile & Zubehör auch nach dem Kauf\n\nEinlagerungsservice von Rädern und Cabrio-Hardtops\n\nUmtauschmöglichkeit\n\nServiceersatzfahrzeuge (während Ihres Werkstattaufenthaltes)\n\nUnsere Öffnungszeiten\n\nVerkauf:\n\nMontag - Freitag:  08:00 Uhr bis 18:30 Uhr\n\nSamstag:              09:00 Uhr bis 14:00 Uhr\n\n\n\n\nSonntag geschlossen!\n\nService & Teile:\n\nMontag - Freitag:  07:30 Uhr bis 18:00 Uhr\n\nSamstag:              09:00 Uhr bis 13:00 Uhr\n\nSonntag geschlossen!\n\nBUSINESSKUNDE werden...\n\nSpeziell für kleinere und mittelständische Unternehmen mit einem Fuhrpark ab 5 Fahrzeugen bieten wir Ihnen das neue BMW Businesskundenkonzept an.\n\nHierbei profitieren Sie und Ihr Unternehmen von\n\ngünstigen Sonderkonditionen\n\nspeziellen Leasingangeboten nur für Businesskunden\n\nvergünstigten Servicebausteinen\n\nmaßgeschneiderten Lösungen für Ihre Fahrzeugflotte\n\nSprechen Sie uns an.\n\nBMW Service Ticket\n\nUnser Service – professionell und transparent. Mit dem BMW Service Ticket geben wir es Ihnen schriftlich:\n\n**\n\n**- Leistungszusage\n\n- Preiszusage\n\n- Terminzusage\n\nAdresse\nHohefeldweg 23\nDE-59071 Hamm\nKontakt\nTel.: +49 (0)2381 995191283\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n16 Jahren\nInternet\nhttps://www.autowelt-schmidt.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

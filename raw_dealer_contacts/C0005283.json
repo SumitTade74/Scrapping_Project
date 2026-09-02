@@ -1,0 +1,105 @@
+{
+  "haendler_id": "C0005283",
+  "slug": "MotorradMuensterlandGmbH",
+  "url": "https://home.mobile.de/MotorradMuensterlandGmbH",
+  "deep_scraped": true,
+  "telephone": "+4925049879830",
+  "rating_value": "5",
+  "review_count": "6",
+  "vehicle_count": 7,
+  "category_breakdown": {
+    "Motorrad\n(7)": 7
+  },
+  "vehicle_count_found": 7,
+  "vehicles": [
+    {
+      "title": "Harley-Davidson Sportster XL1200C",
+      "price_raw": "8.790 €",
+      "first_registration": "05/2012",
+      "mileage_km": "42700",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Sportster XL1200C\n8.790 €\nFinanzierung ab 102 € mtl.\nChopper/Cruiser • EZ 05/2012 • 42.700 km • 49 kW (67 PS) • 1.202 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(7)"
+    },
+    {
+      "title": "Harley-Davidson Grand American Touring Street Glide 117",
+      "price_raw": "26.990 €",
+      "first_registration": "12/2024",
+      "mileage_km": "41000",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Grand American Touring Street Glide 117\n26.990 €\nFinanzierung ab 311 € mtl.\nChopper/Cruiser • EZ 12/2024 • 41.000 km • 80 kW (109 PS) • 1.923 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(7)"
+    },
+    {
+      "title": "Harley-Davidson Sportster XL1200CA mit Jekill & Hyde",
+      "price_raw": "12.900 €",
+      "first_registration": "09/2014",
+      "mileage_km": "8750",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Sportster XL1200CA mit Jekill & Hyde\n12.900 €\nFinanzierung ab 149 € mtl.\nChopper/Cruiser • EZ 09/2014 • 8.750 km • 50 kW (68 PS) • 1.202 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(7)"
+    },
+    {
+      "title": "Harley-Davidson Sportster Forty Eight Special mit Penzl",
+      "price_raw": "13.590 €",
+      "first_registration": "08/2020",
+      "mileage_km": "12021",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Sportster Forty Eight Special mit Penzl\n13.590 €\nFinanzierung ab 157 € mtl.\nChopper/Cruiser • EZ 08/2020 • 12.021 km • 49 kW (67 PS) • 1.202 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(7)"
+    },
+    {
+      "title": "Harley-Davidson Street Glide Spezial 107",
+      "price_raw": "18.390 €",
+      "first_registration": "01/2017",
+      "mileage_km": "25373",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": null,
+      "raw_text": "Harley-Davidson Street Glide Spezial 107\n18.390 €\nFinanzierung ab 212 € mtl.\nChopper/Cruiser • EZ 01/2017 • 25.373 km • 66 kW (90 PS) • 1.745 cm³\nKontakt\nParken",
+      "category_label": "Motorrad\n(7)"
+    },
+    {
+      "title": "Harley-Davidson Pan America Special mit Jekill&Hyde",
+      "price_raw": "20.900 €",
+      "first_registration": "01/2026",
+      "mileage_km": "400",
+      "power_kw": "112",
+      "power_hp": "152",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Pan America Special mit Jekill&Hyde\n20.900 €\nFinanzierung ab 241 € mtl.\nEnduro/Reiseenduro • EZ 01/2026 • 400 km • 112 kW (152 PS) • 1.525 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(7)"
+    },
+    {
+      "title": "Harley-Davidson Pan America ST",
+      "price_raw": "18.900 €",
+      "first_registration": "01/2026",
+      "mileage_km": "92",
+      "power_kw": "112",
+      "power_hp": "152",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Pan America ST\n18.900 €\nFinanzierung ab 218 € mtl.\nChopper/Cruiser • EZ 01/2026 • 92 km • 112 kW (152 PS) • 1.252 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(7)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2504 708474718",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2504 708474718"
+    ],
+    "raw_modal_text": "Motorrad Münsterland GmbH\n5 Sterne\n(6)\nHarley-Davidson Münsterland\nHerzlich willkommen bei Harley-Davidson Münsterland, deinem Harley-Davidson Vertragshändler in Telgte.\n\nAb sofort im Münsterland! Dein neuer Harley Davidson Vertragshändler! Wir bieten alles rund um Harley Davidson.\n\nHallo bei Harley Davidson Münsterland, dem neuen Dealer im Münsterland!\nUnsere Dienstleistungen\n\nNeufahrzeuge\n\nGebrauchtfahrzeuge\n\nWerkstattservice\n\nUmbauten\n\nTÜV\n\nTeile und Zubehör\n\nBekleidung\n\nAlles rund um Harley Davidson\n\nAdresse\nDaimlerstraße 3\nDE-48291 Telgte\nKontakt\nTel.: +49 (0)2504 708474718\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n2 Jahren\nInternet\nhttps://www.harley-davidson-muensterland.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

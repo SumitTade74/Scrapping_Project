@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0005302",
+  "slug": "MPSENGINEERING",
+  "url": "https://home.mobile.de/MPSENGINEERING",
+  "deep_scraped": true,
+  "telephone": "+49025949919132",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Nissan 300ZX TT 500PS Targa neuer Motor viele Extras",
+      "price_raw": "47.900 €",
+      "first_registration": "07/1992",
+      "mileage_km": "100002",
+      "power_kw": "375",
+      "power_hp": "510",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan 300ZX TT 500PS Targa neuer Motor viele Extras\n47.900 €\nFinanzierung ab 508 € mtl.\nUnfallfrei • EZ 07/1992 • 100.002 km • 375 kW (510 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2594 917403407",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2594 917403407"
+    ],
+    "raw_modal_text": "MPS Engineering GbR\nMPS Engineering\nZu unseren Leistungen gehört: Import, Zulassung und Tuning japanischer Sportwagen\n\nAls spezialisierter Tuningbetrieb befassen wir uns hauptsächlich mit japanischen Sportwagen. Neben Nissan Skyline, Silvia oder Toyota GT86 bearbeiten wir sämtliche Turbo-Motoren. Von uns importierte Fahrzeuge bekommen stets einen großen Service und werden zulassungsfertig von uns angeboten.\n\nSoftware-Anpassungen und Leistungsmessungen sind neben der Umsetzung kompletter Custom-Builds weitere Spezialgebiete von uns: Wir realisieren individuelle Kundenwünsche von der Softwareoptimierung bis hin zu Komplettumbauten für die Rennstrecke. Sie wollen ein Fahrzeug mit extremer Leistung? Kein Problem! Teilen Sie uns Ihre Wünsche mit und wir erarbeiten eine individuelle Durchführbarkeitsstudie und ein passendes Angebot.\n\nAdresse\nTelgenkamp 20a\nDE-48249 Dülmen\nKontakt\nTel.: +49 (0)2594 917403407\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n17 Jahren\nInternet\nhttps://www.mps-engineering.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

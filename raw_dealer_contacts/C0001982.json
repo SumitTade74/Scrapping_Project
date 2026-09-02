@@ -1,0 +1,138 @@
+{
+  "haendler_id": "C0001982",
+  "slug": "AUTOMOBILEASRHEINE",
+  "url": "https://home.mobile.de/AUTOMOBILEASRHEINE",
+  "deep_scraped": true,
+  "telephone": "+491622490982",
+  "rating_value": "5",
+  "review_count": "17",
+  "vehicle_count": 10,
+  "category_breakdown": {
+    "Pkw\n(10)": 10
+  },
+  "vehicle_count_found": 10,
+  "vehicles": [
+    {
+      "title": "Jaguar F-Type Coupe R AWD 5.0 Kompressor *MOTOR/AUT OK*",
+      "price_raw": "17.950 €",
+      "first_registration": "03/2018",
+      "mileage_km": "61000",
+      "power_kw": "405",
+      "power_hp": "551",
+      "fuel_type": "Benzin",
+      "raw_text": "Jaguar F-Type Coupe R AWD 5.0 Kompressor *MOTOR/AUT OK*\n17.950 €\nFinanzierung ab 191 € mtl.\nBeschädigt • EZ 03/2018 • 61.000 km • 405 kW (551 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Mercedes-Benz B200d CDI *2,1L*AUTOMATIK*PDC*NAVI*AHK*TÜV 06.28",
+      "price_raw": "8.250 €",
+      "first_registration": "08/2016",
+      "mileage_km": "141000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz B200d CDI *2,1L*AUTOMATIK*PDC*NAVI*AHK*TÜV 06.28\n8.250 €\nFinanzierung ab 88 € mtl.\nEZ 08/2016 • 141.000 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Mazda 6 Kombi 2.0 Center-Line",
+      "price_raw": "790 €",
+      "first_registration": "03/2012",
+      "mileage_km": "133000",
+      "power_kw": "114",
+      "power_hp": "155",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 6 Kombi 2.0 Center-Line\n790 €\nFinanzierung ab 15 € mtl.\nBeschädigt • EZ 03/2012 • 133.000 km • 114 kW (155 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Seat Altea XL 1.9 TDI Reference Comfort Klima",
+      "price_raw": "1.650 €",
+      "first_registration": "09/2007",
+      "mileage_km": "177500",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "Seat Altea XL 1.9 TDI Reference Comfort Klima\n1.650 €\nFinanzierung ab 32 € mtl.\nEZ 09/2007 • 177.500 km • 77 kW (105 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Mercedes-Benz C250 d BlueTec *AMG LINE*AUTOMATIK*LED*LEDER*AHK",
+      "price_raw": "9.990 €",
+      "first_registration": "09/2015",
+      "mileage_km": "297500",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C250 d BlueTec *AMG LINE*AUTOMATIK*LED*LEDER*AHK\n9.990 €\nFinanzierung ab 104 € mtl.\nEZ 09/2015 • 297.500 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "BMW 530d GT Gran Turismo *M-PAKET*FACELIFT*PANO*EU6*",
+      "price_raw": "8.750 €",
+      "first_registration": "12/2014",
+      "mileage_km": "286000",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 530d GT Gran Turismo *M-PAKET*FACELIFT*PANO*EU6*\n8.750 €\nFinanzierung ab 93 € mtl.\nEZ 12/2014 • 286.000 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Volvo XC60 2.4 D Momentum AWD *AUTOMATIK*TÜV*AHK*",
+      "price_raw": "7.650 €",
+      "first_registration": "04/2012",
+      "mileage_km": "269000",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo XC60 2.4 D Momentum AWD *AUTOMATIK*TÜV*AHK*\n7.650 €\nFinanzierung ab 82 € mtl.\nEZ 04/2012 • 269.000 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "BMW 530i Touring *M-PAKET*AUTOMATIK*NAVI PROF*2.HAND",
+      "price_raw": "3.990 €",
+      "first_registration": "07/2006",
+      "mileage_km": "326400",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 530i Touring *M-PAKET*AUTOMATIK*NAVI PROF*2.HAND\n3.990 €\nFinanzierung ab 43 € mtl.\nEZ 07/2006 • 326.400 km • 190 kW (258 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "BMW X5 3.0d E53*FACELIFT*SPORTPAKET *3,5 T AHK*LEDER",
+      "price_raw": "3.990 €",
+      "first_registration": "04/2005",
+      "mileage_km": "335000",
+      "power_kw": "160",
+      "power_hp": "218",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X5 3.0d E53*FACELIFT*SPORTPAKET *3,5 T AHK*LEDER\n3.990 €\nFinanzierung ab 42 € mtl.\nEZ 04/2005 • 335.000 km • 160 kW (218 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Audi A8 4.2 tiptronic quattro D2 *TÜV02/28*20\"*XENON*",
+      "price_raw": "5.750 €",
+      "first_registration": "03/2002",
+      "mileage_km": "299500",
+      "power_kw": "228",
+      "power_hp": "310",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A8 4.2 tiptronic quattro D2 *TÜV02/28*20\"*XENON*\n5.750 €\nFinanzierung ab 61 € mtl.\nEZ 03/2002 • 299.500 km • 228 kW (310 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5971 947000625",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5971 947000625"
+    ],
+    "raw_modal_text": "AUTOMOBILE A.S\n5 Sterne\n(17)\nAUTOMOBILE A.S\nAdresse\nVon-Liebig-Straße 3\nDE-48432 Rheine\nKontakt\nTel.: +49 (0)5971 947000625\nWir sprechen\nDeutsch\nBei mobile.de seit\n9 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

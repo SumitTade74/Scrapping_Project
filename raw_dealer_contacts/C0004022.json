@@ -1,0 +1,293 @@
+{
+  "haendler_id": "C0004022",
+  "slug": "HARTMANN-GMBH",
+  "url": "https://home.mobile.de/HARTMANN-GMBH",
+  "deep_scraped": true,
+  "telephone": "+49597196910",
+  "rating_value": "5",
+  "review_count": "35",
+  "vehicle_count": 77,
+  "category_breakdown": {
+    "Pkw\n(75)": 21,
+    "Transporter oder Lkw bis 7,5 t\n(2)": 3
+  },
+  "vehicle_count_found": 24,
+  "vehicles": [
+    {
+      "title": "Mazda 3 2.5L e-SKYACTIV G 140ps 6AT FWD Homura",
+      "price_raw": "25.999 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "10",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nMazda 3 2.5L e-SKYACTIV G 140ps 6AT FWD Homura\n25.999 €¹\nFinanzierung ab 255 € mtl.\nUnfallfrei • Tageszulassung • EZ 06/2026 • 10 km • 103 kW (140 PS) • Benzin\n6,3 l/100km (komb.) • 141 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Scenic IV BLACK Edition TCe 160 GPF",
+      "price_raw": "17.500 €",
+      "first_registration": "06/2020",
+      "mileage_km": "67000",
+      "power_kw": "117",
+      "power_hp": "159",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Scenic IV BLACK Edition TCe 160 GPF\n17.500 €\nFinanzierung ab 172 € mtl.\nUnfallfrei • EZ 06/2020 • 67.000 km • 117 kW (159 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Scenic LIMITED Deluxe BLUE dCi 120",
+      "price_raw": "13.490 €¹",
+      "first_registration": "09/2020",
+      "mileage_km": "76484",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Scenic LIMITED Deluxe BLUE dCi 120\n13.490 €¹\nFinanzierung ab 132 € mtl.\nUnfallfrei • EZ 09/2020 • 76.484 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Captur INTENS TCe 140",
+      "price_raw": "15.350 €",
+      "first_registration": "12/2021",
+      "mileage_km": "52000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Captur INTENS TCe 140\n15.350 €\nFinanzierung ab 151 € mtl.\nUnfallfrei • EZ 12/2021 • 52.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Captur II INTENS TCe 140",
+      "price_raw": "15.350 €¹",
+      "first_registration": "11/2021",
+      "mileage_km": "47667",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Captur II INTENS TCe 140\n15.350 €¹\nFinanzierung ab 151 € mtl.\nUnfallfrei • EZ 11/2021 • 47.667 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Captur II R.S. LINE TCe 140",
+      "price_raw": "17.500 €",
+      "first_registration": "04/2022",
+      "mileage_km": "46722",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Captur II R.S. LINE TCe 140\n17.500 €\nFinanzierung ab 172 € mtl.\nUnfallfrei • EZ 04/2022 • 46.722 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Megane IV Techno BLUE dCi 115",
+      "price_raw": "14.490 €¹",
+      "first_registration": "10/2023",
+      "mileage_km": "93593",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Megane IV Techno BLUE dCi 115\n14.490 €¹\nFinanzierung ab 142 € mtl.\nUnfallfrei • EZ 10/2023 • 93.593 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Kadjar TECHNO TCe 160 EDC",
+      "price_raw": "22.498 €¹",
+      "first_registration": "08/2022",
+      "mileage_km": "29852",
+      "power_kw": "116",
+      "power_hp": "158",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Kadjar TECHNO TCe 160 EDC\n22.498 €¹\nFinanzierung ab 220 € mtl.\nUnfallfrei • EZ 08/2022 • 29.852 km • 116 kW (158 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Kadjar TECHNO TCe 160 EDC",
+      "price_raw": "22.498 €¹",
+      "first_registration": "09/2022",
+      "mileage_km": "29244",
+      "power_kw": "116",
+      "power_hp": "158",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Kadjar TECHNO TCe 160 EDC\n22.498 €¹\nFinanzierung ab 220 € mtl.\nUnfallfrei • EZ 09/2022 • 29.244 km • 116 kW (158 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Kadjar TECHNO TCe 160 EDC",
+      "price_raw": "22.498 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "26472",
+      "power_kw": "116",
+      "power_hp": "158",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Kadjar TECHNO TCe 160 EDC\n22.498 €¹\nFinanzierung ab 220 € mtl.\nUnfallfrei • EZ 06/2022 • 26.472 km • 116 kW (158 PS) • Benzin\nGanzjahresreifen\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Fiat 500",
+      "price_raw": "11.490 €",
+      "first_registration": "09/2019",
+      "mileage_km": "16555",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Fiat 500\n11.490 €\nFinanzierung ab 113 € mtl.\nUnfallfrei • EZ 09/2019 • 16.555 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Clio V Evolution SCe 65",
+      "price_raw": "14.750 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "30901",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio V Evolution SCe 65\n14.750 €¹\nFinanzierung ab 145 € mtl.\nUnfallfrei • EZ 04/2024 • 30.901 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Captur EDITION ONE E-TECH Plug-in 160",
+      "price_raw": "16.990 €¹",
+      "first_registration": "12/2020",
+      "mileage_km": "43081",
+      "power_kw": "117",
+      "power_hp": "159",
+      "fuel_type": "Hybrid",
+      "raw_text": "Renault Captur EDITION ONE E-TECH Plug-in 160\n16.990 €¹\nFinanzierung ab 167 € mtl.\nUnfallfrei • EZ 12/2020 • 43.081 km • 117 kW (159 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Captur Techno TCe 90",
+      "price_raw": "17.390 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "16139",
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Captur Techno TCe 90\n17.390 €¹\nFinanzierung ab 170 € mtl.\nUnfallfrei • EZ 11/2022 • 16.139 km • 67 kW (91 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Clio Evolution SCe 65",
+      "price_raw": "13.390 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "21530",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio Evolution SCe 65\n13.390 €¹\nFinanzierung ab 131 € mtl.\nUnfallfrei • EZ 03/2023 • 21.530 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Mazda 3 2.0L e-SKYACTIV X 186ps 6AT FWD Exclusive-line",
+      "price_raw": "24.490 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "18911",
+      "power_kw": "137",
+      "power_hp": "186",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 3 2.0L e-SKYACTIV X 186ps 6AT FWD Exclusive-line\n24.490 €¹\nFinanzierung ab 240 € mtl.\nUnfallfrei • EZ 04/2024 • 18.911 km • 137 kW (186 PS) • Benzin\nDesign Paket\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Captur Techno TCe 90",
+      "price_raw": "17.490 €¹",
+      "first_registration": "12/2023",
+      "mileage_km": "20342",
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Captur Techno TCe 90\n17.490 €¹\nFinanzierung ab 171 € mtl.\nUnfallfrei • EZ 12/2023 • 20.342 km • 67 kW (91 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Clio V Equilibre SCe 65",
+      "price_raw": "13.890 €¹",
+      "first_registration": "12/2023",
+      "mileage_km": "18703",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio V Equilibre SCe 65\n13.890 €¹\nFinanzierung ab 136 € mtl.\nUnfallfrei • EZ 12/2023 • 18.703 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Arkana EVOLUTION Mild Hybrid 140 EDC",
+      "price_raw": "22.990 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "16948",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Hybrid",
+      "raw_text": "Renault Arkana EVOLUTION Mild Hybrid 140 EDC\n22.990 €¹\nFinanzierung ab 225 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 07/2025 • 16.948 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Captur II INTENS E-TECH Plug-in 160",
+      "price_raw": "16.490 €",
+      "first_registration": "06/2021",
+      "mileage_km": "30301",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Hybrid",
+      "raw_text": "Renault Captur II INTENS E-TECH Plug-in 160\n16.490 €\nFinanzierung ab 162 € mtl.\nUnfallfrei • EZ 06/2021 • 30.301 km • 68 kW (92 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Captur II Techno TCe 90",
+      "price_raw": "18.390 €¹",
+      "first_registration": "12/2023",
+      "mileage_km": "5759",
+      "power_kw": "67",
+      "power_hp": "91",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Captur II Techno TCe 90\n18.390 €¹\nFinanzierung ab 180 € mtl.\nUnfallfrei • EZ 12/2023 • 5.759 km • 67 kW (91 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(75)"
+    },
+    {
+      "title": "Renault Captur INTENS TCe 140",
+      "price_raw": "15.350 €",
+      "first_registration": "12/2021",
+      "mileage_km": "52000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nRenault Captur INTENS TCe 140\n15.350 €\nFinanzierung ab 151 € mtl.\nUnfallfrei • EZ 12/2021 • 52.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    },
+    {
+      "title": "Renault Trafic Lkw Komfort L1H1 3,0t Blue dCi 130",
+      "price_raw": "25.714 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Trafic Lkw Komfort L1H1 3,0t Blue dCi 130\n25.714 € (Netto)¹\n30.600 € (Brutto)\nFinanzierung ab 325 € mtl.\nNeufahrzeug • Kastenwagen • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    },
+    {
+      "title": "Renault Master Kastenwagen FWD extra L2H2 3,5t Blue dCi",
+      "price_raw": "29.319 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Master Kastenwagen FWD extra L2H2 3,5t Blue dCi\n29.319 € (Netto)¹\n34.890 € (Brutto)\nFinanzierung ab 370 € mtl.\nNeufahrzeug • Kastenwagen • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5971 947438822",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5971 947438822"
+    ],
+    "raw_modal_text": "Autohaus Hartmann GmbH\n5 Sterne\n(35)\nAutowelt Hartmann\nWillkommen bei Renault & Dacia in Rheine\n\nRenault-Händler\n\nDacia-Händler\n\nAdresse\nEdisonstr. 6\nDE-48432 Rheine\nKontakt\nTel.: +49 (0)5971 947438822\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n19 Jahren\nInternet\nhttps://www.autowelt-hartmann.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

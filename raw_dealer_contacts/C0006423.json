@@ -1,0 +1,328 @@
+{
+  "haendler_id": "C0006423",
+  "slug": "TEUTOHANDELSGMBH",
+  "url": "https://home.mobile.de/TEUTOHANDELSGMBH",
+  "deep_scraped": true,
+  "telephone": "+4952319486582",
+  "rating_value": "4.8",
+  "review_count": "6",
+  "vehicle_count": 27,
+  "category_breakdown": {
+    "Baumaschine\n(14)": 14,
+    "Transporter oder Lkw bis 7,5 t\n(8)": 8,
+    "Pkw\n(3)": 3,
+    "Anhänger\n(2)": 2
+  },
+  "vehicle_count_found": 27,
+  "vehicles": [
+    {
+      "title": "NEUWacker Neuson EW100 3x Löffel !!!",
+      "price_raw": "38.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "NEUWacker Neuson EW100 3x Löffel !!!\n38.900 € (Netto)¹\n46.291 € (Brutto)\nMobilbagger • BJ 2017 • 10.770 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(14)"
+    },
+    {
+      "title": "Yanmar Vio 38",
+      "price_raw": "16.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Yanmar Vio 38\n16.900 € (Netto)¹\n20.111 € (Brutto)\nMini-/Kompaktbagger • BJ 2014 • 5.640 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(14)"
+    },
+    {
+      "title": "Hamm 3307 HT",
+      "price_raw": "26.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hamm 3307 HT\n26.900 € (Netto)¹\n32.011 € (Brutto)\nWalzen • BJ 2007 • 4.170 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(14)"
+    },
+    {
+      "title": "Atlas AR 65",
+      "price_raw": "23.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Atlas AR 65\n23.900 € (Netto)¹\n28.441 € (Brutto)\nRadlader • BJ 2014 • 7.440 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(14)"
+    },
+    {
+      "title": "Andere Kawasaki 85Z 2",
+      "price_raw": "13.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere Kawasaki 85Z 2\n13.900 € (Netto)¹\n16.541 € (Brutto)\nRadlader • BJ 1999\nKontakt\nParken",
+      "category_label": "Baumaschine\n(14)"
+    },
+    {
+      "title": "Wacker Neuson 1703 RD 3x Löffel",
+      "price_raw": "9.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Wacker Neuson 1703 RD 3x Löffel\n9.900 € (Netto)¹\n11.781 € (Brutto)\nMobilbagger • BJ 2011 • 6.570 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(14)"
+    },
+    {
+      "title": "Liebherr A918",
+      "price_raw": "58.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Liebherr A918\n58.900 € (Netto)¹\n70.091 € (Brutto)\nMobilbagger • BJ 2015 • 10.570 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(14)"
+    },
+    {
+      "title": "Hitachi ZX170W-6",
+      "price_raw": "53.500 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hitachi ZX170W-6\n53.500 € (Netto)¹\n63.665 € (Brutto)\nMobilbagger • BJ 2017 • 9.130 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(14)"
+    },
+    {
+      "title": "Komatsu PC240NLC-10",
+      "price_raw": "37.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Komatsu PC240NLC-10\n37.900 € (Netto)¹\n45.101 € (Brutto)\nKettenbagger • BJ 2015 • 15.300 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(14)"
+    },
+    {
+      "title": "CAT CB-535B",
+      "price_raw": "22.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "CAT CB-535B\n22.900 € (Netto)¹\n27.251 € (Brutto)\nWalzen • BJ 1999 • 7.540 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(14)"
+    },
+    {
+      "title": "Bobcat E34",
+      "price_raw": "22.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Bobcat E34\n22.900 € (Netto)¹\n27.251 € (Brutto)\nMini-/Kompaktbagger • BJ 2019 • 2.355 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(14)"
+    },
+    {
+      "title": "Komatsu WA70",
+      "price_raw": "15.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Komatsu WA70\n15.900 € (Netto)¹\n18.921 € (Brutto)\nRadlader • BJ 2013 • 6.210 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(14)"
+    },
+    {
+      "title": "New Holland W270B",
+      "price_raw": "21.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "New Holland W270B\n21.900 € (Netto)¹\n26.061 € (Brutto)\nRadlader • BJ 2008 • 9.800 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(14)"
+    },
+    {
+      "title": "Bobcat L75",
+      "price_raw": "45.900 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Bobcat L75\n45.900 € (Netto)¹\n54.621 € (Brutto)\nRadlader • BJ 2023 • 23 Betriebsstd.\nKontakt\nParken",
+      "category_label": "Baumaschine\n(14)"
+    },
+    {
+      "title": "Volkswagen T6 Transporter Kasten-Kombi Kombi",
+      "price_raw": "8.900 € (Netto)¹",
+      "first_registration": "06/2017",
+      "mileage_km": "153750",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6 Transporter Kasten-Kombi Kombi\n8.900 € (Netto)¹\n10.591 € (Brutto)\nFinanzierung ab 113 € mtl.\nKombi, Kleinbus bis 9 Sitze • EZ 06/2017 • 153.750 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Unimog 1250",
+      "price_raw": "12.900 € (Netto)¹",
+      "first_registration": "07/1987",
+      "mileage_km": "192500",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Diesel",
+      "raw_text": "Unimog 1250\n12.900 € (Netto)¹\n15.351 € (Brutto)\nFinanzierung ab 163 € mtl.\nAndere Transporter/Lkw bis 7,5 t • EZ 07/1987 • 192.500 km • 92 kW (125 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Ford Transit Pritsche 350 L3 Doppelkabine Trend",
+      "price_raw": "7.500 € (Netto)¹",
+      "first_registration": "05/2018",
+      "mileage_km": "185800",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Pritsche 350 L3 Doppelkabine Trend\n7.500 € (Netto)¹\n8.925 € (Brutto)\nFinanzierung ab 95 € mtl.\nBeschädigt • Pritsche • EZ 05/2018 • 185.800 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Unimog 1450 427/20",
+      "price_raw": "13.900 € (Netto)¹",
+      "first_registration": "09/1988",
+      "mileage_km": "214962",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Unimog 1450 427/20\n13.900 € (Netto)¹\n16.541 € (Brutto)\nFinanzierung ab 176 € mtl.\nAndere Transporter/Lkw bis 7,5 t • EZ 09/1988 • 214.962 km • 100 kW (136 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Peugeot Expert Kasten L1H1 Kasten",
+      "price_raw": "3.650 € (Netto)¹",
+      "first_registration": "12/2015",
+      "mileage_km": "159800",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot Expert Kasten L1H1 Kasten\n3.650 € (Netto)¹\n4.344 € (Brutto)\nFinanzierung ab 47 € mtl.\nKastenwagen • EZ 12/2015 • 159.800 km • 66 kW (90 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Opel Movano B Pritsche 3,20m !!",
+      "price_raw": "8.700 € (Netto)¹",
+      "first_registration": "10/2016",
+      "mileage_km": "116000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Movano B Pritsche 3,20m !!\n8.700 € (Netto)¹\n10.353 € (Brutto)\nPritsche • EZ 10/2016 • 116.000 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Opel Movano B Pritsche L3 3,20m Pritsche",
+      "price_raw": "8.900 € (Netto)¹",
+      "first_registration": "01/2016",
+      "mileage_km": "120200",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Movano B Pritsche L3 3,20m Pritsche\n8.900 € (Netto)¹\n10.591 € (Brutto)\nPritsche • EZ 01/2016 • 120.200 km • 92 kW (125 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Renault Master Bühnen, Promotion , Messefahrzeug",
+      "price_raw": "26.900 € (Netto)¹",
+      "first_registration": "04/2007",
+      "mileage_km": "220000",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Master Bühnen, Promotion , Messefahrzeug\n26.900 € (Netto)¹\n32.011 € (Brutto)\nFinanzierung ab 340 € mtl.\nVerkaufsaufbau • EZ 04/2007 • 220.000 km • 107 kW (145 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Audi Q5 40 TDI quattro",
+      "price_raw": "27.950 €¹",
+      "first_registration": "08/2023",
+      "mileage_km": "117622",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q5 40 TDI quattro\n27.950 €¹\nFinanzierung ab 297 € mtl.\nUnfallfrei • EZ 08/2023 • 117.622 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Ford Transit Connect Kombi lang Trend",
+      "price_raw": "6.900 €¹",
+      "first_registration": "05/2017",
+      "mileage_km": "236040",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Connect Kombi lang Trend\n6.900 €¹\nFinanzierung ab 74 € mtl.\nUnfallfrei • EZ 05/2017 • 236.040 km • 74 kW (101 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Mercedes-Benz CL 500",
+      "price_raw": "8.900 €",
+      "first_registration": "08/1993",
+      "mileage_km": "262580",
+      "power_kw": "235",
+      "power_hp": "320",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CL 500\n8.900 €\nFinanzierung ab 95 € mtl.\nUnfallfrei • EZ 08/1993 • 262.580 km • 235 kW (320 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "NEUBlomenröhr 663 mit 2x Rampen Top Zustand !!",
+      "price_raw": "8.900 € (Netto)¹",
+      "first_registration": "10/2007",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "NEUBlomenröhr 663 mit 2x Rampen Top Zustand !!\n8.900 € (Netto)¹\n10.591 € (Brutto)\nTieflader • Bis 11.000 kg • EZ 10/2007\nKontakt\nParken",
+      "category_label": "Anhänger\n(2)"
+    },
+    {
+      "title": "Goldhofer TU3-24/80",
+      "price_raw": "12.900 € (Netto)¹",
+      "first_registration": "10/2004",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Goldhofer TU3-24/80\n12.900 € (Netto)¹\n15.351 € (Brutto)\nTieflader • Bis 24.000 kg • EZ 10/2004\nKontakt\nParken",
+      "category_label": "Anhänger\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5231 568083108",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5231 568083108"
+    ],
+    "raw_modal_text": "Teuto Handels GmbH\n4.8 Sterne\n(6)\nTeuto Handels GmbH\nAdresse\nLise-Meitner-Strasse 12\nDE-32760 Detmold\nKontakt\nTel.: +49 (0)5231 568083108\nWir sprechen\nDeutsch\nBei mobile.de seit\n6 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

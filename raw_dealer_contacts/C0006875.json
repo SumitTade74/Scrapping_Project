@@ -1,0 +1,193 @@
+{
+  "haendler_id": "C0006875",
+  "slug": "ZWEIRADBROCKMEYER",
+  "url": "https://home.mobile.de/ZWEIRADBROCKMEYER",
+  "deep_scraped": true,
+  "telephone": "+4952251493",
+  "rating_value": "4.7",
+  "review_count": "48",
+  "vehicle_count": 14,
+  "category_breakdown": {
+    "Motorrad\n(14)": 15
+  },
+  "vehicle_count_found": 15,
+  "vehicles": [
+    {
+      "title": "Honda Forza 125",
+      "price_raw": "6.399 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "11",
+      "power_hp": "15",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nHonda Forza 125\n6.399 €¹\nFinanzierung ab 68 € mtl.\nNeufahrzeug • Roller/Scooter • 11 kW (15 PS) • 125 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(14)"
+    },
+    {
+      "title": "Yamaha MT09 SP",
+      "price_raw": "10.790 €",
+      "first_registration": "08/2021",
+      "mileage_km": "3400",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha MT09 SP\n10.790 €\nFinanzierung ab 115 € mtl.\nNaked Bike • EZ 08/2021 • 3.400 km • 88 kW (120 PS) • 890 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(14)"
+    },
+    {
+      "title": "Kawasaki Z650 ABS",
+      "price_raw": "6.490 €",
+      "first_registration": "03/2021",
+      "mileage_km": "3022",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Kawasaki Z650 ABS\n6.490 €\nFinanzierung ab 69 € mtl.\nNaked Bike • EZ 03/2021 • 3.022 km • 50 kW (68 PS) • 649 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(14)"
+    },
+    {
+      "title": "Honda CB500X",
+      "price_raw": "4.890 €",
+      "first_registration": "08/2023",
+      "mileage_km": "11487",
+      "power_kw": "35",
+      "power_hp": "48",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CB500X\n4.890 €\nFinanzierung ab 52 € mtl.\nEnduro/Reiseenduro • EZ 08/2023 • 11.487 km • 35 kW (48 PS) • 471 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(14)"
+    },
+    {
+      "title": "Honda Forza 125",
+      "price_raw": "4.199 €",
+      "first_registration": "08/2022",
+      "mileage_km": "4840",
+      "power_kw": "10",
+      "power_hp": "14",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda Forza 125\n4.199 €\nFinanzierung ab 45 € mtl.\nRoller/Scooter • EZ 08/2022 • 4.840 km • 10 kW (14 PS) • 125 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(14)"
+    },
+    {
+      "title": "Honda Forza 125",
+      "price_raw": "5.100 €",
+      "first_registration": "06/2024",
+      "mileage_km": "5640",
+      "power_kw": "11",
+      "power_hp": "15",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda Forza 125\n5.100 €\nFinanzierung ab 55 € mtl.\nRoller/Scooter • EZ 06/2024 • 5.640 km • 11 kW (15 PS) • 125 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(14)"
+    },
+    {
+      "title": "Honda CRF1100 Adventure Sports DCT ES",
+      "price_raw": "17.590 €",
+      "first_registration": "01/2026",
+      "mileage_km": "800",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CRF1100 Adventure Sports DCT ES\n17.590 €\nFinanzierung ab 187 € mtl.\nEnduro/Reiseenduro • EZ 01/2026 • 800 km • 75 kW (102 PS) • 1.084 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(14)"
+    },
+    {
+      "title": "Aprilia SR GT125",
+      "price_raw": "3.150 €",
+      "first_registration": "04/2024",
+      "mileage_km": "1965",
+      "power_kw": "11",
+      "power_hp": "15",
+      "fuel_type": "Benzin",
+      "raw_text": "Aprilia SR GT125\n3.150 €\nFinanzierung ab 34 € mtl.\nRoller/Scooter • EZ 04/2024 • 1.965 km • 11 kW (15 PS) • 125 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(14)"
+    },
+    {
+      "title": "Honda CB650 R",
+      "price_raw": "8.990 €¹",
+      "first_registration": "04/2026",
+      "mileage_km": "0",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CB650 R\n8.990 €¹\nFinanzierung ab 94 € mtl.\nNaked Bike • EZ 04/2026 • 0 km • 70 kW (95 PS) • 650 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(14)"
+    },
+    {
+      "title": "Honda CB750 Hornet",
+      "price_raw": "7.599 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "0",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CB750 Hornet\n7.599 €¹\nFinanzierung ab 79 € mtl.\nNaked Bike • EZ 05/2026 • 0 km • 68 kW (92 PS) • 755 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(14)"
+    },
+    {
+      "title": "Royal Enfield Himalayan 452 Tubeless",
+      "price_raw": "5.950 €",
+      "first_registration": "06/2026",
+      "mileage_km": "1444",
+      "power_kw": "29",
+      "power_hp": "39",
+      "fuel_type": "Benzin",
+      "raw_text": "Royal Enfield Himalayan 452 Tubeless\n5.950 €\nFinanzierung ab 64 € mtl.\nEnduro/Reiseenduro • EZ 06/2026 • 1.444 km • 29 kW (39 PS) • 452 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(14)"
+    },
+    {
+      "title": "Ducati 900 Super Sport",
+      "price_raw": "29.990 €",
+      "first_registration": "12/1976",
+      "mileage_km": "45758",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Ducati 900 Super Sport\n29.990 €\nFinanzierung ab 318 € mtl.\nSportler/Supersportler • EZ 12/1976 • 45.758 km • 51 kW (69 PS) • 854 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(14)"
+    },
+    {
+      "title": "Honda CRF1100 Adventure Sports E Fahrwerk",
+      "price_raw": "20.119 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CRF1100 Adventure Sports E Fahrwerk\n20.119 €¹\nFinanzierung ab 214 € mtl.\nNeufahrzeug • Enduro/Reiseenduro • 75 kW (102 PS) • 1.084 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(14)"
+    },
+    {
+      "title": "Honda X-ADV \"SPECIAL EDITION\" 2026 NEU",
+      "price_raw": "14.489 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "43",
+      "power_hp": "58",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda X-ADV \"SPECIAL EDITION\" 2026 NEU\n14.489 €\nFinanzierung ab 154 € mtl.\nNeufahrzeug • Roller/Scooter • 43 kW (58 PS) • 745 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(14)"
+    },
+    {
+      "title": "Honda Forza 125",
+      "price_raw": "6.399 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "11",
+      "power_hp": "15",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda Forza 125\n6.399 €¹\nFinanzierung ab 68 € mtl.\nNeufahrzeug • Roller/Scooter • 11 kW (15 PS) • 125 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(14)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5225 8995030",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5225 8995030"
+    ],
+    "raw_modal_text": "Zweirad Brockmeyer GmbH\n4.7 Sterne\n(48)\nZweirad Brockmeyer GmbH\nDein Honda-Vertragshändler für Ostwestfalen\nWerkstatt\n\nIn unserer Meisterwerkstatt ist dein Motorrad gut aufgehoben. Inspektionen, Umbauten, Leistungsänderungen und Restaurationen sind nur einige unserer Leistungen\n\nFahrzeugverkauf\n\nWir beraten dich gerne! Egal ob Neu- oder Gebrauchtfahrzeug: Bei uns findest du das richtige Zweirad für dich. Auch verschiedene Finanzierungs- und Versicherungsdienstleistungen gehören zu unseren Leistungen.\n\nAdresse\nLange Straße 19\nDE-32139 Spenge\nKontakt\nTel.: +49 (0)5225 8995030\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n20 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

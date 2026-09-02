@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0001212",
+  "slug": "AUTOHAUS-BELDA",
+  "url": "https://home.mobile.de/AUTOHAUS-BELDA",
+  "deep_scraped": true,
+  "telephone": "+490290280810",
+  "rating_value": "4.9",
+  "review_count": "91",
+  "vehicle_count": 106,
+  "category_breakdown": {
+    "Pkw\n(106)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Mazda CX-5 Advantage 2WD 2.2 SKYACTIV-D",
+      "price_raw": "26.990 €",
+      "first_registration": "09/2023",
+      "mileage_km": "36306",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nMazda CX-5 Advantage 2WD 2.2 SKYACTIV-D\n26.990 €\nFinanzierung ab 217 € mtl.\nUnfallfrei • EZ 09/2023 • 36.306 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen Golf VII GTI Performance 2.0 TSI DSG AHK Navi DC",
+      "price_raw": "24.550 €",
+      "first_registration": "03/2019",
+      "mileage_km": "82419",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VII GTI Performance 2.0 TSI DSG AHK Navi DC\n24.550 €\nFinanzierung ab 197 € mtl.\nUnfallfrei • EZ 03/2019 • 82.419 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Mercedes-Benz A 180 Urban BlueEfficiency Navi Bluetooth PDC SH",
+      "price_raw": "14.490 €",
+      "first_registration": "01/2017",
+      "mileage_km": "98738",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 180 Urban BlueEfficiency Navi Bluetooth PDC SH\n14.490 €\nFinanzierung ab 117 € mtl.\nUnfallfrei • EZ 01/2017 • 98.738 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen Golf GTI 2.0 TSI DSG LED Navi Leder Sitzheizung",
+      "price_raw": "21.970 €",
+      "first_registration": "09/2017",
+      "mileage_km": "62474",
+      "power_kw": "169",
+      "power_hp": "230",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf GTI 2.0 TSI DSG LED Navi Leder Sitzheizung\n21.970 €\nFinanzierung ab 177 € mtl.\nEZ 09/2017 • 62.474 km • 169 kW (230 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen Touran IQ.DRIVE 1.5 TSI DSG ACC Navi 7-Sitzer PD",
+      "price_raw": "22.750 €",
+      "first_registration": "07/2019",
+      "mileage_km": "89500",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran IQ.DRIVE 1.5 TSI DSG ACC Navi 7-Sitzer PD\n22.750 €\nFinanzierung ab 183 € mtl.\nUnfallfrei • EZ 07/2019 • 89.500 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen Tiguan Highline 2.0 TSI 4MOTION DSG Navi LED Blu",
+      "price_raw": "22.990 €",
+      "first_registration": "10/2019",
+      "mileage_km": "89159",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Highline 2.0 TSI 4MOTION DSG Navi LED Blu\n22.990 €\nFinanzierung ab 185 € mtl.\nUnfallfrei • EZ 10/2019 • 89.159 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen T-Roc Style 1.0 TSI OPF AHK Navi Rückfahrkamera",
+      "price_raw": "19.790 €",
+      "first_registration": "08/2020",
+      "mileage_km": "86823",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc Style 1.0 TSI OPF AHK Navi Rückfahrkamera\n19.790 €\nFinanzierung ab 159 € mtl.\nUnfallfrei • EZ 08/2020 • 86.823 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Active 1.5 TSI LED Navi Climatronic Si",
+      "price_raw": "16.970 €",
+      "first_registration": "01/2022",
+      "mileage_km": "97304",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Active 1.5 TSI LED Navi Climatronic Si\n16.970 €\nFinanzierung ab 137 € mtl.\nEZ 01/2022 • 97.304 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen Touareg 4Motion V6 Atmosphere 3.0 TDI LED Leder",
+      "price_raw": "37.990 €",
+      "first_registration": "08/2019",
+      "mileage_km": "82359",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Touareg 4Motion V6 Atmosphere 3.0 TDI LED Leder\n37.990 €\nFinanzierung ab 305 € mtl.\nEZ 08/2019 • 82.359 km • 170 kW (231 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen T-Cross Active 1.0 TSI Navi Climatronic ACC",
+      "price_raw": "15.790 €",
+      "first_registration": "07/2021",
+      "mileage_km": "88780",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross Active 1.0 TSI Navi Climatronic ACC\n15.790 €\nFinanzierung ab 127 € mtl.\nUnfallfrei • EZ 07/2021 • 88.780 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen T-Cross United 1.0 TSI Climatronic Sitzheizung A",
+      "price_raw": "14.970 €",
+      "first_registration": "12/2020",
+      "mileage_km": "75779",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross United 1.0 TSI Climatronic Sitzheizung A\n14.970 €\nFinanzierung ab 121 € mtl.\nUnfallfrei • EZ 12/2020 • 75.779 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Active 1.5 TSI LED Navi ACC Climatroni",
+      "price_raw": "19.990 €",
+      "first_registration": "07/2021",
+      "mileage_km": "52363",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Active 1.5 TSI LED Navi ACC Climatroni\n19.990 €\nFinanzierung ab 161 € mtl.\nUnfallfrei • EZ 07/2021 • 52.363 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen Golf VIII United 1.5 TSI BMT Alu 18 Navi PDC SHZ",
+      "price_raw": "23.850 €",
+      "first_registration": "11/2020",
+      "mileage_km": "45260",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII United 1.5 TSI BMT Alu 18 Navi PDC SHZ\n23.850 €\nFinanzierung ab 192 € mtl.\nUnfallfrei • EZ 11/2020 • 45.260 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen Tiguan Elegance 2.0 TDI 4Motion DSG IQ Light Nav",
+      "price_raw": "31.990 €",
+      "first_registration": "03/2021",
+      "mileage_km": "82381",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan Elegance 2.0 TDI 4Motion DSG IQ Light Nav\n31.990 €\nFinanzierung ab 257 € mtl.\nUnfallfrei • EZ 03/2021 • 82.381 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen T-Cross Style 1.0 TSI DSG",
+      "price_raw": "19.750 €",
+      "first_registration": "03/2020",
+      "mileage_km": "54900",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Cross Style 1.0 TSI DSG\n19.750 €\nFinanzierung ab 159 € mtl.\nUnfallfrei • EZ 03/2020 • 54.900 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen Golf Variant VIII 2.0 TDI LED Navi Climatronic S",
+      "price_raw": "17.650 €¹",
+      "first_registration": "09/2021",
+      "mileage_km": "104100",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf Variant VIII 2.0 TDI LED Navi Climatronic S\n17.650 €¹\nFinanzierung ab 142 € mtl.\nEZ 09/2021 • 104.100 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Life 2.0 TDI SCR 110kW 7-Gang DSG",
+      "price_raw": "19.970 €",
+      "first_registration": "05/2022",
+      "mileage_km": "92455",
+      "power_kw": "110",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VIII Life 2.0 TDI SCR 110kW 7-Gang DSG\n19.970 €\nFinanzierung ab 161 € mtl.\nUnfallfrei • EZ 05/2022 • 92.455 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen Tiguan Allspace United 4Motion 2.0 TDI DSG LED N",
+      "price_raw": "24.990 €¹",
+      "first_registration": "02/2021",
+      "mileage_km": "105211",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan Allspace United 4Motion 2.0 TDI DSG LED N\n24.990 €¹\nFinanzierung ab 201 € mtl.\nUnfallfrei • EZ 02/2021 • 105.211 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "NEUVolkswagen T-Roc Style 1.5 TSI DSG AHK Navi Panorama DCC",
+      "price_raw": "23.990 €",
+      "first_registration": "05/2022",
+      "mileage_km": "60714",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUVolkswagen T-Roc Style 1.5 TSI DSG AHK Navi Panorama DCC\n23.990 €\nFinanzierung ab 193 € mtl.\nUnfallfrei • EZ 05/2022 • 60.714 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen T-Roc R-Line 1.0 TSI LED Black Style 17 Zoll Nav",
+      "price_raw": "22.390 €¹",
+      "first_registration": "08/2022",
+      "mileage_km": "64249",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen T-Roc R-Line 1.0 TSI LED Black Style 17 Zoll Nav\n22.390 €¹\nFinanzierung ab 180 € mtl.\nUnfallfrei • EZ 08/2022 • 64.249 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    },
+    {
+      "title": "Volkswagen Passat Variant Elegance 1.5 TSI DSG R-Line Leder",
+      "price_raw": "19.690 €",
+      "first_registration": "10/2020",
+      "mileage_km": "132831",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Passat Variant Elegance 1.5 TSI DSG R-Line Leder\n19.690 €\nFinanzierung ab 158 € mtl.\nUnfallfrei • EZ 10/2020 • 132.831 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(106)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2902 605307069",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2902 605307069"
+    ],
+    "raw_modal_text": "RK Autowelt Belda GmbH\n4.9 Sterne\n(91)\nRK Autowelt Belda GmbH\nRK Autowelt Belda GmbH\n\nVW-Vertragshändler, VW-Nutzfahrzeug und Audi-Service Vertragspartner, Skoda Servicepartner\n\nAdresse\nLanfer 65\nDE-59581 Warstein-Belecke\nKontakt\nTel.: +49 (0)2902 605307069\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n25 Jahren\nInternet\nhttps://www.rk-autowelt.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

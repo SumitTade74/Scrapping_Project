@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0003064",
+  "slug": "CMAUTOMOBILERahden",
+  "url": "https://home.mobile.de/CMAUTOMOBILERahden",
+  "deep_scraped": true,
+  "telephone": "+491704012927",
+  "rating_value": "5",
+  "review_count": "1",
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Opel Astra K 1.4 TURBO - CARPLAY - AHK - SCHECKHEFT",
+      "price_raw": "11.490 €",
+      "first_registration": "12/2018",
+      "mileage_km": "77180",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra K 1.4 TURBO - CARPLAY - AHK - SCHECKHEFT\n11.490 €\nFinanzierung ab 122 € mtl.\nUnfallfrei • EZ 12/2018 • 77.180 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Dacia Dokker Essentiel",
+      "price_raw": "3.480 €",
+      "first_registration": "05/2016",
+      "mileage_km": "120333",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "Dacia Dokker Essentiel\n3.480 €\nFinanzierung ab 37 € mtl.\nUnfallfrei • EZ 05/2016 • 120.333 km • 75 kW (102 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Opel Astra J 1.4 TURBO - TÜV NEU - 8 FACH - TEMPOMAT",
+      "price_raw": "4.890 €",
+      "first_registration": "07/2010",
+      "mileage_km": "138759",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra J 1.4 TURBO - TÜV NEU - 8 FACH - TEMPOMAT\n4.890 €\nFinanzierung ab 52 € mtl.\nUnfallfrei • EZ 07/2010 • 138.759 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5771 857916400",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5771 857916400"
+    ],
+    "raw_modal_text": "C&M AUTOMOBILE\n5 Sterne\n(1)\nC&M AUTOMOBILE\nAdresse\nAm Freibad 27\nDE-32369 Rahden\nKontakt\nTel.: +49 (0)5771 857916400\nWir sprechen\nDeutsch, Türkçe, English\nBei mobile.de seit\n6 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

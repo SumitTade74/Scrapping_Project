@@ -1,0 +1,27 @@
+{
+  "haendler_id": "C0001163",
+  "slug": "AUTOHANDELHAMDOUNE",
+  "url": "https://home.mobile.de/AUTOHANDELHAMDOUNE",
+  "deep_scraped": true,
+  "telephone": "+4915123579180",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 1512 3579180",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 1512 3579180"
+    ],
+    "raw_modal_text": "Euro automobile\nAutohandel Hamdoune\nAdresse\nBremer Str. 5\nDE-59557 Lippstadt\nKontakt\nTel.: +49 1512 3579180\nTel. 2: +49 1512 3579180\nMobil: +49 1512 3579180\nWir sprechen\nDeutsch\nBei mobile.de seit\n7 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

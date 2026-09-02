@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0005768",
+  "slug": "RadiAutoUG",
+  "url": "https://home.mobile.de/RadiAutoUG",
+  "deep_scraped": true,
+  "telephone": "+491775555884",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Peugeot 308 Allure*NAVI*TOTWINKEL*KAMERA*PDC*XENON*LED*",
+      "price_raw": "5.990 €",
+      "first_registration": "04/2016",
+      "mileage_km": "149000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 308 Allure*NAVI*TOTWINKEL*KAMERA*PDC*XENON*LED*\n5.990 €\nFinanzierung ab 64 € mtl.\nUnfallfrei • EZ 04/2016 • 149.000 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2162 3619998",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2162 3619998"
+    ],
+    "raw_modal_text": "Radi Auto UG\nRadi Auto UG\nAdresse\nTÖNISVORSTER STRAßE 75\nDE-41749 Viersen\nKontakt\nTel.: +49 (0)2162 3619998\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Monat\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,83 @@
+{
+  "haendler_id": "C0004385",
+  "slug": "JSTSengerGmbHAhlen",
+  "url": "https://home.mobile.de/JSTSengerGmbHAhlen",
+  "deep_scraped": true,
+  "telephone": "+49597179134137",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Pkw\n(5)": 5
+  },
+  "vehicle_count_found": 5,
+  "vehicles": [
+    {
+      "title": "BYD SEAL 6 DM-i Boost Rückfahrkamera LED CarPlay ACC",
+      "price_raw": "28.480 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "6000",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Hybrid",
+      "raw_text": "BYD SEAL 6 DM-i Boost Rückfahrkamera LED CarPlay ACC\n28.480 €¹\nFinanzierung ab 302 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 02/2026 • 6.000 km • 135 kW (184 PS) • Hybrid (Benzin/Elektro)\n7,8 kWh/100km + 2,6 l/100km (gew. komb.), 4,8 l/100km (entladen, komb.) • 60 g CO₂/km (gew. komb.) • CO₂-Klasse B (gew. komb.), B (entladen, komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "BYD ATTO 3 EVO Excellence Panorama Head-Up 360°K.",
+      "price_raw": "37.480 €¹",
+      "first_registration": "05/2026",
+      "mileage_km": "6000",
+      "power_kw": "330",
+      "power_hp": "449",
+      "fuel_type": "Elektro",
+      "raw_text": "BYD ATTO 3 EVO Excellence Panorama Head-Up 360°K.\n37.480 €¹\nFinanzierung ab 398 € mtl.\nVerfügbarkeit: Ab 07.10.2026\nUnfallfrei • Vorführfahrzeug • EZ 05/2026 • 6.000 km • 330 kW (449 PS) • Elektro\n17,8 kWh/100km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "BYD ATTO 2 DM-i Boost Panorama 360°-Kamera Navi LED",
+      "price_raw": "26.880 €¹",
+      "first_registration": "04/2026",
+      "mileage_km": "6000",
+      "power_kw": "156",
+      "power_hp": "212",
+      "fuel_type": "Hybrid",
+      "raw_text": "BYD ATTO 2 DM-i Boost Panorama 360°-Kamera Navi LED\n26.880 €¹\nFinanzierung ab 285 € mtl.\nVerfügbarkeit: Ab 23.09.2026\nUnfallfrei • Vorführfahrzeug • EZ 04/2026 • 6.000 km • 156 kW (212 PS) • Hybrid (Benzin/Elektro)\n11,2 kWh/100km + 1,8 l/100km (gew. komb.), 5,1 l/100km (entladen, komb.) • 410 g CO₂/km (gew. komb.) • CO₂-Klasse G (gew. komb.), C (entladen, komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "BYD SEAL U DM-i Design Panorama DAB Kamera LED ACC",
+      "price_raw": "43.980 €¹",
+      "first_registration": "07/2026",
+      "mileage_km": "6000",
+      "power_kw": "238",
+      "power_hp": "324",
+      "fuel_type": "Hybrid",
+      "raw_text": "BYD SEAL U DM-i Design Panorama DAB Kamera LED ACC\n43.980 €¹\nFinanzierung ab 467 € mtl.\nVerfügbarkeit: Ab 01.11.2026\nUnfallfrei • Vorführfahrzeug • EZ 07/2026 • 6.000 km • 238 kW (324 PS) • Hybrid (Benzin/Elektro)\n22,5 kWh/100km + 22,5 l/100km (gew. komb.), 20,0 l/100km (entladen, komb.) • 23 g CO₂/km (gew. komb.) • CO₂-Klasse B (gew. komb.), F (entladen, komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    },
+    {
+      "title": "BYD SEALION 7 Design AWD Panorama Sitzbelüftung 360°",
+      "price_raw": "48.990 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": "6000",
+      "power_kw": "390",
+      "power_hp": "530",
+      "fuel_type": "Elektro",
+      "raw_text": "BYD SEALION 7 Design AWD Panorama Sitzbelüftung 360°\n48.990 €¹\nFinanzierung ab 520 € mtl.\nVerfügbarkeit: Ab 23.09.2026\nUnfallfrei • Vorführfahrzeug • EZ 06/2026 • 6.000 km • 390 kW (530 PS) • Elektro\n21,4 kWh/100km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(5)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2382 987458508",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2382 987458508"
+    ],
+    "raw_modal_text": "JST Senger GmbH\nJST Senger GmbH\nHerzlich Wilkommen bei Ihrem BYD Händler in Ahlen!\n\nWir leben die Faszination Automobil – seit mehr als 60 Jahren unterstützen wir alle KFZ-Interessierten dabei, das passende Fahrzeug zu finden. Die Unternehmensgruppe Senger ist mit 50 Betrieben in fünf Bundesländern einer der größten und erfolgreichsten Automobilhändler in Deutschlands. Stöbern Sie einfach in unserem gruppenweiten Fahrzeugbestand von über 3000 Fahrzeugen. Unser kompetentes Team steht Ihnen gerne zur Seite.\n\nSprechen Sie uns an! Gerne bekommen Sie auch telefonische Informationen von unserem Internet-Team. Selbstverständlich rufen wir Sie auch gerne zurück.\n\nAdresse\nAm Vatheuershof 3\nDE-59229 Ahlen\nKontakt\nTel.: +49 (0)2382 987458508\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n6 Monaten\nInternet\nhttps://senger-mobility.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,73 @@
+{
+  "haendler_id": "C0001589",
+  "slug": "AutohausKreuzburgGmbH",
+  "url": "https://home.mobile.de/AutohausKreuzburgGmbH",
+  "deep_scraped": true,
+  "telephone": "+49015114819284",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Auflieger\n(2)": 2,
+    "Lkw über 7,5 t\n(1)": 2
+  },
+  "vehicle_count_found": 4,
+  "vehicles": [
+    {
+      "title": "Andere TIJHOF TA35 Autotransport Anhänger",
+      "price_raw": "14.900 € (Netto)¹",
+      "first_registration": "04/2022",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere TIJHOF TA35 Autotransport Anhänger\n14.900 € (Netto)¹\n17.731 € (Brutto)\nAutotransporter • Bis 3.500 kg • EZ 04/2022\nKontakt\nParken",
+      "category_label": "Auflieger\n(2)"
+    },
+    {
+      "title": "Andere FGM 19 LKW/VAN/PKW Transporter",
+      "price_raw": "41.900 € (Netto)¹",
+      "first_registration": "04/2024",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere FGM 19 LKW/VAN/PKW Transporter\n54.621 €\n41.900 € (Netto)¹\n49.861 € (Brutto)\nAutotransporter • Bis 22.000 kg • EZ 04/2024\nKontakt\nParken",
+      "category_label": "Auflieger\n(2)"
+    },
+    {
+      "title": "Andere TIJHOF TA35 Autotransport Anhänger",
+      "price_raw": "14.900 € (Netto)¹",
+      "first_registration": "04/2022",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere TIJHOF TA35 Autotransport Anhänger\n14.900 € (Netto)¹\n17.731 € (Brutto)\nAutotransporter • Bis 3.500 kg • EZ 04/2022\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(1)"
+    },
+    {
+      "title": "Andere FGM 19 LKW/VAN/PKW Transporter",
+      "price_raw": "41.900 € (Netto)¹",
+      "first_registration": "04/2024",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Andere FGM 19 LKW/VAN/PKW Transporter\n54.621 €\n41.900 € (Netto)¹\n49.861 € (Brutto)\nAutotransporter • Bis 22.000 kg • EZ 04/2024\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2334 493799514",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2334 493799514"
+    ],
+    "raw_modal_text": "Autohaus Kreuzburg GmbH\nAutohaus Kreuzburg GmbH\nAdresse\nAlter Reher Weg 5\nDE-58119 Hagen\nKontakt\nTel.: +49 (0)2334 493799514\nWir sprechen\nDeutsch\nBei mobile.de seit\n11 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

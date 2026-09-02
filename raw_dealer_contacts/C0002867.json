@@ -1,0 +1,138 @@
+{
+  "haendler_id": "C0002867",
+  "slug": "CanAutomobilekerpen1",
+  "url": "https://home.mobile.de/CanAutomobilekerpen1",
+  "deep_scraped": true,
+  "telephone": "+4917680119522",
+  "rating_value": "4",
+  "review_count": "42",
+  "vehicle_count": 10,
+  "category_breakdown": {
+    "Pkw\n(10)": 10
+  },
+  "vehicle_count_found": 10,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf VI Cabriolet /KETTE/KUPPLUNG/TÜV NEU****",
+      "price_raw": "8.999 €",
+      "first_registration": "05/2013",
+      "mileage_km": "96456",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VI Cabriolet /KETTE/KUPPLUNG/TÜV NEU****\n8.999 €\nFinanzierung ab 94 € mtl.\nUnfallfrei • EZ 05/2013 • 96.456 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Volkswagen PASSAT CC/Kette/Kupplung/Inspek/Tüv neu",
+      "price_raw": "10.499 €",
+      "first_registration": "04/2013",
+      "mileage_km": "88652",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen PASSAT CC/Kette/Kupplung/Inspek/Tüv neu\n10.499 €\nFinanzierung ab 110 € mtl.\nUnfallfrei • EZ 04/2013 • 88.652 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Hyundai i10/Kette/Kupplung/Inspek/Tüv neu ***",
+      "price_raw": "6.999 €",
+      "first_registration": "08/2015",
+      "mileage_km": "72336",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10/Kette/Kupplung/Inspek/Tüv neu ***\n6.999 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 08/2015 • 72.336 km • 64 kW (87 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Ford Fiesta Titanium/Zahnriemen&Kupplung/ neu*",
+      "price_raw": "6.299 €",
+      "first_registration": "03/2014",
+      "mileage_km": "78887",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Titanium/Zahnriemen&Kupplung/ neu*\n6.299 €\nFinanzierung ab 66 € mtl.\nUnfallfrei • EZ 03/2014 • 78.887 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Citroën C3 Selection/Zahnriemen/Kupplung/Service NEU***",
+      "price_raw": "4.899 €",
+      "first_registration": "07/2014",
+      "mileage_km": "72338",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 Selection/Zahnriemen/Kupplung/Service NEU***\n4.899 €\nFinanzierung ab 52 € mtl.\nUnfallfrei • EZ 07/2014 • 72.338 km • 50 kW (68 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Volkswagen Scirocco 1.4 TSI/KETTE/KUPPLUNG/TÜV NEU***",
+      "price_raw": "4.899 €",
+      "first_registration": "09/2008",
+      "mileage_km": "104269",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Scirocco 1.4 TSI/KETTE/KUPPLUNG/TÜV NEU***\n4.899 €\nFinanzierung ab 52 € mtl.\nUnfallfrei • EZ 09/2008 • 104.269 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Kia Rio/Kette/Kupplung/Inspek/Tüv neu ***",
+      "price_raw": "6.499 €",
+      "first_registration": "05/2015",
+      "mileage_km": "63492",
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia Rio/Kette/Kupplung/Inspek/Tüv neu ***\n6.499 €\nFinanzierung ab 68 € mtl.\nUnfallfrei • EZ 05/2015 • 63.492 km • 62 kW (84 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Peugeot 308 SW Active/ZAHNRIEMEN/KUPPLUNG/INSPEK NEU**",
+      "price_raw": "7.999 €",
+      "first_registration": "02/2016",
+      "mileage_km": "58542",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 308 SW Active/ZAHNRIEMEN/KUPPLUNG/INSPEK NEU**\n7.999 €\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 02/2016 • 58.542 km • 81 kW (110 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Ford Focus Lim./ZAHNRIEMEN/KUPPLUNG/INSPEK/TÜV NEU**",
+      "price_raw": "6.999 €",
+      "first_registration": "09/2013",
+      "mileage_km": "63963",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Lim./ZAHNRIEMEN/KUPPLUNG/INSPEK/TÜV NEU**\n6.999 €\nFinanzierung ab 75 € mtl.\nUnfallfrei • EZ 09/2013 • 63.963 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Peugeot 207 Sportium/KETTE/KUPPLUNG/INSPEK/TÜV NEU***",
+      "price_raw": "5.499 €",
+      "first_registration": "08/2010",
+      "mileage_km": "82369",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 207 Sportium/KETTE/KUPPLUNG/INSPEK/TÜV NEU***\n5.499 €\nFinanzierung ab 58 € mtl.\nUnfallfrei • EZ 08/2010 • 82.369 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2273 951521038",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2273 951521038"
+    ],
+    "raw_modal_text": "C.A.N. Automobile\n4 Sterne\n(42)\nCan Automobile\nAdresse\nErftstraße 170\nDE-50170 Kerpen\nKontakt\nTel.: +49 (0)2273 951521038\nWir sprechen\nDeutsch\nBei mobile.de seit\n8 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

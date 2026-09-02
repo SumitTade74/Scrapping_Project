@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0005449",
+  "slug": "NiyazLKWBaumaschinen",
+  "url": "https://home.mobile.de/NiyazLKWBaumaschinen",
+  "deep_scraped": true,
+  "telephone": "+4901727255783",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Baumaschine\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Volvo Schnellwechselein",
+      "price_raw": "2.000 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Volvo Schnellwechselein\n2.000 €\nRadlader • BJ 2005\nKontakt\nParken",
+      "category_label": "Baumaschine\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)228 7636329534",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)228 7636329534"
+    ],
+    "raw_modal_text": "Niyaz LKW & Baumaschinen\nNiyaz LKW & Baumaschinen\nAdresse\nSimensstraße 22a\nDE-53121 Bonn\nKontakt\nTel.: +49 (0)228 7636329534\nWir sprechen\nDeutsch\nBei mobile.de seit\n8 Jahren\nInternet\nhttps://www.niyaz.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

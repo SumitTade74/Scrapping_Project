@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0001228",
+  "slug": "AUTOHAUS-DENIZ",
+  "url": "https://home.mobile.de/AUTOHAUS-DENIZ",
+  "deep_scraped": true,
+  "telephone": "+492132914621",
+  "rating_value": "4.5",
+  "review_count": "340",
+  "vehicle_count": 44,
+  "category_breakdown": {
+    "Pkw\n(44)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz GLC 220 d 4Matic Exclusive",
+      "price_raw": "23.899 €",
+      "first_registration": "02/2016",
+      "mileage_km": "94900",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 220 d 4Matic Exclusive\n23.899 €\nFinanzierung ab 229 € mtl.\nUnfallfrei • EZ 02/2016 • 94.900 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "BMW 320 i xDrive Kombi Advantage ** Allrad**",
+      "price_raw": "16.799 €¹",
+      "first_registration": "10/2017",
+      "mileage_km": "123000",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 320 i xDrive Kombi Advantage ** Allrad**\n16.799 €¹\nFinanzierung ab 161 € mtl.\nEZ 10/2017 • 123.000 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "Mercedes-Benz C 220 C Limousine C 220 d",
+      "price_raw": "28.899 €",
+      "first_registration": "06/2021",
+      "mileage_km": "88000",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz C 220 C Limousine C 220 d\n28.899 €\nFinanzierung ab 277 € mtl.\nUnfallfrei • EZ 06/2021 • 88.000 km • 143 kW (194 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "Audi TT Roadster 1.8 TFSI ** S-Line Paket**",
+      "price_raw": "25.899 €",
+      "first_registration": "06/2017",
+      "mileage_km": "49000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi TT Roadster 1.8 TFSI ** S-Line Paket**\n25.899 €\nFinanzierung ab 248 € mtl.\nUnfallfrei • EZ 06/2017 • 49.000 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "BMW 218 d Active Tourer Advantage",
+      "price_raw": "15.499 €",
+      "first_registration": "08/2018",
+      "mileage_km": "75217",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 218 d Active Tourer Advantage\n15.499 €\nFinanzierung ab 149 € mtl.\nUnfallfrei • EZ 08/2018 • 75.217 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "Porsche Macan S Diesel **Panorama*Standh.**20\" Spyder**",
+      "price_raw": "35.899 €",
+      "first_registration": "10/2014",
+      "mileage_km": "91000",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Porsche Macan S Diesel **Panorama*Standh.**20\" Spyder**\n35.899 €\nFinanzierung ab 344 € mtl.\nEZ 10/2014 • 91.000 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "Porsche Cayenne ** 22\"Alu**Luftfederung**AHK**",
+      "price_raw": "51.799 €",
+      "first_registration": "01/2021",
+      "mileage_km": "96000",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Cayenne ** 22\"Alu**Luftfederung**AHK**\n51.799 €\nFinanzierung ab 496 € mtl.\nUnfallfrei • EZ 01/2021 • 96.000 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "Porsche Cayenne S Diesel * Panorama * Luft *Standheizung",
+      "price_raw": "36.899 €",
+      "first_registration": "06/2015",
+      "mileage_km": "119400",
+      "power_kw": "283",
+      "power_hp": "385",
+      "fuel_type": "Diesel",
+      "raw_text": "Porsche Cayenne S Diesel * Panorama * Luft *Standheizung\n36.899 €\nFinanzierung ab 354 € mtl.\nEZ 06/2015 • 119.400 km • 283 kW (385 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "MINI Cooper Clubman Chili",
+      "price_raw": "14.900 €",
+      "first_registration": "04/2017",
+      "mileage_km": "69000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI Cooper Clubman Chili\n14.900 €\nFinanzierung ab 143 € mtl.\nUnfallfrei • EZ 04/2017 • 69.000 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "Porsche Macan S Diesel **Panorama**TopZustand**",
+      "price_raw": "35.899 €¹",
+      "first_registration": "11/2017",
+      "mileage_km": "122800",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Porsche Macan S Diesel **Panorama**TopZustand**\n35.899 €¹\nFinanzierung ab 344 € mtl.\nEZ 11/2017 • 122.800 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "Mercedes-Benz E 300 de T-Modell **Head Up Display**",
+      "price_raw": "24.899 €",
+      "first_registration": "08/2020",
+      "mileage_km": "112000",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Hybrid",
+      "raw_text": "Mercedes-Benz E 300 de T-Modell **Head Up Display**\n24.899 €\nFinanzierung ab 239 € mtl.\nUnfallfrei • EZ 08/2020 • 112.000 km • 225 kW (306 PS) • Hybrid (Diesel/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "BMW X3 xDrive 30 e Advantage** Head UP**",
+      "price_raw": "28.799 €¹",
+      "first_registration": "07/2021",
+      "mileage_km": "84500",
+      "power_kw": "215",
+      "power_hp": "292",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW X3 xDrive 30 e Advantage** Head UP**\n28.799 €¹\nFinanzierung ab 276 € mtl.\nUnfallfrei • EZ 07/2021 • 84.500 km • 215 kW (292 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "Porsche Macan S Diesel** 21\" Turbo Rad **Panorama** Luft",
+      "price_raw": "38.899 €",
+      "first_registration": "07/2014",
+      "mileage_km": "59800",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "Porsche Macan S Diesel** 21\" Turbo Rad **Panorama** Luft\n38.899 €\nFinanzierung ab 373 € mtl.\nEZ 07/2014 • 59.800 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "Porsche Cayenne Diesel *Sport Design Paket*Panorama*21\"*",
+      "price_raw": "35.799 €",
+      "first_registration": "05/2017",
+      "mileage_km": "140386",
+      "power_kw": "193",
+      "power_hp": "262",
+      "fuel_type": "Diesel",
+      "raw_text": "Porsche Cayenne Diesel *Sport Design Paket*Panorama*21\"*\n35.799 €\nFinanzierung ab 343 € mtl.\nEZ 05/2017 • 140.386 km • 193 kW (262 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "Audi A6 Allroad 55 TDI Business Paket UPE 92.099,03.€",
+      "price_raw": "46.899 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "57900",
+      "power_kw": "253",
+      "power_hp": "344",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A6 Allroad 55 TDI Business Paket UPE 92.099,03.€\n46.899 €¹\nFinanzierung ab 449 € mtl.\nUnfallfrei • EZ 03/2023 • 57.900 km • 253 kW (344 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "Porsche Boxster S **TopZustand**",
+      "price_raw": "29.899 €",
+      "first_registration": "09/2008",
+      "mileage_km": "57600",
+      "power_kw": "217",
+      "power_hp": "295",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche Boxster S **TopZustand**\n29.899 €\nFinanzierung ab 304 € mtl.\nEZ 09/2008 • 57.600 km • 217 kW (295 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "Audi Q5 Sportback 50 TFS Hybrid Quattro S line",
+      "price_raw": "31.899 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "75000",
+      "power_kw": "220",
+      "power_hp": "299",
+      "fuel_type": "Hybrid",
+      "raw_text": "Audi Q5 Sportback 50 TFS Hybrid Quattro S line\n31.899 €¹\nFinanzierung ab 306 € mtl.\nUnfallfrei • EZ 12/2022 • 75.000 km • 220 kW (299 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "Porsche 997/911 Carrera S Cabrio** Top Zustand**",
+      "price_raw": "68.799 €",
+      "first_registration": "08/2011",
+      "mileage_km": "70900",
+      "power_kw": "283",
+      "power_hp": "385",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 997/911 Carrera S Cabrio** Top Zustand**\n68.799 €\nFinanzierung ab 659 € mtl.\nUnfallfrei • EZ 08/2011 • 70.900 km • 283 kW (385 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "Aston Martin V8 4.7l Vantage Roadster",
+      "price_raw": "58.899 €",
+      "first_registration": "01/2011",
+      "mileage_km": "55000",
+      "power_kw": "313",
+      "power_hp": "426",
+      "fuel_type": "Benzin",
+      "raw_text": "Aston Martin V8 4.7l Vantage Roadster\n58.899 €\nFinanzierung ab 564 € mtl.\nEZ 01/2011 • 55.000 km • 313 kW (426 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    },
+    {
+      "title": "Land Rover Defender 110S D200 *1-Hand* Panorama",
+      "price_raw": "28.899 €¹",
+      "first_registration": "10/2020",
+      "mileage_km": "145000",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Defender 110S D200 *1-Hand* Panorama\n28.899 €¹\nFinanzierung ab 277 € mtl.\nBeschädigt • Unfallfrei • Nicht fahrtauglich • EZ 10/2020 • 145.000 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(44)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2132 653003623",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2132 653003623"
+    ],
+    "raw_modal_text": "Autohaus Deniz GmbH\n4.5 Sterne\n(340)\nAutohaus Deniz GmbH\n\nNeben einer fachkundigen Beratung im An- und Verkauf von Sportfahrzeugen bieten wir bei der Autohaus Deniz GmbH in unserem hauseigenen Kfz-Meisterbetrieb einen umfassenden und hochqualifizierten Premium-Werkstattservice an.\n\nAdresse\nDüsseldorfer Str. 35-37\nDE-40667 Meerbusch\nKontakt\nTel.: +49 (0)2132 653003623\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n25 Jahren\nInternet\nhttp://automobile-deniz.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,28 @@
+{
+  "haendler_id": "C0005258",
+  "slug": "MOTORRAD-EMONTS",
+  "url": "https://home.mobile.de/MOTORRAD-EMONTS",
+  "deep_scraped": true,
+  "telephone": "+492219542120",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 221 9542120",
+    "mobile_phone": null,
+    "fax": "+49 221 95421222",
+    "all_numbers_found": [
+      "+49 221 9542120",
+      "+49 221 95421222"
+    ],
+    "raw_modal_text": "Motorrad Emonts GmbH\nMotorrad Emonts GmbH\n\nMotorrad Emonts GmbH\n\nMelatengürtel 18\n\n50933 Köln\n\n\n\n\n\n\n\nAdresse\nMelatengürtel 18\nDE-50933 Köln\nKontakt\nTel.: +49 221 9542120\nTel. 2: +49 221 9542120\nFax: +49 221 95421222\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n21 Jahren\nInternet\nhttps://www.motorrad-emonts.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

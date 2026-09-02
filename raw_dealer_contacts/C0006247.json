@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0006247",
+  "slug": "SOMACARAVANINGCENTERGMBH",
+  "url": "https://home.mobile.de/SOMACARAVANINGCENTERGMBH",
+  "deep_scraped": true,
+  "telephone": "+490258160360",
+  "rating_value": "4.8",
+  "review_count": "62",
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(120)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "LMC Innovan 600 - Sondermodell: SOMA Van *ganz NEU*",
+      "price_raw": "58.900 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Unsere Empfehlung\nLMC Innovan 600 - Sondermodell: SOMA Van *ganz NEU*\n58.900 €¹\nFinanzierung ab 625 € mtl.\nNeufahrzeug • Kastenwagen • 5.990 mm • Bis 3.500 kg • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "Carado Sonstige T 345",
+      "price_raw": "33.900 €",
+      "first_registration": "08/2012",
+      "mileage_km": "94500",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Carado Sonstige T 345\n33.900 €\nFinanzierung ab 360 € mtl.\nTeilintegrierter • 6.780 mm • Bis 3.495 kg • EZ 08/2012 • 94.500 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "Globecar Globescout Elegance Citroen 165 PS",
+      "price_raw": "51.900 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "53710",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Globecar Globescout Elegance Citroen 165 PS\n51.900 €¹\nFinanzierung ab 551 € mtl.\nKastenwagen • 5.990 mm • Bis 3.500 kg • EZ 05/2024 • 53.710 km • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "LMC Innovan 600 Truma Dachklima, 2. Batterie",
+      "price_raw": "49.900 €",
+      "first_registration": "04/2022",
+      "mileage_km": "35000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "LMC Innovan 600 Truma Dachklima, 2. Batterie\n49.900 €\nFinanzierung ab 530 € mtl.\nKastenwagen • 5.990 mm • Bis 3.300 kg • EZ 04/2022 • 35.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "LMC Breezer Lift H 727 erst 29600km",
+      "price_raw": "60.990 €¹",
+      "first_registration": "02/2018",
+      "mileage_km": "29600",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "LMC Breezer Lift H 727 erst 29600km\n60.990 €¹\nFinanzierung ab 647 € mtl.\nTeilintegrierter • 7.360 mm • Bis 3.500 kg • EZ 02/2018 • 29.600 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "Dethleffs Just Camp T 7052 DBM **diverse Pakete**",
+      "price_raw": "61.900 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "58000",
+      "power_kw": "102",
+      "power_hp": "139",
+      "fuel_type": "Diesel",
+      "raw_text": "Dethleffs Just Camp T 7052 DBM **diverse Pakete**\n61.900 €¹\nFinanzierung ab 657 € mtl.\nTeilintegrierter • 7.410 mm • Bis 3.499 kg • EZ 05/2024 • 58.000 km • 102 kW (139 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "Pössl 2Win Plus Citroen 165 PS",
+      "price_raw": "54.900 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "45966",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Pössl 2Win Plus Citroen 165 PS\n54.900 €¹\nFinanzierung ab 583 € mtl.\nKastenwagen • 5.990 mm • Bis 3.500 kg • EZ 04/2024 • 45.966 km • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "Dethleffs Just 90 T 7052 EB",
+      "price_raw": "57.500 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "48500",
+      "power_kw": "102",
+      "power_hp": "139",
+      "fuel_type": "Diesel",
+      "raw_text": "Dethleffs Just 90 T 7052 EB\n57.500 €¹\nFinanzierung ab 610 € mtl.\nTeilintegrierter • 7.410 mm • Bis 3.499 kg • EZ 03/2024 • 48.500 km • 102 kW (139 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "LMC Tourer Lift H 730 G",
+      "price_raw": "58.900 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "41000",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "LMC Tourer Lift H 730 G\n58.900 €¹\nFinanzierung ab 625 € mtl.\nTeilintegrierter • 7.370 mm • Bis 3.500 kg • EZ 03/2023 • 41.000 km • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "LMC Cruiser T 662 G Soma Camp T 650 EB",
+      "price_raw": "56.900 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "43000",
+      "power_kw": "0",
+      "power_hp": "0",
+      "fuel_type": "Diesel",
+      "raw_text": "LMC Cruiser T 662 G Soma Camp T 650 EB\n56.900 €¹\nFinanzierung ab 604 € mtl.\nTeilintegrierter • 7.030 mm • Bis 3.500 kg • EZ 05/2024 • 43.000 km • 0 kW (0 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "Pössl Summit 600 Plus Citroen 140 PS EX MIETFAHRZEUG",
+      "price_raw": "65.660 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "25600",
+      "power_kw": "102",
+      "power_hp": "139",
+      "fuel_type": "Diesel",
+      "raw_text": "Pössl Summit 600 Plus Citroen 140 PS EX MIETFAHRZEUG\n65.660 €¹\nFinanzierung ab 697 € mtl.\nKastenwagen • 5.990 mm • Bis 3.500 kg • EZ 02/2023 • 25.600 km • 102 kW (139 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "Forster Vantasy FV636EB",
+      "price_raw": "53.900 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "19560",
+      "power_kw": "0",
+      "power_hp": "0",
+      "fuel_type": "Diesel",
+      "raw_text": "Forster Vantasy FV636EB\n53.900 €¹\nFinanzierung ab 561 € mtl.\nKastenwagen • 6.360 mm • Bis 3.500 kg • EZ 02/2025 • 19.560 km • 0 kW (0 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "LMC Innovan 600",
+      "price_raw": "64.900 €",
+      "first_registration": "05/2022",
+      "mileage_km": "9819",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "LMC Innovan 600\n64.900 €\nFinanzierung ab 689 € mtl.\nKastenwagen • 5.990 mm • Bis 3.500 kg • EZ 05/2022 • 9.819 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "Dethleffs Trend I 7057 EBL",
+      "price_raw": "77.500 €¹",
+      "first_registration": "04/2024",
+      "mileage_km": "40500",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Dethleffs Trend I 7057 EBL\n77.500 €¹\nFinanzierung ab 822 € mtl.\nIntegrierter • 7.400 mm • Bis 3.499 kg • EZ 04/2024 • 40.500 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "Weinsberg X-Cursion CUV EDITION PEPPER 500 MQ *wie neu*",
+      "price_raw": "54.900 €",
+      "first_registration": "12/2024",
+      "mileage_km": "10000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Weinsberg X-Cursion CUV EDITION PEPPER 500 MQ *wie neu*\n54.900 €\nFinanzierung ab 583 € mtl.\nTeilintegrierter • 5.880 mm • Bis 3.200 kg • EZ 12/2024 • 10.000 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "Pössl 2Win Plus Citroen 165 PS **Aufstelldach**",
+      "price_raw": "61.900 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "14800",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Pössl 2Win Plus Citroen 165 PS **Aufstelldach**\n61.900 €¹\nFinanzierung ab 657 € mtl.\nKastenwagen • 5.990 mm • Bis 3.500 kg • EZ 03/2025 • 14.800 km • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "Concorde Carver 820 L +FREIHEIT TRIFFT LUXUS+",
+      "price_raw": "114.900 €",
+      "first_registration": "08/2012",
+      "mileage_km": "95744",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Concorde Carver 820 L +FREIHEIT TRIFFT LUXUS+\n114.900 €\nFinanzierung ab 1.219 € mtl.\nIntegrierter • 8.280 mm • Bis 6.700 kg • EZ 08/2012 • 95.744 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "Phoenix Iveco Daily 7800 Top Zustand! An Gewerbetreibend",
+      "price_raw": "47.900 €",
+      "first_registration": "11/1999",
+      "mileage_km": "146000",
+      "power_kw": "106",
+      "power_hp": "144",
+      "fuel_type": "Diesel",
+      "raw_text": "Phoenix Iveco Daily 7800 Top Zustand! An Gewerbetreibend\n47.900 €\nFinanzierung ab 508 € mtl.\nIntegrierter • 7.900 mm • Bis 5.200 kg • EZ 11/1999 • 146.000 km • 106 kW (144 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "Westfalia Columbus 601 D 140 PS **SCHNÄPPCHEN** Automatik",
+      "price_raw": "74.400 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "150",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Westfalia Columbus 601 D 140 PS **SCHNÄPPCHEN** Automatik\n74.400 €¹\nFinanzierung ab 789 € mtl.\nKastenwagen • 5.990 mm • Bis 3.500 kg • EZ 02/2026 • 150 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "Niesmann + Bischoff Arto 77 E **diverse Pakete; Hubstützen; u.V.m.**",
+      "price_raw": "129.800 €",
+      "first_registration": "06/2021",
+      "mileage_km": "38300",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Niesmann + Bischoff Arto 77 E **diverse Pakete; Hubstützen; u.V.m.**\n129.800 €\nFinanzierung ab 1.350 € mtl.\nIntegrierter • 7.780 mm • Bis 4.800 kg • EZ 06/2021 • 38.300 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    },
+    {
+      "title": "Concorde Carver Diamond 850 L Barversion",
+      "price_raw": "264.900 €",
+      "first_registration": "03/2022",
+      "mileage_km": "43820",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Diesel",
+      "raw_text": "Concorde Carver Diamond 850 L Barversion\n264.900 €\nIntegrierter • 8.590 mm • Bis 7.490 kg • EZ 03/2022 • 43.820 km • 155 kW (211 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(120)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2581 988231517",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2581 988231517"
+    ],
+    "raw_modal_text": "Soma Caravaning Center GmbH\n4.8 Sterne\n(62)\nSoma Caravaning Center Warendorf GmbH\n\nSOMA Carananing Center Warendorf\n\n\n\n\nAuf unserer 10.000 qm großen Ausstellungsfläche finden Sie alles rund um das Thema Camping und Freizeit. Unsere große Auswahl an unterschiedlichsten Fahrzeugen mit einer breiten Ausstattungsvielfalt und die unterschiedlichsten Grundrissvarianten stellen sicher, dass für jeden Wunsch das richtige Modell dabei ist.\n\nÜberzeugen Sie sich selbst, wir freuen uns auf Ihren Besuch.\n\nÖffnungszeiten:\n\n\n\n\nMärz bis Oktober\n\nMo - Fr: 9:00 - 18:00 Uhr\n\nSamstag: 9:00 - 13:00 Uhr\n\n\n\n\nNovember bis Februar\n\nMo - Fr: 9:00 - 17:00 Uhr\n\nSamstag: 9:00 - 13:00 Uhr\n\n\n\n\nDer Kauf eines Freizeitfahrzeugs ist Vertrauenssache. Beste Qualität zum günstigen Preis, jederzeit optimaler Service: Das ist der Anspruch, dem wir uns Tag für Tag stellen.\n\n\n\n\nVertragshändler für CONCORDE, LMC, DETHLEFFS, SUNLIGHT, WESTFALIA, SOMA CAMP.\n\nAdresse\nAm Holzbach 32\nDE-48231 Warendorf\nKontakt\nTel.: +49 (0)2581 988231517\nWir sprechen\nDeutsch, Türkçe, English, Русский\nBei mobile.de seit\n13 Jahren\nInternet\nhttps://somacaravaning-warendorf.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,27 @@
+{
+  "haendler_id": "C0001081",
+  "slug": "AutoFusionRemscheidGbR",
+  "url": "https://home.mobile.de/AutoFusionRemscheidGbR",
+  "deep_scraped": true,
+  "telephone": "+491735450658",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 173 5450658",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 173 5450658"
+    ],
+    "raw_modal_text": "Auto Fusion Remscheid GbR\nAuto Fusion Remscheid GbR\nAdresse\nIndustriehof Trecknase 7a\nDE-42897 Remscheid\nKontakt\nTel.: +49 173 5450658\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,238 @@
+{
+  "haendler_id": "C0004924",
+  "slug": "MAAUTOMOBILEBOTTROP",
+  "url": "https://home.mobile.de/MAAUTOMOBILEBOTTROP",
+  "deep_scraped": true,
+  "telephone": "+491639262478",
+  "rating_value": "5",
+  "review_count": "393",
+  "vehicle_count": 19,
+  "category_breakdown": {
+    "Pkw\n(18)": 18,
+    "Motorrad\n(1)": 1
+  },
+  "vehicle_count_found": 19,
+  "vehicles": [
+    {
+      "title": "BMW M235i M SPORT*VAVI PRO*LED*LEDER*PDC V+H*KAMERA",
+      "price_raw": "23.490 €",
+      "first_registration": "03/2015",
+      "mileage_km": "98000",
+      "power_kw": "240",
+      "power_hp": "326",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M235i M SPORT*VAVI PRO*LED*LEDER*PDC V+H*KAMERA\n23.490 €\nFinanzierung ab 250 € mtl.\nEZ 03/2015 • 98.000 km • 240 kW (326 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Audi SPORT DESIGN*TIPTRONIK*LEDER*LED*GARANTIE*",
+      "price_raw": "17.490 €",
+      "first_registration": "12/2016",
+      "mileage_km": "102000",
+      "power_kw": "185",
+      "power_hp": "252",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi SPORT DESIGN*TIPTRONIK*LEDER*LED*GARANTIE*\n17.490 €\nFinanzierung ab 182 € mtl.\nEZ 12/2016 • 102.000 km • 185 kW (252 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW 118 i SPORT LINE*NAVI*LED*PDC V+H",
+      "price_raw": "14.490 €",
+      "first_registration": "04/2019",
+      "mileage_km": "85000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118 i SPORT LINE*NAVI*LED*PDC V+H\n14.490 €\nFinanzierung ab 151 € mtl.\nEZ 04/2019 • 85.000 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW 428 i M SPORT PAKET*HARMAN*HEAD UP*GARANTIE*",
+      "price_raw": "19.990 €",
+      "first_registration": "10/2015",
+      "mileage_km": "123700",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 428 i M SPORT PAKET*HARMAN*HEAD UP*GARANTIE*\n19.990 €\nFinanzierung ab 208 € mtl.\nEZ 10/2015 • 123.700 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW 530 i X DRIVE*HUD*CARPLAY*NAVI*DIGITALTACHO*",
+      "price_raw": "20.990 €",
+      "first_registration": "03/2019",
+      "mileage_km": "121000",
+      "power_kw": "185",
+      "power_hp": "252",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 530 i X DRIVE*HUD*CARPLAY*NAVI*DIGITALTACHO*\n20.990 €\nFinanzierung ab 219 € mtl.\nEZ 03/2019 • 121.000 km • 185 kW (252 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Volkswagen Sharan Allstar BMT/NAVI*7 SITZER*KAMERA*AUTOM",
+      "price_raw": "17.490 €",
+      "first_registration": "06/2016",
+      "mileage_km": "115000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Sharan Allstar BMT/NAVI*7 SITZER*KAMERA*AUTOM\n17.490 €\nFinanzierung ab 182 € mtl.\nEZ 06/2016 • 115.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Volkswagen Tiguan Allspace R LINE UNITED*PANORAMA*NAVI*LED*",
+      "price_raw": "20.490 €",
+      "first_registration": "01/2021",
+      "mileage_km": "92000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Allspace R LINE UNITED*PANORAMA*NAVI*LED*\n20.490 €\nFinanzierung ab 218 € mtl.\nEZ 01/2021 • 92.000 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Audi A3 40 TFSI S TRONIC*SPORTBACK",
+      "price_raw": "16.490 €",
+      "first_registration": "05/2018",
+      "mileage_km": "72000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 40 TFSI S TRONIC*SPORTBACK\n16.490 €\nFinanzierung ab 175 € mtl.\nEZ 05/2018 • 72.000 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW 220 i Active Tourer M SPORT*NAVI*LED*PANORAMA",
+      "price_raw": "17.990 €",
+      "first_registration": "11/2019",
+      "mileage_km": "64000",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 220 i Active Tourer M SPORT*NAVI*LED*PANORAMA\n17.990 €\nFinanzierung ab 187 € mtl.\nEZ 11/2019 • 64.000 km • 141 kW (192 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW 220 ACTIVE TOURER*SPORT LINE*AUTOMTIK*GARANTIE",
+      "price_raw": "15.490 €",
+      "first_registration": "07/2018",
+      "mileage_km": "61000",
+      "power_kw": "141",
+      "power_hp": "192",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 220 ACTIVE TOURER*SPORT LINE*AUTOMTIK*GARANTIE\n15.490 €\nFinanzierung ab 165 € mtl.\nEZ 07/2018 • 61.000 km • 141 kW (192 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW 320 d Sport Line*NAVI*LEDER*LED*EURO 6",
+      "price_raw": "17.990 €",
+      "first_registration": "02/2018",
+      "mileage_km": "114000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 320 d Sport Line*NAVI*LEDER*LED*EURO 6\n17.990 €\nFinanzierung ab 187 € mtl.\nEZ 02/2018 • 114.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW 535D XDRIVE*SPORT PAKET*HEAD UP*PANORAMA*GARANTI",
+      "price_raw": "22.990 €",
+      "first_registration": "06/2014",
+      "mileage_km": "119000",
+      "power_kw": "230",
+      "power_hp": "313",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 535D XDRIVE*SPORT PAKET*HEAD UP*PANORAMA*GARANTI\n22.990 €\nFinanzierung ab 244 € mtl.\nEZ 06/2014 • 119.000 km • 230 kW (313 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "NEUBMW Z4 Roadster 2.5 i",
+      "price_raw": "19.990 €",
+      "first_registration": "01/2008",
+      "mileage_km": "94000",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW Z4 Roadster 2.5 i\n19.990 €\nFinanzierung ab 212 € mtl.\nEZ 01/2008 • 94.000 km • 130 kW (177 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW M340 d XDRIVE*LED*E SITZE MEMORY*NAVI*V LEDER",
+      "price_raw": "37.990 €",
+      "first_registration": "08/2022",
+      "mileage_km": "53000",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW M340 d XDRIVE*LED*E SITZE MEMORY*NAVI*V LEDER\n37.990 €\nFinanzierung ab 395 € mtl.\nEZ 08/2022 • 53.000 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW 116 d SPORT LINE*NAVI PRO*LED*SPORT SITZE",
+      "price_raw": "12.990 €",
+      "first_registration": "09/2017",
+      "mileage_km": "43000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 116 d SPORT LINE*NAVI PRO*LED*SPORT SITZE\n12.990 €\nFinanzierung ab 136 € mtl.\nEZ 09/2017 • 43.000 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW 220 d ACTIVE TOURER*M SPORT*NAVI*PDC V+H*",
+      "price_raw": "11.990 €",
+      "first_registration": "08/2015",
+      "mileage_km": "149000",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 220 d ACTIVE TOURER*M SPORT*NAVI*PDC V+H*\n11.990 €\nFinanzierung ab 125 € mtl.\nEZ 08/2015 • 149.000 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "BMW M340 i X DRIVE*HEAD UP*INDIVIDUAL*HARMAN CARDON",
+      "price_raw": "52.990 €",
+      "first_registration": "12/2025",
+      "mileage_km": "19500",
+      "power_kw": "288",
+      "power_hp": "392",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M340 i X DRIVE*HEAD UP*INDIVIDUAL*HARMAN CARDON\n52.990 €\nFinanzierung ab 562 € mtl.\nEZ 12/2025 • 19.500 km • 288 kW (392 PS) • Benzin\n-- l/100km (komb.) • -- g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "Seat Alhambra PANORAMA*NAVI*7 SITZER*KAMERA*BI XENON",
+      "price_raw": "11.490 €",
+      "first_registration": "10/2011",
+      "mileage_km": "178000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Diesel",
+      "raw_text": "Seat Alhambra PANORAMA*NAVI*7 SITZER*KAMERA*BI XENON\n11.490 €\nFinanzierung ab 122 € mtl.\nEZ 10/2011 • 178.000 km • 125 kW (170 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(18)"
+    },
+    {
+      "title": "NEUBMW GS 1250 HP",
+      "price_raw": "9.490 €",
+      "first_registration": "05/2019",
+      "mileage_km": "92000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW GS 1250 HP\n9.490 €\nFinanzierung ab 101 € mtl.\nBeschädigt • Enduro/Reiseenduro • EZ 05/2019 • 92.000 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2041 370960700",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2041 370960700"
+    ],
+    "raw_modal_text": "MA Automobile\n5 Sterne\n(393)\nMA AUTOMOBILE\nMA AUTOMOBILE\nAdresse\nAm Südbahnhof 4\nDE-46238 Bottrop\nKontakt\nTel.: +49 (0)2041 370960700\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n11 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

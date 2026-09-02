@@ -1,0 +1,149 @@
+{
+  "haendler_id": "C0004434",
+  "slug": "KajtazajAutomobile",
+  "url": "https://home.mobile.de/KajtazajAutomobile",
+  "deep_scraped": true,
+  "telephone": "+4917680520916",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 11,
+  "category_breakdown": {
+    "Pkw\n(11)": 11
+  },
+  "vehicle_count_found": 11,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz C 43 AMG 4M |TÜV Neu|Garantie|Night|Burmester|To",
+      "price_raw": "23.590 €",
+      "first_registration": "12/2016",
+      "mileage_km": "168638",
+      "power_kw": "270",
+      "power_hp": "367",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 43 AMG 4M |TÜV Neu|Garantie|Night|Burmester|To\n23.590 €\nFinanzierung ab 251 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 12/2016 • 168.638 km • 270 kW (367 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "Audi A5 2.0 TFSI Quattro S Tronic |220ps|S-Line|Top|",
+      "price_raw": "15.099 €",
+      "first_registration": "07/2015",
+      "mileage_km": "152811",
+      "power_kw": "162",
+      "power_hp": "220",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A5 2.0 TFSI Quattro S Tronic |220ps|S-Line|Top|\n15.099 €\nFinanzierung ab 161 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 07/2015 • 152.811 km • 162 kW (220 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "NEUBMW 116i |Tüv|Garantie|LED|Klima|8-Fach|Gepflegt|",
+      "price_raw": "7.999 €",
+      "first_registration": "11/2016",
+      "mileage_km": "179964",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 116i |Tüv|Garantie|LED|Klima|8-Fach|Gepflegt|\n7.999 €\nFinanzierung ab 85 € mtl.\nUnfallfrei • EZ 11/2016 • 179.964 km • 80 kW (109 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "Skoda Fabia 1.2 Ambition |TÜV Neu|Garantie|Sparsam|",
+      "price_raw": "4.090 €",
+      "first_registration": "09/2011",
+      "mileage_km": "145026",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia 1.2 Ambition |TÜV Neu|Garantie|Sparsam|\n4.090 €\nFinanzierung ab 44 € mtl.\nUnfallfrei • EZ 09/2011 • 145.026 km • 63 kW (86 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "Smart ForTwo EQ |47.022km|Automatik|82PS|Top Zustand|",
+      "price_raw": "8.399 €",
+      "first_registration": "12/2019",
+      "mileage_km": "47022",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Elektro",
+      "raw_text": "Smart ForTwo EQ |47.022km|Automatik|82PS|Top Zustand|\n8.399 €\nFinanzierung ab 90 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 12/2019 • 47.022 km • 60 kW (82 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "Skoda Fabia 1.2 Benzin |Tüv Neu|159.827km|Günstig & Sp",
+      "price_raw": "2.999 €",
+      "first_registration": "03/2011",
+      "mileage_km": "159827",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Fabia 1.2 Benzin |Tüv Neu|159.827km|Günstig & Sp\n2.999 €\nFinanzierung ab 57 € mtl.\nUnfallfrei • EZ 03/2011 • 159.827 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "Mazda 3 Sports-Line 2.2 D |Bose|HUD|Navi|Leder|Tüv|Gar",
+      "price_raw": "5.890 €",
+      "first_registration": "07/2014",
+      "mileage_km": "199975",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mazda 3 Sports-Line 2.2 D |Bose|HUD|Navi|Leder|Tüv|Gar\n5.890 €\nFinanzierung ab 63 € mtl.\nVerfügbarkeit: In 2 Wochen ab Bestellung verfügbar\nUnfallfrei • EZ 07/2014 • 199.975 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "Ford C-MAX Fun |TÜV neu|Klima|Tempomat|Gepflegt|",
+      "price_raw": "2.499 €",
+      "first_registration": "05/2006",
+      "mileage_km": "176250",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford C-MAX Fun |TÜV neu|Klima|Tempomat|Gepflegt|\n2.499 €\nFinanzierung ab 47 € mtl.\nUnfallfrei • EZ 05/2006 • 176.250 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "Mercedes-Benz Vito 120 3.0 CDI |8- Sitze|Tüv 2027|Automatik|To",
+      "price_raw": "5.999 €",
+      "first_registration": "01/2008",
+      "mileage_km": "388022",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Vito 120 3.0 CDI |8- Sitze|Tüv 2027|Automatik|To\n5.999 €\nFinanzierung ab 64 € mtl.\nUnfallfrei • EZ 01/2008 • 388.022 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "Volkswagen Tiguan 2.0 TDI Sport |4Motion|Export|Rost|",
+      "price_raw": "3.999 €",
+      "first_registration": "06/2008",
+      "mileage_km": "322199",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan 2.0 TDI Sport |4Motion|Export|Rost|\n3.999 €\nFinanzierung ab 43 € mtl.\nUnfallfrei • EZ 06/2008 • 322.199 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    },
+    {
+      "title": "BMW 523i |TÜV Neu|H-möglich|Rieger|Gepflegt|Top|",
+      "price_raw": "4.999 €",
+      "first_registration": "08/1996",
+      "mileage_km": "216811",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 523i |TÜV Neu|H-möglich|Rieger|Gepflegt|Top|\n4.999 €\nFinanzierung ab 54 € mtl.\nUnfallfrei • EZ 08/1996 • 216.811 km • 125 kW (170 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(11)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 (0)2351 656301507",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2351 656301507"
+    ],
+    "raw_modal_text": "Kajtazaj Automobile\nKajtazaj Automobile\nAdresse\nIn der Dönne 2\nDE-58513 Lüdenscheid\nKontakt\nTel.: +49 (0)2351 656301507\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n4 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

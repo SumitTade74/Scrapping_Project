@@ -1,0 +1,282 @@
+{
+  "haendler_id": "C0001835",
+  "slug": "AUTOHUSGMBH",
+  "url": "https://home.mobile.de/AUTOHUSGMBH",
+  "deep_scraped": true,
+  "telephone": "+4921539547209",
+  "rating_value": "4.3",
+  "review_count": "336",
+  "vehicle_count": 61,
+  "category_breakdown": {
+    "Pkw\n(60)": 21,
+    "Motorrad\n(1)": 2
+  },
+  "vehicle_count_found": 23,
+  "vehicles": [
+    {
+      "title": "NEUBMW X3 xDrive 20 i M Sport SHZ/PDC/KAMERA",
+      "price_raw": "30.990 €",
+      "first_registration": "08/2020",
+      "mileage_km": "51492",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nNEUBMW X3 xDrive 20 i M Sport SHZ/PDC/KAMERA\n30.990 €\nFinanzierung ab 329 € mtl.\nUnfallfrei • EZ 08/2020 • 51.492 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "Mercedes-Benz A 35 AMG 4Matic SHZ/KAMERA/NAVI/MEMORY",
+      "price_raw": "30.990 €",
+      "first_registration": "04/2019",
+      "mileage_km": "87114",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 35 AMG 4Matic SHZ/KAMERA/NAVI/MEMORY\n30.990 €\nFinanzierung ab 323 € mtl.\nUnfallfrei • EZ 04/2019 • 87.114 km • 225 kW (306 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 180 AMG-Line SHZ/Navi/Kamera/Panorama/LED",
+      "price_raw": "21.990 €",
+      "first_registration": "12/2021",
+      "mileage_km": "77798",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLA 180 AMG-Line SHZ/Navi/Kamera/Panorama/LED\n21.990 €\nFinanzierung ab 234 € mtl.\nEZ 12/2021 • 77.798 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "Audi A5 45 TFSI quattro S-Line Navi/Panorama/LED/PDC",
+      "price_raw": "27.990 €",
+      "first_registration": "10/2019",
+      "mileage_km": "109720",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A5 45 TFSI quattro S-Line Navi/Panorama/LED/PDC\n27.990 €\nFinanzierung ab 297 € mtl.\nUnfallfrei • EZ 10/2019 • 109.720 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "BMW 530 Diesel M-Paket Navigation/Panorama/LED/AHK",
+      "price_raw": "22.990 €",
+      "first_registration": "04/2016",
+      "mileage_km": "83240",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 530 Diesel M-Paket Navigation/Panorama/LED/AHK\n22.990 €\nFinanzierung ab 244 € mtl.\nEZ 04/2016 • 83.240 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "Volkswagen Tiguan Trend & Fun BMT PDC/KLIMA/Tempomat",
+      "price_raw": "9.990 €",
+      "first_registration": "02/2014",
+      "mileage_km": "82054",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan Trend & Fun BMT PDC/KLIMA/Tempomat\n9.990 €\nFinanzierung ab 106 € mtl.\nUnfallfrei • EZ 02/2014 • 82.054 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "NEUBMW X3 xDrive 20 i M Sport SHZ/PDC/KAMERA",
+      "price_raw": "30.990 €",
+      "first_registration": "08/2020",
+      "mileage_km": "51492",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW X3 xDrive 20 i M Sport SHZ/PDC/KAMERA\n30.990 €\nFinanzierung ab 329 € mtl.\nUnfallfrei • EZ 08/2020 • 51.492 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "Audi Q3 40 TFSI NAVI/KAMERA/SHZ/PDC",
+      "price_raw": "23.990 €",
+      "first_registration": "08/2020",
+      "mileage_km": "59229",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi Q3 40 TFSI NAVI/KAMERA/SHZ/PDC\n23.990 €\nFinanzierung ab 255 € mtl.\nUnfallfrei • EZ 08/2020 • 59.229 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "BMW 730D Panorama/Memory/Kamera/SHZ/Navi",
+      "price_raw": "39.900 €",
+      "first_registration": "09/2020",
+      "mileage_km": "120008",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 730D Panorama/Memory/Kamera/SHZ/Navi\n39.900 €\nFinanzierung ab 424 € mtl.\nEZ 09/2020 • 120.008 km • 195 kW (265 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "BMW M440 4 Coupe M440 d xDrive SHZ//NAVI/LEDER",
+      "price_raw": "41.990 €",
+      "first_registration": "10/2022",
+      "mileage_km": "85095",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW M440 4 Coupe M440 d xDrive SHZ//NAVI/LEDER\n41.990 €\nFinanzierung ab 437 € mtl.\nEZ 10/2022 • 85.095 km • 250 kW (340 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "NEUCupra Ateca 4Drive NAVI/360°Kamera/Alcantara/SHZ/Pano.",
+      "price_raw": "23.990 €",
+      "first_registration": "01/2020",
+      "mileage_km": "125070",
+      "power_kw": "221",
+      "power_hp": "300",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUCupra Ateca 4Drive NAVI/360°Kamera/Alcantara/SHZ/Pano.\n23.990 €\nFinanzierung ab 255 € mtl.\nUnfallfrei • EZ 01/2020 • 125.070 km • 221 kW (300 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "Ford Focus Turnier ST-Line KAMERA/SHZ/NAVI/El.Heckkl.",
+      "price_raw": "10.990 €",
+      "first_registration": "01/2019",
+      "mileage_km": "109316",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier ST-Line KAMERA/SHZ/NAVI/El.Heckkl.\n10.990 €\nFinanzierung ab 117 € mtl.\nEZ 01/2019 • 109.316 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "Mercedes-Benz SL 350 Roadster 350 NAVI/PDC/SHZ",
+      "price_raw": "42.990 €",
+      "first_registration": "06/2008",
+      "mileage_km": "45287",
+      "power_kw": "232",
+      "power_hp": "315",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SL 350 Roadster 350 NAVI/PDC/SHZ\n42.990 €\nFinanzierung ab 447 € mtl.\nUnfallfrei • EZ 06/2008 • 45.287 km • 232 kW (315 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "Mitsubishi Space Star Edition 100",
+      "price_raw": "5.390 €",
+      "first_registration": "09/2018",
+      "mileage_km": "109238",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi Space Star Edition 100\n5.390 €\nFinanzierung ab 58 € mtl.\nEZ 09/2018 • 109.238 km • 52 kW (71 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "Renault Trafic Kasten 6 Sitzer Komfort PDC/NAVI",
+      "price_raw": "22.990 €",
+      "first_registration": "07/2020",
+      "mileage_km": "81980",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Trafic Kasten 6 Sitzer Komfort PDC/NAVI\n22.990 €\nFinanzierung ab 244 € mtl.\nEZ 07/2020 • 81.980 km • 107 kW (145 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "Mazda CX-30 NAVI/KAMERA/PDC/HEAD-UP",
+      "price_raw": "22.990 €",
+      "first_registration": "06/2021",
+      "mileage_km": "57240",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda CX-30 NAVI/KAMERA/PDC/HEAD-UP\n22.990 €\nFinanzierung ab 244 € mtl.\nEZ 06/2021 • 57.240 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "Opel Corsa E S ecoFlex NAVI/PDC/KLIMA",
+      "price_raw": "10.990 €",
+      "first_registration": "12/2017",
+      "mileage_km": "53737",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa E S ecoFlex NAVI/PDC/KLIMA\n10.990 €\nFinanzierung ab 117 € mtl.\nUnfallfrei • EZ 12/2017 • 53.737 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "Hyundai i10 Intro Edition Bluetooth/Touchscreen/Klima",
+      "price_raw": "6.990 €",
+      "first_registration": "04/2014",
+      "mileage_km": "64860",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 Intro Edition Bluetooth/Touchscreen/Klima\n6.990 €\nFinanzierung ab 75 € mtl.\nEZ 04/2014 • 64.860 km • 49 kW (67 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "BMW 2 Coupe 220 d M Sport Leder/Navi/Kamera/LED/PDC",
+      "price_raw": "36.990 €",
+      "first_registration": "07/2022",
+      "mileage_km": "37947",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 2 Coupe 220 d M Sport Leder/Navi/Kamera/LED/PDC\n36.990 €\nFinanzierung ab 393 € mtl.\nUnfallfrei • EZ 07/2022 • 37.947 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "Nissan X-Trail Tekna PDC/Panorama/SHZ/KAMERA/NAVI",
+      "price_raw": "15.990 €",
+      "first_registration": "03/2017",
+      "mileage_km": "126406",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Nissan X-Trail Tekna PDC/Panorama/SHZ/KAMERA/NAVI\n15.990 €\nFinanzierung ab 170 € mtl.\nEZ 03/2017 • 126.406 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "NEUBMW M5 Competition Ambiente/NAVI/360° Kamera/Carbon",
+      "price_raw": "42.990 €",
+      "first_registration": "01/2019",
+      "mileage_km": "194522",
+      "power_kw": "460",
+      "power_hp": "625",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW M5 Competition Ambiente/NAVI/360° Kamera/Carbon\n42.990 €\nFinanzierung ab 456 € mtl.\nEZ 01/2019 • 194.522 km • 460 kW (625 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(60)"
+    },
+    {
+      "title": "NEUCupra Ateca 4Drive NAVI/360°Kamera/Alcantara/SHZ/Pano.",
+      "price_raw": "23.990 €",
+      "first_registration": "01/2020",
+      "mileage_km": "125070",
+      "power_kw": "221",
+      "power_hp": "300",
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nNEUCupra Ateca 4Drive NAVI/360°Kamera/Alcantara/SHZ/Pano.\n23.990 €\nFinanzierung ab 255 € mtl.\nUnfallfrei • EZ 01/2020 • 125.070 km • 221 kW (300 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    },
+    {
+      "title": "Honda CB 1300 TÜV Neu+Inspektion",
+      "price_raw": "3.490 €",
+      "first_registration": "05/2005",
+      "mileage_km": "60738",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CB 1300 TÜV Neu+Inspektion\n3.490 €\nFinanzierung ab 37 € mtl.\nMotorrad • EZ 05/2005 • 60.738 km • 96 kW (131 PS) • 1.284 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2153 970491309",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2153 970491309"
+    ],
+    "raw_modal_text": "Auto Hus GmbH\n4.3 Sterne\n(336)\nAuto Hus GmbH\n\nwww.auto-hus.eu\n\nAdresse\nBerger Feld 4d\nDE-41334 Nettetal\nKontakt\nTel.: +49 (0)2153 970491309\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n12 Jahren\nInternet\nhttps://www.auto-hus.eu/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

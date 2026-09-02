@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0004762",
+  "slug": "KUDRASS",
+  "url": "https://home.mobile.de/KUDRASS",
+  "deep_scraped": true,
+  "telephone": "+4922469110014",
+  "rating_value": "5",
+  "review_count": "24",
+  "vehicle_count": 24,
+  "category_breakdown": {
+    "Pkw\n(24)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz C 180 CABRIOLET AMG LED KAMERA SHZ PTS",
+      "price_raw": "28.300 €",
+      "first_registration": "01/2019",
+      "mileage_km": "90029",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 CABRIOLET AMG LED KAMERA SHZ PTS\n28.300 €\nFinanzierung ab 257 € mtl.\nUnfallfrei • EZ 01/2019 • 90.029 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz E 250 AMG MULTIBEAM MEMORY TOTW SITZKLIMA SOUND",
+      "price_raw": "22.900 €",
+      "first_registration": "09/2014",
+      "mileage_km": "92790",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 250 AMG MULTIBEAM MEMORY TOTW SITZKLIMA SOUND\n22.900 €\nFinanzierung ab 208 € mtl.\nUnfallfrei • EZ 09/2014 • 92.790 km • 155 kW (211 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz C 300 T AMG NIGHT PANO KAMERA COMAND AMBIENTE",
+      "price_raw": "28.900 €",
+      "first_registration": "08/2018",
+      "mileage_km": "74452",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 300 T AMG NIGHT PANO KAMERA COMAND AMBIENTE\n28.900 €\nFinanzierung ab 262 € mtl.\nEZ 08/2018 • 74.452 km • 190 kW (258 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "NEUMercedes-Benz C 180 AVANTGARDE LED KAMERA AUTOMATIK SHZ TEMPO",
+      "price_raw": "19.100 €",
+      "first_registration": "08/2014",
+      "mileage_km": "81337",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUMercedes-Benz C 180 AVANTGARDE LED KAMERA AUTOMATIK SHZ TEMPO\n19.100 €\nFinanzierung ab 173 € mtl.\nUnfallfrei • EZ 08/2014 • 81.337 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "NEUMercedes-Benz A 180 URBAN LED TEMPO SPORTOPTIK SHZ",
+      "price_raw": "13.800 €",
+      "first_registration": "06/2016",
+      "mileage_km": "89433",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUMercedes-Benz A 180 URBAN LED TEMPO SPORTOPTIK SHZ\n13.800 €\nFinanzierung ab 125 € mtl.\nUnfallfrei • EZ 06/2016 • 89.433 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz B 180 PROGR. LED AHK TOTW KAMERA LENKRADHEIZUNG",
+      "price_raw": "21.700 €",
+      "first_registration": "03/2019",
+      "mileage_km": "63170",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 180 PROGR. LED AHK TOTW KAMERA LENKRADHEIZUNG\n21.700 €\nFinanzierung ab 197 € mtl.\nUnfallfrei • EZ 03/2019 • 63.170 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz A 200 AMG LED NAVI NIGHT PTS SHZ AUT TEMPO",
+      "price_raw": "23.400 €",
+      "first_registration": "06/2019",
+      "mileage_km": "62232",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 200 AMG LED NAVI NIGHT PTS SHZ AUT TEMPO\n23.400 €\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 06/2019 • 62.232 km • 120 kW (163 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz B 220 URBAN TOTW SPUR KAMERA AUT NAVI LED 4MATIC",
+      "price_raw": "17.900 €",
+      "first_registration": "10/2015",
+      "mileage_km": "60000",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 220 URBAN TOTW SPUR KAMERA AUT NAVI LED 4MATIC\n17.900 €\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 10/2015 • 60.000 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 ELEGANCE AUTOMATIK SHZ TEMPO PTS",
+      "price_raw": "13.800 €",
+      "first_registration": "05/2012",
+      "mileage_km": "93291",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 ELEGANCE AUTOMATIK SHZ TEMPO PTS\n13.800 €\nFinanzierung ab 125 € mtl.\nUnfallfrei • EZ 05/2012 • 93.291 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 AVANTGARDE LED EL.HECK KAMERA SHZ PTS AMBI",
+      "price_raw": "23.400 €",
+      "first_registration": "09/2019",
+      "mileage_km": "50000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 AVANTGARDE LED EL.HECK KAMERA SHZ PTS AMBI\n23.400 €\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 09/2019 • 50.000 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "NEUMercedes-Benz C 180 d AVANTGARDE NIGHT LED AHK KAMERA SHZ",
+      "price_raw": "21.500 €",
+      "first_registration": "08/2019",
+      "mileage_km": "74063",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMercedes-Benz C 180 d AVANTGARDE NIGHT LED AHK KAMERA SHZ\n21.500 €\nFinanzierung ab 195 € mtl.\nUnfallfrei • EZ 08/2019 • 74.063 km • 90 kW (122 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 CLASSIC NAVI PTS SHZ KLIMA SPIEGELKLAPPBAR",
+      "price_raw": "10.900 €",
+      "first_registration": "07/2011",
+      "mileage_km": "85554",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 CLASSIC NAVI PTS SHZ KLIMA SPIEGELKLAPPBAR\n10.900 €\nFinanzierung ab 99 € mtl.\nUnfallfrei • EZ 07/2011 • 85.554 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz C 180 CABRIOLET AMG AHK LED SHZ MEMORY KAMERA",
+      "price_raw": "33.200 €",
+      "first_registration": "10/2018",
+      "mileage_km": "39360",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz C 180 CABRIOLET AMG AHK LED SHZ MEMORY KAMERA\n33.200 €\nFinanzierung ab 301 € mtl.\nUnfallfrei • EZ 10/2018 • 39.360 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz SLK 250 ROADSTER AUTOMATIK SHZ LEDER COMAND",
+      "price_raw": "20.300 €",
+      "first_registration": "08/2011",
+      "mileage_km": "58279",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SLK 250 ROADSTER AUTOMATIK SHZ LEDER COMAND\n20.300 €\nFinanzierung ab 184 € mtl.\nEZ 08/2011 • 58.279 km • 150 kW (204 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz E 350 CGI Coupe BlueEfficiency",
+      "price_raw": "17.900 €",
+      "first_registration": "11/2009",
+      "mileage_km": "85164",
+      "power_kw": "215",
+      "power_hp": "292",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz E 350 CGI Coupe BlueEfficiency\n17.900 €\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 11/2009 • 85.164 km • 215 kW (292 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz B 180 STYLE AUTOMATIK XENON AHK PTS SPIEGELPAKET",
+      "price_raw": "12.900 €",
+      "first_registration": "05/2014",
+      "mileage_km": "75912",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz B 180 STYLE AUTOMATIK XENON AHK PTS SPIEGELPAKET\n12.900 €\nFinanzierung ab 117 € mtl.\nEZ 05/2014 • 75.912 km • 80 kW (109 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz A 160 AVANTGARDE AUTOMATIK SHZ PTS TEMPO",
+      "price_raw": "10.500 €",
+      "first_registration": "07/2010",
+      "mileage_km": "68742",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 160 AVANTGARDE AUTOMATIK SHZ PTS TEMPO\n10.500 €\nFinanzierung ab 96 € mtl.\nUnfallfrei • EZ 07/2010 • 68.742 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz A 180 AUTOMATIK PANORAMADACH SHZ TEMPO",
+      "price_raw": "10.900 €",
+      "first_registration": "08/2011",
+      "mileage_km": "55876",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 180 AUTOMATIK PANORAMADACH SHZ TEMPO\n10.900 €\nFinanzierung ab 99 € mtl.\nUnfallfrei • EZ 08/2011 • 55.876 km • 85 kW (116 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz Citan 111 CDI TOURER EDITION SHZ PTS",
+      "price_raw": "16.400 €",
+      "first_registration": "04/2020",
+      "mileage_km": "50032",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz Citan 111 CDI TOURER EDITION SHZ PTS\n16.400 €\nFinanzierung ab 149 € mtl.\nUnfallfrei • EZ 04/2020 • 50.032 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    },
+    {
+      "title": "Mercedes-Benz A 160 ELEGANCE AUT TEMPO COMAND SHZ",
+      "price_raw": "9.900 €",
+      "first_registration": "06/2009",
+      "mileage_km": "66694",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 160 ELEGANCE AUT TEMPO COMAND SHZ\n9.900 €\nFinanzierung ab 96 € mtl.\nEZ 06/2009 • 66.694 km • 70 kW (95 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(24)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2246 906905903",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2246 906905903"
+    ],
+    "raw_modal_text": "Autohaus Kudrass e.K.\n5 Sterne\n(24)\nAutohaus Kudrass - Handel und Werkstatt für Mercedes Benz und Smart\nHerzlich Willkommen beim Autohaus Kudrass im schönen Aggertal bei Köln, ihrem kompetenten Familienbetrieb mit eigener Fachwerkstatt für Mercedes-Benz und Smart!\n\nIhr Mercedes-Benz und Smart Gebrauchtwagenhändler mit eigener Werkstatt nahe Köln**\n\n**Wir stehen für:* Qualität\n\nKundennähe\n\npersönliche Beratung\n\nTransparenz\n\nFlexibilität\n\nLassen Sie sich überzeugen!\n\nDen Link zu unserer HOMEPAGE finden sie weiter unten\n\nMercedes TOP Gebrauchtwagen Handel und Service\nKreuznaaf 17, 53797 Lohmar bei Köln\nTransparenter Handel\n\nErstklassige, gepflegte Gebrauchtwagen von Mercedes-Benz, Smart und verschiedenen anderen Herstellern\n\nAlle Fahrzeuge werden vor Auslieferung gecheckt. Bei Bedarf führen wir Service und TÜV im eigenen Haus durch\n\nFahrzeugaufbereitung in der eigenen Werkstatt garantiert ihnen nicht nur optisch, sondern auch technisch hochqualitative Fahrzeuge\n\nEigene Mercedes-Benz Fachwerkstatt\n\nUnsere eigene Freie Werkstatt ist auf Mercedes-Benz spezialisiert. Wir verbauen Mercedes Benz Originalteile und verfügen über die nötigen Spezialwerkzeuge\n\nWir sind gleich mehrfache Meisterwerkstatt mit über 30 Jahren Erfolg im Motorsport\n\nGleichbleibende Ansprechpartner garantieren persönliche und kompetente Beratung in allen Belangen\n\nNicht umsonst vertrauen Kunden zwischen Erftstadt, Leverkusen, Siegburg und Much auf das AUTOHAUS KUDRASS\n\nAdresse\nKreuznaaf 17\nDE-53797 Lohmar\nKontakt\nTel.: +49 (0)2246 906905903\nWir sprechen\nDeutsch, Español, English\nBei mobile.de seit\n24 Jahren\nInternet\nhttps://www.autohaus-kudrass.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

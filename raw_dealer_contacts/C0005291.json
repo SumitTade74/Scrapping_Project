@@ -1,0 +1,257 @@
+{
+  "haendler_id": "C0005291",
+  "slug": "MotortradingGmbH",
+  "url": "https://home.mobile.de/MotortradingGmbH",
+  "deep_scraped": true,
+  "telephone": "+495258936200",
+  "rating_value": "5",
+  "review_count": "3",
+  "vehicle_count": 36,
+  "category_breakdown": {
+    "Motorrad\n(36)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Harley-Davidson SOFTAIL FAT Boy Lo, Fatboy, 103cui",
+      "price_raw": "16.250 €",
+      "first_registration": "07/2012",
+      "mileage_km": "32887",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Unsere Empfehlung\nHarley-Davidson SOFTAIL FAT Boy Lo, Fatboy, 103cui\n16.250 €\nFinanzierung ab 173 € mtl.\nChopper/Cruiser • EZ 07/2012 • 32.887 km • 1.690 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "NEUHarley-Davidson Slim S - 110 CUI Twin Cam - ABS TEMPOMAT",
+      "price_raw": "18.600 €¹",
+      "first_registration": "07/2016",
+      "mileage_km": "26800",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUHarley-Davidson Slim S - 110 CUI Twin Cam - ABS TEMPOMAT\n18.600 €¹\nFinanzierung ab 198 € mtl.\nMotorrad • EZ 07/2016 • 26.800 km • 68 kW (92 PS) • 1.801 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Slim S - 110 CUI Twin Cam - ABS TEMPOMAT",
+      "price_raw": "18.900 €¹",
+      "first_registration": "07/2016",
+      "mileage_km": "22640",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Slim S - 110 CUI Twin Cam - ABS TEMPOMAT\n18.900 €¹\nFinanzierung ab 197 € mtl.\nMotorrad • EZ 07/2016 • 22.640 km • 68 kW (92 PS) • 1.801 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Fat Boy FLSTFB Fatboy Evo Style Tank",
+      "price_raw": "14.900 €",
+      "first_registration": "07/2011",
+      "mileage_km": "40172",
+      "power_kw": "53",
+      "power_hp": "72",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Fat Boy FLSTFB Fatboy Evo Style Tank\n14.900 €\nFinanzierung ab 158 € mtl.\nMotorrad • EZ 07/2011 • 40.172 km • 53 kW (72 PS) • 1.584 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson SOFTAIL FAT Boy Lo, Fatboy, 103cui",
+      "price_raw": "16.250 €",
+      "first_registration": "07/2012",
+      "mileage_km": "32887",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson SOFTAIL FAT Boy Lo, Fatboy, 103cui\n16.250 €\nFinanzierung ab 173 € mtl.\nChopper/Cruiser • EZ 07/2012 • 32.887 km • 1.690 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Slim S - 110 CUI Twin Cam - ABS TEMPOMAT",
+      "price_raw": "18.900 €¹",
+      "first_registration": "07/2016",
+      "mileage_km": "20200",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Slim S - 110 CUI Twin Cam - ABS TEMPOMAT\n18.900 €¹\nFinanzierung ab 197 € mtl.\nMotorrad • EZ 07/2016 • 20.200 km • 68 kW (92 PS) • 1.801 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Softail Deluxe FLSTN -103 CUI - 2. Hand",
+      "price_raw": "14.400 €¹",
+      "first_registration": "07/2012",
+      "mileage_km": "30685",
+      "power_kw": "58",
+      "power_hp": "79",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Softail Deluxe FLSTN -103 CUI - 2. Hand\n14.400 €¹\nFinanzierung ab 150 € mtl.\nMotorrad • EZ 07/2012 • 30.685 km • 58 kW (79 PS) • 1.690 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Fat Boy Spezial 103er Fatboy FLSTFB",
+      "price_raw": "16.600 €¹",
+      "first_registration": "07/2012",
+      "mileage_km": "26541",
+      "power_kw": "58",
+      "power_hp": "79",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Fat Boy Spezial 103er Fatboy FLSTFB\n16.600 €¹\nFinanzierung ab 176 € mtl.\nMotorrad • EZ 07/2012 • 26.541 km • 58 kW (79 PS) • 1.688 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Softail Slim M8, Metal Army Style",
+      "price_raw": "19.350 €¹",
+      "first_registration": "07/2019",
+      "mileage_km": "18354",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Softail Slim M8, Metal Army Style\n19.350 €¹\nFinanzierung ab 206 € mtl.\nMotorrad • EZ 07/2019 • 18.354 km • 64 kW (87 PS) • 1.745 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Slim S - 110 CUI Twin Cam - ABS TEMPOMAT",
+      "price_raw": "19.450 €",
+      "first_registration": "07/2016",
+      "mileage_km": "13397",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Slim S - 110 CUI Twin Cam - ABS TEMPOMAT\n19.450 €\nFinanzierung ab 207 € mtl.\nMotorrad • EZ 07/2016 • 13.397 km • 68 kW (92 PS) • 1.801 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Street Glide Military Style Denim Black ABS FLHX",
+      "price_raw": "18.290 €¹",
+      "first_registration": "07/2013",
+      "mileage_km": "18490",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Street Glide Military Style Denim Black ABS FLHX\n18.290 €¹\nFinanzierung ab 194 € mtl.\nMotorrad • EZ 07/2013 • 18.490 km • 64 kW (87 PS) • 1.690 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Fat Boy Fatboy Lo",
+      "price_raw": "15.480 €¹",
+      "first_registration": "07/2011",
+      "mileage_km": "26340",
+      "power_kw": "57",
+      "power_hp": "77",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Fat Boy Fatboy Lo\n15.480 €¹\nFinanzierung ab 165 € mtl.\nMotorrad • EZ 07/2011 • 26.340 km • 57 kW (77 PS) • 1.584 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Fat Boy S FLSTFBS 110 CUI Screamin' Eagle ABS",
+      "price_raw": "18.950 €¹",
+      "first_registration": "07/2017",
+      "mileage_km": "10640",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Fat Boy S FLSTFBS 110 CUI Screamin' Eagle ABS\n18.950 €¹\nFinanzierung ab 197 € mtl.\nMotorrad • EZ 07/2017 • 10.640 km • 68 kW (92 PS) • 1.801 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Fat Boy Fatboy Special Army Green",
+      "price_raw": "16.250 €",
+      "first_registration": "07/2013",
+      "mileage_km": "16080",
+      "power_kw": "58",
+      "power_hp": "79",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Fat Boy Fatboy Special Army Green\n16.250 €\nFinanzierung ab 173 € mtl.\nMotorrad • EZ 07/2013 • 16.080 km • 58 kW (79 PS) • 1.690 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Fat Boy Lo - 103 CUI - Vintage Used Rost-Optik",
+      "price_raw": "16.400 €",
+      "first_registration": "07/2013",
+      "mileage_km": "12775",
+      "power_kw": "58",
+      "power_hp": "79",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Fat Boy Lo - 103 CUI - Vintage Used Rost-Optik\n16.400 €\nFinanzierung ab 171 € mtl.\nChopper/Cruiser • EZ 07/2013 • 12.775 km • 58 kW (79 PS) • 1.690 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Heritage Classic FLHSC 114 CUI - 1. Hand - ABS",
+      "price_raw": "19.350 €¹",
+      "first_registration": "07/2021",
+      "mileage_km": "15500",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Heritage Classic FLHSC 114 CUI - 1. Hand - ABS\n19.350 €¹\nFinanzierung ab 206 € mtl.\nChopper/Cruiser • EZ 07/2021 • 15.500 km • 70 kW (95 PS) • 1.868 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Breakout FXSB - ABS - 1. Hand",
+      "price_raw": "17.450 €",
+      "first_registration": "07/2014",
+      "mileage_km": "5890",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Breakout FXSB - ABS - 1. Hand\n17.450 €\nFinanzierung ab 182 € mtl.\nMotorrad • EZ 07/2014 • 5.890 km • 55 kW (75 PS) • 1.690 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Ultra Limited FLHTK - 103 CUI - ABS",
+      "price_raw": "15.490 €",
+      "first_registration": "07/2011",
+      "mileage_km": "12865",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Ultra Limited FLHTK - 103 CUI - ABS\n15.490 €\nFinanzierung ab 161 € mtl.\nMotorrad • EZ 07/2011 • 12.865 km • 64 kW (87 PS) • 1.690 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson FLSTF Fatboy 105th Anniversary Fat boy Jubiläum",
+      "price_raw": "14.950 €¹",
+      "first_registration": "07/2008",
+      "mileage_km": "21988",
+      "power_kw": "54",
+      "power_hp": "73",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FLSTF Fatboy 105th Anniversary Fat boy Jubiläum\n14.950 €¹\nFinanzierung ab 159 € mtl.\nMotorrad • EZ 07/2008 • 21.988 km • 54 kW (73 PS) • 1.584 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson FLSTF FAT Boy Softail Fatboy Special Paint",
+      "price_raw": "14.650 €",
+      "first_registration": "07/2007",
+      "mileage_km": "27846",
+      "power_kw": "54",
+      "power_hp": "73",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson FLSTF FAT Boy Softail Fatboy Special Paint\n14.650 €\nFinanzierung ab 156 € mtl.\nMotorrad • EZ 07/2007 • 27.846 km • 54 kW (73 PS) • 1.449 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    },
+    {
+      "title": "Harley-Davidson Ultra Classic Electra Glide FLHTCU - White Gold",
+      "price_raw": "14.350 €¹",
+      "first_registration": "07/2007",
+      "mileage_km": "27370",
+      "power_kw": "57",
+      "power_hp": "77",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Ultra Classic Electra Glide FLHTCU - White Gold\n14.350 €¹\nFinanzierung ab 150 € mtl.\nMotorrad • EZ 07/2007 • 27.370 km • 57 kW (77 PS) • 1.584 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(36)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [],
+    "raw_modal_text": "Motortrading GmbH\n5 Sterne\n(3)\nMotortrading GmbH\nAdresse\nWeltsöden 2\nDE-33154 Salzkotten\nKontakt\nTel.:\n+49 (0)... ...\nWir sprechen\nDeutsch\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

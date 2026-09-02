@@ -1,0 +1,138 @@
+{
+  "haendler_id": "C0005273",
+  "slug": "MOTORRADHANDELBERGISCHGLADBACH",
+  "url": "https://home.mobile.de/MOTORRADHANDELBERGISCHGLADBACH",
+  "deep_scraped": true,
+  "telephone": "+490220259639",
+  "rating_value": "5",
+  "review_count": "1082",
+  "vehicle_count": 10,
+  "category_breakdown": {
+    "Motorrad\n(10)": 10
+  },
+  "vehicle_count_found": 10,
+  "vehicles": [
+    {
+      "title": "BMW F 800 GS 30Jahre Edition, im Auftrag",
+      "price_raw": "3.790 €",
+      "first_registration": "05/2011",
+      "mileage_km": "104000",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW F 800 GS 30Jahre Edition, im Auftrag\n3.790 €\nFinanzierung ab 41 € mtl.\nMotorrad • EZ 05/2011 • 104.000 km • 63 kW (86 PS) • 800 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(10)"
+    },
+    {
+      "title": "BMW F 800 R nur 21tkm viele Extras Topzustand",
+      "price_raw": "3.790 €",
+      "first_registration": "04/2010",
+      "mileage_km": "21000",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW F 800 R nur 21tkm viele Extras Topzustand\n3.790 €\nFinanzierung ab 41 € mtl.\nMotorrad • EZ 04/2010 • 21.000 km • 64 kW (87 PS) • 800 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(10)"
+    },
+    {
+      "title": "Ducati Scrambler 800, Speichenräder, viele Extras",
+      "price_raw": "5.390 €",
+      "first_registration": "04/2019",
+      "mileage_km": "17000",
+      "power_kw": "54",
+      "power_hp": "73",
+      "fuel_type": "Benzin",
+      "raw_text": "Ducati Scrambler 800, Speichenräder, viele Extras\n5.390 €\nFinanzierung ab 58 € mtl.\nMotorrad • EZ 04/2019 • 17.000 km • 54 kW (73 PS) • 800 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(10)"
+    },
+    {
+      "title": "Honda CMX 500 Rebel, absolut neuwertig, NUR 22 KM !!!",
+      "price_raw": "5.290 €",
+      "first_registration": "06/2023",
+      "mileage_km": "22",
+      "power_kw": "34",
+      "power_hp": "46",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CMX 500 Rebel, absolut neuwertig, NUR 22 KM !!!\n5.290 €\nFinanzierung ab 57 € mtl.\nChopper/Cruiser • EZ 06/2023 • 22 km • 34 kW (46 PS) • 500 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(10)"
+    },
+    {
+      "title": "BMW Café Racer R 65, professionell /edel !",
+      "price_raw": "5.500 €",
+      "first_registration": "05/1991",
+      "mileage_km": "80000",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "BMW Café Racer R 65, professionell /edel !\n5.500 €\nFinanzierung ab 59 € mtl.\nMotorrad • EZ 05/1991 • 80.000 km • 650 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(10)"
+    },
+    {
+      "title": "Honda CMX 500 SE Rebel, 1.Hd., 1tkm, Extras",
+      "price_raw": "5.290 €",
+      "first_registration": "04/2024",
+      "mileage_km": "1400",
+      "power_kw": "34",
+      "power_hp": "46",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda CMX 500 SE Rebel, 1.Hd., 1tkm, Extras\n5.290 €\nFinanzierung ab 57 € mtl.\nChopper/Cruiser • EZ 04/2024 • 1.400 km • 34 kW (46 PS) • 500 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(10)"
+    },
+    {
+      "title": "BMW R 60/5, 1.Hand, nummerngleich, Topzustand",
+      "price_raw": "5.900 €",
+      "first_registration": "03/1975",
+      "mileage_km": "33000",
+      "power_kw": "29",
+      "power_hp": "39",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 60/5, 1.Hand, nummerngleich, Topzustand\n5.900 €\nFinanzierung ab 63 € mtl.\nMotorrad • EZ 03/1975 • 33.000 km • 29 kW (39 PS) • 595 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(10)"
+    },
+    {
+      "title": "Andere Wunderschöne Adler MB 200 von 1954",
+      "price_raw": "4.400 €",
+      "first_registration": "07/1954",
+      "mileage_km": "12345",
+      "power_kw": "8",
+      "power_hp": "11",
+      "fuel_type": "Benzin",
+      "raw_text": "Andere Wunderschöne Adler MB 200 von 1954\n4.400 €\nFinanzierung ab 47 € mtl.\nMotorrad • EZ 07/1954 • 12.345 km • 8 kW (11 PS) • 200 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(10)"
+    },
+    {
+      "title": "Horex 350 Regina, einmalig, TÜV frei, läuft top",
+      "price_raw": "5.900 €",
+      "first_registration": "07/1954",
+      "mileage_km": "1234",
+      "power_kw": "14",
+      "power_hp": "19",
+      "fuel_type": "Benzin",
+      "raw_text": "Horex 350 Regina, einmalig, TÜV frei, läuft top\n5.900 €\nFinanzierung ab 63 € mtl.\nMotorrad • EZ 07/1954 • 1.234 km • 14 kW (19 PS) • 350 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(10)"
+    },
+    {
+      "title": "Moto Guzzi Stornello TS 125 / Lodola 235 / Regolarita",
+      "price_raw": "4.500 €",
+      "first_registration": "01/1961",
+      "mileage_km": "1111",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Moto Guzzi Stornello TS 125 / Lodola 235 / Regolarita\n4.500 €\nFinanzierung ab 48 € mtl.\nMotorrad • EZ 01/1961 • 1.111 km\nKontakt\nParken",
+      "category_label": "Motorrad\n(10)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2202 942960916",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2202 942960916"
+    ],
+    "raw_modal_text": "Motorradhandel Bergisch Gladbach\n5 Sterne\n(1082)\nMotorradhandel Bergisch Gladbach\nMotorradhändler spezialisiert auf sehr gepflegte Gebraucht-Motorräder im Großraum Köln.Wir kaufen jedes Krad gegen Barzahlung\nAdresse\nReuterstr. 161\nDE-51467 Bergisch Gladbach\nKontakt\nTel.: +49 (0)2202 942960916\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n19 Jahren\nInternet\nhttps://www.motorradhandel-gl.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

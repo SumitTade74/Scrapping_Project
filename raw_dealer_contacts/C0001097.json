@@ -1,0 +1,138 @@
+{
+  "haendler_id": "C0001097",
+  "slug": "AUTOGALERIEJUELICH",
+  "url": "https://home.mobile.de/AUTOGALERIEJUELICH",
+  "deep_scraped": true,
+  "telephone": "+4924619163783",
+  "rating_value": "4.9",
+  "review_count": "9",
+  "vehicle_count": 10,
+  "category_breakdown": {
+    "Pkw\n(10)": 10
+  },
+  "vehicle_count_found": 10,
+  "vehicles": [
+    {
+      "title": "Toyota Aygo x-wave *wenig km*",
+      "price_raw": "7.999 €",
+      "first_registration": "11/2017",
+      "mileage_km": "78000",
+      "power_kw": "51",
+      "power_hp": "69",
+      "fuel_type": "Benzin",
+      "raw_text": "Toyota Aygo x-wave *wenig km*\n7.999 €\nFinanzierung ab 85 € mtl.\nEZ 11/2017 • 78.000 km • 51 kW (69 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Opel Astra J Kombi. . 150 Jahre Opel",
+      "price_raw": "9.499 €",
+      "first_registration": "07/2015",
+      "mileage_km": "61000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra J Kombi. . 150 Jahre Opel\n9.499 €\nFinanzierung ab 101 € mtl.\nEZ 07/2015 • 61.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Ford Fiesta Trend 1.2 *wenig km*1.Hand*Tüv Neu*",
+      "price_raw": "5.999 €",
+      "first_registration": "08/2013",
+      "mileage_km": "77000",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Fiesta Trend 1.2 *wenig km*1.Hand*Tüv Neu*\n5.999 €\nFinanzierung ab 64 € mtl.\nEZ 08/2013 • 77.000 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Peugeot 208 Active *wenig km*",
+      "price_raw": "5.999 €",
+      "first_registration": "04/2015",
+      "mileage_km": "58000",
+      "power_kw": "50",
+      "power_hp": "68",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 208 Active *wenig km*\n5.999 €\nFinanzierung ab 64 € mtl.\nEZ 04/2015 • 58.000 km • 50 kW (68 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Hyundai ix20 Classic",
+      "price_raw": "5.999 €",
+      "first_registration": "01/2011",
+      "mileage_km": "79300",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai ix20 Classic\n5.999 €\nFinanzierung ab 64 € mtl.\nUnfallfrei • EZ 01/2011 • 79.300 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Mazda 6 Lim. 2.5 Top",
+      "price_raw": "6.499 €",
+      "first_registration": "10/2007",
+      "mileage_km": "68000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "Mazda 6 Lim. 2.5 Top\n6.499 €\nFinanzierung ab 68 € mtl.\nEZ 10/2007 • 68.000 km • 125 kW (170 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Audi A2 1.4 *wenig km*Tüv Neu*Klimaautomatik*",
+      "price_raw": "4.499 €",
+      "first_registration": "06/2004",
+      "mileage_km": "77000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A2 1.4 *wenig km*Tüv Neu*Klimaautomatik*\n4.499 €\nFinanzierung ab 48 € mtl.\nEZ 06/2004 • 77.000 km • 55 kW (75 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Opel Astra 1.6 Njoy",
+      "price_raw": "1.599 €",
+      "first_registration": "01/2004",
+      "mileage_km": "75000",
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Astra 1.6 Njoy\n1.599 €\nFinanzierung ab 31 € mtl.\nEZ 01/2004 • 75.000 km • 62 kW (84 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Peugeot 208 Active 1.2 *1.Hand*Tüv*",
+      "price_raw": "2.799 €",
+      "first_registration": "01/2017",
+      "mileage_km": "200000",
+      "power_kw": "60",
+      "power_hp": "82",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 208 Active 1.2 *1.Hand*Tüv*\n2.799 €\nFinanzierung ab 53 € mtl.\nEZ 01/2017 • 200.000 km • 60 kW (82 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    },
+    {
+      "title": "Peugeot 307 CC Cabrio-Coupe Tendance *Kundenauftrag*",
+      "price_raw": "2.499 €",
+      "first_registration": "05/2006",
+      "mileage_km": "220000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 307 CC Cabrio-Coupe Tendance *Kundenauftrag*\n2.499 €\nFinanzierung ab 47 € mtl.\nEZ 05/2006 • 220.000 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(10)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2461 916006610",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2461 916006610"
+    ],
+    "raw_modal_text": "Autogalerie Jülich\n4.9 Sterne\n(9)\nAutogalerie Jülich Inh.Hussein Karim\nAdresse\nAlte Dürener straße 4\nDE-52428 Jülich\nKontakt\nTel.: +49 (0)2461 916006610\nWir sprechen\nDeutsch\nBei mobile.de seit\n5 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

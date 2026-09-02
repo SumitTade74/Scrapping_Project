@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0006857",
+  "slug": "ZIEHM",
+  "url": "https://home.mobile.de/ZIEHM",
+  "deep_scraped": true,
+  "telephone": "+49283194999",
+  "rating_value": "4.8",
+  "review_count": "130",
+  "vehicle_count": 76,
+  "category_breakdown": {
+    "Motorrad\n(76)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "BMW R 1200 GS Komfort Dynamik Touring Sturzbügel uvm",
+      "price_raw": "12.949 €",
+      "first_registration": "09/2017",
+      "mileage_km": "30735",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1200 GS Komfort Dynamik Touring Sturzbügel uvm\n12.949 €\nFinanzierung ab 138 € mtl.\nEnduro/Reiseenduro • EZ 09/2017 • 30.735 km • 92 kW (125 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "BMW R 1250 GS 4 Pakete Akrapovic 1. Hand Garantie",
+      "price_raw": "17.190 €",
+      "first_registration": "03/2020",
+      "mileage_km": "30039",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 GS 4 Pakete Akrapovic 1. Hand Garantie\n17.190 €\nFinanzierung ab 183 € mtl.\nEnduro/Reiseenduro • EZ 03/2020 • 30.039 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "BMW R 1200 GS Komfort Touring Dynamik Tankrucksack",
+      "price_raw": "10.490 €",
+      "first_registration": "02/2014",
+      "mileage_km": "30099",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1200 GS Komfort Touring Dynamik Tankrucksack\n10.490 €\nFinanzierung ab 112 € mtl.\nTourer • EZ 02/2014 • 30.099 km • 92 kW (125 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "NEUBMW R 1250 GS Exclusive MEGA AUSSTATTUNG",
+      "price_raw": "18.990 €",
+      "first_registration": "05/2020",
+      "mileage_km": "13739",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW R 1250 GS Exclusive MEGA AUSSTATTUNG\n18.990 €\nFinanzierung ab 202 € mtl.\nEnduro/Reiseenduro • EZ 05/2020 • 13.739 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "KTM 1290 Super Duke GT Koffer Akrapovic Windschilder",
+      "price_raw": "7.890 €",
+      "first_registration": "08/2018",
+      "mileage_km": "49230",
+      "power_kw": "127",
+      "power_hp": "173",
+      "fuel_type": "Benzin",
+      "raw_text": "KTM 1290 Super Duke GT Koffer Akrapovic Windschilder\n7.890 €\nFinanzierung ab 84 € mtl.\nNaked Bike • EZ 08/2018 • 49.230 km • 127 kW (173 PS) • 1.301 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "BMW R 1200 R Top Ausstattung Koffer Topcase Navi",
+      "price_raw": "8.910 €",
+      "first_registration": "05/2015",
+      "mileage_km": "13203",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1200 R Top Ausstattung Koffer Topcase Navi\n8.910 €\nFinanzierung ab 95 € mtl.\nMotorrad • EZ 05/2015 • 13.203 km • 92 kW (125 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "Ducati Scrambler 1100 1 Jh. Gar Service Reifen neu",
+      "price_raw": "6.990 €",
+      "first_registration": "04/2018",
+      "mileage_km": "42467",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Ducati Scrambler 1100 1 Jh. Gar Service Reifen neu\n6.990 €\nFinanzierung ab 73 € mtl.\nMotorrad • EZ 04/2018 • 42.467 km • 64 kW (87 PS) • 1.079 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "NEUBMW R nineT Scrambler Top Zustand mit Extras!",
+      "price_raw": "11.990 €",
+      "first_registration": "02/2020",
+      "mileage_km": "4660",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW R nineT Scrambler Top Zustand mit Extras!\n11.990 €\nFinanzierung ab 128 € mtl.\nMotorrad • EZ 02/2020 • 4.660 km • 81 kW (110 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "BMW R 1250 GS 1 Jh. Garantie Dynamik Komfort Touring",
+      "price_raw": "19.990 €",
+      "first_registration": "09/2022",
+      "mileage_km": "7723",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 GS 1 Jh. Garantie Dynamik Komfort Touring\n19.990 €\nFinanzierung ab 212 € mtl.\nTourer • EZ 09/2022 • 7.723 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "BMW R 1250 R Exclusive 4 Pakete Akrapovic Wunderlich",
+      "price_raw": "12.990 €",
+      "first_registration": "03/2022",
+      "mileage_km": "10835",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 R Exclusive 4 Pakete Akrapovic Wunderlich\n12.990 €\nFinanzierung ab 138 € mtl.\nRoadster • EZ 03/2022 • 10.835 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "BMW R 1250 RT Alle Pakete \"Volle Hütte\" Top Zustand",
+      "price_raw": "18.990 €",
+      "first_registration": "02/2024",
+      "mileage_km": "10532",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 RT Alle Pakete \"Volle Hütte\" Top Zustand\n18.990 €\nFinanzierung ab 202 € mtl.\nTourer • EZ 02/2024 • 10.532 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "BMW K 1200 S T Superbike Lenker ABS Repariert!",
+      "price_raw": "4.890 €",
+      "first_registration": "11/2006",
+      "mileage_km": "33484",
+      "power_kw": "123",
+      "power_hp": "167",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW K 1200 S T Superbike Lenker ABS Repariert!\n4.890 €\nFinanzierung ab 52 € mtl.\nSporttourer • EZ 11/2006 • 33.484 km • 123 kW (167 PS) • 1.157 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "BMW R 1250 RS 3 Pakete Oil Inklusive Garantie",
+      "price_raw": "16.490 €",
+      "first_registration": "12/2024",
+      "mileage_km": "8923",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 RS 3 Pakete Oil Inklusive Garantie\n16.490 €\nFinanzierung ab 172 € mtl.\nSporttourer • EZ 12/2024 • 8.923 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "BMW R 1250 RT Dynamik Komfort Gewährl bis 11/27",
+      "price_raw": "21.290 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "1575",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 RT Dynamik Komfort Gewährl bis 11/27\n21.290 €¹\nFinanzierung ab 226 € mtl.\nTourer • EZ 11/2024 • 1.575 km • 96 kW (131 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "BMW R 1300 GS Adventure Höhenregelung Komfort",
+      "price_raw": "22.590 €¹",
+      "first_registration": "02/2025",
+      "mileage_km": "1633",
+      "power_kw": "107",
+      "power_hp": "145",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1300 GS Adventure Höhenregelung Komfort\n22.590 €¹\nFinanzierung ab 240 € mtl.\nEnduro/Reiseenduro • EZ 02/2025 • 1.633 km • 107 kW (145 PS) • 1.300 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "BMW R nineT Urban G / S Option 719 Komfort Headlight",
+      "price_raw": "13.290 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "2784",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R nineT Urban G / S Option 719 Komfort Headlight\n13.290 €¹\nFinanzierung ab 141 € mtl.\nMotorrad • EZ 03/2024 • 2.784 km • 81 kW (110 PS) • 1.170 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "BMW S 1000 XR Sport Touring Dynamik Tiefer",
+      "price_raw": "18.690 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "2974",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW S 1000 XR Sport Touring Dynamik Tiefer\n18.690 €¹\nFinanzierung ab 199 € mtl.\nSporttourer • EZ 03/2025 • 2.974 km • 125 kW (170 PS) • 999 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "BMW R 1250 R Triple Black Komfort Touring Dynamik",
+      "price_raw": "15.890 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "1459",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 R Triple Black Komfort Touring Dynamik\n15.890 €¹\nFinanzierung ab 169 € mtl.\nRoadster • EZ 11/2024 • 1.459 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "BMW S 1000 XR Touring Dynamik Akrapovic",
+      "price_raw": "20.490 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "469",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW S 1000 XR Touring Dynamik Akrapovic\n20.490 €¹\nFinanzierung ab 218 € mtl.\nSporttourer • EZ 07/2025 • 469 km • 125 kW (170 PS) • 999 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    },
+    {
+      "title": "NEUBMW F 900 GS Adventure Ride Pro Dyn. ESA RDC SOS",
+      "price_raw": "14.490 €¹",
+      "first_registration": "03/2025",
+      "mileage_km": "3196",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW F 900 GS Adventure Ride Pro Dyn. ESA RDC SOS\n14.490 €¹\nFinanzierung ab 154 € mtl.\nEnduro/Reiseenduro • EZ 03/2025 • 3.196 km • 77 kW (105 PS) • 895 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(76)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2831 990414179",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2831 990414179"
+    ],
+    "raw_modal_text": "Niederrhein Moto Ducati & BMW Motorrad\n4.8 Sterne\n(130)\nNiederrhein Moto Geldern - Ducati & BMW Motorrad\nOffizieller Vertragshändler für Ducati und BMW-Motorrad\n\nBMW & Ducati Kompetenz 20 Minuten ab Ruhrgebiet - Verkauf, Service und große Bekleidungsauswahl!\n\nStändig große Auswahl an Neufahrzeugen der Marken BMW-Motorrad und Ducati sowie Gebrauchtfahrzeugen vor Ort\n\nAdresse\nLiebigstrasse 25\nDE-47608 Geldern\nKontakt\nTel.: +49 (0)2831 990414179\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n24 Jahren\nInternet\nhttps://www.niederrhein-moto.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

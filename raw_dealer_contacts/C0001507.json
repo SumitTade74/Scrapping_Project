@@ -1,0 +1,28 @@
+{
+  "haendler_id": "C0001507",
+  "slug": "AutohausGronauGbR",
+  "url": "https://home.mobile.de/AutohausGronauGbR",
+  "deep_scraped": true,
+  "telephone": "+4923892528",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 2389 2528",
+    "mobile_phone": null,
+    "fax": "+49 2389 532929",
+    "all_numbers_found": [
+      "+49 2389 2528",
+      "+49 2389 532929"
+    ],
+    "raw_modal_text": "Autohaus Gronau GbR\nAutohaus Gronau GbR\nAdresse\nCapellerstraße 41\nDE-59368 Werne\nKontakt\nTel.: +49 2389 2528\nFax: +49 2389 532929\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

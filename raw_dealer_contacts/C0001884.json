@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0001884",
+  "slug": "AUTOLANDRHEINBACH",
+  "url": "https://home.mobile.de/AUTOLANDRHEINBACH",
+  "deep_scraped": true,
+  "telephone": "+4915259512178",
+  "rating_value": "4.8",
+  "review_count": "132",
+  "vehicle_count": 37,
+  "category_breakdown": {
+    "Pkw\n(37)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Audi A3 Sportback 1.4 TFSI/ Automatik/ Teilleder/ AHK",
+      "price_raw": "10.900 €",
+      "first_registration": "04/2013",
+      "mileage_km": "120000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 Sportback 1.4 TFSI/ Automatik/ Teilleder/ AHK\n10.900 €\nFinanzierung ab 100 € mtl.\nEZ 04/2013 • 120.000 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Volkswagen Touareg 3.6/ 4-Motion/ V6 / Leder/ Navi/ Xenon",
+      "price_raw": "13.900 €",
+      "first_registration": "01/2013",
+      "mileage_km": "139000",
+      "power_kw": "206",
+      "power_hp": "280",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touareg 3.6/ 4-Motion/ V6 / Leder/ Navi/ Xenon\n13.900 €\nFinanzierung ab 128 € mtl.\nEZ 01/2013 • 139.000 km • 206 kW (280 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "BMW 118i 5-trg./ Automatik/ Navi/ Alcantara",
+      "price_raw": "9.900 €",
+      "first_registration": "06/2012",
+      "mileage_km": "145000",
+      "power_kw": "125",
+      "power_hp": "170",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118i 5-trg./ Automatik/ Navi/ Alcantara\n9.900 €\nFinanzierung ab 91 € mtl.\nUnfallfrei • EZ 06/2012 • 145.000 km • 125 kW (170 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "DS Automobiles DS3 1.6 Cabrio SportChic/ Klima/ Alcantara",
+      "price_raw": "4.900 €",
+      "first_registration": "08/2013",
+      "mileage_km": "121000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "DS Automobiles DS3 1.6 Cabrio SportChic/ Klima/ Alcantara\n4.900 €\nFinanzierung ab 45 € mtl.\nUnfallfrei • EZ 08/2013 • 121.000 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Ford Courier 1.5 TDCI/ Klima/ 5 Sitze/ 1. Hand",
+      "price_raw": "8.900 €¹",
+      "first_registration": "06/2019",
+      "mileage_km": "109000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Courier 1.5 TDCI/ Klima/ 5 Sitze/ 1. Hand\n8.900 €¹\nFinanzierung ab 82 € mtl.\nUnfallfrei • EZ 06/2019 • 109.000 km • 55 kW (75 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Ford Focus Turnier Ambiente/ Klima/ Zahnriemen neu",
+      "price_raw": "4.900 €",
+      "first_registration": "02/2015",
+      "mileage_km": "135000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Focus Turnier Ambiente/ Klima/ Zahnriemen neu\n4.900 €\nFinanzierung ab 45 € mtl.\nEZ 02/2015 • 135.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "BMW X5 xDrive 40e/ Automatik/ Navi/ Leder/ Kamera",
+      "price_raw": "21.900 €",
+      "first_registration": "01/2017",
+      "mileage_km": "150000",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW X5 xDrive 40e/ Automatik/ Navi/ Leder/ Kamera\n21.900 €\nFinanzierung ab 201 € mtl.\nEZ 01/2017 • 150.000 km • 180 kW (245 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Renault Clio IV Grandtour Limited/ Navi/ TÜV neu",
+      "price_raw": "5.900 €",
+      "first_registration": "04/2017",
+      "mileage_km": "142000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Clio IV Grandtour Limited/ Navi/ TÜV neu\n5.900 €\nFinanzierung ab 55 € mtl.\nUnfallfrei • EZ 04/2017 • 142.000 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Volkswagen Sharan 2.0 TDi/ 4Motion/ 7 Sitze/ AHK/ 1.Hand",
+      "price_raw": "9.900 €",
+      "first_registration": "11/2012",
+      "mileage_km": "158000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Sharan 2.0 TDi/ 4Motion/ 7 Sitze/ AHK/ 1.Hand\n9.900 €\nFinanzierung ab 91 € mtl.\nUnfallfrei • EZ 11/2012 • 158.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Seat Ibiza 1.4 TDI ST/ Navi/ Automatik/ Leder/ Xenon",
+      "price_raw": "7.900 €",
+      "first_registration": "06/2016",
+      "mileage_km": "139000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Diesel",
+      "raw_text": "Seat Ibiza 1.4 TDI ST/ Navi/ Automatik/ Leder/ Xenon\n7.900 €\nFinanzierung ab 73 € mtl.\nUnfallfrei • EZ 06/2016 • 139.000 km • 66 kW (90 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Volkswagen Touran Style BMT/ 8 fach bereift",
+      "price_raw": "5.900 €",
+      "first_registration": "12/2011",
+      "mileage_km": "167000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran Style BMT/ 8 fach bereift\n5.900 €\nFinanzierung ab 55 € mtl.\nUnfallfrei • EZ 12/2011 • 167.000 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Nissan Qashqai I-Way 4X4 / AHK/ Kamera",
+      "price_raw": "5.900 €",
+      "first_registration": "05/2012",
+      "mileage_km": "145000",
+      "power_kw": "104",
+      "power_hp": "141",
+      "fuel_type": "Benzin",
+      "raw_text": "Nissan Qashqai I-Way 4X4 / AHK/ Kamera\n5.900 €\nFinanzierung ab 55 € mtl.\nUnfallfrei • EZ 05/2012 • 145.000 km • 104 kW (141 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Land Rover Range Rover Sport 3.0/ Leder/ Navi/ Xenon/ Pano",
+      "price_raw": "19.900 €",
+      "first_registration": "01/2014",
+      "mileage_km": "173000",
+      "power_kw": "215",
+      "power_hp": "292",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover Sport 3.0/ Leder/ Navi/ Xenon/ Pano\n19.900 €\nFinanzierung ab 183 € mtl.\nUnfallfrei • EZ 01/2014 • 173.000 km • 215 kW (292 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Audi A6 Avant 2.0 TFSI/ Automatik/ Navi/ Alcantara",
+      "price_raw": "8.900 €",
+      "first_registration": "02/2013",
+      "mileage_km": "196000",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A6 Avant 2.0 TFSI/ Automatik/ Navi/ Alcantara\n8.900 €\nFinanzierung ab 82 € mtl.\nUnfallfrei • EZ 02/2013 • 196.000 km • 132 kW (179 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Volkswagen Golf VI Variant Trendline BlueMotion/ Navi",
+      "price_raw": "2.900 €",
+      "first_registration": "12/2010",
+      "mileage_km": "190000",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VI Variant Trendline BlueMotion/ Navi\n2.900 €\nFinanzierung ab 27 € mtl.\nUnfallfrei • EZ 12/2010 • 190.000 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "BMW X3 xDrive 20 d/ Automatik/ AHK",
+      "price_raw": "6.900 €",
+      "first_registration": "05/2009",
+      "mileage_km": "172000",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X3 xDrive 20 d/ Automatik/ AHK\n6.900 €\nFinanzierung ab 68 € mtl.\nEZ 05/2009 • 172.000 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Hyundai i30 cw Edition 30/ 1.Hand / Kamera/ CarPlay",
+      "price_raw": "9.900 €",
+      "first_registration": "03/2021",
+      "mileage_km": "179000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i30 cw Edition 30/ 1.Hand / Kamera/ CarPlay\n9.900 €\nFinanzierung ab 91 € mtl.\nEZ 03/2021 • 179.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Peugeot 207 CC Cabrio-Coupe/ Automatik/ Leder",
+      "price_raw": "3.900 €",
+      "first_registration": "09/2007",
+      "mileage_km": "148000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 207 CC Cabrio-Coupe/ Automatik/ Leder\n3.900 €\nFinanzierung ab 42 € mtl.\nUnfallfrei • EZ 09/2007 • 148.000 km • 88 kW (120 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "BMW 318i LCI Touring/ Automatik/ Navi/ Pano/ 1. Hand",
+      "price_raw": "5.900 €",
+      "first_registration": "05/2009",
+      "mileage_km": "195000",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 318i LCI Touring/ Automatik/ Navi/ Pano/ 1. Hand\n5.900 €\nFinanzierung ab 58 € mtl.\nUnfallfrei • EZ 05/2009 • 195.000 km • 105 kW (143 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    },
+    {
+      "title": "Citroën C3 1.6 Pluriel/ Cabrio/ Automatik/ TÜV neu",
+      "price_raw": "3.900 €",
+      "first_registration": "06/2003",
+      "mileage_km": "69000",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "Citroën C3 1.6 Pluriel/ Cabrio/ Automatik/ TÜV neu\n3.900 €\nFinanzierung ab 42 € mtl.\nUnfallfrei • EZ 06/2003 • 69.000 km • 80 kW (109 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(37)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2226 824154585",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2226 824154585"
+    ],
+    "raw_modal_text": "Autoland Rheinbach\n4.8 Sterne\n(132)\nAutoland Rheinbach\nÖffnungszeiten. Montag - Freitag 10:00 bis 17:00 Samstag 10:00 bis 17:00\nAdresse\nBoschstraße 1\nDE-53359 Rheinbach\nKontakt\nTel.: +49 (0)2226 824154585\nWir sprechen\nDeutsch\nBei mobile.de seit\n5 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

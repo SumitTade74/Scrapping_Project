@@ -1,0 +1,106 @@
+{
+  "haendler_id": "C0003080",
+  "slug": "CONEN",
+  "url": "https://home.mobile.de/CONEN",
+  "deep_scraped": true,
+  "telephone": "+49024518523",
+  "rating_value": "4.6",
+  "review_count": "68",
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Transporter oder Lkw bis 7,5 t\n(4)": 4,
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 7,
+  "vehicles": [
+    {
+      "title": "Peugeot Boxer Kasten Hochraum 335 L3H2 Navi/Klima/AHK/",
+      "price_raw": "13.990 €",
+      "first_registration": "05/2023",
+      "mileage_km": "218000",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot Boxer Kasten Hochraum 335 L3H2 Navi/Klima/AHK/\n13.990 €\nFinanzierung ab 149 € mtl.\nKastenwagen hoch + lang • EZ 05/2023 • 218.000 km • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(4)"
+    },
+    {
+      "title": "Peugeot Expert DC Premium TwinCab.6Sitzer Edition L3 Kli",
+      "price_raw": "10.990 €",
+      "first_registration": "06/2021",
+      "mileage_km": "240000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot Expert DC Premium TwinCab.6Sitzer Edition L3 Kli\n10.990 €\nFinanzierung ab 117 € mtl.\nKastenwagen lang • EZ 06/2021 • 240.000 km • 90 kW (122 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(4)"
+    },
+    {
+      "title": "Peugeot Boxer Kasten 57.200km 335 L2H2 /KLIMA/AHK/ Euro6",
+      "price_raw": "15.118 € (Netto)¹",
+      "first_registration": "04/2021",
+      "mileage_km": "57200",
+      "power_kw": "121",
+      "power_hp": "165",
+      "fuel_type": "Diesel",
+      "raw_text": "Peugeot Boxer Kasten 57.200km 335 L2H2 /KLIMA/AHK/ Euro6\n15.118 € (Netto)¹\n17.990 € (Brutto)\nFinanzierung ab 191 € mtl.\nKastenwagen hoch + lang • EZ 04/2021 • 57.200 km • 121 kW (165 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(4)"
+    },
+    {
+      "title": "Citroën Jumper Kühlkastenwagen L4H2 Heavy Klima",
+      "price_raw": "19.900 €",
+      "first_registration": "05/2023",
+      "mileage_km": "165000",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën Jumper Kühlkastenwagen L4H2 Heavy Klima\n19.900 €\nFinanzierung ab 211 € mtl.\nKühlkastenwagen • EZ 05/2023 • 165.000 km • 118 kW (160 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(4)"
+    },
+    {
+      "title": "Mercedes-Benz A 180 AMG Paket/Leder/Automatik/Ambiente Bel./Kü",
+      "price_raw": "17.990 €",
+      "first_registration": "03/2019",
+      "mileage_km": "129000",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 180 AMG Paket/Leder/Automatik/Ambiente Bel./Kü\n17.990 €\nFinanzierung ab 191 € mtl.\nUnfallfrei • EZ 03/2019 • 129.000 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "NEUPeugeot 408 PureTech 130 GT Leder/Kamera/Pano/Massagsitz",
+      "price_raw": "18.990 €",
+      "first_registration": "02/2023",
+      "mileage_km": "93400",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUPeugeot 408 PureTech 130 GT Leder/Kamera/Pano/Massagsitz\n18.990 €\nFinanzierung ab 202 € mtl.\nUnfallfrei • EZ 02/2023 • 93.400 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Audi A6 50 TFSI e quattro design /Allrad/Leder/ Navi",
+      "price_raw": "19.990 €",
+      "first_registration": "05/2021",
+      "mileage_km": "187000",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Hybrid",
+      "raw_text": "Audi A6 50 TFSI e quattro design /Allrad/Leder/ Navi\n19.990 €\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 05/2021 • 187.000 km • 195 kW (265 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2451 943161610",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2451 943161610"
+    ],
+    "raw_modal_text": "Auto Helmut Conen\n4.6 Sterne\n(68)\nAuto Helmut Conen\nWir führen neben BMW auch weitere interessante Gebrauchtwagen:\n\nWir das Autohaus Helmut Conen sind hier in Geilenkirchen\n\nseit 25 Jahren Ansprechpartner für BMW und andere gepflegte Fahrzeuge verschiendener Marken.Wir vermitteln bei uns im Hause auch Finanzierungen über die Satander Bank. Selbstverständlich können Sie Ihr Fahrzeug auch mit einer Garantie bis zu 24 Monaten erwerben.\n\nLeider können wir zur Zeit keine E-Mails beantworten, wir sind\n\nnur telefonisch erreichbar. !\n\n\n\n\nAdresse\nAn der alten Schule 8\nDE-52511 Geilenkirchen\nKontakt\nTel.: +49 (0)2451 943161610\nWir sprechen\nDeutsch\nBei mobile.de seit\n24 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

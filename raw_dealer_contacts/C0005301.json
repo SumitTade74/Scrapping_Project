@@ -1,0 +1,50 @@
+{
+  "haendler_id": "C0005301",
+  "slug": "MPolitisDe",
+  "url": "https://home.mobile.de/MPolitisDe",
+  "deep_scraped": true,
+  "telephone": "+491706840197",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Car\n(2)": 2
+  },
+  "vehicle_count_found": 2,
+  "vehicles": [
+    {
+      "title": "BMW 520d M Paket Black edition Panora",
+      "price_raw": "€21,900",
+      "first_registration": null,
+      "mileage_km": "192000",
+      "power_kw": "140",
+      "power_hp": null,
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 520d M Paket Black edition Panora\n€21,900\nFinance from €228 mtl.\nAccident-free • FR 10/2016 • 192,000 km • 140 kW (190 hp) • Diesel\nContact\nPark",
+      "category_label": "Car\n(2)"
+    },
+    {
+      "title": "Volkswagen Karmann Ghia",
+      "price_raw": "€25,000",
+      "first_registration": null,
+      "mileage_km": "45000",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": "Petrol",
+      "raw_text": "Volkswagen Karmann Ghia\n€25,000\nFinance from €260 mtl.\nAccident-free • FR 04/1966 • 45,000 km • Petrol\nContact\nPark",
+      "category_label": "Car\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2865 266902500",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2865 266902500"
+    ],
+    "raw_modal_text": "MPolitisDe\nMPolitisDe\nAddress\nHolzheide 11\nDE-46348 Erle-Raesfeld\nContact\nPhone: +49 (0)2865 266902500\nWe speak\nEnglish\nWith mobile.de since\n4 Months\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImprint & Legal\nClose"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,27 @@
+{
+  "haendler_id": "C0003707",
+  "slug": "flxbl",
+  "url": "https://home.mobile.de/flxbl",
+  "deep_scraped": true,
+  "telephone": "+4923619703810",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 0,
+  "category_breakdown": {
+    "Pkw (0)": 0
+  },
+  "vehicle_count_found": 0,
+  "vehicles": [],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 2361 9703810",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 2361 9703810"
+    ],
+    "raw_modal_text": "flxbl®\nflxbl\nAdresse\nBochumer Str. 103-105\nDE-45663 Recklinghausen\nKontakt\nTel.: +49 2361 9703810\nMobil: +49 2361 9703810\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

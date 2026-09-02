@@ -1,0 +1,73 @@
+{
+  "haendler_id": "C0003690",
+  "slug": "FLDELUXEAUTOMOBILE",
+  "url": "https://home.mobile.de/FLDELUXEAUTOMOBILE",
+  "deep_scraped": true,
+  "telephone": "+491788618883",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 4,
+  "category_breakdown": {
+    "Pkw\n(3)": 3,
+    "Transporter oder Lkw bis 7,5 t\n(1)": 1
+  },
+  "vehicle_count_found": 4,
+  "vehicles": [
+    {
+      "title": "Opel Vivaro Kasten Edition L3/KAM/KLIMA/LEDER/SORTIMO",
+      "price_raw": "13.999 €¹",
+      "first_registration": "11/2020",
+      "mileage_km": "116900",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Vivaro Kasten Edition L3/KAM/KLIMA/LEDER/SORTIMO\n13.999 €¹\nFinanzierung ab 149 € mtl.\nEZ 11/2020 • 116.900 km • 90 kW (122 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Opel Insignia B Sports Tourer Sportsz Leder Led Navi",
+      "price_raw": "9.999 €¹",
+      "first_registration": "07/2021",
+      "mileage_km": "179900",
+      "power_kw": "128",
+      "power_hp": "174",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Insignia B Sports Tourer Sportsz Leder Led Navi\n9.999 €¹\nFinanzierung ab 104 € mtl.\nEZ 07/2021 • 179.900 km • 128 kW (174 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Mercedes-Benz SL 450 AUTOMATIC UNVERBASTELT/ROSTFREI/PATINA",
+      "price_raw": "14.999 €",
+      "first_registration": "01/1976",
+      "mileage_km": "65000",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SL 450 AUTOMATIC UNVERBASTELT/ROSTFREI/PATINA\n14.999 €\nFinanzierung ab 160 € mtl.\nUnfallfrei • EZ 01/1976 • 65.000 km • 165 kW (224 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Opel Vivaro Kasten Edition L3/KAM/KLIMA/LEDER/SORTiMO",
+      "price_raw": "12.604 € (Netto)¹",
+      "first_registration": "03/2021",
+      "mileage_km": "89998",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Vivaro Kasten Edition L3/KAM/KLIMA/LEDER/SORTiMO\n12.604 € (Netto)¹\n14.999 € (Brutto)\nFinanzierung ab 160 € mtl.\nKastenwagen lang • EZ 03/2021 • 89.998 km • 90 kW (122 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2103 789466110",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2103 789466110"
+    ],
+    "raw_modal_text": "FL DELUXE AUTOMOBILE\nFL DELUXE AUTOMOBILE\nAdresse\nMühle 1\nDE-40724 Hilden\nKontakt\nTel.: +49 (0)2103 789466110\nWir sprechen\nDeutsch, Español, Français, English, Italiano\nBei mobile.de seit\n7 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

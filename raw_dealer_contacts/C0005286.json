@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0005286",
+  "slug": "MOTORRADTECHNIKTHERMANN",
+  "url": "https://home.mobile.de/MOTORRADTECHNIKTHERMANN",
+  "deep_scraped": true,
+  "telephone": "+4901722696423",
+  "rating_value": "4.9",
+  "review_count": "166",
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Motorrad\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "BMW R 1250 GS Adventure HP Style mit Vollausstattung",
+      "price_raw": "19.990 €",
+      "first_registration": "08/2020",
+      "mileage_km": "13640",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1250 GS Adventure HP Style mit Vollausstattung\n19.990 €\nFinanzierung ab 212 € mtl.\nEnduro/Reiseenduro • EZ 08/2020 • 13.640 km • 100 kW (136 PS) • 1.254 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(3)"
+    },
+    {
+      "title": "Suzuki SV 650 sehr viel Zubehör! Akrapovic Auspuff.....",
+      "price_raw": "5.590 €",
+      "first_registration": "06/2023",
+      "mileage_km": "11066",
+      "power_kw": "54",
+      "power_hp": "73",
+      "fuel_type": "Benzin",
+      "raw_text": "Suzuki SV 650 sehr viel Zubehör! Akrapovic Auspuff.....\n5.590 €\nFinanzierung ab 60 € mtl.\nMotorrad • EZ 06/2023 • 11.066 km • 54 kW (73 PS) • 645 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(3)"
+    },
+    {
+      "title": "BMW R 1100 RT Reisefertig Mit ABS, Koffern, Radio",
+      "price_raw": "2.199 €",
+      "first_registration": "03/1996",
+      "mileage_km": "70000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW R 1100 RT Reisefertig Mit ABS, Koffern, Radio\n2.199 €\nFinanzierung ab 42 € mtl.\nMotorrad • EZ 03/1996 • 70.000 km • 66 kW (90 PS) • 1.085 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)212 1491689020",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)212 1491689020"
+    ],
+    "raw_modal_text": "Motorradtechnik-Thermann\n4.9 Sterne\n(166)\nMotorradtechnik-Thermann\nAdresse\nWinkel 5\nDE-40764 Langenfeld\nKontakt\nTel.: +49 (0)212 1491689020\nWir sprechen\nDeutsch\nBei mobile.de seit\n14 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

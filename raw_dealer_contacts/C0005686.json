@@ -1,0 +1,72 @@
+{
+  "haendler_id": "C0005686",
+  "slug": "PRAutomobileAhaus",
+  "url": "https://home.mobile.de/PRAutomobileAhaus",
+  "deep_scraped": true,
+  "telephone": "+491636322964",
+  "rating_value": "5",
+  "review_count": "7",
+  "vehicle_count": 4,
+  "category_breakdown": {
+    "Pkw\n(4)": 4
+  },
+  "vehicle_count_found": 4,
+  "vehicles": [
+    {
+      "title": "Renault Twingo Luxe*Sonderedition*Tempomat*Spurhalte*BT*",
+      "price_raw": "4.999 €",
+      "first_registration": "08/2014",
+      "mileage_km": "110550",
+      "power_kw": "52",
+      "power_hp": "71",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Twingo Luxe*Sonderedition*Tempomat*Spurhalte*BT*\n5.490 €\n4.999 €\nFinanzierung ab 54 € mtl.\nEZ 08/2014 • 110.550 km • 52 kW (71 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "NEUVolkswagen Vw Volkswagen Touran Sitzheizung*AHK*Tempo*Klima",
+      "price_raw": "5.990 €",
+      "first_registration": "05/2012",
+      "mileage_km": "161850",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUVolkswagen Vw Volkswagen Touran Sitzheizung*AHK*Tempo*Klima\n5.990 €\nFinanzierung ab 64 € mtl.\nUnfallfrei • EZ 05/2012 • 161.850 km • 77 kW (105 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "Audi A3 8V S-LINE*Automatik*Navi*Sitzheizung*Tempomat",
+      "price_raw": "10.199 €",
+      "first_registration": "04/2014",
+      "mileage_km": "176876",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 8V S-LINE*Automatik*Navi*Sitzheizung*Tempomat\n10.199 €\nFinanzierung ab 109 € mtl.\nEZ 04/2014 • 176.876 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    },
+    {
+      "title": "BMW 335i E92 M Paket /Facelift/8Fach/Tempo/Automatik",
+      "price_raw": "13.890 €",
+      "first_registration": "07/2012",
+      "mileage_km": "207995",
+      "power_kw": "225",
+      "power_hp": "306",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 335i E92 M Paket /Facelift/8Fach/Tempo/Automatik\n13.890 €\nFinanzierung ab 148 € mtl.\nEZ 07/2012 • 207.995 km • 225 kW (306 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(4)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)163 6322964",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)163 6322964"
+    ],
+    "raw_modal_text": "P.R Automobile\n5 Sterne\n(7)\nP.R Automobile\nAdresse\nWilgengrund\nDE-48683 Ahaus\nKontakt\nTel.: +49 (0)163 6322964\nWir sprechen\nDeutsch\nBei mobile.de seit\n7 Monaten\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

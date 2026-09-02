@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0000483",
+  "slug": "AHAGGMBHCOKG",
+  "url": "https://home.mobile.de/AHAGGMBHCOKG",
+  "deep_scraped": true,
+  "telephone": "+4923652021921",
+  "rating_value": "5",
+  "review_count": "68",
+  "vehicle_count": 62,
+  "category_breakdown": {
+    "Pkw\n(62)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "BMW X2 sDrive18d Advantage Plus",
+      "price_raw": "19.940 €",
+      "first_registration": "04/2019",
+      "mileage_km": "92844",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X2 sDrive18d Advantage Plus\n19.940 €\nFinanzierung ab 212 € mtl.\nUnfallfrei • EZ 04/2019 • 92.844 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW X1 xDrive18d A Sport Line",
+      "price_raw": "23.840 €",
+      "first_registration": "09/2020",
+      "mileage_km": "93340",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUBMW X1 xDrive18d A Sport Line\n23.840 €\nFinanzierung ab 248 € mtl.\nEZ 09/2020 • 93.340 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW 320d Touring",
+      "price_raw": "23.440 €¹",
+      "first_registration": "11/2020",
+      "mileage_km": "98593",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUBMW 320d Touring\n23.440 €¹\nFinanzierung ab 244 € mtl.\nLeasing ab 337 € mtl.\nEZ 11/2020 • 98.593 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW 118i",
+      "price_raw": "23.640 €¹",
+      "first_registration": "11/2021",
+      "mileage_km": "53728",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 118i\n23.640 €¹\nFinanzierung ab 251 € mtl.\nLeasing ab 320 € mtl.\nEZ 11/2021 • 53.728 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW X2 xDrive20d Automatic",
+      "price_raw": "21.940 €¹",
+      "first_registration": "09/2021",
+      "mileage_km": "84184",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUBMW X2 xDrive20d Automatic\n21.940 €¹\nFinanzierung ab 233 € mtl.\nLeasing ab 299 € mtl.\nEZ 09/2021 • 84.184 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW 120 i 5-Türer",
+      "price_raw": "23.940 €¹",
+      "first_registration": "08/2023",
+      "mileage_km": "66342",
+      "power_kw": "131",
+      "power_hp": "178",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 120 i 5-Türer\n23.940 €¹\nFinanzierung ab 249 € mtl.\nLeasing ab 267 € mtl.\nEZ 08/2023 • 66.342 km • 131 kW (178 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW 116d",
+      "price_raw": "17.840 €",
+      "first_registration": "10/2020",
+      "mileage_km": "75615",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUBMW 116d\n17.840 €\nFinanzierung ab 190 € mtl.\nEZ 10/2020 • 75.615 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "Skoda Karoq Style",
+      "price_raw": "19.940 €",
+      "first_registration": "12/2021",
+      "mileage_km": "83846",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Karoq Style\n19.940 €\nFinanzierung ab 212 € mtl.\nEZ 12/2021 • 83.846 km • 110 kW (150 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "BMW X1 xDrive25e A Sport Line",
+      "price_raw": "22.840 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "86037",
+      "power_kw": "162",
+      "power_hp": "220",
+      "fuel_type": "Hybrid",
+      "raw_text": "BMW X1 xDrive25e A Sport Line\n22.840 €¹\nFinanzierung ab 243 € mtl.\nLeasing ab 324 € mtl.\nUnfallfrei • EZ 06/2022 • 86.037 km • 162 kW (220 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW 320d Touring",
+      "price_raw": "31.440 €¹",
+      "first_registration": "06/2023",
+      "mileage_km": "47443",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUBMW 320d Touring\n31.440 €¹\nFinanzierung ab 327 € mtl.\nLeasing ab 384 € mtl.\nEZ 06/2023 • 47.443 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW 225xe Active Tourer Aut.",
+      "price_raw": "17.440 €¹",
+      "first_registration": "08/2020",
+      "mileage_km": "49281",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Hybrid",
+      "raw_text": "NEUBMW 225xe Active Tourer Aut.\n17.440 €¹\nFinanzierung ab 182 € mtl.\nLeasing ab 193 € mtl.\nEZ 08/2020 • 49.281 km • 165 kW (224 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUMINI One Countryman",
+      "price_raw": "19.440 €¹",
+      "first_registration": "05/2021",
+      "mileage_km": "40671",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUMINI One Countryman\n19.440 €¹\nFinanzierung ab 207 € mtl.\nLeasing ab 211 € mtl.\nUnfallfrei • EZ 05/2021 • 40.671 km • 75 kW (102 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW 320d Touring",
+      "price_raw": "32.940 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "39850",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUBMW 320d Touring\n32.940 €¹\nFinanzierung ab 350 € mtl.\nLeasing ab 403 € mtl.\nEZ 11/2024 • 39.850 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW 318i Lim Aut.",
+      "price_raw": "31.940 €¹",
+      "first_registration": "10/2024",
+      "mileage_km": "23281",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 318i Lim Aut.\n31.940 €¹\nFinanzierung ab 339 € mtl.\nLeasing ab 285 € mtl.\nJahreswagen • EZ 10/2024 • 23.281 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW 520i Touring Aut.",
+      "price_raw": "46.940 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "25449",
+      "power_kw": "153",
+      "power_hp": "208",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 520i Touring Aut.\n46.940 €¹\nFinanzierung ab 498 € mtl.\nLeasing ab 504 € mtl.\nJahreswagen • EZ 06/2025 • 25.449 km • 153 kW (208 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW 430i xDrive Coupe Aut.",
+      "price_raw": "48.840 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "26793",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 430i xDrive Coupe Aut.\n48.840 €¹\nFinanzierung ab 508 € mtl.\nLeasing ab 524 € mtl.\nJahreswagen • EZ 07/2025 • 26.793 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW 430i xDrive Coupe Aut.",
+      "price_raw": "47.840 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "25323",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 430i xDrive Coupe Aut.\n47.840 €¹\nFinanzierung ab 508 € mtl.\nLeasing ab 501 € mtl.\nJahreswagen • EZ 06/2025 • 25.323 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW 218d Active Tourer",
+      "price_raw": "27.940 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "30591",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUBMW 218d Active Tourer\n27.940 €¹\nFinanzierung ab 297 € mtl.\nLeasing ab 305 € mtl.\nUnfallfrei • Jahreswagen • EZ 11/2024 • 30.591 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW 520i Lim Aut.",
+      "price_raw": "48.940 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "24751",
+      "power_kw": "153",
+      "power_hp": "208",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 520i Lim Aut.\n48.940 €¹\nFinanzierung ab 509 € mtl.\nLeasing ab 449 € mtl.\nJahreswagen • EZ 06/2025 • 24.751 km • 153 kW (208 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    },
+    {
+      "title": "NEUBMW 430i xDrive Coupe Aut.",
+      "price_raw": "48.840 €¹",
+      "first_registration": "06/2025",
+      "mileage_km": "24374",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUBMW 430i xDrive Coupe Aut.\n48.840 €¹\nFinanzierung ab 518 € mtl.\nLeasing ab 442 € mtl.\nJahreswagen • EZ 06/2025 • 24.374 km • 180 kW (245 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(62)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2365 872709750",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2365 872709750"
+    ],
+    "raw_modal_text": "AHAG BMW Vertragshändler\n5 Sterne\n(68)\nAHAG GmbH & Co KG\nAdresse\nHerzlia - Allee 107\nDE-45770 Marl\nKontakt\nTel.: +49 (0)2365 872709750\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n17 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

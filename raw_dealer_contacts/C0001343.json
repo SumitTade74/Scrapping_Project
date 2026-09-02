@@ -1,0 +1,39 @@
+{
+  "haendler_id": "C0001343",
+  "slug": "AUTOHAUS-ZIMMERMANN-GMBH",
+  "url": "https://home.mobile.de/AUTOHAUS-ZIMMERMANN-GMBH",
+  "deep_scraped": true,
+  "telephone": "+49022362770",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 1,
+  "category_breakdown": {
+    "Pkw\n(1)": 1
+  },
+  "vehicle_count_found": 1,
+  "vehicles": [
+    {
+      "title": "Renault Master III Pritsche/Fahrgest. L2H1 3,5t",
+      "price_raw": "30.000 €",
+      "first_registration": "07/2017",
+      "mileage_km": "179022",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Master III Pritsche/Fahrgest. L2H1 3,5t\n30.000 €\nFinanzierung ab 319 € mtl.\nBeschädigt • Unfallfrei • EZ 07/2017 • 179.022 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2236 480014209",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2236 480014209"
+    ],
+    "raw_modal_text": "Autohaus Zimmermann GmbH\nAutohaus Zimmermann GmbH\n\nGebrauchtwagenhändler\n\nAdresse\nKölner-Land-Str. 67\nDE-53332 Bornheim\nKontakt\nTel.: +49 (0)2236 480014209\nWir sprechen\nDeutsch\nBei mobile.de seit\n25 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

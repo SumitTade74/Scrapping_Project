@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0005456",
+  "slug": "NNB-TRADING",
+  "url": "https://home.mobile.de/NNB-TRADING",
+  "deep_scraped": true,
+  "telephone": "+492119961368",
+  "rating_value": "4.5",
+  "review_count": "119",
+  "vehicle_count": 21,
+  "category_breakdown": {
+    "Pkw\n(21)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Audi A5 S-Line Panorama Virtual Quattro",
+      "price_raw": "23.990 €",
+      "first_registration": "05/2017",
+      "mileage_km": "93047",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi A5 S-Line Panorama Virtual Quattro\n23.990 €\nFinanzierung ab 250 € mtl.\nUnfallfrei • EZ 05/2017 • 93.047 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mercedes-Benz E 200 AMG Panorama HeadUp Burmester",
+      "price_raw": "26.999 €",
+      "first_registration": "01/2020",
+      "mileage_km": "122585",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 200 AMG Panorama HeadUp Burmester\n26.999 €\nFinanzierung ab 287 € mtl.\nUnfallfrei • EZ 01/2020 • 122.585 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "BMW 520 M-Sport Modell 2021 HeadUp",
+      "price_raw": "27.999 €",
+      "first_registration": "11/2020",
+      "mileage_km": "112792",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 520 M-Sport Modell 2021 HeadUp\n27.999 €\nFinanzierung ab 297 € mtl.\nUnfallfrei • EZ 11/2020 • 112.792 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "BMW 420 Gran Coupe M-Sportpaket Panorama Laser Kamer",
+      "price_raw": "31.999 €¹",
+      "first_registration": "05/2022",
+      "mileage_km": "129820",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 420 Gran Coupe M-Sportpaket Panorama Laser Kamer\n31.999 €¹\nFinanzierung ab 340 € mtl.\nUnfallfrei • EZ 05/2022 • 129.820 km • 135 kW (184 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "BMW 520 HeadUp Kamera Komfortzugang",
+      "price_raw": "20.900 €",
+      "first_registration": "03/2018",
+      "mileage_km": "167858",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 520 HeadUp Kamera Komfortzugang\n20.900 €\nFinanzierung ab 222 € mtl.\nUnfallfrei • EZ 03/2018 • 167.858 km • 140 kW (190 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Ssangyong Musso Leder Kamera HardTop",
+      "price_raw": "20.990 €",
+      "first_registration": "07/2020",
+      "mileage_km": "89136",
+      "power_kw": "133",
+      "power_hp": "181",
+      "fuel_type": "Diesel",
+      "raw_text": "Ssangyong Musso Leder Kamera HardTop\n20.990 €\nFinanzierung ab 223 € mtl.\nUnfallfrei • EZ 07/2020 • 89.136 km • 133 kW (181 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mercedes-Benz CLA 180 AMG Panorama Kamera LED",
+      "price_raw": "13.999 €¹",
+      "first_registration": "05/2019",
+      "mileage_km": "167954",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz CLA 180 AMG Panorama Kamera LED\n13.999 €¹\nFinanzierung ab 146 € mtl.\nUnfallfrei • EZ 05/2019 • 167.954 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Land Rover Discovery Sport HSE-Dynamic Pano Virtual Kamera",
+      "price_raw": "23.999 €¹",
+      "first_registration": "08/2021",
+      "mileage_km": "115447",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Discovery Sport HSE-Dynamic Pano Virtual Kamera\n23.999 €¹\nFinanzierung ab 250 € mtl.\nEZ 08/2021 • 115.447 km • 150 kW (204 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Ford Ranger 3.2 Wildtrack MountainTop 1-Hand",
+      "price_raw": "26.490 €",
+      "first_registration": "06/2020",
+      "mileage_km": "129834",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Ranger 3.2 Wildtrack MountainTop 1-Hand\n26.490 €\nFinanzierung ab 281 € mtl.\nUnfallfrei • EZ 06/2020 • 129.834 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Porsche 911 Cabrio Automatik BOSE",
+      "price_raw": "53.990 €",
+      "first_registration": "07/2007",
+      "mileage_km": "74086",
+      "power_kw": "239",
+      "power_hp": "325",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 911 Cabrio Automatik BOSE\n53.990 €\nFinanzierung ab 573 € mtl.\nEZ 07/2007 • 74.086 km • 239 kW (325 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Citroën SpaceTourer Taxiausstattung, nicht als Taxi genu",
+      "price_raw": "30.900 €¹",
+      "first_registration": "06/2022",
+      "mileage_km": "49886",
+      "power_kw": "106",
+      "power_hp": "144",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën SpaceTourer Taxiausstattung, nicht als Taxi genu\n30.900 €¹\nFinanzierung ab 328 € mtl.\nUnfallfrei • EZ 06/2022 • 49.886 km • 106 kW (144 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Isuzu D-Max MountainTop Leder Automatik Kamera",
+      "price_raw": "32.999 €¹",
+      "first_registration": "10/2020",
+      "mileage_km": "35208",
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Isuzu D-Max MountainTop Leder Automatik Kamera\n32.999 €¹\nFinanzierung ab 350 € mtl.\nUnfallfrei • EZ 10/2020 • 35.208 km • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 63 AMG Panorama Memory Sitzbelüftung",
+      "price_raw": "41.999 €¹",
+      "first_registration": "10/2017",
+      "mileage_km": "206938",
+      "power_kw": "430",
+      "power_hp": "585",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLE 63 AMG Panorama Memory Sitzbelüftung\n41.999 €¹\nFinanzierung ab 446 € mtl.\nUnfallfrei • EZ 10/2017 • 206.938 km • 430 kW (585 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Jeep Wrangler Overland Kamera Leder LED",
+      "price_raw": "26.999 €",
+      "first_registration": "10/2019",
+      "mileage_km": "167372",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Jeep Wrangler Overland Kamera Leder LED\n26.999 €\nFinanzierung ab 287 € mtl.\nUnfallfrei • EZ 10/2019 • 167.372 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Kia Sorento GT-Line 7-Sitze Panorama",
+      "price_raw": "19.490 €",
+      "first_registration": "06/2018",
+      "mileage_km": "167029",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Kia Sorento GT-Line 7-Sitze Panorama\n19.490 €\nFinanzierung ab 207 € mtl.\nUnfallfrei • EZ 06/2018 • 167.029 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Volkswagen Tiguan R-Line Pano Virtual Memory Kamera",
+      "price_raw": "22.900 €¹",
+      "first_registration": "07/2019",
+      "mileage_km": "190207",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan R-Line Pano Virtual Memory Kamera\n22.900 €¹\nFinanzierung ab 243 € mtl.\nUnfallfrei • EZ 07/2019 • 190.207 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Nissan Qashqai Tekna Pano Leder Memory Kamera",
+      "price_raw": "12.999 €",
+      "first_registration": "07/2018",
+      "mileage_km": "168807",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Nissan Qashqai Tekna Pano Leder Memory Kamera\n12.999 €\nFinanzierung ab 138 € mtl.\nUnfallfrei • EZ 07/2018 • 168.807 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "BMW X5 M-Sportpaket Panorama",
+      "price_raw": "22.990 €¹",
+      "first_registration": "11/2017",
+      "mileage_km": "207715",
+      "power_kw": "190",
+      "power_hp": "258",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X5 M-Sportpaket Panorama\n22.990 €¹\nFinanzierung ab 244 € mtl.\nUnfallfrei • EZ 11/2017 • 207.715 km • 190 kW (258 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Volkswagen Golf Sportsvan TÜV 12/2027 PDC Sportsitze",
+      "price_raw": "5.990 €",
+      "first_registration": "01/2015",
+      "mileage_km": "207782",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf Sportsvan TÜV 12/2027 PDC Sportsitze\n5.990 €\nFinanzierung ab 63 € mtl.\nEZ 01/2015 • 207.782 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    },
+    {
+      "title": "Land Rover Range Rover Velar R-Dynamic Pano ACC V",
+      "price_raw": "16.999 €",
+      "first_registration": "10/2017",
+      "mileage_km": "269833",
+      "power_kw": "184",
+      "power_hp": "250",
+      "fuel_type": "Benzin",
+      "raw_text": "Land Rover Range Rover Velar R-Dynamic Pano ACC V\n16.999 €\nFinanzierung ab 181 € mtl.\nUnfallfrei • EZ 10/2017 • 269.833 km • 184 kW (250 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(21)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)211 5422122905",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)211 5422122905"
+    ],
+    "raw_modal_text": "NNB Trading GmbH\n4.5 Sterne\n(119)\nAdresse\nNürnberger Strasse 12 (Kreuzung Paul Thomas Strasse 34)\nDE-40599 Düsseldorf\nKontakt\nTel.: +49 (0)211 5422122905\nWir sprechen\nDeutsch, Русский, English\nBei mobile.de seit\n24 Jahren\nInternet\nhttps://nnb-automobile.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

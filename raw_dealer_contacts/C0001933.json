@@ -1,0 +1,293 @@
+{
+  "haendler_id": "C0001933",
+  "slug": "AUTOMOBILE-CELIK",
+  "url": "https://home.mobile.de/AUTOMOBILE-CELIK",
+  "deep_scraped": true,
+  "telephone": "+4902034105852",
+  "rating_value": "5",
+  "review_count": "154",
+  "vehicle_count": 24,
+  "category_breakdown": {
+    "Pkw\n(20)": 20,
+    "Motorrad\n(4)": 4
+  },
+  "vehicle_count_found": 24,
+  "vehicles": [
+    {
+      "title": "Mercedes-Benz B 180 Automatik/Leder/Navi/PDC/Anhängerkupplung",
+      "price_raw": "12.880 €",
+      "first_registration": "06/2012",
+      "mileage_km": "89000",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 180 Automatik/Leder/Navi/PDC/Anhängerkupplung\n12.880 €\nFinanzierung ab 124 € mtl.\nUnfallfrei • EZ 06/2012 • 89.000 km • 90 kW (122 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "NEUVolkswagen Passat Variant Elegance 4Motion/R-Line/Panorama",
+      "price_raw": "23.880 €",
+      "first_registration": "02/2021",
+      "mileage_km": "99000",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUVolkswagen Passat Variant Elegance 4Motion/R-Line/Panorama\n23.880 €\nFinanzierung ab 229 € mtl.\nUnfallfrei • EZ 02/2021 • 99.000 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Renault Megane IV Lim. 5-trg. Life/1.Hand/Service NEU",
+      "price_raw": "8.990 €",
+      "first_registration": "04/2017",
+      "mileage_km": "76000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Megane IV Lim. 5-trg. Life/1.Hand/Service NEU\n8.990 €\nFinanzierung ab 87 € mtl.\nUnfallfrei • EZ 04/2017 • 76.000 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Renault Twingo GT Sport Panoramadach Top Zustand",
+      "price_raw": "10.980 €",
+      "first_registration": "02/2019",
+      "mileage_km": "76000",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Twingo GT Sport Panoramadach Top Zustand\n10.980 €\nFinanzierung ab 106 € mtl.\nUnfallfrei • EZ 02/2019 • 76.000 km • 80 kW (109 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Ford Transit 310 L2 Trend 9 Sitzer/Klima/PDC/88.000KM",
+      "price_raw": "16.880 €¹",
+      "first_registration": "04/2016",
+      "mileage_km": "88000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit 310 L2 Trend 9 Sitzer/Klima/PDC/88.000KM\n16.880 €¹\nFinanzierung ab 162 € mtl.\nUnfallfrei • EZ 04/2016 • 88.000 km • 74 kW (101 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Renault Scenic IV Intens/Totw/RFK/Spurh/1.Hand/49000 km",
+      "price_raw": "12.880 €",
+      "first_registration": "12/2017",
+      "mileage_km": "49000",
+      "power_kw": "97",
+      "power_hp": "132",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Scenic IV Intens/Totw/RFK/Spurh/1.Hand/49000 km\n12.880 €\nFinanzierung ab 124 € mtl.\nUnfallfrei • EZ 12/2017 • 49.000 km • 97 kW (132 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Ford Ranger XLT Doppelkabine 4x4/Nur 50000 km/1Hand",
+      "price_raw": "22.800 €¹",
+      "first_registration": "08/2018",
+      "mileage_km": "50000",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Ranger XLT Doppelkabine 4x4/Nur 50000 km/1Hand\n22.800 €¹\nFinanzierung ab 219 € mtl.\nUnfallfrei • EZ 08/2018 • 50.000 km • 118 kW (160 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Mercedes-Benz S 400d 4Matic Lang Voll Merc. Garantie 07/2027",
+      "price_raw": "84.600 €",
+      "first_registration": "07/2021",
+      "mileage_km": "99800",
+      "power_kw": "243",
+      "power_hp": "330",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz S 400d 4Matic Lang Voll Merc. Garantie 07/2027\n84.600 €\nFinanzierung ab 810 € mtl.\nUnfallfrei • EZ 07/2021 • 99.800 km • 243 kW (330 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Peugeot 206 + Basis/Nur 52000 km/Klima/TÜV Neu",
+      "price_raw": "4.800 €",
+      "first_registration": "04/2011",
+      "mileage_km": "52000",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 206 + Basis/Nur 52000 km/Klima/TÜV Neu\n4.800 €\nFinanzierung ab 46 € mtl.\nUnfallfrei • EZ 04/2011 • 52.000 km • 44 kW (60 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Ford Transit Courier 1.5D Klima/navi/PDC/ Werzeugbank",
+      "price_raw": "5.980 €",
+      "first_registration": "04/2016",
+      "mileage_km": "146000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Courier 1.5D Klima/navi/PDC/ Werzeugbank\n5.980 €\nFinanzierung ab 58 € mtl.\nUnfallfrei • EZ 04/2016 • 146.000 km • 55 kW (75 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Ford Transit Kombi 350 L2 /Behinderg/Rampe/Nur21800km",
+      "price_raw": "29.800 €",
+      "first_registration": "03/2019",
+      "mileage_km": "21800",
+      "power_kw": "77",
+      "power_hp": "105",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Kombi 350 L2 /Behinderg/Rampe/Nur21800km\n29.800 €\nFinanzierung ab 286 € mtl.\nUnfallfrei • EZ 03/2019 • 21.800 km • 77 kW (105 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Ford Tourneo Connect Diesel Org.Neuer Motor/Turbo 0KM",
+      "price_raw": "12.780 €",
+      "first_registration": "10/2018",
+      "mileage_km": "155000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Tourneo Connect Diesel Org.Neuer Motor/Turbo 0KM\n12.780 €\nFinanzierung ab 123 € mtl.\nEZ 10/2018 • 155.000 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Renault Kangoo Privilege/Behinderteng/Rollstuhlrampe",
+      "price_raw": "7.880 €",
+      "first_registration": "08/2008",
+      "mileage_km": "105000",
+      "power_kw": "76",
+      "power_hp": "103",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Kangoo Privilege/Behinderteng/Rollstuhlrampe\n7.880 €\nFinanzierung ab 88 € mtl.\nEZ 08/2008 • 105.000 km • 76 kW (103 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Volkswagen Golf V Lim. Comfortline/DSG/Nur 52000 km/1.Hand",
+      "price_raw": "7.880 €",
+      "first_registration": "07/2004",
+      "mileage_km": "52000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf V Lim. Comfortline/DSG/Nur 52000 km/1.Hand\n7.880 €\nFinanzierung ab 84 € mtl.\nEZ 07/2004 • 52.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Ford Transit 350 L3 Trend 9Sitz/Rampe/Rollstuhl/Behin",
+      "price_raw": "16.580 €",
+      "first_registration": "08/2015",
+      "mileage_km": "184000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit 350 L3 Trend 9Sitz/Rampe/Rollstuhl/Behin\n16.580 €\nFinanzierung ab 159 € mtl.\nUnfallfrei • EZ 08/2015 • 184.000 km • 74 kW (101 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Ford Transit Tourneo Connect 1.5D 5Sitzer / 30.000KM",
+      "price_raw": "12.700 €",
+      "first_registration": "09/2024",
+      "mileage_km": "30000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Tourneo Connect 1.5D 5Sitzer / 30.000KM\n12.700 €\nFinanzierung ab 122 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 09/2024 • 30.000 km • 74 kW (101 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Toyota Proace L1 Kasten Meister/Totw/Spurh/RFK/19000km",
+      "price_raw": "23.880 €",
+      "first_registration": "07/2024",
+      "mileage_km": "19000",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Diesel",
+      "raw_text": "Toyota Proace L1 Kasten Meister/Totw/Spurh/RFK/19000km\n23.880 €\nFinanzierung ab 229 € mtl.\nUnfallfrei • EZ 07/2024 • 19.000 km • 88 kW (120 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Opel Astra J Sports Tourer Diesel Top Zustand",
+      "price_raw": "4.880 €",
+      "first_registration": "04/2012",
+      "mileage_km": "168000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Astra J Sports Tourer Diesel Top Zustand\n4.880 €\nFinanzierung ab 47 € mtl.\nEZ 04/2012 • 168.000 km • 70 kW (95 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Citroën Berlingo Multispace/Behindertengerecht Rampe",
+      "price_raw": "8.999 €",
+      "first_registration": "10/2011",
+      "mileage_km": "197000",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Diesel",
+      "raw_text": "Citroën Berlingo Multispace/Behindertengerecht Rampe\n8.999 €\nFinanzierung ab 87 € mtl.\nEZ 10/2011 • 197.000 km • 68 kW (92 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Ford Tourneo Custom 2.2D Trend /2 Schiebetür",
+      "price_raw": "9.690 €",
+      "first_registration": "10/2014",
+      "mileage_km": "323000",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Tourneo Custom 2.2D Trend /2 Schiebetür\n9.690 €\nFinanzierung ab 93 € mtl.\nEZ 10/2014 • 323.000 km • 74 kW (101 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(20)"
+    },
+    {
+      "title": "Harley-Davidson Street Glide 107 M8 / 5HD/ Top Zustand",
+      "price_raw": "16.900 €",
+      "first_registration": "05/2017",
+      "mileage_km": "37400",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Street Glide 107 M8 / 5HD/ Top Zustand\n16.900 €\nFinanzierung ab 180 € mtl.\nChopper/Cruiser • EZ 05/2017 • 37.400 km • 66 kW (90 PS) • 1.745 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(4)"
+    },
+    {
+      "title": "Harley-Davidson Street Glide 103 FLHXS 5HD J&H Don Map102PS",
+      "price_raw": "18.880 €",
+      "first_registration": "07/2015",
+      "mileage_km": "35700",
+      "power_kw": "64",
+      "power_hp": "87",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Street Glide 103 FLHXS 5HD J&H Don Map102PS\n18.880 €\nFinanzierung ab 201 € mtl.\nChopper/Cruiser • EZ 07/2015 • 35.700 km • 64 kW (87 PS) • 1.690 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(4)"
+    },
+    {
+      "title": "Harley-Davidson Fat Boy S FLSTFBS 5HD LED Top Zustand",
+      "price_raw": "19.980 €",
+      "first_registration": "05/2017",
+      "mileage_km": "18760",
+      "power_kw": "68",
+      "power_hp": "92",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Fat Boy S FLSTFBS 5HD LED Top Zustand\n19.980 €\nFinanzierung ab 212 € mtl.\nChopper/Cruiser • EZ 05/2017 • 18.760 km • 68 kW (92 PS) • 1.801 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(4)"
+    },
+    {
+      "title": "Harley-Davidson Heritage Softail Classic FLSTC 103 Super Zustand",
+      "price_raw": "12.500 €",
+      "first_registration": "11/2013",
+      "mileage_km": "12250",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Benzin",
+      "raw_text": "Harley-Davidson Heritage Softail Classic FLSTC 103 Super Zustand\n12.500 €\nFinanzierung ab 133 € mtl.\nChopper/Cruiser • EZ 11/2013 • 12.250 km • 55 kW (75 PS) • 1.690 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(4)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)203 3965292406",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)203 3965292406"
+    ],
+    "raw_modal_text": "Automobile Celik\n5 Sterne\n(154)\nAutokauf ist Vertrauenssache - Automobile Celik\n\nGebrauchtwagenhändler\n\nSeriöse Abwicklung\n\nFinanzierung auch ohne Anzahung möglich\n\nGarantie\n\nProbefahrt\n\nInzahlungnahme\n\nBar Ankauf von allen Fahrzeugmarken/ HarleyDavidson (auch mit hoher Kilometerleistung, Motorschaden, Unfallschaden etc. )\n\nAnmeldung / Abmeldung\n\nAusfuhrkennzeichen\n\nKurzzeitkennzeichen\n\nVor dem Kauf Besichtigung  bei DEKRA/Werkstatt/etc. möglich / Dekra -ist ca.800m von uns entfernt\n\nDie Fahrzeugbeschreibung dient lediglich der allgemeinen Identifizierung des Fahrzeuges und stellt keine Gewährleistung im kaufrechtlichen Sinne dar. Die Angaben erheben nicht den Anspruch auf Vollständigkeit.Maßgebend sind Angaben im Kaufvertrag.Irrtümer,Änderungen,Tippfehler  und Zwischenverkauf bleiben vorbehalten.\n\nAdresse\nNeumühlerstrasse 38\nDE-47138 Duisburg\nKontakt\nTel.: +49 (0)203 3965292406\nWir sprechen\nDeutsch\nBei mobile.de seit\n23 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0003875",
+  "slug": "GLOBALCARCOMPANY",
+  "url": "https://home.mobile.de/GLOBALCARCOMPANY",
+  "deep_scraped": true,
+  "telephone": "+495922999370",
+  "rating_value": "4.8",
+  "review_count": "251",
+  "vehicle_count": 74,
+  "category_breakdown": {
+    "Pkw\n(74)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "BMW 540 i xDrive Luxury Line,LED,PANO,MEMORY,TOT,HUD",
+      "price_raw": "27.750 €",
+      "first_registration": "01/2018",
+      "mileage_km": "111000",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 540 i xDrive Luxury Line,LED,PANO,MEMORY,TOT,HUD\n27.750 €\nFinanzierung ab 295 € mtl.\nUnfallfrei • EZ 01/2018 • 111.000 km • 250 kW (340 PS) • Benzin\nHead-Up Display\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "BMW X3 xDrive 20 i M Sport,LED,E-AHK,KAM,DAB,APP,SHZ",
+      "price_raw": "26.850 €",
+      "first_registration": "02/2020",
+      "mileage_km": "121179",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X3 xDrive 20 i M Sport,LED,E-AHK,KAM,DAB,APP,SHZ\n26.850 €\nFinanzierung ab 285 € mtl.\nUnfallfrei • EZ 02/2020 • 121.179 km • 135 kW (184 PS) • Benzin\nAHK Schwenkbar\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "BMW 330 d xDrive Euro5 M Sport,LASER,H&K,360,E-SITZ",
+      "price_raw": "32.450 €",
+      "first_registration": "02/2020",
+      "mileage_km": "91608",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 330 d xDrive Euro5 M Sport,LASER,H&K,360,E-SITZ\n32.450 €\nFinanzierung ab 338 € mtl.\nUnfallfrei • EZ 02/2020 • 91.608 km • 195 kW (265 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "Audi Q3 Sportback 35 TFSI S-Line,LED,TEMPO,SPURH,APP",
+      "price_raw": "25.750 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "106483",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi Q3 Sportback 35 TFSI S-Line,LED,TEMPO,SPURH,APP\n25.750 €¹\nFinanzierung ab 268 € mtl.\nUnfallfrei • EZ 11/2022 • 106.483 km • 110 kW (150 PS) • Benzin\nS-Line\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "Skoda Scala Ambition,LED,KAM,TEMPO,SHZ,APP,SPURH,FRONT",
+      "price_raw": "15.350 €",
+      "first_registration": "08/2019",
+      "mileage_km": "95539",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Scala Ambition,LED,KAM,TEMPO,SHZ,APP,SPURH,FRONT\n15.350 €\nFinanzierung ab 163 € mtl.\nUnfallfrei • EZ 08/2019 • 95.539 km • 110 kW (150 PS) • Benzin\nKeyless Go\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "Audi Q3 2.0 Quattro S-Line,TEMPO,SHZ,BT,BI-XENON,PDC",
+      "price_raw": "13.950 €",
+      "first_registration": "02/2013",
+      "mileage_km": "138462",
+      "power_kw": "155",
+      "power_hp": "211",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi Q3 2.0 Quattro S-Line,TEMPO,SHZ,BT,BI-XENON,PDC\n13.950 €\nFinanzierung ab 148 € mtl.\nUnfallfrei • EZ 02/2013 • 138.462 km • 155 kW (211 PS) • Benzin\nBi-Xenon Scheinwerfer\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "BMW X3 M40 d,LED,PANO,AHK,HUD,H&K,APP,MEMORY,TOT,APP",
+      "price_raw": "29.950 €",
+      "first_registration": "04/2021",
+      "mileage_km": "138784",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X3 M40 d,LED,PANO,AHK,HUD,H&K,APP,MEMORY,TOT,APP\n29.950 €\nFinanzierung ab 318 € mtl.\nBeschädigt • Unfallfahrzeug • EZ 04/2021 • 138.784 km • 250 kW (340 PS) • Diesel\nHead-Up Display\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "Skoda Karoq Clever 1.5 TEMPO,DAB,APP,SHZ(V+H),LED,PDC",
+      "price_raw": "21.450 €",
+      "first_registration": "03/2022",
+      "mileage_km": "71785",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Karoq Clever 1.5 TEMPO,DAB,APP,SHZ(V+H),LED,PDC\n21.450 €\nFinanzierung ab 228 € mtl.\nUnfallfrei • EZ 03/2022 • 71.785 km • 110 kW (150 PS) • Benzin\nLED-Scheinwerfer\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "Land Rover Discovery R-Dynamic HSE AWD,LUFT,360°,E-SITZE,7P",
+      "price_raw": "36.950 €",
+      "first_registration": "01/2021",
+      "mileage_km": "76578",
+      "power_kw": "183",
+      "power_hp": "249",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Discovery R-Dynamic HSE AWD,LUFT,360°,E-SITZE,7P\n36.950 €\nFinanzierung ab 385 € mtl.\nReparierter Unfallschaden • EZ 01/2021 • 76.578 km • 183 kW (249 PS) • Diesel\nLuftfederung\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "Mercedes-Benz GLE 53 AMG 4Matic+,360°,MEMO,LUFT,PANO,BURME,HUD",
+      "price_raw": "69.950 €",
+      "first_registration": "06/2023",
+      "mileage_km": "63046",
+      "power_kw": "320",
+      "power_hp": "435",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz GLE 53 AMG 4Matic+,360°,MEMO,LUFT,PANO,BURME,HUD\n69.950 €\nFinanzierung ab 742 € mtl.\nUnfallfrei • EZ 06/2023 • 63.046 km • 320 kW (435 PS) • Benzin\nSport-Auspuffanlage\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "Land Rover Defender 90 X-Dynamic SE,360°,MEMO,MERIDIAN,APP",
+      "price_raw": "38.950 €",
+      "first_registration": "06/2022",
+      "mileage_km": "101083",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Defender 90 X-Dynamic SE,360°,MEMO,MERIDIAN,APP\n38.950 €\nFinanzierung ab 413 € mtl.\nReparierter Unfallschaden • EZ 06/2022 • 101.083 km • 147 kW (200 PS) • Diesel\n360° Kamera\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "Land Rover Range Rover Evoque AWD,TOTW,MERIDIAN,360°,MEMORY",
+      "price_raw": "15.950 €",
+      "first_registration": "01/2019",
+      "mileage_km": "122406",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover Evoque AWD,TOTW,MERIDIAN,360°,MEMORY\n15.950 €\nFinanzierung ab 170 € mtl.\nUnfallfrei • EZ 01/2019 • 122.406 km • 132 kW (179 PS) • Diesel\nWinterpaket\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "Volkswagen Golf R-Line,ACC,WINTER,KAM,APP,LANE,LED,FRONT",
+      "price_raw": "22.950 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "36011",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf R-Line,ACC,WINTER,KAM,APP,LANE,LED,FRONT\n22.950 €¹\nFinanzierung ab 244 € mtl.\nUnfallfrei • EZ 05/2025 • 36.011 km • 110 kW (150 PS) • Benzin\nWinter Paket\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "BMW 330 d M Sport,LED,H/K,PANO,MEMORY,KAM,E-AHK,APP",
+      "price_raw": "29.950 €¹",
+      "first_registration": "08/2022",
+      "mileage_km": "154300",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 330 d M Sport,LED,H/K,PANO,MEMORY,KAM,E-AHK,APP\n29.950 €¹\nFinanzierung ab 318 € mtl.\nUnfallfrei • EZ 08/2022 • 154.300 km • 210 kW (286 PS) • Diesel\nHarman/ Kardon\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "Land Rover Range Rover Velar R-Dynamic,HUD,MERIDI,360,MASSA",
+      "price_raw": "20.950 €",
+      "first_registration": "01/2018",
+      "mileage_km": "136990",
+      "power_kw": "221",
+      "power_hp": "300",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover Velar R-Dynamic,HUD,MERIDI,360,MASSA\n20.950 €\nFinanzierung ab 223 € mtl.\nBeschädigt • Unfallfrei • Nicht fahrtauglich • EZ 01/2018 • 136.990 km • 221 kW (300 PS) • Diesel\nMotor Schaden\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "Maserati Levante AWD,PANO,LUFT,MEMO,H&K,NAVI,AHK,BIXENON",
+      "price_raw": "20.450 €",
+      "first_registration": "01/2017",
+      "mileage_km": "138483",
+      "power_kw": "202",
+      "power_hp": "275",
+      "fuel_type": "Diesel",
+      "raw_text": "Maserati Levante AWD,PANO,LUFT,MEMO,H&K,NAVI,AHK,BIXENON\n20.450 €\nFinanzierung ab 217 € mtl.\nUnfallfrei • EZ 01/2017 • 138.483 km • 202 kW (275 PS) • Diesel\nSchiebe/-Hebedach\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "Mercedes-Benz E 400 AMG-Line,BURMESTER,PANO,LED,TEMPO,TOTW,AHK",
+      "price_raw": "25.450 €",
+      "first_registration": "04/2019",
+      "mileage_km": "172188",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz E 400 AMG-Line,BURMESTER,PANO,LED,TEMPO,TOTW,AHK\n25.450 €\nFinanzierung ab 270 € mtl.\nUnfallfrei • EZ 04/2019 • 172.188 km • 250 kW (340 PS) • Diesel\nSchiebe-/Hebedach\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "BMW X7 xDrive 30d Pure Excellence,LASER,LUFT,H/K,6P",
+      "price_raw": "43.950 €",
+      "first_registration": "05/2019",
+      "mileage_km": "168238",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X7 xDrive 30d Pure Excellence,LASER,LUFT,H/K,6P\n43.950 €\nFinanzierung ab 466 € mtl.\nUnfallfrei • EZ 05/2019 • 168.238 km • 195 kW (265 PS) • Diesel\nElektr. Sitze v + h\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "Land Rover Range Rover Evoque S R-Dynamic,PANO,AHK,WINTER",
+      "price_raw": "17.950 €",
+      "first_registration": "11/2019",
+      "mileage_km": "134182",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Land Rover Range Rover Evoque S R-Dynamic,PANO,AHK,WINTER\n17.950 €\nFinanzierung ab 191 € mtl.\nUnfallfrei • EZ 11/2019 • 134.182 km • 110 kW (150 PS) • Diesel\nPanorama Dach\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    },
+    {
+      "title": "BMW X7 xDrive 40i M Sport,LASER,360°,HUD,LUFT,B&W,7P",
+      "price_raw": "45.850 €",
+      "first_registration": "05/2021",
+      "mileage_km": "177197",
+      "power_kw": "245",
+      "power_hp": "333",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X7 xDrive 40i M Sport,LASER,360°,HUD,LUFT,B&W,7P\n45.850 €\nFinanzierung ab 487 € mtl.\nUnfallfrei • EZ 05/2021 • 177.197 km • 245 kW (333 PS) • Benzin\nMassage / Sitzlüftung\nKontakt\nParken",
+      "category_label": "Pkw\n(74)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5922 654004823",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5922 654004823"
+    ],
+    "raw_modal_text": "Global Car Company GmbH\n4.8 Sterne\n(251)\nGlobal Car Company GmbH - Driven by Cars\nÖffnungszeiten: Montag bis Freitag 09:00 - 17:00 Uhr und Samstag 09:00 - 16:00 Uhr\n\nwww.globalcarcompany.de\n\nwww.facebook.com/globalcarcompany.de\n\nwww.instagram.com/globalcarcompany/\n\nGlobal Car Company GmbH - Driven by Cars\n\n**\n\nWir sind dein Begleiter im mobilen Alltag und in einer Welt des Unterwegsseins.\n\n\n\n\n**Global Car Company ist freier Händler in der Grafschaft Bentheim. Als vertraulicher Partner kümmern wir uns um unsere Kunden im Bereich der Mobilität.\n\nWir sind Begleiter im mobilen Alltag und in einer Welt des Unterwegsseins.\n\n\n\n\nFür unsere Kunden sind Transparenz, Komfort & Qualität wertvolle Begriffe.\n\nAdresse\nHeinrich-Heine-Str.2\nDE-48455 Bad Bentheim\nKontakt\nTel.: +49 (0)5922 654004823\nWir sprechen\nDeutsch, English, Nederlands\nBei mobile.de seit\n17 Jahren\nInternet\nhttps://www.globalcarcompany.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,182 @@
+{
+  "haendler_id": "C0002146",
+  "slug": "AutomobilzentrumStarMGGmbH",
+  "url": "https://home.mobile.de/AutomobilzentrumStarMGGmbH",
+  "deep_scraped": true,
+  "telephone": "+491632412777",
+  "rating_value": "4.9",
+  "review_count": "50",
+  "vehicle_count": 14,
+  "category_breakdown": {
+    "Pkw\n(14)": 14
+  },
+  "vehicle_count_found": 14,
+  "vehicles": [
+    {
+      "title": "BMW 116i Limousine*Garantie",
+      "price_raw": "10.599 €",
+      "first_registration": "10/2016",
+      "mileage_km": "105700",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 116i Limousine*Garantie\n10.599 €\nFinanzierung ab 113 € mtl.\nEZ 10/2016 • 105.700 km • 80 kW (109 PS) • Benzin\nGarantie\nScheckheft\n8-Fachbereifunng\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Audi A3 attraction*GARANTIE",
+      "price_raw": "11.999 €",
+      "first_registration": "04/2016",
+      "mileage_km": "108000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 attraction*GARANTIE\n11.999 €\nFinanzierung ab 125 € mtl.\nEZ 04/2016 • 108.000 km • 92 kW (125 PS) • Benzin\nGarantie\nTÜV NEU\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "BMW 118i Sport Line*GARANTIE",
+      "price_raw": "10.999 €",
+      "first_registration": "05/2016",
+      "mileage_km": "117800",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 118i Sport Line*GARANTIE\n10.999 €\nFinanzierung ab 117 € mtl.\nUnfallfrei • EZ 05/2016 • 117.800 km • 100 kW (136 PS) • Benzin\nGarantie\nTÜV NEU\nGepflegt\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Volkswagen Polo V Trendline*GARANTIE",
+      "price_raw": "7.499 €",
+      "first_registration": "11/2017",
+      "mileage_km": "96000",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo V Trendline*GARANTIE\n7.499 €\nFinanzierung ab 80 € mtl.\nEZ 11/2017 • 96.000 km • 44 kW (60 PS) • Benzin\nGarantie\nTÜV Neu\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Volkswagen up! Garantie*TÜV Neu",
+      "price_raw": "5.999 €",
+      "first_registration": "12/2015",
+      "mileage_km": "73000",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen up! Garantie*TÜV Neu\n5.999 €\nFinanzierung ab 63 € mtl.\nEZ 12/2015 • 73.000 km • 44 kW (60 PS) • Benzin\nGarantie\nTÜV Neu\nEuro 6\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Volkswagen up! move up!*MwSt",
+      "price_raw": "6.399 €¹",
+      "first_registration": "10/2017",
+      "mileage_km": "122000",
+      "power_kw": "44",
+      "power_hp": "60",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen up! move up!*MwSt\n6.399 €¹\nFinanzierung ab 68 € mtl.\nEZ 10/2017 • 122.000 km • 44 kW (60 PS) • Benzin\nGARANTIE\nTÜV NEU\nMwst Ausweibar!\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "MINI ONE Mini*Garantie",
+      "price_raw": "8.499 €",
+      "first_registration": "12/2016",
+      "mileage_km": "104000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "MINI ONE Mini*Garantie\n8.499 €\nFinanzierung ab 91 € mtl.\nUnfallfrei • EZ 12/2016 • 104.000 km • 75 kW (102 PS) • Benzin\nGarantie\nTÜV & INSPEKTION NEU\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Hyundai i10 Trend*GARANTIE",
+      "price_raw": "6.999 €",
+      "first_registration": "08/2018",
+      "mileage_km": "92500",
+      "power_kw": "49",
+      "power_hp": "67",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 Trend*GARANTIE\n6.999 €\nFinanzierung ab 75 € mtl.\nEZ 08/2018 • 92.500 km • 49 kW (67 PS) • Benzin\nGarantie\nTÜV Neu\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Mercedes-Benz B 170*Garantie",
+      "price_raw": "5.499 €",
+      "first_registration": "03/2007",
+      "mileage_km": "92000",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz B 170*Garantie\n5.499 €\nFinanzierung ab 58 € mtl.\nUnfallfrei • EZ 03/2007 • 92.000 km • 85 kW (116 PS) • Benzin\nAutomatik\nGarantie\nTÜV NEU\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Volkswagen Polo*Automatik*Pano",
+      "price_raw": "7.699 €",
+      "first_registration": "10/2013",
+      "mileage_km": "161000",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo*Automatik*Pano\n7.699 €\nFinanzierung ab 82 € mtl.\nEZ 10/2013 • 161.000 km • 66 kW (90 PS) • Benzin\nAutomatik\nScheckheft\nTÜV Neu\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "BMW 420d Cabrio*Sport-Line*GARANTIE",
+      "price_raw": "17.999 €",
+      "first_registration": "03/2015",
+      "mileage_km": "167000",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 420d Cabrio*Sport-Line*GARANTIE\n17.999 €\nFinanzierung ab 191 € mtl.\nEZ 03/2015 • 167.000 km • 135 kW (184 PS) • Diesel\nSport-Line\nAutomatik\nX-Drive\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "BMW 118d*Automatik*TÜV",
+      "price_raw": "7.999 €",
+      "first_registration": "05/2010",
+      "mileage_km": "144700",
+      "power_kw": "105",
+      "power_hp": "143",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 118d*Automatik*TÜV\n7.999 €\nFinanzierung ab 85 € mtl.\nEZ 05/2010 • 144.700 km • 105 kW (143 PS) • Diesel\nAutomatik\nGarantie\nTÜV Neu\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "BMW 120d*Automatik*Garantie",
+      "price_raw": "8.999 €",
+      "first_registration": "10/2007",
+      "mileage_km": "127000",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 120d*Automatik*Garantie\n8.999 €\nFinanzierung ab 96 € mtl.\nEZ 10/2007 • 127.000 km • 130 kW (177 PS) • Diesel\nScheckheft-BMW\nAutomatik\nTÜV NEU\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Ford Fiesta Trend",
+      "price_raw": "5.099 €",
+      "first_registration": "11/2015",
+      "mileage_km": "158000",
+      "power_kw": "70",
+      "power_hp": "95",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Fiesta Trend\n5.099 €\nFinanzierung ab 55 € mtl.\nEZ 11/2015 • 158.000 km • 70 kW (95 PS) • Diesel\nGarantie\nTÜV Neu\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 (0)2161 277017301",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2161 277017301"
+    ],
+    "raw_modal_text": "Automobilzentrum Star\n4.9 Sterne\n(50)\nAutomobilzentrum Star GmbH\nAdresse\nLuise-Vollmar-Str. 4\nDE-41065 Mönchengladbach\nKontakt\nTel.: +49 (0)2161 277017301\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

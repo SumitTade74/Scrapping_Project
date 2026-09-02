@@ -1,0 +1,116 @@
+{
+  "haendler_id": "C0002310",
+  "slug": "AutoStielGmbH",
+  "url": "https://home.mobile.de/AutoStielGmbH",
+  "deep_scraped": true,
+  "telephone": "+4922419697813",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 8,
+  "category_breakdown": {
+    "Pkw\n(8)": 8
+  },
+  "vehicle_count_found": 8,
+  "vehicles": [
+    {
+      "title": "Hyundai KONA 1.6 T-GDI DCT Iron Man Edition",
+      "price_raw": "17.990 €",
+      "first_registration": "06/2019",
+      "mileage_km": "66000",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai KONA 1.6 T-GDI DCT Iron Man Edition\n17.990 €\nFinanzierung ab 191 € mtl.\nEZ 06/2019 • 66.000 km • 130 kW (177 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Mercedes-Benz A 180 Progressive A 180, Progressive*Navigation",
+      "price_raw": "21.690 €",
+      "first_registration": "11/2019",
+      "mileage_km": "20439",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz A 180 Progressive A 180, Progressive*Navigation\n21.690 €\nFinanzierung ab 230 € mtl.\nEZ 11/2019 • 20.439 km • 100 kW (136 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Hyundai KONA EV Premium* Leder*Navi*Head Up*Krell*LED*DA",
+      "price_raw": "22.750 €¹",
+      "first_registration": "09/2020",
+      "mileage_km": "52500",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Elektro",
+      "raw_text": "Hyundai KONA EV Premium* Leder*Navi*Head Up*Krell*LED*DA\n22.750 €¹\nFinanzierung ab 242 € mtl.\nUnfallfrei • EZ 09/2020 • 52.500 km • 150 kW (204 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Hyundai TUCSON 1.6 T-GDi 48V-Hybrid 4WD DCT Comfort*Navi",
+      "price_raw": "29.990 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "9500",
+      "power_kw": "118",
+      "power_hp": "160",
+      "fuel_type": "Hybrid",
+      "raw_text": "Hyundai TUCSON 1.6 T-GDi 48V-Hybrid 4WD DCT Comfort*Navi\n29.990 €¹\nFinanzierung ab 318 € mtl.\nUnfallfrei • EZ 11/2024 • 9.500 km • 118 kW (160 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Hyundai BAYON 1.2 T-GDI Comfort Line*Klima*Sitz/Lenkradh",
+      "price_raw": "18.990 €¹",
+      "first_registration": "06/2024",
+      "mileage_km": "11000",
+      "power_kw": "62",
+      "power_hp": "84",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai BAYON 1.2 T-GDI Comfort Line*Klima*Sitz/Lenkradh\n18.990 €¹\nFinanzierung ab 202 € mtl.\nUnfallfrei • EZ 06/2024 • 11.000 km • 62 kW (84 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Hyundai i20 1.0 T-GDI DCT Comfort*Navi*PDC*Kamera*Allwet",
+      "price_raw": "20.890 €¹",
+      "first_registration": "12/2024",
+      "mileage_km": "9500",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i20 1.0 T-GDI DCT Comfort*Navi*PDC*Kamera*Allwet\n20.890 €¹\nFinanzierung ab 222 € mtl.\nUnfallfrei • EZ 12/2024 • 9.500 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Hyundai i30 1.5 T-DPI Comfort*Navi*DAB*Kamera*LED",
+      "price_raw": "21.490 €¹",
+      "first_registration": "01/2025",
+      "mileage_km": "15",
+      "power_kw": "71",
+      "power_hp": "97",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i30 1.5 T-DPI Comfort*Navi*DAB*Kamera*LED\n21.490 €¹\nFinanzierung ab 228 € mtl.\nUnfallfrei • EZ 01/2025 • 15 km • 71 kW (97 PS) • Benzin\n6,2 l/100km (komb.) • 140 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    },
+    {
+      "title": "Hyundai i10 1.2 AMT Comfort Plus*Navi*Klimaa.*PDC*Kamera",
+      "price_raw": "19.450 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "15",
+      "power_kw": "58",
+      "power_hp": "79",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i10 1.2 AMT Comfort Plus*Navi*Klimaa.*PDC*Kamera\n19.450 €¹\nFinanzierung ab 207 € mtl.\nUnfallfrei • EZ 07/2025 • 15 km • 58 kW (79 PS) • Benzin\n5,5 l/100km (komb.) • 124 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(8)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2241 266306215",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2241 266306215"
+    ],
+    "raw_modal_text": "Auto-Stiel GmbH\nAuto-Stiel GmbH\nAdresse\nLuisenstr. 141\nDE-53721 Siegburg\nKontakt\nTel.: +49 (0)2241 266306215\nWir sprechen\nDeutsch\nBei mobile.de seit\n1 Jahr\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

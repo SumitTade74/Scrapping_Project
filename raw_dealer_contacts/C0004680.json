@@ -1,0 +1,337 @@
+{
+  "haendler_id": "C0004680",
+  "slug": "KNUBELGMBHCOKGCOESFELD",
+  "url": "https://home.mobile.de/KNUBELGMBHCOKGCOESFELD",
+  "deep_scraped": true,
+  "telephone": "+4925632143003",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 31,
+  "category_breakdown": {
+    "Pkw\n(23)": 20,
+    "Transporter oder Lkw bis 7,5 t\n(8)": 8
+  },
+  "vehicle_count_found": 28,
+  "vehicles": [
+    {
+      "title": "Volkswagen Touran GOAL 2.0 TDI DSG IQ.Light Navi TrailerAss",
+      "price_raw": "38.490 €¹",
+      "first_registration": "11/2025",
+      "mileage_km": "17400",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Touran GOAL 2.0 TDI DSG IQ.Light Navi TrailerAss\n38.490 €¹\nFinanzierung ab 409 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 11/2025 • 17.400 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen T7 Multivan Life eHybrid lang IQ.Light Navi AHK",
+      "price_raw": "52.900 €¹",
+      "first_registration": "05/2023",
+      "mileage_km": "59891",
+      "power_kw": "160",
+      "power_hp": "218",
+      "fuel_type": "Hybrid",
+      "raw_text": "Volkswagen T7 Multivan Life eHybrid lang IQ.Light Navi AHK\n52.900 €¹\nFinanzierung ab 550 € mtl.\nUnfallfrei • EZ 05/2023 • 59.891 km • 160 kW (218 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Tiguan Elegance 2.0 TDI DSG 4M. IQ.Light Trailer",
+      "price_raw": "42.750 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "30801",
+      "power_kw": "147",
+      "power_hp": "200",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Tiguan Elegance 2.0 TDI DSG 4M. IQ.Light Trailer\n42.750 €¹\nFinanzierung ab 454 € mtl.\nUnfallfrei • EZ 05/2024 • 30.801 km • 147 kW (200 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen T7 Multivan Life 2.0 TDI DSG lang LED Navi AHK A",
+      "price_raw": "50.500 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "26752",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T7 Multivan Life 2.0 TDI DSG lang LED Navi AHK A\n50.500 €¹\nFinanzierung ab 525 € mtl.\nUnfallfrei • EZ 07/2025 • 26.752 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen T7 Multivan Life 2.0 TDI DSG lang LED Navi AHK A",
+      "price_raw": "50.900 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "22516",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T7 Multivan Life 2.0 TDI DSG lang LED Navi AHK A\n50.900 €¹\nFinanzierung ab 530 € mtl.\nUnfallfrei • EZ 07/2025 • 22.516 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Caddy GOAL 2.0 TDI LED Navi Side/Lane/ParkAss.",
+      "price_raw": "30.900 €¹",
+      "first_registration": "07/2025",
+      "mileage_km": "13899",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Caddy GOAL 2.0 TDI LED Navi Side/Lane/ParkAss.\n30.900 €¹\nFinanzierung ab 322 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 07/2025 • 13.899 km • 75 kW (102 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "NEUVolkswagen T-Cross Style 1.5 TSI DSG IQ.Light Navi AHK Trav",
+      "price_raw": "29.900 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "2817",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUVolkswagen T-Cross Style 1.5 TSI DSG IQ.Light Navi AHK Trav\n29.900 €¹\nFinanzierung ab 317 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 02/2026 • 2.817 km • 110 kW (150 PS) • Benzin\n6,1 l/100km (komb.) • 139 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "NEUVolkswagen T7 Transporter e-Kasten LED Light/LaneAss. Ganzj",
+      "price_raw": "51.900 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "3645",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Elektro",
+      "raw_text": "NEUVolkswagen T7 Transporter e-Kasten LED Light/LaneAss. Ganzj\n51.900 €¹\nFinanzierung ab 551 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 10/2025 • 3.645 km • 100 kW (136 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Caddy Maxi Edition eHybrid LED Navi Lane/SideAss",
+      "price_raw": "46.900 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "16000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Hybrid",
+      "raw_text": "Volkswagen Caddy Maxi Edition eHybrid LED Navi Lane/SideAss\n46.900 €¹\nFinanzierung ab 498 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 12/2025 • 16.000 km • 110 kW (150 PS) • Hybrid (Benzin/Elektro)\n19,1 kWh/100km + 0,5 l/100km (gew. komb.), 6,5 l/100km (entladen, komb.) • 12 g CO₂/km (gew. komb.) • CO₂-Klasse B (gew. komb.), E (entladen, komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "NEUVolkswagen T7 California Ocean 2.0 TDI DSG IQ.Light AHK Nav",
+      "price_raw": "65.500 €¹",
+      "first_registration": "11/2024",
+      "mileage_km": "1250",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUVolkswagen T7 California Ocean 2.0 TDI DSG IQ.Light AHK Nav\n65.500 €¹\nFinanzierung ab 695 € mtl.\nUnfallfrei • EZ 11/2024 • 1.250 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen ID. Buzz Pro ENERGY lang IQ.Light Navi AHK 20\" T",
+      "price_raw": "62.900 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "3800",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen ID. Buzz Pro ENERGY lang IQ.Light Navi AHK 20\" T\n62.900 €¹\nFinanzierung ab 667 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 03/2026 • 3.800 km • 210 kW (286 PS) • Elektro\n20,9 kWh/100km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen T7 Multivan ENERGY eHybrid 4M AHK Navi TravelAss",
+      "price_raw": "75.900 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "17500",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Hybrid",
+      "raw_text": "Volkswagen T7 Multivan ENERGY eHybrid 4M AHK Navi TravelAss\n75.900 €¹\nFinanzierung ab 805 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 02/2026 • 17.500 km • 180 kW (245 PS) • Hybrid (Benzin/Elektro)\n15,9 kWh/100km + 2,8 l/100km (gew. komb.), 7,7 l/100km (entladen, komb.) • 64 g CO₂/km (gew. komb.) • CO₂-Klasse B (gew. komb.), F (entladen, komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen ID. Buzz Pro lang 75 J. Bulli Ass+ IQ.Light Navi",
+      "price_raw": "69.900 €¹",
+      "first_registration": "04/2026",
+      "mileage_km": "1250",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Elektro",
+      "raw_text": "Volkswagen ID. Buzz Pro lang 75 J. Bulli Ass+ IQ.Light Navi\n69.900 €¹\nFinanzierung ab 727 € mtl.\nUnfallfrei • Vorführfahrzeug • EZ 04/2026 • 1.250 km • 210 kW (286 PS) • Elektro\n20,7 kWh/100km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Caddy Life 2.0 TDI DSG Navi AHK Travel/ParkAss.",
+      "price_raw": "45.999 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Caddy Life 2.0 TDI DSG Navi AHK Travel/ParkAss.\n45.999 €¹\nFinanzierung ab 479 € mtl.\nNeuwagen • 90 kW (122 PS) • Diesel\n5,6 l/100km (komb.) • 146 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen T7 Multivan ENERGY 2.0 TDI DSG lang AHK LED Trav",
+      "price_raw": "63.990 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T7 Multivan ENERGY 2.0 TDI DSG lang AHK LED Trav\n63.990 €¹\nFinanzierung ab 679 € mtl.\nNeuwagen • 110 kW (150 PS) • Diesel\n6,6 l/100km (komb.) • 173 g CO₂/km (komb.) • CO₂-Klasse F (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Crafter 35 Kasten MR HD Autom. AHK Navi RKamera",
+      "price_raw": "66.490 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter 35 Kasten MR HD Autom. AHK Navi RKamera\n66.490 €¹\nFinanzierung ab 705 € mtl.\nNeuwagen • 130 kW (177 PS) • Diesel\n10,0 l/100km (komb.) • 263 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Caddy Maxi Cargo 2.0 TDI DSG HFT App-Conn. Klima",
+      "price_raw": "39.490 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Caddy Maxi Cargo 2.0 TDI DSG HFT App-Conn. Klima\n39.490 €¹\nFinanzierung ab 419 € mtl.\nNeuwagen • 90 kW (122 PS) • Diesel\n5,6 l/100km (komb.) • 147 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Caddy Maxi Life 2.0 TDI DSG TAXI LED Navi ACC RK",
+      "price_raw": "39.900 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Caddy Maxi Life 2.0 TDI DSG TAXI LED Navi ACC RK\n39.900 €¹\nFinanzierung ab 415 € mtl.\nNeuwagen • 90 kW (122 PS) • Diesel\n5,7 l/100km (komb.) • 149 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen T7 Caravelle 2.0 TDI LR Autom. Ass+ AHK Navi LED",
+      "price_raw": "57.990 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T7 Caravelle 2.0 TDI LR Autom. Ass+ AHK Navi LED\n57.990 €¹\nFinanzierung ab 615 € mtl.\nNeuwagen • 110 kW (150 PS) • Diesel\n8,2 l/100km (komb.) • 215 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen T7 Caravelle Life 2.0 TDI LR Autom. Ass+ AHK LED",
+      "price_raw": "59.590 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T7 Caravelle Life 2.0 TDI LR Autom. Ass+ AHK LED\n59.590 €¹\nFinanzierung ab 632 € mtl.\nNeuwagen • 110 kW (150 PS) • Diesel\n8,3 l/100km (komb.) • 216 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(23)"
+    },
+    {
+      "title": "Volkswagen Crafter 35 DoKa Pritsche AHK Klima RKamera Ganzj",
+      "price_raw": "49.496 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter 35 DoKa Pritsche AHK Klima RKamera Ganzj\n49.496 € (Netto)¹\n58.900 € (Brutto)\nFinanzierung ab 625 € mtl.\nNeufahrzeug • Pritsche • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Volkswagen Crafter 35 Kasten MR HD Autom. AHK RKamera App-C",
+      "price_raw": "55.378 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter 35 Kasten MR HD Autom. AHK RKamera App-C\n55.378 € (Netto)¹\n65.900 € (Brutto)\nFinanzierung ab 699 € mtl.\nNeufahrzeug • Kastenwagen hoch • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Volkswagen Crafter 35 DoKa Pritsche MR Standhzg. AHK RKamer",
+      "price_raw": "51.840 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter 35 DoKa Pritsche MR Standhzg. AHK RKamer\n51.840 € (Netto)¹\n61.690 € (Brutto)\nFinanzierung ab 655 € mtl.\nNeufahrzeug • Pritsche • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Volkswagen Crafter 35 DoKa Pritsche LR Autom. Standhzg. AHK",
+      "price_raw": "56.714 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter 35 DoKa Pritsche LR Autom. Standhzg. AHK\n56.714 € (Netto)¹\n67.490 € (Brutto)\nFinanzierung ab 716 € mtl.\nNeufahrzeug • Pritsche • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Volkswagen Crafter 35 Kasten MR HD Autom. Navi AHK Schwings",
+      "price_raw": "57.975 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "120",
+      "power_hp": "163",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter 35 Kasten MR HD Autom. Navi AHK Schwings\n57.975 € (Netto)¹\n68.990 € (Brutto)\nFinanzierung ab 732 € mtl.\nNeufahrzeug • Kastenwagen hoch • 120 kW (163 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Volkswagen T6 Transporter 6.1 Kasten 2.0 TDI Navi Klima AHK",
+      "price_raw": "20.000 € (Netto)¹",
+      "first_registration": "12/2020",
+      "mileage_km": "46985",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T6 Transporter 6.1 Kasten 2.0 TDI Navi Klima AHK\n20.000 € (Netto)¹\n23.800 € (Brutto)\nFinanzierung ab 253 € mtl.\nKastenwagen • EZ 12/2020 • 46.985 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Volkswagen T7 Transporter Kasten+ LR Autom. AHK ACC App-Con",
+      "price_raw": "48.059 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T7 Transporter Kasten+ LR Autom. AHK ACC App-Con\n48.059 € (Netto)¹\n57.190 € (Brutto)\nFinanzierung ab 607 € mtl.\nNeufahrzeug • Kastenwagen lang • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    },
+    {
+      "title": "Volkswagen Crafter 35 Kasten MR HD Autom. Navi Klima AHK Sc",
+      "price_raw": "53.773 € (Netto)¹",
+      "first_registration": "02/2026",
+      "mileage_km": "15000",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Crafter 35 Kasten MR HD Autom. Navi Klima AHK Sc\n53.773 € (Netto)¹\n63.990 € (Brutto)\nFinanzierung ab 666 € mtl.\nKastenwagen hoch • EZ 02/2026 • 15.000 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(8)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2563 900542565",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2563 900542565"
+    ],
+    "raw_modal_text": "Knubel GmbH & Co. KG\nKnubel GmbH & Co. KG, Zweigniederlassung Stadtlohn\nVersprochen ist versprochen.\n\n\"Knubel - Versprochen ist versprochen\" - und das seit über 130 Jahren.\n\n\n\n\nWir sind Ihr vertrauenswürdiger und kompetenter Partner für Volkswagen, Volkswagen Nutzfahrzeuge, Audi, Škoda, SEAT, CUPRA und Porsche mit 13 Standorten in Ahaus, Beckum, Coesfeld, Greven, Münster, Sendenhorst, Stadtlohn, Steinfurt und Telgte. Zur Zeit beschäftigt die Unternehmensgruppe rund 420 Mitarbeiter inkl. ca. 70 technischen und kaufmännischen Auszubildenden.\n\nVolkswagen Nutzfahrzeuge Vertrieb\n\nVolkswagen Service\n\nŠkoda Service\n\nSEAT Service\n\nCUPRA Service\n\nHerzlich willkommen bei der Knubel Gruppe.\nAdresse\nMühlenstr. 45\nDE-48703 Stadtlohn\nKontakt\nTel.: +49 (0)2563 900542565\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n13 Jahren\nInternet\nhttps://knubel.de/de/stadtlohn.htm\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

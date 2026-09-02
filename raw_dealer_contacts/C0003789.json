@@ -1,0 +1,128 @@
+{
+  "haendler_id": "C0003789",
+  "slug": "GANGFUSS",
+  "url": "https://home.mobile.de/GANGFUSS",
+  "deep_scraped": true,
+  "telephone": "+49020838596000",
+  "rating_value": null,
+  "review_count": null,
+  "vehicle_count": 9,
+  "category_breakdown": {
+    "Motorrad\n(8)": 8,
+    "E-Bike\n(1)": 1
+  },
+  "vehicle_count_found": 9,
+  "vehicles": [
+    {
+      "title": "Yamaha XSR900 GP Vorführer",
+      "price_raw": "9.599 €",
+      "first_registration": "10/2024",
+      "mileage_km": "6670",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha XSR900 GP Vorführer\n9.599 €\nFinanzierung ab 102 € mtl.\nNaked Bike • EZ 10/2024 • 6.670 km • 88 kW (120 PS) • 889 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    },
+    {
+      "title": "NEUYamaha MT-09 Tiefergelegt",
+      "price_raw": "9.949 €¹",
+      "first_registration": "02/2022",
+      "mileage_km": "2920",
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": null,
+      "raw_text": "NEUYamaha MT-09 Tiefergelegt\n9.949 €¹\nFinanzierung ab 106 € mtl.\nNaked Bike • EZ 02/2022 • 2.920 km • 88 kW (120 PS) • 889 cm³\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    },
+    {
+      "title": "Yamaha XSR900",
+      "price_raw": "12.319 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "88",
+      "power_hp": "120",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha XSR900\n12.319 €\nFinanzierung ab 131 € mtl.\nNeufahrzeug • Naked Bike • 88 kW (120 PS) • 890 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    },
+    {
+      "title": "Yamaha MT-03",
+      "price_raw": "6.949 €",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "31",
+      "power_hp": "42",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha MT-03\n6.949 €\nFinanzierung ab 74 € mtl.\nNeufahrzeug • Naked Bike • 31 kW (42 PS) • 321 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    },
+    {
+      "title": "Yamaha MT-03",
+      "price_raw": "6.949 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "31",
+      "power_hp": "42",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha MT-03\n6.949 €¹\nFinanzierung ab 74 € mtl.\nNeufahrzeug • Naked Bike • 31 kW (42 PS) • 321 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    },
+    {
+      "title": "Yamaha MT-03",
+      "price_raw": "6.949 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "31",
+      "power_hp": "42",
+      "fuel_type": "Benzin",
+      "raw_text": "Yamaha MT-03\n6.949 €¹\nFinanzierung ab 74 € mtl.\nNeufahrzeug • Naked Bike • 31 kW (42 PS) • 321 cm³ • Benzin\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    },
+    {
+      "title": "Yamaha NEO's Dual Battery Alle Farben verfügbar",
+      "price_raw": "3.274 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "2",
+      "power_hp": "3",
+      "fuel_type": null,
+      "raw_text": "Yamaha NEO's Dual Battery Alle Farben verfügbar\n3.274 €¹\nFinanzierung ab 35 € mtl.\nNeufahrzeug • Roller/Scooter • 2 kW (3 PS)\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    },
+    {
+      "title": "Yamaha RayZR",
+      "price_raw": "2.774 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "6",
+      "power_hp": "8",
+      "fuel_type": null,
+      "raw_text": "Yamaha RayZR\n2.774 €¹\nFinanzierung ab 53 € mtl.\nNeufahrzeug • Roller/Scooter • 6 kW (8 PS) • 125 cm³\nKontakt\nParken",
+      "category_label": "Motorrad\n(8)"
+    },
+    {
+      "title": "Yamaha Booster - E- Pedelec 45 km/h",
+      "price_raw": "1.990 €¹",
+      "first_registration": null,
+      "mileage_km": "45",
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Yamaha Booster - E- Pedelec 45 km/h\n1.990 €¹\nNeufahrzeug • Citybike • 20 Zoll • 630 Wh • 34 kg\nKontakt\nParken",
+      "category_label": "E-Bike\n(1)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": null,
+    "mobile_phone": "+49 (0)203 7090172117",
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)203 7090172117"
+    ],
+    "raw_modal_text": "Yamaha Zentrum Rhein-Ruhr West - Inh. Heiner Gangfuss\n\nIn Oberhausen, an der belebten Duisburger Straße, entstand auf einem ca. 2.000 m² großen Grundstück ein 1½-geschossiges Gebäude mit insgesamt ca. 1.000 m² Verkaufs- und Werkstattfläche, rund um die Marke Yamaha – ein Projekt mit einem Investitionsvolumen von etwa 1,25 Mio. €. In einem repräsentativen Ambiente zeigt auch das Yamaha Zentrum Rhein-Ruhr-West die komplette Yamaha Zweirad-Palette sowie das Yamaha Original-Zubehör.\n\nUnsere Dienstleistung und Service\nFortsetzung:\n\nDie Präsentation bietet ein besonderes Ambiente und wurde nach den aktuellen Vorgaben der Corporate Identity von Yamaha gestaltet. Hier finden Sie außerdem kompetente Beratung rund um das Thema Yamaha und natürlich auch einen qualifizierten Wartungs- und Reparatur-Service. Darüber hinaus halten die Yamaha Zentrumshändler für Sie auch ein umfangreiches Angebot an Vorführfahrzeugen bereit. Die YAMAHA Zentren freuen sich auf Ihren Besuch!\n\nAdresse\nDuisburger Str. 94\nDE-46049 Oberhausen\nKontakt\nTel.: +49 (0)203 7090172117\nWir sprechen\nDeutsch, English, Polski\nBei mobile.de seit\n21 Jahren\nInternet\nhttp://www.yamaha-zentrum-west.de/\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

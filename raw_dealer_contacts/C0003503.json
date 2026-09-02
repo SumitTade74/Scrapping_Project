@@ -1,0 +1,160 @@
+{
+  "haendler_id": "C0003503",
+  "slug": "EUROPEAN-AUTO-BROKER",
+  "url": "https://home.mobile.de/EUROPEAN-AUTO-BROKER",
+  "deep_scraped": true,
+  "telephone": "+491747078129",
+  "rating_value": "5",
+  "review_count": "22",
+  "vehicle_count": 12,
+  "category_breakdown": {
+    "Pkw\n(12)": 12
+  },
+  "vehicle_count_found": 12,
+  "vehicles": [
+    {
+      "title": "NEUFord EDGE / LINCOLN NAUTILUS AWD RESERVE VOLL",
+      "price_raw": "39.950 €¹",
+      "first_registration": "06/2021",
+      "mileage_km": "65000",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFord EDGE / LINCOLN NAUTILUS AWD RESERVE VOLL\n39.950 €¹\nFinanzierung ab 424 € mtl.\nUnfallfrei • EZ 06/2021 • 65.000 km • 177 kW (241 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "NEULincoln NAUTILUS AWD RESERVE EcoBoost VOLL-UNFALLFREI",
+      "price_raw": "39.950 €¹",
+      "first_registration": "06/2021",
+      "mileage_km": "65000",
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Benzin",
+      "raw_text": "NEULincoln NAUTILUS AWD RESERVE EcoBoost VOLL-UNFALLFREI\n39.950 €¹\nFinanzierung ab 424 € mtl.\nUnfallfrei • EZ 06/2021 • 65.000 km • 177 kW (241 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "NEUFord EXPEDITION Unfallfrei- AWD, DVD, Panorama Dach",
+      "price_raw": "60.950 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "23700",
+      "power_kw": "294",
+      "power_hp": "400",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFord EXPEDITION Unfallfrei- AWD, DVD, Panorama Dach\n62.950 €\n60.950 €¹\nFinanzierung ab 647 € mtl.\nUnfallfrei • EZ 07/2023 • 23.700 km • 294 kW (400 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "NEULincoln EXPEDITION - Unfallfrei- AWD,DVD, Panorama Dach",
+      "price_raw": "60.950 €¹",
+      "first_registration": "07/2023",
+      "mileage_km": "23700",
+      "power_kw": "294",
+      "power_hp": "400",
+      "fuel_type": "Benzin",
+      "raw_text": "NEULincoln EXPEDITION - Unfallfrei- AWD,DVD, Panorama Dach\n62.950 €\n60.950 €¹\nFinanzierung ab 647 € mtl.\nUnfallfrei • EZ 07/2023 • 23.700 km • 294 kW (400 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "NEUFord BRONCO SPORT BIG BEND, 4X4, 18\", NEU, UNFALLFREI",
+      "price_raw": "34.950 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "133",
+      "power_hp": "181",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFord BRONCO SPORT BIG BEND, 4X4, 18\", NEU, UNFALLFREI\n34.950 €¹\nFinanzierung ab 371 € mtl.\nNeuwagen • 133 kW (181 PS) • Benzin\n1,0 l/100km (komb.) • 1 g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "NEUFord BRONCO SPORT 4X4, 18\", NEU, UNFALLFREI",
+      "price_raw": "34.950 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "133",
+      "power_hp": "181",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFord BRONCO SPORT 4X4, 18\", NEU, UNFALLFREI\n34.950 €¹\nFinanzierung ab 371 € mtl.\nNeuwagen • 133 kW (181 PS) • Benzin\n1,0 l/100km (komb.) • 1 g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "NEUFord BRONCO SPORT BIG BEND 4X4, 18\", NEU, UNFALLFREI",
+      "price_raw": "34.950 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "133",
+      "power_hp": "181",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFord BRONCO SPORT BIG BEND 4X4, 18\", NEU, UNFALLFREI\n34.950 €¹\nFinanzierung ab 371 € mtl.\nNeuwagen • 133 kW (181 PS) • Benzin\n1,0 l/100km (komb.) • 1 g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "NEUFord BRONCO SPORT BIG BEND 4X4, 18\", NEU, UNFALLFREI",
+      "price_raw": "34.950 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "133",
+      "power_hp": "181",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFord BRONCO SPORT BIG BEND 4X4, 18\", NEU, UNFALLFREI\n34.950 €¹\nFinanzierung ab 371 € mtl.\nNeuwagen • 133 kW (181 PS) • Benzin\n1,0 l/100km (komb.) • 1 g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "NEUFord MY 2026-BRONCO SPORT 4X4, NEU, UNFALLFREI",
+      "price_raw": "39.949 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "133",
+      "power_hp": "181",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFord MY 2026-BRONCO SPORT 4X4, NEU, UNFALLFREI\n40.950 €\n39.949 €¹\nFinanzierung ab 424 € mtl.\nNeuwagen • 133 kW (181 PS) • Benzin\n1,0 l/100km (komb.) • 1 g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "NEUFord MY 2026-BRONCO SPORT 4X4, NEU, UNFALLFREI",
+      "price_raw": "39.950 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "133",
+      "power_hp": "181",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFord MY 2026-BRONCO SPORT 4X4, NEU, UNFALLFREI\n40.950 €\n39.950 €¹\nFinanzierung ab 424 € mtl.\nNeuwagen • 133 kW (181 PS) • Benzin\n1,0 l/100km (komb.) • 1 g CO₂/km (komb.) • CO₂-Klasse -- (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "NEUFord MY 2026-Mustang 2.3 Eco Boos CABRIO Aut.",
+      "price_raw": "42.950 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "235",
+      "power_hp": "320",
+      "fuel_type": "Benzin",
+      "raw_text": "NEUFord MY 2026-Mustang 2.3 Eco Boos CABRIO Aut.\n42.950 €¹\nFinanzierung ab 456 € mtl.\nNeuwagen • 235 kW (320 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    },
+    {
+      "title": "Ford UNFALLFREI-FORD EXPLORER PLATINUM 4WD",
+      "price_raw": "51.950 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "221",
+      "power_hp": "300",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford UNFALLFREI-FORD EXPLORER PLATINUM 4WD\n51.950 €¹\nFinanzierung ab 551 € mtl.\nNeuwagen • 221 kW (300 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(12)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)30 2332975533",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)30 2332975533"
+    ],
+    "raw_modal_text": "E/A/B Cars\n5 Sterne\n(22)\nEuropean Auto Broker, S.L.\nWIR SPRECHEN DEUTSCH*WE SPEAK ENGLISH**HABLAMOS ESPAÑOL*MY GOWORIM PO-RUSSKI**IMPORT-EXPORT WELTWEIT\n\nGebrauchtfahrzeuge vieler Marken\n\nAdresse\nAm Großen Teich 22\nDE-58640 Iserlohn\nKontakt\nTel.: +49 (0)30 2332975533\nWir sprechen\nDeutsch, Español, English, Русский\nBei mobile.de seit\n23 Jahren\nInternet\nhttps://www.euroautobroker.com/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

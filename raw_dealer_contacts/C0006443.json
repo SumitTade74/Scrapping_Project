@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0006443",
+  "slug": "THRUN",
+  "url": "https://home.mobile.de/THRUN",
+  "deep_scraped": true,
+  "telephone": "+4920838764789",
+  "rating_value": "5",
+  "review_count": "53",
+  "vehicle_count": null,
+  "category_breakdown": {
+    "Wohnmobil oder -wagen\n(39)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "Knaus Tourer VAN 500 LT Autom*Assistensys*3,5t*",
+      "price_raw": "54.890 €¹",
+      "first_registration": "03/2024",
+      "mileage_km": "4350",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Knaus Tourer VAN 500 LT Autom*Assistensys*3,5t*\n54.890 €¹\nFinanzierung ab 458 € mtl.\nTeilintegrierter • 0 mm • Bis 3.500 kg • EZ 03/2024 • 4.350 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Weinsberg CaraTour 600 ME Zustand sehr gut*Preisgarantie",
+      "price_raw": "54.900 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "30",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Weinsberg CaraTour 600 ME Zustand sehr gut*Preisgarantie\n54.900 €¹\nFinanzierung ab 458 € mtl.\nTageszulassung • Kastenwagen • 5.990 mm • Bis 3.500 kg • EZ 02/2026 • 30 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "VANTourer 600 L Zustand sehr gut*Preisgarantie",
+      "price_raw": "56.900 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "36",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "VANTourer 600 L Zustand sehr gut*Preisgarantie\n56.900 €¹\nFinanzierung ab 474 € mtl.\nTageszulassung • Kastenwagen • 5.990 mm • Bis 3.500 kg • EZ 02/2026 • 36 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Weinsberg CaraTour 630 ME **Preisgarantie**",
+      "price_raw": "62.900 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "30",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Weinsberg CaraTour 630 ME **Preisgarantie**\n62.900 €¹\nFinanzierung ab 524 € mtl.\nKastenwagen • 6.360 mm • Bis 3.500 kg • EZ 02/2026 • 30 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "VANTourer 540 D Zustand sehr gut",
+      "price_raw": "62.900 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "30",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "VANTourer 540 D Zustand sehr gut\n62.900 €¹\nFinanzierung ab 524 € mtl.\nTageszulassung • Kastenwagen • 5.410 mm • Bis 3.500 kg • EZ 02/2026 • 30 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Weinsberg CaraCompact 600 MEG EDITION [PEPPER] *2025*Autom",
+      "price_raw": "68.900 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "200",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Weinsberg CaraCompact 600 MEG EDITION [PEPPER] *2025*Autom\n68.900 €¹\nFinanzierung ab 574 € mtl.\nTeilintegrierter • 6.750 mm • Bis 3.500 kg • EZ 05/2025 • 200 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Weinsberg CaraLoft 650 MF Automatik*AHK* kein Mietwagen!",
+      "price_raw": "67.890 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "30",
+      "power_kw": "114",
+      "power_hp": "155",
+      "fuel_type": "Diesel",
+      "raw_text": "Weinsberg CaraLoft 650 MF Automatik*AHK* kein Mietwagen!\n67.890 €¹\nFinanzierung ab 566 € mtl.\nTageszulassung • Teilintegrierter • 6.990 mm • Bis 3.500 kg • EZ 10/2025 • 30 km • 114 kW (155 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Weinsberg CaraSuite 650 MEG Automatik*TV-Paket*",
+      "price_raw": "69.790 €¹",
+      "first_registration": "10/2025",
+      "mileage_km": "40",
+      "power_kw": "114",
+      "power_hp": "155",
+      "fuel_type": "Diesel",
+      "raw_text": "Weinsberg CaraSuite 650 MEG Automatik*TV-Paket*\n69.790 €¹\nFinanzierung ab 582 € mtl.\nTageszulassung • Teilintegrierter • 6.990 mm • Bis 3.500 kg • EZ 10/2025 • 40 km • 114 kW (155 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Knaus Sky TI 650 MEG **Preisgarantie**",
+      "price_raw": "74.900 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "60",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Knaus Sky TI 650 MEG **Preisgarantie**\n74.900 €¹\nFinanzierung ab 624 € mtl.\nTageszulassung • Teilintegrierter • 6.960 mm • Bis 3.500 kg • EZ 02/2026 • 60 km • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Knaus Van TI Plus 650 MEG Platinum Selection Autom.*As",
+      "price_raw": "81.872 €¹",
+      "first_registration": "05/2025",
+      "mileage_km": "30",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "Knaus Van TI Plus 650 MEG Platinum Selection Autom.*As\n81.872 €¹\nFinanzierung ab 682 € mtl.\nTageszulassung • Teilintegrierter • 6.890 mm • Bis 4.000 kg • EZ 05/2025 • 30 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Weinsberg CaraCore 700 MEG **Preisgarantie**",
+      "price_raw": "84.900 €¹",
+      "first_registration": "02/2026",
+      "mileage_km": "30",
+      "power_kw": "132",
+      "power_hp": "179",
+      "fuel_type": "Diesel",
+      "raw_text": "Weinsberg CaraCore 700 MEG **Preisgarantie**\n84.900 €¹\nFinanzierung ab 707 € mtl.\nTageszulassung • Integrierter • 7.410 mm • Bis 4.400 kg • EZ 02/2026 • 30 km • 132 kW (179 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Knaus Azur 500 FU mit Dachklimaanlage",
+      "price_raw": "33.450 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Knaus Azur 500 FU mit Dachklimaanlage\n33.450 €¹\nFinanzierung ab 279 € mtl.\nTageszulassung • Wohnwagen • 7.340 mm • Bis 2.000 kg • EZ 06/2026\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Hobby Prestige 650 KFU **Preisgarantie**",
+      "price_raw": "31.990 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Hobby Prestige 650 KFU **Preisgarantie**\n31.990 €¹\nFinanzierung ab 267 € mtl.\nTageszulassung • Wohnwagen • 8.380 mm • Bis 2.200 kg • EZ 06/2026\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Tabbert Senara 550 E 2,3 **Preisgarantie**",
+      "price_raw": "26.990 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Tabbert Senara 550 E 2,3 **Preisgarantie**\n26.990 €¹\nFinanzierung ab 225 € mtl.\nTageszulassung • Wohnwagen • 7.750 mm • Bis 1.800 kg • EZ 06/2026\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Tabbert Senara 460 E 2,3 IC-LINE **Preisgarantie**",
+      "price_raw": "24.990 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Tabbert Senara 460 E 2,3 IC-LINE **Preisgarantie**\n24.990 €¹\nFinanzierung ab 209 € mtl.\nTageszulassung • Wohnwagen • 6.970 mm • Bis 1.800 kg • EZ 06/2026\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Tabbert Senara 460E 2,3 **Preisgarantie**",
+      "price_raw": "22.490 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Tabbert Senara 460E 2,3 **Preisgarantie**\n22.490 €¹\nFinanzierung ab 188 € mtl.\nTageszulassung • Wohnwagen • 6.970 mm • Bis 1.400 kg • EZ 06/2026\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Tabbert Senara 400 QD 2,3 **Preisgarantie**",
+      "price_raw": "20.990 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Tabbert Senara 400 QD 2,3 **Preisgarantie**\n20.990 €¹\nFinanzierung ab 175 € mtl.\nTageszulassung • Wohnwagen • 6.050 mm • Bis 1.500 kg • EZ 06/2026\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Knaus Sport 420 QD **Preisgarantie**",
+      "price_raw": "19.990 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Knaus Sport 420 QD **Preisgarantie**\n19.990 €¹\nFinanzierung ab 167 € mtl.\nTageszulassung • Wohnwagen • 6.470 mm • Bis 1.500 kg • EZ 06/2026\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Knaus Sport 400 LK **Preisgarantie**",
+      "price_raw": "18.990 €¹",
+      "first_registration": "06/2026",
+      "mileage_km": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel_type": null,
+      "raw_text": "Knaus Sport 400 LK **Preisgarantie**\n18.990 €¹\nFinanzierung ab 159 € mtl.\nTageszulassung • Wohnwagen • 6.050 mm • Bis 1.300 kg • EZ 06/2026\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    },
+    {
+      "title": "Weinsberg CaraBus 600 MQ EDITION [FIRE] *2025*Media*Ambien",
+      "price_raw": "58.980 €¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Diesel",
+      "raw_text": "Weinsberg CaraBus 600 MQ EDITION [FIRE] *2025*Media*Ambien\n58.980 €¹\nFinanzierung ab 492 € mtl.\nNeufahrzeug • Kastenwagen • 5.990 mm • Bis 3.500 kg • 103 kW (140 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Wohnmobil oder -wagen\n(39)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)208 3067581866",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)208 3067581866"
+    ],
+    "raw_modal_text": "THRUN Caravaning GmbH\n5 Sterne\n(53)\nIhr Caravaning-Profi\nUnser gesamtes Angebot an Fahrzeugen finden Sie auch mit Grundrisszeichnungen auf unserer Hompage.\n\nWir sind Ihr Caravaning-Profi an der längsten Caravan Straße Europas. Mitten auf der B 1 sind wir umringt von etlichen anderen Handelsbetrieben aus der Freizeit Branche. Ein Besuch lohnt sich selbst aus dem entferntesten Winkel Deutschlands.\n\nWIR FREUEN UNS AUF SIE.\n\nFachwerkstatt\n\nNachrüstung von nahezu allen Zubehörteilen, die denkbar sind wie z.B.:\n\nSolaranlagen\n\nSatellitenanlagen\n\nKlimaanlagen\n\nRangierhilfen\n\nFinanzierungen\n\nIn Zusammenarbeit mit unserem Finanzierungspartner, der Santander Consumer Bank, lassen wir Ihre Freizeitträume Wirklichkeit werden. Egal was für ein Fahrzeug Sie sich anschaffen wollen, unser Verkaufsteam unterstützt Sie auch mit einer maßgeschneiderten Finanzierung. Nutzen Sie unsere Kenntnisse zu Ihrem Vorteil. Die Möglickeiten sind oft günstiger als Sie glauben!\n\nAdresse\nKoelner Str. 238-240\nDE-45481 Mülheim Ruhr\nKontakt\nTel.: +49 (0)208 3067581866\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n23 Jahren\nInternet\nhttps://www.thrun-caravaning.de/\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

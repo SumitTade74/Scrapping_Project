@@ -1,0 +1,73 @@
+{
+  "haendler_id": "C0004866",
+  "slug": "LKW-OHLIGS",
+  "url": "https://home.mobile.de/LKW-OHLIGS",
+  "deep_scraped": true,
+  "telephone": "+4901722364055",
+  "rating_value": "5",
+  "review_count": "84",
+  "vehicle_count": 5,
+  "category_breakdown": {
+    "Lkw über 7,5 t\n(2)": 2,
+    "Transporter oder Lkw bis 7,5 t\n(2)": 2
+  },
+  "vehicle_count_found": 4,
+  "vehicles": [
+    {
+      "title": "NEUMercedes-Benz 918 Atego Kran Greifer Funk, Tüv: 7 / 27",
+      "price_raw": "29.900 € (Netto)¹",
+      "first_registration": "01/2010",
+      "mileage_km": "122400",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMercedes-Benz 918 Atego Kran Greifer Funk, Tüv: 7 / 27\n29.900 € (Netto)¹\n35.581 € (Brutto)\nKipper • Bis 9.500 kg • EZ 01/2010 • 122.400 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(2)"
+    },
+    {
+      "title": "NEUMercedes-Benz 918 Atego Kipper Kran Greifer Tüv 07/ 27",
+      "price_raw": "24.900 € (Netto)¹",
+      "first_registration": "03/2008",
+      "mileage_km": "114900",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMercedes-Benz 918 Atego Kipper Kran Greifer Tüv 07/ 27\n24.900 € (Netto)¹\n29.631 € (Brutto)\nKipper • Bis 9.500 kg • EZ 03/2008 • 114.900 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Lkw über 7,5 t\n(2)"
+    },
+    {
+      "title": "NEUMercedes-Benz 818 / 918 Atego Kran Greifer Funk ,Tüv 7 / 27",
+      "price_raw": "29.900 € (Netto)¹",
+      "first_registration": "01/2010",
+      "mileage_km": "122364",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMercedes-Benz 818 / 918 Atego Kran Greifer Funk ,Tüv 7 / 27\n29.900 € (Netto)¹\n35.581 € (Brutto)\nFinanzierung ab 378 € mtl.\nKipper • EZ 01/2010 • 122.364 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    },
+    {
+      "title": "NEUMercedes-Benz 818 / 918 Atego Kipper Kran Greifer ,Tüv 7 / 27",
+      "price_raw": "24.900 € (Netto)¹",
+      "first_registration": "03/2008",
+      "mileage_km": "114900",
+      "power_kw": "130",
+      "power_hp": "177",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUMercedes-Benz 818 / 918 Atego Kipper Kran Greifer ,Tüv 7 / 27\n24.900 € (Netto)¹\n29.631 € (Brutto)\nFinanzierung ab 315 € mtl.\nKipper • EZ 03/2008 • 114.900 km • 130 kW (177 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(2)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2182 699406322",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2182 699406322"
+    ],
+    "raw_modal_text": "Nutzfahrzeuge Karl-Heinz Ohligs\n5 Sterne\n(84)\nNutzfahrzeuge K-H. Ohligs\n\nLKW-Händler\n\nAdresse\nDieselstrasse 11\nDE-41352 Korschenbroich-Glehn\nKontakt\nTel.: +49 (0)2182 699406322\nWir sprechen\nDeutsch\nBei mobile.de seit\n26 Jahren\nInternet\nhttps://home.mobile.de/LKW-OHLIGS\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

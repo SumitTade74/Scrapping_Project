@@ -1,0 +1,248 @@
+{
+  "haendler_id": "C0005144",
+  "slug": "Mixautomobile",
+  "url": "https://home.mobile.de/Mixautomobile",
+  "deep_scraped": true,
+  "telephone": "+4915216217052",
+  "rating_value": "5",
+  "review_count": "44",
+  "vehicle_count": 39,
+  "category_breakdown": {
+    "Pkw\n(39)": 20
+  },
+  "vehicle_count_found": 20,
+  "vehicles": [
+    {
+      "title": "BMW X1 sDrive 18 i Advantage",
+      "price_raw": "13.690 €",
+      "first_registration": "08/2017",
+      "mileage_km": "99856",
+      "power_kw": "103",
+      "power_hp": "140",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW X1 sDrive 18 i Advantage\n13.690 €\nFinanzierung ab 104 € mtl.\nEZ 08/2017 • 99.856 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "BMW 114 Baureihe 1 Lim. 5-trg. 114 i",
+      "price_raw": "9.999 €",
+      "first_registration": "01/2015",
+      "mileage_km": "123562",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 114 Baureihe 1 Lim. 5-trg. 114 i\n9.999 €\nFinanzierung ab 76 € mtl.\nEZ 01/2015 • 123.562 km • 75 kW (102 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Volkswagen Golf VII Lim. Join Start-Stopp",
+      "price_raw": "12.999 €",
+      "first_registration": "03/2018",
+      "mileage_km": "114945",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VII Lim. Join Start-Stopp\n12.999 €\nFinanzierung ab 99 € mtl.\nEZ 03/2018 • 114.945 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Volkswagen T-Roc United",
+      "price_raw": "16.890 €",
+      "first_registration": "07/2020",
+      "mileage_km": "105328",
+      "power_kw": "85",
+      "power_hp": "116",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen T-Roc United\n16.890 €\nFinanzierung ab 129 € mtl.\nEZ 07/2020 • 105.328 km • 85 kW (116 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Opel Zafira 1.4 ECOTEC Turbo Bus. Edition 103kW S/S",
+      "price_raw": "12.999 €",
+      "first_registration": "02/2017",
+      "mileage_km": "71568",
+      "power_kw": "103",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Zafira 1.4 ECOTEC Turbo Bus. Edition 103kW S/S\n12.999 €\nFinanzierung ab 99 € mtl.\nEZ 02/2017 • 71.568 km • 103 kW (140 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Opel Corsa E Color Edition",
+      "price_raw": "7.999 €",
+      "first_registration": "03/2015",
+      "mileage_km": "98949",
+      "power_kw": "66",
+      "power_hp": "90",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Corsa E Color Edition\n7.999 €\nFinanzierung ab 61 € mtl.\nEZ 03/2015 • 98.949 km • 66 kW (90 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Peugeot RCZ Basis1.6 ,155 THP",
+      "price_raw": "8.999 €",
+      "first_registration": "12/2014",
+      "mileage_km": "113636",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot RCZ Basis1.6 ,155 THP\n8.999 €\nFinanzierung ab 69 € mtl.\nEZ 12/2014 • 113.636 km • 115 kW (156 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mitsubishi ASX Edition 2WD",
+      "price_raw": "7.999 €",
+      "first_registration": "03/2013",
+      "mileage_km": "93572",
+      "power_kw": "86",
+      "power_hp": "117",
+      "fuel_type": "Benzin",
+      "raw_text": "Mitsubishi ASX Edition 2WD\n7.999 €\nFinanzierung ab 61 € mtl.\nEZ 03/2013 • 93.572 km • 86 kW (117 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Kia ANDERE ProCeed Spirit",
+      "price_raw": "8.690 €",
+      "first_registration": "10/2013",
+      "mileage_km": "73982",
+      "power_kw": "99",
+      "power_hp": "135",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia ANDERE ProCeed Spirit\n8.690 €\nFinanzierung ab 67 € mtl.\nEZ 10/2013 • 73.982 km • 99 kW (135 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Volkswagen Scirocco 2.0 TSI 147 kW",
+      "price_raw": "8.690 €",
+      "first_registration": "07/2009",
+      "mileage_km": "123056",
+      "power_kw": "147",
+      "power_hp": null,
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Scirocco 2.0 TSI 147 kW\n8.690 €\nFinanzierung ab 67 € mtl.\nEZ 07/2009 • 123.056 km • 147 kW (200 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Mercedes-Benz SLK 280 SLK Roadster SLK 280",
+      "price_raw": "11.980 €",
+      "first_registration": "06/2005",
+      "mileage_km": "97895",
+      "power_kw": "170",
+      "power_hp": "231",
+      "fuel_type": "Benzin",
+      "raw_text": "Mercedes-Benz SLK 280 SLK Roadster SLK 280\n11.980 €\nFinanzierung ab 91 € mtl.\nEZ 06/2005 • 97.895 km • 170 kW (231 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "BMW 218 2 Gran Tourer 218 d Sport Line",
+      "price_raw": "12.999 €",
+      "first_registration": "03/2016",
+      "mileage_km": "155764",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 218 2 Gran Tourer 218 d Sport Line\n12.999 €\nFinanzierung ab 99 € mtl.\nEZ 03/2016 • 155.764 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Hyundai i20 Basis",
+      "price_raw": "7.999 €",
+      "first_registration": "12/2015",
+      "mileage_km": "104987",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Diesel",
+      "raw_text": "Hyundai i20 Basis\n7.999 €\nFinanzierung ab 61 € mtl.\nEZ 12/2015 • 104.987 km • 55 kW (75 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Opel Mokka Business Elegance",
+      "price_raw": "13.999 €¹",
+      "first_registration": "02/2022",
+      "mileage_km": "129562",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Opel Mokka Business Elegance\n13.999 €¹\nFinanzierung ab 107 € mtl.\nEZ 02/2022 • 129.562 km • 96 kW (131 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Renault Master *Pritsche",
+      "price_raw": "13.799 €¹",
+      "first_registration": "10/2018",
+      "mileage_km": "53794",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Diesel",
+      "raw_text": "Renault Master *Pritsche\n13.799 €¹\nFinanzierung ab 105 € mtl.\nEZ 10/2018 • 53.794 km • 81 kW (110 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Opel Astra L Lim. 5-trg. Edition",
+      "price_raw": "13.999 €¹",
+      "first_registration": "08/2022",
+      "mileage_km": "105986",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Opel Astra L Lim. 5-trg. Edition\n13.999 €¹\nFinanzierung ab 107 € mtl.\nEZ 08/2022 • 105.986 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Hyundai i30 Edition+",
+      "price_raw": "5.999 €",
+      "first_registration": "04/2009",
+      "mileage_km": "71203",
+      "power_kw": "80",
+      "power_hp": "109",
+      "fuel_type": "Benzin",
+      "raw_text": "Hyundai i30 Edition+\n5.999 €\nFinanzierung ab 46 € mtl.\nEZ 04/2009 • 71.203 km • 80 kW (109 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Alfa Romeo MiTo 1.4 TB 16V MultiAir Turismo",
+      "price_raw": "8.890 €",
+      "first_registration": "11/2011",
+      "mileage_km": "42562",
+      "power_kw": "99",
+      "power_hp": "135",
+      "fuel_type": "Benzin",
+      "raw_text": "Alfa Romeo MiTo 1.4 TB 16V MultiAir Turismo\n8.890 €\nFinanzierung ab 68 € mtl.\nEZ 11/2011 • 42.562 km • 99 kW (135 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "Ford Transit/Tourneo Custom Kombi 320 L2 Trend",
+      "price_raw": "21.380 €",
+      "first_registration": "01/2019",
+      "mileage_km": "153562",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit/Tourneo Custom Kombi 320 L2 Trend\n21.380 €\nFinanzierung ab 163 € mtl.\nEZ 01/2019 • 153.562 km • 96 kW (131 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    },
+    {
+      "title": "BMW X3 xDrive 20 d AHK",
+      "price_raw": "11.890 €",
+      "first_registration": "08/2011",
+      "mileage_km": "163256",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X3 xDrive 20 d AHK\n11.890 €\nFinanzierung ab 91 € mtl.\nEZ 08/2011 • 163.256 km • 135 kW (184 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(39)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2564 989816935",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2564 989816935"
+    ],
+    "raw_modal_text": "Mix Automobile Vreden\n5 Sterne\n(44)\nMix Automobile\nAdresse\nBahnhofstraße 31\nDE-48691 Vreden\nKontakt\nTel.: +49 (0)2564 989816935\nWir sprechen\nDeutsch\nBei mobile.de seit\n5 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

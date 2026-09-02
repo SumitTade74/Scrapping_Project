@@ -1,0 +1,259 @@
+{
+  "haendler_id": "C0001048",
+  "slug": "AUTOELA",
+  "url": "https://home.mobile.de/AUTOELA",
+  "deep_scraped": true,
+  "telephone": "+492056256897",
+  "rating_value": "4.7",
+  "review_count": "283",
+  "vehicle_count": 69,
+  "category_breakdown": {
+    "Pkw\n(69)": 21
+  },
+  "vehicle_count_found": 21,
+  "vehicles": [
+    {
+      "title": "Volvo XC90 T8 Plus Bright Hybrid AWD Pano.|AHK|7 Sitze",
+      "price_raw": "49.990 €¹",
+      "first_registration": "02/2023",
+      "mileage_km": "62000",
+      "power_kw": "335",
+      "power_hp": "455",
+      "fuel_type": "Hybrid",
+      "raw_text": "Unsere Empfehlung\nVolvo XC90 T8 Plus Bright Hybrid AWD Pano.|AHK|7 Sitze\n49.990 €¹\nFinanzierung ab 530 € mtl.\nEZ 02/2023 • 62.000 km • 335 kW (455 PS) • Hybrid (Benzin/Elektro)\nH&K Sound - 360° Kam.\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Lim. R Line 1.5 TSI Aut.|1.Hand|Kamera",
+      "price_raw": "20.990 €¹",
+      "first_registration": "03/2022",
+      "mileage_km": "80000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Lim. R Line 1.5 TSI Aut.|1.Hand|Kamera\n20.990 €¹\nFinanzierung ab 223 € mtl.\nEZ 03/2022 • 80.000 km • 110 kW (150 PS) • Benzin\nR Line - Sportsitze\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Volkswagen Tiguan 1.4 TSI BMT Trend Klima|PDC|2.Hand",
+      "price_raw": "12.490 €",
+      "first_registration": "01/2016",
+      "mileage_km": "83000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Tiguan 1.4 TSI BMT Trend Klima|PDC|2.Hand\n12.490 €\nFinanzierung ab 133 € mtl.\nEZ 01/2016 • 83.000 km • 92 kW (125 PS) • Benzin\nKlimaanlage - 4*eFH\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Lim. 1.0 eTSI Aut. 1. Hand|Kamera|Navi",
+      "price_raw": "17.990 €¹",
+      "first_registration": "05/2022",
+      "mileage_km": "87000",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VIII Lim. 1.0 eTSI Aut. 1. Hand|Kamera|Navi\n17.990 €¹\nFinanzierung ab 191 € mtl.\nEZ 05/2022 • 87.000 km • 81 kW (110 PS) • Benzin\nKamera - CarPlay\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Audi A3 Sportback 35 TFSI Aut. Navi|PDC|Klimaaut.",
+      "price_raw": "20.990 €",
+      "first_registration": "03/2021",
+      "mileage_km": "82000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi A3 Sportback 35 TFSI Aut. Navi|PDC|Klimaaut.\n20.990 €\nFinanzierung ab 223 € mtl.\nEZ 03/2021 • 82.000 km • 110 kW (150 PS) • Benzin\nelekt. Sitze Sport\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Mercedes-Benz GLC 220 d 4Matic 1.Hand|360°Kamera|Navi|Klimaaut",
+      "price_raw": "27.990 €¹",
+      "first_registration": "09/2021",
+      "mileage_km": "83000",
+      "power_kw": "143",
+      "power_hp": "194",
+      "fuel_type": "Diesel",
+      "raw_text": "Mercedes-Benz GLC 220 d 4Matic 1.Hand|360°Kamera|Navi|Klimaaut\n27.990 €¹\nFinanzierung ab 291 € mtl.\nEZ 09/2021 • 83.000 km • 143 kW (194 PS) • Diesel\n360° Kamera - Klimaaut\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "BMW 318 i Limousine 1.Hand|Kamera|Navi|LED|Memory",
+      "price_raw": "25.990 €¹",
+      "first_registration": "10/2022",
+      "mileage_km": "60000",
+      "power_kw": "115",
+      "power_hp": "156",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW 318 i Limousine 1.Hand|Kamera|Navi|LED|Memory\n25.990 €¹\nFinanzierung ab 276 € mtl.\nEZ 10/2022 • 60.000 km • 115 kW (156 PS) • Benzin\nWidescreen - Memory\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Volkswagen Golf VIII Lim. Life 1.Hand|Navi|ACC|AHK|PDC",
+      "price_raw": "19.990 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "83000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Golf VIII Lim. Life 1.Hand|Navi|ACC|AHK|PDC\n19.990 €¹\nFinanzierung ab 212 € mtl.\nEZ 11/2022 • 83.000 km • 110 kW (150 PS) • Diesel\nAHK|1.Hand\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Volkswagen Touran 1.5 TSI 1.Hand|7 Sitze|AHK|Kamera",
+      "price_raw": "27.990 €¹",
+      "first_registration": "05/2024",
+      "mileage_km": "72000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Touran 1.5 TSI 1.Hand|7 Sitze|AHK|Kamera\n27.990 €¹\nFinanzierung ab 297 € mtl.\nEZ 05/2024 • 72.000 km • 110 kW (150 PS) • Benzin\n7 Sitze - Kamera\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Volkswagen Golf VII 1.2 TSI BMT Navi|Klimaaut. |2xPDC|4xeFH",
+      "price_raw": "7.490 €",
+      "first_registration": "09/2014",
+      "mileage_km": "140000",
+      "power_kw": "63",
+      "power_hp": "86",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf VII 1.2 TSI BMT Navi|Klimaaut. |2xPDC|4xeFH\n7.490 €\nFinanzierung ab 80 € mtl.\nEZ 09/2014 • 140.000 km • 63 kW (86 PS) • Benzin\nNavi| Einparkhilfe\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Audi Q5 40 TDI quattro 1.Hand|Kamera|Navi|LED|Klima",
+      "price_raw": "28.990 €¹",
+      "first_registration": "09/2022",
+      "mileage_km": "90000",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q5 40 TDI quattro 1.Hand|Kamera|Navi|LED|Klima\n28.990 €¹\nFinanzierung ab 308 € mtl.\nEZ 09/2022 • 90.000 km • 150 kW (204 PS) • Diesel\nKamera - Quattro\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Audi Q5 40 TDI quattro 1.Hand|Kamera|Navi|LED|Klima",
+      "price_raw": "28.990 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "93000",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Diesel",
+      "raw_text": "Audi Q5 40 TDI quattro 1.Hand|Kamera|Navi|LED|Klima\n28.990 €¹\nFinanzierung ab 302 € mtl.\nEZ 11/2022 • 93.000 km • 150 kW (204 PS) • Diesel\nKamera - Quattro\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Jaguar F-Pace AWD Pano.|360°Kamera|Volleder|Head-Up",
+      "price_raw": "26.990 €",
+      "first_registration": "08/2017",
+      "mileage_km": "57000",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "Jaguar F-Pace AWD Pano.|360°Kamera|Volleder|Head-Up\n26.990 €\nFinanzierung ab 287 € mtl.\nEZ 08/2017 • 57.000 km • 250 kW (340 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Volkswagen Caddy 2.0 TDI 2.Hand|2*Schiebetür|Klimaaut.|PDC",
+      "price_raw": "18.990 €",
+      "first_registration": "05/2021",
+      "mileage_km": "65000",
+      "power_kw": "55",
+      "power_hp": "75",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Caddy 2.0 TDI 2.Hand|2*Schiebetür|Klimaaut.|PDC\n18.990 €\nFinanzierung ab 198 € mtl.\nEZ 05/2021 • 65.000 km • 55 kW (75 PS) • Diesel\n2* Schiebetür\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "BMW 318 d Lim. Advantage 1.Hand|Kamera|Navi|Garantie",
+      "price_raw": "22.990 €¹",
+      "first_registration": "11/2022",
+      "mileage_km": "66000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW 318 d Lim. Advantage 1.Hand|Kamera|Navi|Garantie\n22.990 €¹\nFinanzierung ab 244 € mtl.\nEZ 11/2022 • 66.000 km • 110 kW (150 PS) • Diesel\nKamera - Apple Carplay\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Skoda Karoq 1.5 TSIDSG Aut. 1.Hand|Kamera|AHK|Navi",
+      "price_raw": "21.990 €",
+      "first_registration": "03/2021",
+      "mileage_km": "77000",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Karoq 1.5 TSIDSG Aut. 1.Hand|Kamera|AHK|Navi\n21.990 €\nFinanzierung ab 229 € mtl.\nEZ 03/2021 • 77.000 km • 110 kW (150 PS) • Benzin\nAHK - Kamera\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Peugeot 2008 1.2 TCe Allure 1.Hand|Navi|PDC|Klimaaut.",
+      "price_raw": "8.490 €",
+      "first_registration": "01/2016",
+      "mileage_km": "89000",
+      "power_kw": "96",
+      "power_hp": "131",
+      "fuel_type": "Benzin",
+      "raw_text": "Peugeot 2008 1.2 TCe Allure 1.Hand|Navi|PDC|Klimaaut.\n8.490 €\nFinanzierung ab 91 € mtl.\nEZ 01/2016 • 89.000 km • 96 kW (131 PS) • Benzin\n1. Hand - Teillleder\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Volkswagen Caddy Kombi 2.0 TDI 1.Hand|AHK|Kamera|Navi",
+      "price_raw": "19.990 €¹",
+      "first_registration": "11/2020",
+      "mileage_km": "54000",
+      "power_kw": "75",
+      "power_hp": "102",
+      "fuel_type": "Diesel",
+      "raw_text": "Volkswagen Caddy Kombi 2.0 TDI 1.Hand|AHK|Kamera|Navi\n19.990 €¹\nFinanzierung ab 208 € mtl.\nEZ 11/2020 • 54.000 km • 75 kW (102 PS) • Diesel\nAHK - Kamera\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Volvo XC60 XC60 B4 Core 1.Hand|Kamera|Leder|CarPlay",
+      "price_raw": "27.990 €¹",
+      "first_registration": "03/2023",
+      "mileage_km": "91000",
+      "power_kw": "145",
+      "power_hp": "197",
+      "fuel_type": "Benzin",
+      "raw_text": "Volvo XC60 XC60 B4 Core 1.Hand|Kamera|Leder|CarPlay\n27.990 €¹\nFinanzierung ab 297 € mtl.\nEZ 03/2023 • 91.000 km • 145 kW (197 PS) • Benzin\n1. Hand - CarPlay\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Volvo XC60 Inscription AWD AHK|360°Kamera|Vollleder",
+      "price_raw": "27.990 €¹",
+      "first_registration": "05/2019",
+      "mileage_km": "73000",
+      "power_kw": "173",
+      "power_hp": "235",
+      "fuel_type": "Diesel",
+      "raw_text": "Volvo XC60 Inscription AWD AHK|360°Kamera|Vollleder\n27.990 €¹\nFinanzierung ab 297 € mtl.\nEZ 05/2019 • 73.000 km • 173 kW (235 PS) • Diesel\nSitzbelüftung\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    },
+    {
+      "title": "Renault Kangoo 1.2 Tce Extra Automatik|Klima|PDC",
+      "price_raw": "11.990 €",
+      "first_registration": "07/2019",
+      "mileage_km": "63000",
+      "power_kw": "84",
+      "power_hp": "114",
+      "fuel_type": "Benzin",
+      "raw_text": "Renault Kangoo 1.2 Tce Extra Automatik|Klima|PDC\n11.990 €\nFinanzierung ab 128 € mtl.\nEZ 07/2019 • 63.000 km • 84 kW (114 PS) • Benzin\nAutomatik\nKontakt\nParken",
+      "category_label": "Pkw\n(69)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 2056 256",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 2056 256"
+    ],
+    "raw_modal_text": "Auto ELA GmbH\n4.7 Sterne\n(283)\nAuto ELA GmbH\nHerzlich willkommen bei Auto Ela GmbH! Schön, dass Sie den Weg zu uns gefunden haben. Bei uns finden Sie eine große Auswahl an hochwertigen Fahrzeugen, kompetente Beratung und erstklassigen Service. Wir freuen uns auf Ihren Besuch!\n\n**Öffnungszeiten\n\nMontag - Freitag: **9 - 18 Uhr\n\nSamstag: 9 - 15 Uhr\n\n**Kontakt\n\nBüro +49 2056 256 897\n\n**\n\nWir stehen Ihnen beim Fahrzeugkauf gerne individuell beratend zur Seite!\n\nGegenseitiges Vertrauen ist für uns die Basis einer guten Zusammenarbeit dies gilt sowohl für unsere Kunden als auch für unsere Vertragspartner. Zuverlässigkeit, Pünktlichkeit und Fairness erwarten wir von unseren Lieferanten, denn die Zufriedenheit unserer Kunden steht für uns an erster Stelle.\n\nNur zufriedene Kunden machen unser Unternehmen aus.\n\nHerzlich Willkommen bei Auto ELA GmbH!\nHerzlich willkommen bei Auto Ela GmbH! Schön, dass Sie den Weg zu uns gefunden haben. Bei uns finden Sie eine große Auswahl an hochwertigen Fahrzeugen, kompetente Beratung und erstklassigen Service. Ob Sie ein neues Auto suchen, Ihren Gebrauchten verkaufen möchten oder einfach nur Fragen haben – wir sind gerne für Sie da. Schauen Sie sich in Ruhe um und zögern Sie nicht, uns bei Fragen zu kontaktieren. Wir freuen uns auf Ihren Besuch!\nFinanzierung\n\nGerne unterstützen wir Sie bei der Finanzierung Ihres neuen Traum Gebrauchten. Mit Anzahlung oder ohne, beides ist möglich. Durch unsere langjährige Erfahrung und unsere starken Partner bieten wir den bestmöglichen Service rund um Ihre Fahrzeugfinanzierung an. Sprechen Sie uns gerne auf Ihre Wunschfinanzierung an.\n\nGeprüfte Gebrauchtwagen\n\nDurch unsere kooperierte Meisterwerkstatt gewährleisten wir auch hier, bestmögliche Sicherheit für Ihren neuen Gebrauchten. Selbstverständlich stehen wir Ihnen auch nach Ihrem Kauf jederzeit zur Seite.\n\nGebrauchtwagengarantie\n\nBei uns haben Sie neben Ihrer gesetzlichen Gewährleistung die Möglichkeit, eine Versicherungsgarantie über GPG Cars zu erwerben, die dem Anspruch unserer Kunden gerecht ist.\n\nInzahlungnahme / Ankauf von Fahrzeugen\n\nIst die Zeit gekommen Ihren alten Gebrauchten abzugeben, dann sind wir auch hier die richtigen Ansprechpartner.\n\nWir nehmen Ihr Fahrzeug gerne ab, ob Sie ein neues erwerben oder nicht macht dabei keinen Unterschied.\n\nAdresse\nHöseler Straße 50\nDE-42579 Heiligenhaus\nKontakt\nTel.:\n+49 (0)... ...\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n7 Jahren\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

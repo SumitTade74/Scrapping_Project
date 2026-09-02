@@ -1,0 +1,182 @@
+{
+  "haendler_id": "C0001900",
+  "slug": "AUTOMANUFAKTURSAUERLAND",
+  "url": "https://home.mobile.de/AUTOMANUFAKTURSAUERLAND",
+  "deep_scraped": true,
+  "telephone": "+4915754425801",
+  "rating_value": "4.6",
+  "review_count": "8",
+  "vehicle_count": 14,
+  "category_breakdown": {
+    "Pkw\n(14)": 14
+  },
+  "vehicle_count_found": 14,
+  "vehicles": [
+    {
+      "title": "BMW M140 i xDrive Special Edition*H/K*Kamera*1.Hand*",
+      "price_raw": "36.590 €",
+      "first_registration": "03/2018",
+      "mileage_km": "69639",
+      "power_kw": "250",
+      "power_hp": "340",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M140 i xDrive Special Edition*H/K*Kamera*1.Hand*\n36.590 €\nFinanzierung ab 347 € mtl.\nUnfallfrei • EZ 03/2018 • 69.639 km • 250 kW (340 PS) • Benzin\n*H/K*Memory*Kamera*\nFinanzierung ab 3,99%\n*1.Hand*No OPF !*\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Audi RS3 q*Pano*Schale*B&O*Virtual*nonOPF*",
+      "price_raw": "43.950 €",
+      "first_registration": "11/2017",
+      "mileage_km": "71452",
+      "power_kw": "294",
+      "power_hp": "400",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi RS3 q*Pano*Schale*B&O*Virtual*nonOPF*\n43.950 €\nFinanzierung ab 417 € mtl.\nUnfallfrei • EZ 11/2017 • 71.452 km • 294 kW (400 PS) • Benzin\n*Magnetic Ride*\nFinanzierung ab 3,99%\n*2.Hand*\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "BMW M4 xDrive Competition*Schale*M Drivers Package*",
+      "price_raw": "69.950 €",
+      "first_registration": "12/2021",
+      "mileage_km": "77922",
+      "power_kw": "375",
+      "power_hp": "510",
+      "fuel_type": "Benzin",
+      "raw_text": "BMW M4 xDrive Competition*Schale*M Drivers Package*\n69.950 €\nFinanzierung ab 663 € mtl.\nUnfallfrei • EZ 12/2021 • 77.922 km • 375 kW (510 PS) • Benzin\n*Laser*Carbon*ACC*\nFinanzierung ab 3,99%\n*Individual*H/K*\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Audi RS3 2.5 TFSI quattro *Schalensitze*B&O*Virtual*",
+      "price_raw": "44.950 €",
+      "first_registration": "08/2019",
+      "mileage_km": "25545",
+      "power_kw": "294",
+      "power_hp": "400",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi RS3 2.5 TFSI quattro *Schalensitze*B&O*Virtual*\n44.950 €\nFinanzierung ab 426 € mtl.\nUnfallfrei • EZ 08/2019 • 25.545 km • 294 kW (400 PS) • Benzin\n*Schale*B&O*Virtual\nFinanzierung ab 3,99%\n*nur 25.545km !*\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "BMW X4 xDrive 30d *M Sport*X-Line*HUD*PANO*H/K*ACC*",
+      "price_raw": "32.890 €¹",
+      "first_registration": "03/2019",
+      "mileage_km": "158358",
+      "power_kw": "195",
+      "power_hp": "265",
+      "fuel_type": "Diesel",
+      "raw_text": "BMW X4 xDrive 30d *M Sport*X-Line*HUD*PANO*H/K*ACC*\n32.890 €¹\nFinanzierung ab 312 € mtl.\nEZ 03/2019 • 158.358 km • 195 kW (265 PS) • Diesel\n*Mwst. ausweisbar*\n*NP: 89.407,00€*\n*2.Hand*\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Honda Civic Type R GT *TCR 24h Nürburgring EDITION*",
+      "price_raw": "40.950 €",
+      "first_registration": "11/2020",
+      "mileage_km": "37641",
+      "power_kw": "235",
+      "power_hp": "320",
+      "fuel_type": "Benzin",
+      "raw_text": "Honda Civic Type R GT *TCR 24h Nürburgring EDITION*\n40.950 €\nFinanzierung ab 388 € mtl.\nUnfallfrei • EZ 11/2020 • 37.641 km • 235 kW (320 PS) • Benzin\n*Invidia Sport-AGA*\nFinanzierung ab 3,99%\n*TCR Nr. 15 von 24*\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Chevrolet Camaro Cabriolet V8*Aut.*MagneticRide*HUD*BOSE*",
+      "price_raw": "47.950 €",
+      "first_registration": "05/2018",
+      "mileage_km": "29935",
+      "power_kw": "333",
+      "power_hp": "453",
+      "fuel_type": "Benzin",
+      "raw_text": "Chevrolet Camaro Cabriolet V8*Aut.*MagneticRide*HUD*BOSE*\n47.950 €\nFinanzierung ab 454 € mtl.\nUnfallfrei • EZ 05/2018 • 29.935 km • 333 kW (453 PS) • Benzin\n*Klappenabgasanlage*\nFinanzierung ab 3,99%\n*Unfallfrei*29.935km!*\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Skoda Kodiaq RS 4x4 *AHK*Pano*Canton*ACC*Kamera*",
+      "price_raw": "39.950 €",
+      "first_registration": "01/2022",
+      "mileage_km": "37731",
+      "power_kw": "180",
+      "power_hp": "245",
+      "fuel_type": "Benzin",
+      "raw_text": "Skoda Kodiaq RS 4x4 *AHK*Pano*Canton*ACC*Kamera*\n39.950 €\nFinanzierung ab 379 € mtl.\nUnfallfrei • EZ 01/2022 • 37.731 km • 180 kW (245 PS) • Benzin\n*Pano*Canton*Kamera*\nFinanzierung ab 3,99%\n*2.Hand*Unfallfrei !*\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Subaru BRZ Sport *Virtual*Kamera*CarPlay*1.Hand*",
+      "price_raw": "37.950 €",
+      "first_registration": "09/2023",
+      "mileage_km": "47717",
+      "power_kw": "172",
+      "power_hp": "234",
+      "fuel_type": "Benzin",
+      "raw_text": "Subaru BRZ Sport *Virtual*Kamera*CarPlay*1.Hand*\n37.950 €\nFinanzierung ab 360 € mtl.\nUnfallfrei • EZ 09/2023 • 47.717 km • 172 kW (234 PS) • Benzin\n*Kamera*Car-Play*\nFinanzierung ab 3,99%\n*1.Hand*Unfallfrei !*\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Kia pro cee'd / ProCeed GT *Pano*JBL*Virtual*Kamera*",
+      "price_raw": "29.950 €",
+      "first_registration": "01/2024",
+      "mileage_km": "24877",
+      "power_kw": "150",
+      "power_hp": "204",
+      "fuel_type": "Benzin",
+      "raw_text": "Kia pro cee'd / ProCeed GT *Pano*JBL*Virtual*Kamera*\n29.950 €\nFinanzierung ab 284 € mtl.\nUnfallfrei • EZ 01/2024 • 24.877 km • 150 kW (204 PS) • Benzin\n*Pano*JBL*Kamera*\nFinanzierung ab 3,99%\n*Kia Garantie 01/2031*\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Ford Ranger Raptor *B&O*e-Rollo*Standheizung*1.Hand*",
+      "price_raw": "49.950 €",
+      "first_registration": "06/2023",
+      "mileage_km": "36040",
+      "power_kw": "154",
+      "power_hp": "209",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Ranger Raptor *B&O*e-Rollo*Standheizung*1.Hand*\n49.950 €\nFinanzierung ab 473 € mtl.\nUnfallfrei • EZ 06/2023 • 36.040 km • 154 kW (209 PS) • Diesel\n*B&O*Standheizung*\nFinanzierung ab 3,99%\n*1.Hand*e-Rollo*\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Ford Mustang GT 5.0 Aut.*B&O*MagneRide*Premium 2*",
+      "price_raw": "47.890 €",
+      "first_registration": "05/2023",
+      "mileage_km": "13126",
+      "power_kw": "331",
+      "power_hp": "450",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Mustang GT 5.0 Aut.*B&O*MagneRide*Premium 2*\n47.890 €\nFinanzierung ab 454 € mtl.\nUnfallfrei • EZ 05/2023 • 13.126 km • 331 kW (450 PS) • Benzin\n*Premium 2*MagneRide*\nFinanzierung ab 3,99%\n*2.Hand*nur 13.126km!*\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Audi RS3 Sportback 2.5 TFSI quattro*Schalensitze*HUD*",
+      "price_raw": "64.950 €",
+      "first_registration": "02/2025",
+      "mileage_km": "5210",
+      "power_kw": "294",
+      "power_hp": "400",
+      "fuel_type": "Benzin",
+      "raw_text": "Audi RS3 Sportback 2.5 TFSI quattro*Schalensitze*HUD*\n64.950 €\nFinanzierung ab 615 € mtl.\nUnfallfrei • EZ 02/2025 • 5.210 km • 294 kW (400 PS) • Benzin\n*RS-Schalensitze*SONOS\nFinanzierung ab 3,99%\n*1.Hand*nur 5.210km!*\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    },
+    {
+      "title": "Porsche 718 Spyder RS*Weissach*Lift*Schale*Bose*1.Hand*",
+      "price_raw": "149.950 €",
+      "first_registration": "07/2025",
+      "mileage_km": "10140",
+      "power_kw": "368",
+      "power_hp": "500",
+      "fuel_type": "Benzin",
+      "raw_text": "Porsche 718 Spyder RS*Weissach*Lift*Schale*Bose*1.Hand*\n149.950 €\nFinanzierung ab 1.420 € mtl.\nUnfallfrei • EZ 07/2025 • 10.140 km • 368 kW (500 PS) • Benzin\n*Sport-Chrono*BOSE*\nFinanzierung ab 3,99%\n*Approved 07/2027 !*\nKontakt\nParken",
+      "category_label": "Pkw\n(14)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2932 939040505",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2932 939040505"
+    ],
+    "raw_modal_text": "Automanufaktur Sauerland\n4.6 Sterne\n(8)\nAutoManufaktur Sauerland Autohaus\nHerzlich Willkommen bei der Automanufaktur Sauerland !\n\nGuten Tag und Herzlich Willkommen bei der Automanufaktur Sauerland !\n\nWir freuen uns sehr, dass Sie unsere Mobile.de Seite besuchen. Wir sind Ihr Ansprechpartner, wenn es um kompakt Sportwagen oder junge und geprüfte Gebrauchtwagen geht. Unser junges Team steht Ihnen jeder Zeit bei Fragen zur Verfügung. Also zögern Sie nicht uns zu kontaktieren. Entweder per Mail, Telefon oder einem Besuch vor Ort in unserem Autohaus !\n\nAM Sauerland - Gemeinsam zum Erfolg !\nHerzlich Willkommen bei der Automanufaktur Sauerland !\nSprachen\n\nWir sprechen folgende Sprachen:\n\nDeutsch\n\nEnglisch\n\nSerbo/Kroatisch\n\nFinanzierung\n\nWir finanzieren Ihnen auch ihr Wunschauto zu optimalen Konditionen über Deutschlands größten Autofinanzierer. Sprechen Sie uns an, wir helfen Ihnen gerne.\n\nverschiedene Finanzierungsmodelle\n\nbestimmen Sie selbst die Ratenhöhe und Laufzeit\n\nunkomplizierte Abwicklung\n\ndiskrete Bearbeitung\n\nInzahlungsnahme\n\nGerne nehmen wir auch Ihr altes Fahrzeug Inzahlung.\n\nInzahlungsnahme aller Fabrikate\n\nAbmeldung inklusive\n\nSocial Media\n\nSie finden uns auch bei Instagram oder TikTok!\n\nam_sauerland\n\nAdresse\nWestring 1\nDE-59759 Arnsberg\nKontakt\nTel.: +49 (0)2932 939040505\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n1 Jahr\nInternet\nhttps://home.mobile.de/AUTOMANUFAKTURSAUERLAND#ses\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

@@ -1,0 +1,61 @@
+{
+  "haendler_id": "C0004221",
+  "slug": "IconicMotorsAutomobile",
+  "url": "https://home.mobile.de/IconicMotorsAutomobile",
+  "deep_scraped": true,
+  "telephone": "+4921758188899",
+  "rating_value": "5",
+  "review_count": "18",
+  "vehicle_count": 3,
+  "category_breakdown": {
+    "Pkw\n(3)": 3
+  },
+  "vehicle_count_found": 3,
+  "vehicles": [
+    {
+      "title": "Volkswagen Golf 7 1.2 TSI Trendline Bluetooth°Navi°SHZ",
+      "price_raw": "10.490 €",
+      "first_registration": "07/2015",
+      "mileage_km": "91200",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Golf 7 1.2 TSI Trendline Bluetooth°Navi°SHZ\n10.490 €\nFinanzierung ab 112 € mtl.\nUnfallfrei • EZ 07/2015 • 91.200 km • 81 kW (110 PS) • Benzin\n18''-Aluminiumfelgen\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Volkswagen Polo BMT 1.0 TSI Highline Klimaauto.°PDC°Sitzh.",
+      "price_raw": "10.390 €",
+      "first_registration": "10/2015",
+      "mileage_km": "89080",
+      "power_kw": "81",
+      "power_hp": "110",
+      "fuel_type": "Benzin",
+      "raw_text": "Volkswagen Polo BMT 1.0 TSI Highline Klimaauto.°PDC°Sitzh.\n10.390 €\nFinanzierung ab 111 € mtl.\nUnfallfrei • EZ 10/2015 • 89.080 km • 81 kW (110 PS) • Benzin\nVW-Scheckheftgepflegt\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    },
+    {
+      "title": "Skoda Octavia RS 2.0 TDI Combi 1.Hand*AHK*Navi*PDC*SHZ",
+      "price_raw": "16.990 €",
+      "first_registration": "05/2016",
+      "mileage_km": "92750",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Diesel",
+      "raw_text": "Skoda Octavia RS 2.0 TDI Combi 1.Hand*AHK*Navi*PDC*SHZ\n16.990 €\nFinanzierung ab 181 € mtl.\nUnfallfrei • EZ 05/2016 • 92.750 km • 135 kW (184 PS) • Diesel\nScheckheftgepflegt\nKontakt\nParken",
+      "category_label": "Pkw\n(3)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)2175 973925711",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)2175 973925711"
+    ],
+    "raw_modal_text": "Iconic Motors Automobile\n5 Sterne\n(18)\nIconic Motors Automobile\nIconic Motors Automobile heißt Sie herzlich Willkommen!\nAdresse\nOpladener Str. 2\nDE-42799 Leichlingen\nKontakt\nTel.: +49 (0)2175 973925711\nWir sprechen\nDeutsch, English\nBei mobile.de seit\n2 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}

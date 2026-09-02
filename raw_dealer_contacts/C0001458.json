@@ -1,0 +1,304 @@
+{
+  "haendler_id": "C0001458",
+  "slug": "AUTOHAUSEBBERTGMBH",
+  "url": "https://home.mobile.de/AUTOHAUSEBBERTGMBH",
+  "deep_scraped": true,
+  "telephone": "+495241400040",
+  "rating_value": "4.9",
+  "review_count": "28",
+  "vehicle_count": 33,
+  "category_breakdown": {
+    "Pkw\n(28)": 20,
+    "Transporter oder Lkw bis 7,5 t\n(5)": 5
+  },
+  "vehicle_count_found": 25,
+  "vehicles": [
+    {
+      "title": "Ford Focus Turnier 1.0 EcoBoost Hybrid Aut. ST-LINE S",
+      "price_raw": "17.950 €",
+      "first_registration": "08/2022",
+      "mileage_km": "80500",
+      "power_kw": "114",
+      "power_hp": "155",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Focus Turnier 1.0 EcoBoost Hybrid Aut. ST-LINE S\n17.950 €\nFinanzierung ab 172 € mtl.\nEZ 08/2022 • 80.500 km • 114 kW (155 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Puma ST-LINE X 1.0 Hybrid, LED, Winter Paket, Ke",
+      "price_raw": "15.450 €",
+      "first_registration": "10/2021",
+      "mileage_km": "67000",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Puma ST-LINE X 1.0 Hybrid, LED, Winter Paket, Ke\n15.450 €\nFinanzierung ab 148 € mtl.\nEZ 10/2021 • 67.000 km • 92 kW (125 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Transit Trend Courier S&S Navi,Allwetter",
+      "price_raw": "10.350 €",
+      "first_registration": "03/2022",
+      "mileage_km": "79900",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Transit Trend Courier S&S Navi,Allwetter\n10.350 €\nFinanzierung ab 100 € mtl.\nEZ 03/2022 • 79.900 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "NEUFord Kuga ST-LINE X 2.0l EcoBlue 4x4 Aut. AHK,Glasdac",
+      "price_raw": "23.950 €¹",
+      "first_registration": "07/2022",
+      "mileage_km": "80500",
+      "power_kw": "140",
+      "power_hp": "190",
+      "fuel_type": "Diesel",
+      "raw_text": "NEUFord Kuga ST-LINE X 2.0l EcoBlue 4x4 Aut. AHK,Glasdac\n23.950 €¹\nFinanzierung ab 230 € mtl.\nEZ 07/2022 • 80.500 km • 140 kW (190 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Focus Turnier 2.0 VIGNALE, PANO,ACC,TWA,uvm",
+      "price_raw": "18.950 €",
+      "first_registration": "10/2019",
+      "mileage_km": "53250",
+      "power_kw": "110",
+      "power_hp": "150",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Focus Turnier 2.0 VIGNALE, PANO,ACC,TWA,uvm\n18.950 €\nFinanzierung ab 182 € mtl.\nEZ 10/2019 • 53.250 km • 110 kW (150 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Kuga 2.5 Duratec PHEV ST-LINE X",
+      "price_raw": "24.950 €",
+      "first_registration": "06/2021",
+      "mileage_km": "75000",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Kuga 2.5 Duratec PHEV ST-LINE X\n24.950 €\nFinanzierung ab 239 € mtl.\nUnfallfrei • EZ 06/2021 • 75.000 km • 165 kW (224 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Kuga ST-LINE X 2.5 PHEV, Panorama,LED,Styling-P",
+      "price_raw": "24.950 €",
+      "first_registration": "04/2021",
+      "mileage_km": "72000",
+      "power_kw": "165",
+      "power_hp": "224",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Kuga ST-LINE X 2.5 PHEV, Panorama,LED,Styling-P\n24.950 €\nFinanzierung ab 239 € mtl.\nEZ 04/2021 • 72.000 km • 165 kW (224 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Transit Trend Courier S&S, ACC,Carplay",
+      "price_raw": "13.950 €¹",
+      "first_registration": "02/2022",
+      "mileage_km": "28500",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Transit Trend Courier S&S, ACC,Carplay\n13.950 €¹\nFinanzierung ab 134 € mtl.\nEZ 02/2022 • 28.500 km • 74 kW (101 PS) • Benzin\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Mustang Mach-E Extended Range Panorma,B&O,360°",
+      "price_raw": "34.950 €¹",
+      "first_registration": "12/2022",
+      "mileage_km": "45000",
+      "power_kw": "216",
+      "power_hp": "294",
+      "fuel_type": "Elektro",
+      "raw_text": "Ford Mustang Mach-E Extended Range Panorma,B&O,360°\n34.950 €¹\nFinanzierung ab 335 € mtl.\nUnfallfrei • EZ 12/2022 • 45.000 km • 216 kW (294 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Transit Courier Trend 1,0 EcoBoost LED, Kamera",
+      "price_raw": "21.950 €¹",
+      "first_registration": "01/2025",
+      "mileage_km": "100",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Transit Courier Trend 1,0 EcoBoost LED, Kamera\n21.950 €¹\nFinanzierung ab 211 € mtl.\nTageszulassung • EZ 01/2025 • 100 km • 92 kW (125 PS) • Benzin\n6,6 l/100km (komb.) • 150 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Kuga ST-LINE X 2.5 PHEV Matrix LED, Head-Up",
+      "price_raw": "34.950 €¹",
+      "first_registration": "07/2024",
+      "mileage_km": "17000",
+      "power_kw": "178",
+      "power_hp": "242",
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Kuga ST-LINE X 2.5 PHEV Matrix LED, Head-Up\n34.950 €¹\nFinanzierung ab 335 € mtl.\nEZ 07/2024 • 17.000 km • 178 kW (242 PS) • Hybrid (Benzin/Elektro)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Transit Custom 280 L1H1 LKW VA Trend (V710/NXN)",
+      "price_raw": "40.936 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "10",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Custom 280 L1H1 LKW VA Trend (V710/NXN)\n40.936 €¹\nFinanzierung ab 392 € mtl.\nEZ 12/2025 • 10 km • 100 kW (136 PS) • Diesel\n7,1 l/100km (komb.) • 185 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Transit Custom 280 L1H1 Trend Express-Line,AHK",
+      "price_raw": "41.950 €¹",
+      "first_registration": "12/2025",
+      "mileage_km": "10",
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Transit Custom 280 L1H1 Trend Express-Line,AHK\n41.950 €¹\nFinanzierung ab 402 € mtl.\nUnfallfrei • EZ 12/2025 • 10 km • 100 kW (136 PS) • Diesel\n7,1 l/100km (komb.) • 185 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Tourneo Connect TITANIUM Allwetter, IACC",
+      "price_raw": "31.950 €¹",
+      "first_registration": "03/2026",
+      "mileage_km": "10",
+      "power_kw": "90",
+      "power_hp": "122",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Tourneo Connect TITANIUM Allwetter, IACC\n31.950 €¹\nFinanzierung ab 306 € mtl.\nUnfallfrei • Tageszulassung • EZ 03/2026 • 10 km • 90 kW (122 PS) • Diesel\n6,4 l/100km (komb.) • 169 g CO₂/km (komb.) • CO₂-Klasse F (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Puma ST-LINE 1.0 EcoBoost Keyless,Carplay,LED",
+      "price_raw": "29.950 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "92",
+      "power_hp": "125",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Puma ST-LINE 1.0 EcoBoost Keyless,Carplay,LED\n29.950 €¹\nFinanzierung ab 287 € mtl.\nNeuwagen • 92 kW (125 PS) • Benzin\n6,3 l/100km (komb.) • 143 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Puma 1,0 EcoBoost Hybrid 92kW Titanium Auto",
+      "price_raw": "27.950 €",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "92",
+      "power_hp": null,
+      "fuel_type": "Hybrid",
+      "raw_text": "Ford Puma 1,0 EcoBoost Hybrid 92kW Titanium Auto\n27.950 €\nFinanzierung ab 268 € mtl.\nNeuwagen • 92 kW (125 PS) • Benzin\n5,7 l/100km (komb.) • 130 g CO₂/km (komb.) • CO₂-Klasse D (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Transit Courier Trend 1,0 l ACC,LED,Carplay",
+      "price_raw": "19.950 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "74",
+      "power_hp": "101",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Transit Courier Trend 1,0 l ACC,LED,Carplay\n19.950 €¹\nFinanzierung ab 191 € mtl.\nNeuwagen • 74 kW (101 PS) • Benzin\n6,5 l/100km (komb.) • 148 g CO₂/km (komb.) • CO₂-Klasse E (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Bronco 2.7 EcoBoost V6 Outer Banks",
+      "price_raw": "66.950 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "246",
+      "power_hp": "334",
+      "fuel_type": "Benzin",
+      "raw_text": "Ford Bronco 2.7 EcoBoost V6 Outer Banks\n66.950 €¹\nFinanzierung ab 641 € mtl.\nNeuwagen • 246 kW (334 PS) • Benzin\n11,3 l/100km (komb.) • 257 g CO₂/km (komb.) • CO₂-Klasse G (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Explorer Premium Ext. Range, AHK,ACC, LED,Wärmep",
+      "price_raw": "42.950 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Elektro",
+      "raw_text": "Ford Explorer Premium Ext. Range, AHK,ACC, LED,Wärmep\n42.950 €¹\nFinanzierung ab 411 € mtl.\nNeuwagen • 210 kW (286 PS) • Elektro\n15,6 kWh/100km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Explorer Premium Ext. Range ACC,AHK,Wärmepumpe",
+      "price_raw": "42.950 €¹",
+      "first_registration": null,
+      "mileage_km": "100",
+      "power_kw": "210",
+      "power_hp": "286",
+      "fuel_type": "Elektro",
+      "raw_text": "Ford Explorer Premium Ext. Range ACC,AHK,Wärmepumpe\n42.950 €¹\nFinanzierung ab 411 € mtl.\nNeuwagen • 210 kW (286 PS) • Elektro\n15,6 kWh/100km (komb.) • 0 g CO₂/km (komb.) • CO₂-Klasse A (komb.)\nKontakt\nParken",
+      "category_label": "Pkw\n(28)"
+    },
+    {
+      "title": "Ford Transit Courier Trend 54kWh, Winter Paket, Heck",
+      "price_raw": "26.849 € (Netto)¹",
+      "first_registration": "09/2025",
+      "mileage_km": "100",
+      "power_kw": "54",
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "Ford Transit Courier Trend 54kWh, Winter Paket, Heck\n26.849 € (Netto)¹\n31.950 € (Brutto)\nKastenwagen • EZ 09/2025 • 100 km • 100 kW (136 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Ford E-Transit Trend Courier CarPlay,ACC,LED,",
+      "price_raw": "28.109 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "100",
+      "power_hp": "136",
+      "fuel_type": "Elektro",
+      "raw_text": "Ford E-Transit Trend Courier CarPlay,ACC,LED,\n28.109 € (Netto)¹\n33.450 € (Brutto)\nFinanzierung ab 355 € mtl.\nNeufahrzeug • Kastenwagen • 100 kW (136 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Ford e-Transit Courier Trend 54kWh ACC,LED,Carplay",
+      "price_raw": "23.269 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "54",
+      "power_hp": null,
+      "fuel_type": "Elektro",
+      "raw_text": "Ford e-Transit Courier Trend 54kWh ACC,LED,Carplay\n23.269 € (Netto)¹\n27.690 € (Brutto)\nFinanzierung ab 294 € mtl.\nNeufahrzeug • Kastenwagen • 100 kW (136 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Ford Ranger MS-RT 3,0 l EcoBlue, E- Laderaum, 360°",
+      "price_raw": "62.983 € (Netto)¹",
+      "first_registration": null,
+      "mileage_km": null,
+      "power_kw": "177",
+      "power_hp": "241",
+      "fuel_type": "Diesel",
+      "raw_text": "Ford Ranger MS-RT 3,0 l EcoBlue, E- Laderaum, 360°\n62.983 € (Netto)¹\n74.950 € (Brutto)\nNeufahrzeug • Pritsche • 177 kW (241 PS) • Diesel\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    },
+    {
+      "title": "Ford e-Transit 350 L3H2 Lkw HA Trend",
+      "price_raw": "44.496 € (Netto)¹",
+      "first_registration": "03/2023",
+      "mileage_km": "2000",
+      "power_kw": "135",
+      "power_hp": "184",
+      "fuel_type": "Elektro",
+      "raw_text": "Ford e-Transit 350 L3H2 Lkw HA Trend\n44.496 € (Netto)¹\n52.950 € (Brutto)\nFinanzierung ab 562 € mtl.\nKastenwagen • EZ 03/2023 • 2.000 km • 135 kW (184 PS) • Elektro\nKontakt\nParken",
+      "category_label": "Transporter oder Lkw bis 7,5 t\n(5)"
+    }
+  ],
+  "about_us": {
+    "modal_found": true,
+    "email": null,
+    "secondary_phone": "+49 (0)5241 504774046",
+    "mobile_phone": null,
+    "fax": null,
+    "all_numbers_found": [
+      "+49 (0)5241 504774046"
+    ],
+    "raw_modal_text": "Autohaus Ebbert GmbH\n4.9 Sterne\n(28)\nAutohaus Ebbert GmbH\n\n\n\n\nAdresse\nHülsbrockstr. 75\nDE-33334 Gütersloh\nKontakt\nTel.: +49 (0)5241 504774046\nWir sprechen\nDeutsch\nBei mobile.de seit\n14 Jahren\nKurzbefehle\nKartendaten\nNutzungsbedingungen\nFehler bei Google Maps melden\nImpressum & Rechtliches\nSchließen"
+  },
+  "confirmed_zero_listings": false
+}
