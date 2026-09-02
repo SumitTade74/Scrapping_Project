@@ -43,7 +43,7 @@ from patchright.async_api import async_playwright
 
 DEALERS_CSV = Path("dealers_combined.csv")
 OUTPUT_DIR = Path("raw_vehicle_pages")
-DEBUG_DIR = Path("debug_vehicles")
+DEBUG_DIR = Path("debug/vehicles")
 FAILED_LOG = Path("vehicle_scrape_failures.csv")
 
 TEST_MODE = True     # True = only process TEST_SAMPLE_SIZE dealers. Set False for real run.

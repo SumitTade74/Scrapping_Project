@@ -39,7 +39,7 @@ from patchright.async_api import async_playwright
 
 DEALERS_CSV = Path("dealers_combined.csv")
 OUTPUT_DIR = Path("raw_about_us")
-DEBUG_DIR = Path("debug_about_us")
+DEBUG_DIR = Path("debug/about_us")
 
 TEST_MODE = True
 TEST_SAMPLE_SIZE = 15

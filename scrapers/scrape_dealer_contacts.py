@@ -54,7 +54,7 @@ from patchright.async_api import async_playwright
 
 DEALERS_CSV = Path("dealers_combined.csv")
 OUTPUT_DIR = Path("raw_dealer_contacts")
-DEBUG_DIR = Path("debug_dealer_contacts")
+DEBUG_DIR = Path("debug/dealer_contacts")
 FAILED_LOG = Path("dealer_contacts_failures.csv")
 
 TEST_MODE = False

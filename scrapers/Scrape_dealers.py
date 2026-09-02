@@ -53,7 +53,7 @@ STATE = "nordrhein-westfalen"
 # rather than here, so nothing is silently dropped during scraping itself.
 MAX_STATE_PAGES = 199
 
-DEBUG_DIR = Path("debug")
+DEBUG_DIR = Path("debug/dealer_pages")
 DEBUG_DIR.mkdir(exist_ok=True)
 
 TEST_MODE = False          # True = only first 3 pages. Set False for full NRW run.

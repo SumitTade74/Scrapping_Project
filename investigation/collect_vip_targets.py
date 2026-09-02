@@ -23,7 +23,7 @@ from patchright.async_api import async_playwright
 TARGETS_CSV = Path("deep_dealers_for_vip.csv")
 OUTPUT_CSV = Path("vip_targets.csv")
 SKIPPED_CSV = Path("vip_targets_skipped.csv")
-DEBUG_DIR = Path("debug_vip_targets")
+DEBUG_DIR = Path("debug/vip_targets")
 DEBUG_DIR.mkdir(exist_ok=True)
 
 TEST_MODE = True
@@ -165,7 +165,7 @@ async def collect_for_dealer(context, haendler_id: str, slug: str):
         await page.goto(url, wait_until="domcontentloaded", timeout=30000)
         await asyncio.sleep(1.5)
         await dismiss_consent_banner(page)
-        await asyncio.sleep(1.5)  # matches the timing that worked in tonight's debug script
+        await asyncio.sleep(1.5)  # matches the timing that worked during testing
 
         customer_id = await extract_customer_id(page)
         categories, confirmed_empty = await discover_categories(page, debug_id=haendler_id)
