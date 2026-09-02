@@ -127,3 +127,9 @@ against known ground truth rather than assuming them.
 
 Every one of these decisions is also written up on the `Assumptions_Notes` sheet
 inside the workbook, alongside the reasoning.
+## Raw scrape output
+
+The raw JSON dumps (`raw_dealer_pages/`, `raw_dealer_contacts/`,
+`raw_vehicle_pages/`) are not included — around 7,000 files containing dealer
+contact details. The CSVs produced from them are in the repo. Happy to share the
+raw data separately if useful.
