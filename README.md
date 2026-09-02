@@ -129,7 +129,8 @@ Every one of these decisions is also written up on the `Assumptions_Notes` sheet
 inside the workbook, alongside the reasoning.
 ## Raw scrape output
 
-The raw JSON dumps (`raw_dealer_pages/`, `raw_dealer_contacts/`,
-`raw_vehicle_pages/`) are not included — around 7,000 files containing dealer
-contact details. The CSVs produced from them are in the repo. Happy to share the
-raw data separately if useful.
+The raw JSON the scrapers produced is included so every number can be traced
+back to source: `raw_dealer_pages/` (198 directory API responses),
+`raw_dealer_contacts/` (6,556 per-dealer files), `raw_vehicle_pages/` and
+`raw_about_us/`. `debug/` holds screenshots captured when a page failed during
+a run.
