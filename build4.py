@@ -1,6 +1,6 @@
 """
 build4.py
-Adds Assumptions_Notes (every documented decision from tonight), 7 charts
+Adds Assumptions_Notes (every documented decision), 7 charts
 across the 4 dashboard sheets, number formatting, sets final sheet order,
 and saves as the real deliverable filename.
 

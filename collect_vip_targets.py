@@ -3,7 +3,7 @@
 JOB 1 of 2 for the VIP-page extra data (Path A - separate supplementary table,
 does NOT touch scrape_dealer_contacts.py or any existing Task 1/2 output).
 
-v2 fixes, based on real evidence from tonight's testing:
+v2 fixes, based on observed behaviour during testing:
   - customerId sometimes wasn't loaded yet on first read - now retries with
     short waits instead of reading once.
   - A minority of vehicle IDs come out of the page as unusually long numbers
